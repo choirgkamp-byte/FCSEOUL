@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-08T22:34:31+09:00",
+"updated": "2026-12-09T00:17:34+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "Dua Kali Dihajar Persib, Pelatih FC Seoul Malah Sentil Klub Indonesia",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc29hMDRmc1FEdXJKV0VVVTFqV2NJbjZVeUI2d0ZWSUFGQmw2aWVqdU16R1NqXzgxcmVEbkNZRWxWaGlSRjJ5dkJ3MDNsbzI2NzNKX3B2M2RrNHdfMnRLM3pHRTNuU29lMll2R01LcFNKR3FtTU9semRId0FSNDM1SVZOR3NsZVhldUhWNFk1Y2dfNjJ0d2ZreXlFRFNJRUxDYVlvY1hJSWp3TmRGeGJtWTRXNnRKZ3PSAbwBQVVfeXFMTVoxZlJUMlFGY195bV9KUUdGNkFSWUlydFJ4cUlGQV9GUmFJV3ZjNUpRUUNRMWlIYmZQaXRIbXdjQW5OR2dhRndsbnRDN2dUcUVDVE5BYkE1c2I5NHhpMHRSSGp4aGtTN0tmMmpIWURRY0N6dmdlSkRGTTdrUTdEVnVSWG5xYlFRT3BidDlMamlyZDdTY1NqMlBvVDVSWFVOcG1LNV9QaGVhaG13S29SamhMVHY3Y2ZEN1VCZ0Y?oc=5",
+"source": "VIVA Bandung",
+"type": "news",
+"lang": "id",
+"date": "2026-12-08T23:20:00+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "仁川ユナイテッドFC 対 FCソウル 試合結果・スコア（1-5）｜スタメン・順位・スタッツ・Kリーグ1",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13RzdtX3ZnbDNKeTZJUkF2NFF0WWJNbEY1Q3FYQnl6cTRjV0dPYUctZDI4SWxfUDlHdEtacEY0RVNhXzA5dW5UdGdOLTVMNUVYaXBn?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T20:56:07+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "金泉尚武FC 対 ソウルイーランドFC 試合結果・スコア（4-0）｜スタメン・順位・スタッツ・Kリーグ2",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HM09QSHVhdHZWWGNkMEt3a1ZmVnlyazhvUjVhT0dsUlk4TS1rdFVyc2xNcnY3bUtWMDh3ZXFmV2h6ZmtzZ203TDJTNHlnQlVWNVRj?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T20:54:15+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "[Official Announcement] South Korea's Hwaseong FC Re-Signs Coach Cha Du-ri After Second-Season Semi-Playoff Surge",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSEtpODViYWstRVBtOGViVFRYcWlvNkk4WnVRbV96bHZPdVZPNFZ0dUlXTnNqSE1VSzNJWS1MOURVZmJfZ2xoQjNEZ29EZ1ZJ?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T18:33:43+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "【公式発表】「創設2年で準PO旋風」期待のチャ・ドゥリ監督、華城と再契約を締結",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IRlNEdU9rYmxGejRncnE1cU9mY3U2LUtvV0tEWGNXdmplVHowbGZXTk56dG5RWEgxaXVmWVZJV3NiV0FLaXd1dDhVRmNrWDVM?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T18:33:43+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "【官方公告】“建队仅两年便在准季后赛掀起旋风”的希望之星车杜里教练，与华城足球俱乐部完成续约",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15dndIdTJpZ2ktUXVWTVFOZ3pFaUxwQU5jSGdEQmV6VzRkd2Y2NFlZQktJSEpJeVZMUHNXN0FsTTU0eGtzRUt5bllzMjlUUlZI?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T18:33:43+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
 {
 "title": "Kim Gi-dong Nilai Pemain Asing Perkuat Klub Asia Tenggara Usai Kalah dari Persib",
 "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9iUnczQ2xtcndkUTZmbnR2QXBRdDk3UnM1dFowcjJRX1ZoTWFiUjFEMGhWMDlMNVlkY3hBRGg4TnlJcmNUNGVnaHZFYllJWjRZZms1M1BrbVBCQU9oYW56MmNsYjhXT1JPSk94M3ViZVEwekFYdGZlTDFkSTVudkhFS21TZ05vcGZMeHlYNUltQXNPZVAwcw?oc=5",
@@ -3556,6 +3610,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Daegu FC secure K League 1 promotion with playoff win over Seoul E-Land",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHgtOUphS2otd05UZE9uRFV6aGFFa09jeUZ1ME1iN1pSVllNYWsxNm1hQ2NUbDZQZjhaTXdETUNSTGZJN2huMS02S1dwbmVMRmFNeURBSDE2bklQZXdMXzFaOWNSX05vTVVHdFJ3ejYzR3NXQUZ4eGFGaDJNd2U3Z1NNLW9lMVV5NUw3TUIxeEV6UHVPU1FPWEdXRDhfbnp5cVZJMEdLR0gxdDdCUG5saHdaSnhsZ3YwanZxZ3dn?oc=5",
+"source": "Korea JoongAng Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-06T12:39:20+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
 "title": "Trực tiếp bóng đá Shinjuku Create vs J-Lease FC",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtM1laemxmcGFkM0RHUENKZm5uYkN4U1JhVm9XU2dKNHVtUE9XVTYteTg5WUlSbjAwQzIwUDdkQVFVZi1zUVNPbG5WMjhOeVpu?oc=5",
 "source": "懂球帝",
@@ -6327,6 +6390,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Hargai Perjuangan Bobotoh Tandang, Persib Targetkan Poin Penuh Lawan Viettel FC - Ayo Bandung",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktjUWxkUEhyQWdtN3lpcVZxNF9jRy1GNTU3MDVWVWtkeVJ1S0x3d1JmcG5zOEhMeFR1a2ttRXBiQkJUM1ZLZExscEE4cWlUMVJpWW9oQmYxZktyc3FfZERZQmR5ZHlSUGZMSG50YUQ4dllxMUJsMHFzaWN5aEVtcmxfSGZBRGcyNk43dkdJTzhuNGRDNno2YVNnTUEwS0JVRVNCbm5BejM4Q1FvZU9UcEdMaThkRlg0allFM2F2N3XSAcYBQVVfeXFMTVg2aHBRaDlEQ2xQZnhCcUtTS0xtYlBWZ2Q2bkFEUm8xSWlEYUFvSWM3R05CeUNwSlRrU3dLVmxMMW94ZG1KU0x0cmhmcS1scHRkdzM5S1BDWHZpLUdJcjJSXzFwOHoxUG95S2p1SUs1MF9vdFZyRGlocVRRWkNtQ1c3OTROSlFFMzJaa0wxSWsyQVllaUpfQ1dZWUxQRUE2NFZzSVQybTItNHhxYlJrbkx0ZGRrZzVMaGVuMTBlU2ZPdDBhb2hB?oc=5",
+"source": "Ayo Bandung",
+"type": "news",
+"lang": "id",
+"date": "2026-12-02T13:11:11+09:00",
+"found": "2026-12-09T00:17:34+09:00"
+},
+{
 "title": "How Victory can kick-start its season in Seoul",
 "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMjNhZmhYd2VFcEhjbDBpNHZobWxPTmNEME5yeFZJOWV4Q3o2Uk93dHdSSHp2cjNCWExOUWpEckJUb0trX3l0TGFYUHB1bU9WTTBRQjh6NjBkUzMtVjZ2c3I2djlMNno4WUhzWVYtMThWMDFGSXRDOHpzYU1KbFVDNVlJbDhVaXROeS1XalkwQ3dZU09VSkFUOW1HcjlJeXh6d1dSUy1oOGZjR3p2QzRXOEpZZmRUWTNSdVN2ejVRR2ZnMDhVMVpsY1lqUWc0TUxsbzhSOXUtT2x0Tk1iUTBOZ0VTdDhVZUlydlBVeVFsS3hGOTZPQ3RVS1ZYN3M2NFhaaTBvVTN1YlRIRzA?oc=5",
 "source": "Herald Sun",
@@ -6791,6 +6863,15 @@
 "lang": "en",
 "date": "2024-02-10T06:09:00+09:00",
 "found": "2026-12-08T18:21:16+09:00"
+},
+{
+"title": "South Korean football club fined $81,300 after filling stands with ‘sex dolls’",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181f8dd2054c7f8d75d55ad79be37e&url=https%3a%2f%2fwww.cnn.com%2f2020%2f05%2f21%2ffootball%2fsouth-korea-sex-dolls-fine-scli-intl%2f&c=7858205389752281960&mkt=en-us",
+"source": "CNN",
+"type": "news",
+"lang": "en",
+"date": "2020-05-21T12:17:00+09:00",
+"found": "2026-12-09T00:17:34+09:00"
 },
 {
 "date": null,
