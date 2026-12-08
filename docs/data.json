@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T00:17:34+09:00",
+"updated": "2026-12-09T02:19:17+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -60,6 +60,15 @@
 "lang": "ja",
 "date": "2026-12-08T20:54:15+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "เกาหลีใต้กำลังเปลี่ยนกีฬาให้เป็นแหล่งดึงดูดใหม่สำหรับอุตสาหกรรมการท่องเที่ยว",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEwwUktzZTZtVDFPQ0EwcFNmdExGN1VwX1NMc25QMXBxSmhUTzM3NHE0TW5BT2dqaHY0Yi0tTXl2ZmtBczNjQnFMc0VxNTRrZHJnVFRJMTJJZl83Y2o1YXhCOWM4RlBoZkJNaXpGQnhwNDUtZHZ0N3plZ1BXZmk5ZW16cmJwV29JZWxuNQ?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "th",
+"date": "2026-12-08T20:04:19+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "[Official Announcement] South Korea's Hwaseong FC Re-Signs Coach Cha Du-ri After Second-Season Semi-Playoff Surge",
@@ -224,6 +233,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "車杜里與華城FC續約，率隊首進季後賽_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13c21tUzdHaF9YaTBmeXBNSWhEUFZaMEpHQ1AyQmRXcHNNNkRSX19QTDVDSmVjUENXaVpFcGRYVU9MLXlaVndvYTducEhRUjB2Rmc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T14:19:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "華城FC、チャ・ドゥリ監督と再契約…プロ参入2年でプレーオフ進出",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BUXZuRDZ0cG1MWWQ0SEVmM3JhRnlxYWtDTnpHNXk4cDE4NFp1TzdWTElTSHgtNjNieFJrS2FuODJJWGZRRTJ6RUxibUV5SVBfVkVKVGlCNzE0c2k0ZGJyRldud2xfT3VQS3diT3YybnJhR3MyTHVVN1FiUG0yV0U?oc=5",
 "source": "조선일보",
@@ -231,6 +249,15 @@
 "lang": "ja",
 "date": "2026-12-08T13:31:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "徐載民：和李青龍一起訓練只剩感嘆，本賽季收穫很多",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13b3pXZUgtUlUxVHc4a00wUkdMdkItSUJsUjJENkdnVVlBd2pHNTdpeGhIQXREWVFSNlRhazVJMzhaVzZKa2hYTmhXSVc5aUhUUjA3bGN4UUFUTTA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T12:43:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "徐载民：和李青龙一起训练只剩感叹，本赛季收获很多",
@@ -276,6 +303,15 @@
 "lang": "en",
 "date": "2026-12-08T12:16:01+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "羅斯助首爾時隔十年奪冠，盛讚K聯賽水平_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5paTFCeThrZlJVeDIyTm01Q0xjM2lSSXMxTTlqblo5Y0RHZ2tzVlFvTVRKVnFKWXQ4OHoyWXlrNFVDRVBsbllFX0YwSTV3RlJyT1E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T12:03:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Klimala: Transfer rumors are a misunderstanding, no plans set",
@@ -348,6 +384,15 @@
 "lang": "ko",
 "date": "2026-12-08T09:20:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "首爾中衞亞贊：合同到2027年，若報價夠大可以談轉會",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNF9yamVodlpTQ2pGY3pEa2N6NVVweEVQSDZvZlJEWW9KYUI3MUxNT1JsZGlfZjJSYkdoVnFCaVdSUlAzeGQ3RkxOR183dDhQeUxzVWJGalV5akk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T09:13:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "首尔中卫亚赞：合同到2027年，若报价够大可以谈转会",
@@ -620,6 +665,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "金珍洙：最近仍與本托有聯繫，若以對手身份相遇會送球衣",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSXlRajhMR1F5Y29OSWVjczdSX3k1QkpZUDhib1RMdkZzUTdzMm5rZzVEM2tENWVpYXlqZ2d6MnM4cGxHQXA3S0MyV3hMOWRhSWhSTjJxV0dGWmM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T00:57:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "金珍洙：最近仍与本托有联系，若以对手身份相遇会送球衣",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxTEdXa3pXRi1ubDN3dW5Bc1M1UFU0OE5iQ1pjdVVoeEJVVGhxQi1wbDdQcm1uTWkwcEZVczNfS010T2d4R1ZwMEhqTW5HM2VENGpjdzJ1dw?oc=5",
 "source": "懂球帝",
@@ -809,6 +863,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "金基東獲K聯賽最佳教練 呼籲首爾加大投入_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5RlQ0YWNLRTlvSF8yQW5RcW5ZMnRjR2lSR3dBQWdNbk85SXk3d2dDWG1fTUE1eUxhNllzcnpXN3lIc1Q1OXBrc0xHcTN3aDVNT2c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T19:33:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "金基东获K联赛最佳教练 呼吁首尔加大投入_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xVHE4UUNJSnEzdnBfckFNM2NqUEhIQTNnMkdOeW8zZnR1ODJhTmFfblV5QW5mVENnTVRnQy1RelhwUmZwZTVEZjYycUtfdw?oc=5",
 "source": "懂球帝",
@@ -960,6 +1023,15 @@
 "lang": "zh",
 "date": "2026-12-07T18:18:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "GS25, FC서울 우승 기념 프로모션",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54RVNCVDZwUnBsVXJrLXhObTltek9weXJmc2JTRF9Mak9DT0g5SUNxVHREbE5VcE5uOWpxR2tHaDlFN2dNTHlIVFBic28wdjJhVFAwN25qV3JMZw?oc=5",
+"source": "헤럴드경제 미주판",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T18:14:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Lee Dong-kyung Wins Second Consecutive K League MVP",
@@ -2321,6 +2393,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "GS25, FC서울 우승 기념 한정판 출시…특화점 굿즈 매출 689% 급증",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XRlBTdXpuUkUzQW1jSFJUNW9iUXpMTDFUOUVFV3hwRFRNTE45UnJTOXBfcFJUSXdLdTRLWC14cXE3clJWM0xMdnp2SW8xQVA2a0xFSWRHaUx0OHoxNlNKY01yaUE5ZFlkZThaLXg3LXk?oc=5",
+"source": "스마트경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T14:05:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "’10년 만의 우승’ FC서울, 베스트11 7명…수비 4자리 ’싹쓸이’",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NYnNsSDVlSC04ek1JOHBoUXFwYTFjeXF5LTBJOUl2RFhGZ1dnMHZabjF3U25wdFh2S3hzNjJVUDlZb0FRMjdBMnZWZUlvQlJCbG9BQWpOWXRJR1hyVHJRaHRiUHQyclU?oc=5",
 "source": "연합뉴스TV",
@@ -2708,6 +2789,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "GS25, FC서울 우승 기념 굿즈 할인…한정판 상품 4종 출시",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOWnlfRGhLZEFCNFQ5Vy05R1FmVXM0anhLMy12NmxiSHhBMThZRFJOaU1Xam1EZHktdkw2MmdSSWRyUDZmdk8wLUs3VDVFS09tMU5pQVV1LWw4dWxkaXg2NHc4clpCRUZsZDdBRXR6QmpQdw?oc=5",
+"source": "중앙이코노미뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T09:30:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "GS25, FC서울 우승 기념 ‘특화 편의점 축제’ 연다…굿즈 70여 종 20% 할인",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Yzd4blFSMndQTDNQUU9nOWluY2FhZ1IyZWhsNDctZk9HVWVPc1BsUnRXRG5ucV9VdV9tTkp4UGtXZXh5alVuZ2FpODNLNDVhWE93Wm90ZXVtWDM5NkVlaDg3TjJQeUl5UEM40gFvQVVfeXFMTV9ualF0TmpjeUxLTXVqMTZaSHJ5MVpHVWh5eTJSakxXM0JWVDJIY1FvZnNFUzJfS3lrMllLTm44bFNqd0JQVDdWS3Z6THFjQUF6WjEzNFRPVEMzU3lGNzQzcF8zRDBTcnU2V1BqX1FR?oc=5",
 "source": "뉴스로드",
@@ -2913,6 +3003,15 @@
 "lang": "vi",
 "date": "2026-12-07T02:20:01+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Persib Jalani Tiga Laga Internasional pada Oktober 2026",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOV8wS1pNbWkyLS10R0NhZHA1U3MyU3ptU2RCQzM3VDcxRlp2cmVKUVhKOURFOFhZNjgtc29MbDFsYWJjelktd2YzS3hJXzF5WGNmNUhFemd3RnV3ZFhlcjhEV3owVnZfV01BTFhVcmZBc0ltNFZwbjJIRVB6RVNMdVZTM3FnRWhtMThLeXJuNG4?oc=5",
+"source": "MediaKompeten",
+"type": "news",
+"lang": "id",
+"date": "2026-12-07T02:13:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "GS25, FC서울 우승 기념 굿즈 할인·한정판 상품 선보여",
@@ -3151,6 +3250,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Daejeon Secures 2nd Place in K League 1 With Win Over Ulsan, Finishing Runners-Up for 2nd Straight Year",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSNWc4Qm9ZcTYtRlNBQ2NoWW1mMFhrQ2pWUEFNOWdfVi0xTzU1SnNVYUxiLTJBcXZLWHNiREJxUGJ3ZUlxeFF4TDBaWWgtQmxmdUFzSXRJcXZPYXFNbUtyZmhZTGNXWGlITUxuanFR?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-06T16:42:58+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "韩K联战报：塞基迪卡破门，郑承原扳平，江原1-1首尔排名第四",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZckN1MHpJUDFlbjFDRDg1Qm9MZ1lYOWxvLUZ1ZDMtZFR5LVNuVE1FbHVzVVdjeDZCbFdOVVVRNWdpa2RybDlIb3dVcldGeGN0REtVQjNzX1VycWVRdkVaSQ?oc=5",
 "source": "企鹅体育",
@@ -3250,6 +3358,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "A royal Christmas greeting! King Charles, Queen Camilla reveal their 2026 holiday card",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmbWJIMkN3RlJFT1ZsdlFOSVROa2w0aldzQmxJYW0wNHBabGJVMEFZSTgyRUtmSUlmM2hlVlY4Z1BuajhoNF9xUXg2UjRqaGV6bnAw?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-06T15:11:51+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "Polisi Hentikan Pelaporan Gangwon FC, Seoul Bidik Gelar Asia",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RYlBSNjJyOXcxR1lmY0xyd2VJcG9HTlpVaFJMQ19CMWJmYmJoWHdlbTRXVk1NQWVjWjc1OWlDaGdERlczb2tJdDRwMlROeVMzdFZv?oc=5",
 "source": "شبكة تواصل الإخبارية",
@@ -3275,6 +3392,15 @@
 "lang": "id",
 "date": "2026-12-06T15:10:01+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC Seoul Bidik Gelar Asia, Gangwon FC Lolos dari Dugaan Pelanggaran",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94cnoxcExvSHh4akwzUFQ0ZndTSGVxRk9kckN2VlktTkVPUUgtQzZRSjhaS2FOdWJ6Q1dXRDV4UUVUM0I3ZmZxVGNvQ0VqcDg1bk9qZ095c0tQbkl3ZDdhcTBKWlgwVmxkdGc?oc=5",
+"source": "CentralBatam",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T15:09:33+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Kim Gi-dong Bidik Gelar Asia Usai Bawa FC Seoul Juara",
@@ -3347,6 +3473,15 @@
 "lang": "fr",
 "date": "2026-12-06T14:38:23+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "\"FC서울, 오직 하나\" 日 이적설에 발칵 뒤집혔다...결국 직접 입 연 클리말라 \"떠난다는 뜻 절대 아냐\"",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XU1NMNUFlbVNUZkw0WUsyZktDemlrOGh3UUxBeWxvN2RjT1JvaUpQbDFUZVpsZG91c3EwQ2xBdDNVdjJPeG91ZC0zVHlUdWtQZnhoNElQYmtlaFM0ZDAtUmdsWG9lZDZ2enhtdzR0RnVxUQ?oc=5",
+"source": "포포투",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-06T14:31:58+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Cuándo juega Stade Lausanne-Ouchy vs Aarau: horario, fecha y dónde ver en TV | All Football",
@@ -5346,6 +5481,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "‘Very proud’: Coach reacts to Asian exit",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZU9oOHpzS2FVQzNCem00RmRpdURFc1dlQWJRWjdoR09iajdPc1EyTkRaWGY4SDlMNUg0WElOMVVyc0o0bVVOXzcyZWVFVVBNUmQtTlhMZlZnSkpBOHlhV2hUMWpTb1FNVmRYQkNfRU15QW1vQWRFSldISEhLZnQ4TXpUeFpBbm82TFRYOWU4elZ3QzJydDJNd3R4dEZKZktIa0tqSGhVVENXWUo4Q2dHRW9WUl95cC1uQUlNYzdXOFRlcUd4X2NjOUNTcmJXdVczdWdEd1VLaTVPZVQ0VlkxdGxoZWNicVltZ0prS211Q2ZHbklqTklz?oc=5",
+"source": "The Daily Telegraph",
+"type": "news",
+"lang": "en",
+"date": "2026-12-03T10:59:04+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "Persib dan FC Seoul Amankan Tiket 16 Besar ACL 2, Ini Daftar 10 Klub yang Sudah Lolos",
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG1PM1BvY2V4Rlp3dVNab3Z2d3BkNC1YYkVYSENrNVVzZHIzU2l5MUNqUDJTSGluMXhuSTF5X1ZOM2hsY1d2YmpxV1lFOXVuNWxQeHJjNHVCY0VGR2hRWDI2WEt1aVBMS3FiTndGQ0FwZlYtbzNqM0R1cGxJQlNvelhYYldTMjdYaEU0a1J5dERiYmhXOXZnYVlOa2IyaFB0YUE0Y1JuS0dHNU9YZU5lZTZHcm5hRnFJVVhj?oc=5",
 "source": "gebrak.id",
@@ -5353,6 +5497,15 @@
 "lang": "id",
 "date": "2026-12-03T10:12:39+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Victory knocked out of Asia",
+"url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSVhDbFNBdlRCSVpZMGVHYnVVSHM4VHNHVC1ycVVWX3dLR0t5a2hGNTc0bTJmMlV0d0MycklLb29QSDJJX2JNZkJlcVo1a0RRVk92M3F1TE5GMUN6elVzMVZrMkY5SDA4clNGT2NpX1BxcXpmRTZQajR3ckhtdEZzc1lORUgyZ19fY21GcGNIT0d0NDJiSnB2UHlLdnRHN2dKdXE4ZkgwdHlMRmIxOGdXOExmYy1qYXVieTltNHpWcU4wdzBUb2ZTNGNZaFlEbG9PS09jdU9yY0lGRFpDS0VkV2FMWktMTEM5Ty1WaXg3b0pCUXYtU1lzTzQ5aTdwWWg0eWlNdElkdDlIYWYxSVAzVUpaemRpbTVn?oc=5",
+"source": "Gold Coast Bulletin",
+"type": "news",
+"lang": "en",
+"date": "2026-12-03T10:07:30+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Hasil FC Seoul vs Melbourne Victory: Comeback FC Seoul Dipatahkan Gol Grimaldi, Skor 2-2",
@@ -5806,6 +5959,15 @@
 },
 {
 "title": "FC Seoul secure Round of 16 spot after draw against Melbourne Victory",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc01OUE9LYi1TNmh6eHVLekZuN2U0cXdYYUs0VkZ6UldWVmtqR1lEaGFaZXVPay02d2M2TmlFRnNuN0ZrOFhtV3hKSFVZQW4yVUwyTkI5TXNOdVo4QTV4aHNiWDZueWJxXzlNVHpTU2Y4RmMwanY1MWc5WUFBemROZ2xpZ3UyTldBZ2xuNjktNk5TdHhKRzJJc2JXVGl0S2xkY2JWRFlWNzl2NUw1YTZvRjloUzNwcFF5eWplaU9UZnZ1ZFhwWHRhNE5NcXlsV05fUzJyS9IB2gFBVV95cUxPR0l6eFNUOFVzQjYtWWJHQXpFTnBCWFVNWWk4QndGbHpnU193TjAzX0R4VWgwbDd0dU5aYnplQmVWbjAwYUd2STlwNEpCZHBHQVB4TUhRLWhNeU82TnFtWFFUcTRzNmhhY25iX2RBTUdiZHc4WkxQbTFXYlJGM3o3bXlWblZQT2R3ZVRkNm9Nb0lreXNvRGFFX2dBYVdUaUVZM3B6ckxKb1JrVjU2N3VDSGcxcE5FbGUxVWxzY05fTGNKd2xVYVBDZVhZNkFzbEhuWGJrcFlNV1J6dw?oc=5",
+"source": "News.com.au",
+"type": "news",
+"lang": "en",
+"date": "2026-12-02T21:22:32+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "FC Seoul secure Round of 16 spot after draw against Melbourne Victory",
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0c4ZGRrQ3ZFYml5LW52T0hGXzAxelVadlZfdW9lbXRjQWw5Y05iSnBWX0VxUllpX2RkUlV5alp0M3pObGt5Uk1XaVFJVk1yZW9HbFFHRm1kb1M1MVN6UkdqWFM0NXI0a3FaN0JaSnBhVVhaUjV1ZjE4ak95ZjJWRURXUDdSdWVvZkhZYlpGOWx0ZnFwM2psb3dBd0hDYnc5QlFPMElhaFV2UTd2RmYyQ2thVFozazlmSkJEYmo0UThlZHliREpTN2MtNmgtQW9zMFJHNnZEZm41dTdNb1E?oc=5",
 "source": "Adelaide Now",
 "type": "news",
@@ -6100,6 +6262,15 @@
 "lang": "id",
 "date": "2026-12-02T18:37:55+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "بسبب بقعة زيت.. تصادم أتوبيس و7 سيارات بطريق الفيوم الصحراوي",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZGZNZDczaUVkdkJlVEhINDNqc0dCYmt3SzZiaWtVVHBMWUhzc1ZsMENEaldndzdUS2J0SkJhY0hkeE9Ta093ZWxiYmgwTFh1bU9B?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-02T18:37:50+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "Melbourne Victory Tantang FC Seoul demi Tiket 16 Besar ACL Two",
@@ -6701,6 +6872,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "FC서울, 10년 만에 우승 대관식···마지막 홈 경기서 손정범 첫 멀티골, 4 대 1 대전 완파",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183c149f57443da92dce4511482d61&url=https%3a%2f%2fwww.khan.co.kr%2farticle%2f202611281658001&c=12486729643793185088&mkt=en-us",
+"source": "경향신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-28T20:46:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "FC서울 '우승 파티'서 대전 4-1 제압…손정범 첫 멀티골(종합)",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17f4ab9e3d40058727ca1625101436&url=https%3a%2f%2fwww.yna.co.kr%2fview%2fAKR20261128039051007&c=165648224750925171&mkt=en-us",
 "source": "연합뉴스",
@@ -6811,6 +6991,15 @@
 "found": "2026-12-08T20:09:16+09:00"
 },
 {
+"title": "FC Seoul's 5-0 victory sets club record, tops league",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183c15111944e990de20309f8df99e&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fnews%2fother%2ffc-seoul-tops-league-with-historic-5-0-win-over-gwangju%2far-AA1Z9EEa&c=11008913940374538335&mkt=en-us",
+"source": "MSN",
+"type": "news",
+"lang": "en",
+"date": "2026-03-22T09:08:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
+},
+{
 "title": "Jesse Lingard: Former Manchester United, West Ham midfielder to leave FC Seoul",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17afa700834a19bfdcdbb840ee2f7c&url=https%3a%2f%2fwww.nytimes.com%2fathletic%2f6865028%2f2025%2f12%2f05%2fjesse-lingard-seoul-next-club%2f&c=6810470132696101888&mkt=en-us",
 "source": "nytimes.com",
@@ -6836,6 +7025,15 @@
 "lang": "en",
 "date": "2025-07-31T20:30:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC Seoul vs Barcelona: Lamine Yamal scores first as Barca no.10, woos fans with left-footed stunner in friendly - Watch",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183c15111944e990de20309f8df99e&url=https%3a%2f%2fwww.livemint.com%2fsports%2ffootball-news%2ffc-seoul-vs-barcelona-lamine-yamal-scores-first-as-barca-no-10-woos-fans-with-left-footed-stunner-in-friendly-watch-11753961398694.html&c=16249116806074962052&mkt=en-us",
+"source": "Mint",
+"type": "news",
+"lang": "en",
+"date": "2025-07-31T14:05:00+09:00",
+"found": "2026-12-09T02:19:17+09:00"
 },
 {
 "title": "FC Seoul vs. Barcelona: How to Watch for Free",
