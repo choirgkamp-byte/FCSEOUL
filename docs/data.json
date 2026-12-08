@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T05:17:52+09:00",
+"updated": "2026-12-09T07:05:53+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Lingard não bate meta e deve deixar o Corinthians",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSTBkc1lkOExFX1pESlVpYkMtNGJqcGNMci1DUjRWWjd4blVaR3BQMXM3MHNXdUg1bnl5VW10UnEtdjlPZWhpQnNkUW5Kd0l5TDFwVjkxS1V6Q0lhdko1NTRmOGdxTWVUOVBoUGY3bTVtQQ?oc=5",
+"source": "Real News",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T05:22:50+09:00",
+"found": "2026-12-09T07:05:53+09:00"
+},
 {
 "title": "Livestream - Videos",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4cVFLcTdQYzRqbXlhc0o0QURzRGFBRjZUZjNDMzNySEhCVm5LZFVUdVJaNWZvdWRwMVpMc1ZNdU42MUZnajNQUm81ekFvQi1TcU1RQzVxNE5YVzNMTHc?oc=5",
@@ -87,6 +96,15 @@
 "lang": "th",
 "date": "2026-12-08T20:04:19+09:00",
 "found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "تقييم Casadesús في FC 27: 63 – الإحصائيات وأساليب اللعب | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYdXpDdk56TXJyWDZSWWttbkZtNm5lczdYQjRTQ01saGZlWXdiYXMzSjBwSmFWTWpmWkx4YUp0eFByTDVZTHg2MzFyNm11ajNFSm9KNXRkVm5QQU0yeWVuOXFDdGZiQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-08T19:15:14+09:00",
+"found": "2026-12-09T07:05:53+09:00"
 },
 {
 "title": "[Official Announcement] South Korea's Hwaseong FC Re-Signs Coach Cha Du-ri After Second-Season Semi-Playoff Surge",
@@ -744,6 +762,15 @@
 "lang": "ja",
 "date": "2026-12-08T00:40:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "النصر يدرس التعاقد مع لاعب ليفربول",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42X0dkVzNyNmd2dEtTQS05ajNucVlxMWdvUlh1bTZ5MkpRT09MNE8tczNlQl9OcEhRYllIQ2dFVWh6dE1HZzVDQWFVY2F4WFk1RXV3?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-07T23:45:20+09:00",
+"found": "2026-12-09T07:05:53+09:00"
 },
 {
 "title": "النصر يدرس التعاقد مع لاعب ليفربول",
@@ -1464,6 +1491,15 @@
 "lang": "zh",
 "date": "2026-12-07T17:09:20+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "金基东率首尔夺K联赛冠军 二度当选最佳教练_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LMHdmc2luSGdRS1ZENmRXR0F1RmVicVlOM2xKYlQ5YzJ5Z1hfQ1pnbEVLbkVQdks4NDhiRmtJVjhXS0k4bmZpcmFxZ0Vkdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T17:04:00+09:00",
+"found": "2026-12-09T07:05:53+09:00"
 },
 {
 "title": "Kim Ki-dong Wins K League 1 Coach Award After Leading Seoul to Title",
@@ -2546,6 +2582,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "FCソウルがKリーグ1ベスト11で7枠独占、守備陣4人とGK Sung-yun Guが選出",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1feHFSWGY1WWlDeDB6Qk80VXZRd2drV2F4U2lIN2g1akFMTzhqV3hFbzBSV0kzZDZqUVI0WWREWXFQYU96SWxGOHM1WGJYOFU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-07T13:03:00+09:00",
+"found": "2026-12-09T07:05:53+09:00"
+},
+{
 "title": "K联赛1最佳11人出炉 首尔7人入选_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EQjE0cFV3VzFpR3A4dmZ5Z1lOczJqMlRoQVZaemdzRGZ2ZmFvYUV6aGVqSE5rWUtnM1RWdGFKclV5Tnh0VkNfb0xKTEZDdw?oc=5",
 "source": "懂球帝",
@@ -2933,6 +2978,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "全北现代对阵仁川联，江原FC挑战FC首尔，大田市民迎战蔚山HD",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWYzbThydGplRENGTXd1NWRWVXROVHk1WDl3Um1aUmpWdjZYcjRnbjc5NHJxYThPS2puNzRpbWdJdElNeFdnQlRqRFRWWW1lYkQtWUF2Q2xYUWhDWjVXLTVTR0dNbjA2MG1jWU1zWmhldzFoNFpFSlozWDZVT1ZOT1hkZ0dkRVhramRHQQ?oc=5",
+"source": "Sohu",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T09:04:37+09:00",
+"found": "2026-12-09T07:05:53+09:00"
+},
+{
 "title": "Tin tức sáng 05/11: Thể Công - Viettel nhận thất bại trên sân của FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBLaWgxajk3Vjk0Ry1fejd1dXU1V1l3bkM0QVZVVTZDSEE1b1FYOC1WWTBxdHFtMGtBcXU4NHlFVFg?oc=5",
 "source": "VTVgo",
@@ -3129,6 +3183,15 @@
 "lang": "ko",
 "date": "2026-12-07T01:29:04+09:00",
 "found": "2026-12-08T18:21:16+09:00"
+},
+{
+"title": "GS25, FC서울 우승 기념 굿즈 할인·한정판 상품 선보여",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b187f415f174198ac3bea22b26e3dd6&url=https%3a%2f%2fwww.sentv.co.kr%2farticle%2fview%2fsentv202612070040&c=10380305154131222732&mkt=en-us",
+"source": "서울경제TV SEN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T01:00:00+09:00",
+"found": "2026-12-09T07:05:53+09:00"
 },
 {
 "title": "江原FC1-1首尔收官 锁定K联赛第4_足球新闻",
@@ -5967,6 +6030,15 @@
 "found": "2026-12-08T18:21:16+09:00"
 },
 {
+"title": "[포토] FC서울, 무승부라 더 아쉬워",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcDZmWlpvYl9xUnUyNnJ6ZEFwSmYzN0Qwbkh4aEhTT2Z4QVlCQ3ZzZUpoSFFHV3gtblZqemxhNHdLX3JKT2dvQnpadTBqUEI1bW1ZX3BBRXNGVlNwc0t3MzVpNVRLZ0NLcTFuT0VjcXNWUm9IeW5YY0lWaEd4SjExdFJobVB4VVRs?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-02T22:08:00+09:00",
+"found": "2026-12-09T07:05:53+09:00"
+},
+{
 "title": "\"K리그1 챔피언의 자존심 지켰다!\" FC서울, 멜버른과 2-2 혈투 끝에 ACL2 16강 진출",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenZESFREbVB1ekUwWUNjRUdUdlFPZDVOWnVxOE9qUjFxZ1JZemx1NEtkaHI5czNRdVpPVFNlY0VMTzlTMEZiQ0FHRUttTFBmRGdPYmx6OEJHOWdpWnpGN1lTNTh5ZnRQVmNGR2wwUDlMQ0VEY0pjdWFUSHpnUFNVa3NNZw?oc=5",
 "source": "조선일보",
@@ -6127,6 +6199,15 @@
 "lang": "en",
 "date": "2026-12-02T21:22:32+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[GOAL 현장] 'K3 출신 정현우 데뷔골' K리그1 챔피언 FC서울, 멜버른과 힘겨운 무승부...가까스로 ACL2 16강 진출",
+"url": "https://news.google.com/rss/articles/CBMipAlBVV95cUxQWTJXSXJ5TkplWEFHUkw3LUw2RDVwRTVEcnZtYzJMMFJCR2lXT0J3TVBPTG95VXk2UlV5b3hQcENnZ01VMkZQRlBuM1U5alJ0RHdBVW0tQVcxcjhPRUhqS25OcGNrTEJFMEs2VXRGN3UtN01jWlFkSGtWS0VwZlpnM3I5R0hjeEFPRjdIdlotVUVUQU0weVFwVVBueFE4SzdCQmM2MzdBWHVZRXVncmpwMGJDZW5pOVFENmZpN3J2RTJ5TEM1SzNFNlh1aWJDREd5VlQ4WEpmcGQ1V2hwMmM5NjBEaDByY1I5dFlfd3FTbVJUSWtSTHhLaXlUVTVEZW1tbkZJSGNwR2w2Wk10bDBwLVlVMDhka1lHaDl0WnZ5S2s0Tm10OHhnN0U1QTVVYW03SzV1ZzBodjVKYjVaVUZsZGJaaGlsN1lLUHkwSWNSX1Y4Y0owZUJoWGFsdWNWU09LZkVnOVE5Vjg2aVE5OGpud0pveDJIeVpkaEkzNHNuUzJpZnBDSDBwX0pZN0tkVTVFU3dhd2lXQmxPR01JNTlQaENoUFhJS2Z0N1dGaEVqbXFKTzhJT0dKR3RJSVZoTTMxWk5ucnNtcE5INkxlZ3kyUDY3Y0loOG5LYUVOa0tlbFU1aGczREIxU2IzWWxvM2FzQ3lfUEVzMWNxNW5KeXJScGl3WmZ6NHAxSVFrSnRXaHI3UDlSV2U1Y3Q3NVZldjlRTEMyQ09MTHlERWZlRmlTSE1lMHZTZk5aaHVnaXVleWQ3cmY2akt2b3RxV2VEUm5yWk1zRWV4bFJKaFJHdmdoamItUmlWaDU1WE9sWVFQMEZFUzN2SEItUXlzNkhobVR3UUg2cXRQMUVyVWtjWU8yakFLTnR0TjVtQ1l4ZC1hX1VJa04taENTaDNrYVdQTUJaSEY2RWJyblZ1ZzFfcmYzMlNaVXZmQTZHTDB4TGplWUFtazB2QWh1M1otMUJMZF9SZFFmT1FPelZpMDFJQTBpZmJMMjN6d1FVbkNUeWw5SzVEUDVKZkNSQmNoUHlHSEROSlpYQUpnS0RPNjcwRTRRUGZTVFV4ZnZqZ2xTYlNjVGNVSmNOMGJxM212V1ZRRkItV2JVTER1Q1U0blBkNUlydVhodHI0Z2x6RUtKS0E5SlhFbWpkRTIyZEM0MzJGcHpralBGbHpjNEFqUGswaUE3N3VkMjNXeUJ6YWxCaUUtdGZoVUhPWkZKaGdybmthdk5ndEQzWjhEdkZqc01RendXNTFCZ3RfZUtQaVRveVJsTFhacDFHUHlkWkNvTlZBc2pobjhqakZ2emZ2RmFOVHFfY2EtNkJPLVZsYXRqX2tjNDVfX1J1NDlZOEo5dmRhTDlCX0E2WXFNaUdGaElrZldxRzZheWZ3UjJleVk1ZURoSmlySUNXRU9Bc015TDVoYnJwTnRtZlRjSjVOYlBrQk1yNHpWdWNCVVczazR2bjlUckVCTktFdnJIbWQ0TGFDLUJiY0ZVZ1lpamd1bl90ODZZMjc0YVBmRzdCd2lkSVJDSHhCRGlRS2pfNVFfR1cxVTlUM0xuNHN2b29PM0EzRl9BYmlUREE?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-02T21:19:12+09:00",
+"found": "2026-12-09T07:05:53+09:00"
 },
 {
 "title": "FC Seoul Dampingi Persib ke 16 Besar ACL 2 2026/2027",
