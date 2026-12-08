@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-08T21:14:36+09:00",
+"updated": "2026-12-08T22:34:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -132,6 +132,15 @@
 "lang": "id",
 "date": "2026-12-08T15:16:42+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC서울이 휩쓴 K리그 시상식… 가장 빛난 별은 울산 이동경이었다",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90b2dvbzVtcVdWTEl6QWpFY3laYkRaalI3cnQ2cDZieFJWZXo1MXNMZTVtMncxeTBQYXJ2VERxZVJ1SnRyZGplMVJZRl9BWTQ?oc=5",
+"source": "조이뉴스24",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T15:08:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
 },
 {
 "title": "[オフィシャル] チャ・ドゥリ監督、華城FCと再契約！同行を選んだ理由があった··· 「サッカーにだけ集中できる環境」",
@@ -359,6 +368,24 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "光州FC與首爾衣戀爭奪K聯賽1保級附加賽_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lTnVoY1FuTmh6bFZsWVNnWVF6VndGT2gxWURWQzU5V1hnM09GVEhuMG5jMHBkS2p0VExwTTlFZkNnLXdKTGRySlRqZ0FYUThGdEE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T07:04:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
+},
+{
+"title": "K聯賽1頒獎：孫正范46.39分險勝徐載民奪青年球員獎_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uc0hWU3hQZkplcUJ5dGdkQWpjX3hvWnY2UFFtcnNmSlU2SHJlSWNKWjhOeVRtNFVHOUdBVl9YVUJfZV93eUZFRmpBbmIyLWhEcXc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T07:03:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
+},
+{
 "title": "Kリーグの2026年シーズン年間表彰が発表！1部MVPは蔚山イ・ドンギョンが2年連続選出、2部MVPはソウルイーランドのエウレー",
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tQ0lSdlR2QzJLYmR4Wk9odTlkNjRtaFo3cEJ4b0hiTGttcTZoUm9zVFpfZ3UtS2dVVG1nenFjVW5tZGtnTFhYMmpXVjNZTk5oSDE0cEJlNU42R2t1WVhTX0pZUGJXTGcwNWppUXlQaEFqdk0?oc=5",
 "source": "スポーツナビ",
@@ -546,6 +573,15 @@
 "lang": "zh",
 "date": "2026-12-08T00:57:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Al Nassr compite con clubes asiáticos para fichar… | Yalla Shoot",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM28zOEZxM1A1TVpJT3BVQ1UteW04QksyN3U4V1htSGFMbF9UV0RFX2dZOXNiMC16Vm01ZzJ3bnRWTVUzeXRpMDFsYjNyRTRlQlRkNF9ITHktRnVvVkNZMEVFXzhtS2cyaUs5VjZ3ZldwcW00dXNJcGctckFteVJacVQ1TzU4bUZBc1dsc1I0ZFJsbUFJcUdDNDNvT2VGaW9FRFRBSjBSVWRZNXJ2bXVsWFdXYVFKYXJR?oc=5",
+"source": "YSscores",
+"type": "news",
+"lang": "es",
+"date": "2026-12-08T00:51:58+09:00",
+"found": "2026-12-08T22:34:31+09:00"
 },
 {
 "title": "'FC서울 떠난 대가가 너무 크다' 린가드, 브라질 진출 1년도 안 돼 방출 위기... 신체적 힘-경기 강도 부족, 재계약 계획 없다",
@@ -2168,6 +2204,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "金基東：正與首爾縮小長期方向分歧，奪冠過去後也只是過去",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTX0NXOVlSVDlvR2w0TXhYcFdHT3cwcldVQ1I1dVI1MXRnTlFOQkZ0UENnM0hOdkxNaWhTSDZkYWtRZ0l6NlgtcUhCQ1dZblJZZFlST3JuUHFDREk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T14:21:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
+},
+{
 "title": "金基东：正与首尔缩小长期方向分歧，夺冠过去后也只是过去",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OcEt5dDViMFF1QVlFanlhc1NvY3lSbFppWm1yXzQ1Wlp5bDNhVkNodkpYR1F6dGlyZnlzSVBSTmN5VnVEMU9QRDJPTGNDQUtqcGNaNlR0QQ?oc=5",
 "source": "懂球帝",
@@ -2960,6 +3005,15 @@
 "lang": "pt",
 "date": "2026-12-06T20:07:55+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Pronóstico Seoul E-Land – Gwangju FC: favorito y probabilidades",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmZROEhIXzZnbGU2OG5fcXhGdDdJVmxpeHktNkkxS3Q3RDM1TXF2aERJOXZJVVpYOVFuelNHS2JQTTRlZ2pydjZIdkE3bzVfRlRJNjBnaHNVVXg0b3l5eFg3TndfVTdpVHFXMm5RU19Oa2lycW43WXlzOFdBSFd4Snh0d2ZTZHdIRGtDeA?oc=5",
+"source": "Footboom",
+"type": "news",
+"lang": "es",
+"date": "2026-12-06T19:56:28+09:00",
+"found": "2026-12-08T22:34:31+09:00"
 },
 {
 "title": "大田3-1蔚山获K联赛亚军，直通亚冠精英联赛_足球新闻",
@@ -4132,6 +4186,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Torjäger FC Seoul | 27. Spieltag | K League 1 2026",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdmxjX0tzdzNSc0gzTXR0OUFSQkpZRWJJeHlmb3FfS2NEbUZCWDduUmI1OGx5dGJteHhoMjB5aHpqRWI3LVlrUkFDR0tVRU93TC14aE5tMHJEcmdXQWZwRHAteldERWxMY1VHTmVFbUY5NnkyanY0?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-05T17:00:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
+},
+{
 "title": "GS25, FC서울 특화매장서 우승 기념 행사...굿즈 20% 할인 外",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LOW1oSUtrRUlxTDkxZEpIcFpGMmFxMXUyRDNaaHFMam5icGJ1SVZPbXJYakRnV1p6d2hhcXZhellORjU4OFNfYi1VV0xkaHpKcm92bXMtZnFFYmNIX1YxdnVkSms1QQ?oc=5",
 "source": "싱글리스트",
@@ -4851,6 +4914,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "「韓国サッカーの威厳を見せにきた」はずだった…日本の宿敵・崔龍洙の人生を変えたジェフ市原の3年間「ヨンス！ヨンス！って声が今も耳から離れない」（金明昱）",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yQk1vRG1vd2tVNTdPTWVOeFVhMHJQd204aWo0ZmJ6SF9VaFRHdjFoTmlLeDlpdHRIc3FscGpxbzlCdnd6MVZscmZVYWN2V0Z3OGgxSFI0Y2tHOHdoeHd3?oc=5",
+"source": "Number Web",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-04T11:41:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
+},
+{
 "title": "FC Seoul draw 2-2 with Melbourne Victory to reach ACL Two Round of 16",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtdUhjNHpWY0JlZlFEdXhwNjNYWWw2V1FqSUUwN1NYdmhDWENyQkQxd2ZHV1FhR0REcXRyNmM4SVdfT3dseWtBbzBuR1hDLTQ?oc=5",
 "source": "懂球帝",
@@ -5029,6 +5101,15 @@
 "lang": "id",
 "date": "2026-12-03T22:33:44+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Persib Bangkit Usai Kekalahan, Teja Paku Alam Ungkap Peran Penting Kepercayaan Pelatih",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWXNMT3JIWEY5N2l6WFNoRHVsM2Rla1NwYU4yMjN3c21hMVdBc1ZOOHpaMmwteENJcHpHQmJMYjZMWjN6eWM1YUhING5sX04yWl9uRlNUcGc4WTJ6SFFScF9xR3p1aDlnQjVtMDhaTHVjcktzbnVHOHZaVXBSZ3dNM2VHTEhndFRjcGsxUHVpZk4wVnlwTTA1cnItSHV6R1FKZkJHRzRCclF6V1pVN1E5ZW05WDV0RDdjejI0STFmU3JVMTJmSnVuVDltSGMtVGh5bjdlbzdJLTNIOE9vRVhGSEp3?oc=5",
+"source": "Radio PRFM",
+"type": "news",
+"lang": "id",
+"date": "2026-12-03T22:30:00+09:00",
+"found": "2026-12-08T22:34:31+09:00"
 },
 {
 "title": "Foto : Igor Tolic Puji Pengorbanan Bobotoh Iringi Persib Cetak Rekor Sempurna di Asia",
@@ -5983,6 +6064,15 @@
 "lang": "en",
 "date": "2026-12-02T18:35:35+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "3 Link Live Streaming Persib Bandung vs The Cong-Viettel FC, Maung Bandung Incar Rekor Sempurna - Ayo Bandung",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb3ZtSDI1anItRnpWNDFZd0MyYVRuMUlQZnZmMWJsazRDQndHUTlWT1hnMU45Q1FHRXhRRkhqcDNNS0pEZWcxblItRjJqS2d2cnVEZmQyMEhTM2Jsb1F5dnR4anVrZU9McncxV1VjYW5kYlpwT0lFZVllSmRLSlBCNkdjUHQ4cW9na0cwTW9fbnAyZHNfenA3SlBfaEoxV0FEbUtxVVp3YWRIUnk1UWhTWmdadExuUWJxQ1dkNGRERXEtSUVtMUZ2TmYzemFiek9wNjdWeXRR0gHbAUFVX3lxTE13WEc0LXZrZE5NNDB1T1dLcU1KOTJMNUVKRlozS013V0FzNkU5U1YxcXVtZEVrQXE4Z29heHNOSU9aM0haQVFLb2I5QVR0WFMxT19paTE2cFBXRjU5cXF0R2EzNUtCNWc4SUpUNlQ3Mkx6M1I1OGZRN2d6QWtwVmw4SDN3a3MxdUt0R1ZPUTZUVDZBTnlmOUtLX2V5SUhuOWNiR2k5eTU5a2xLelVLcjNhTG5uVGN4Z1B1czEyem12eC1lZ0VPRTB4LUstREtHQWlEN2prSDlVUzc5SQ?oc=5",
+"source": "Ayo Bandung",
+"type": "news",
+"lang": "id",
+"date": "2026-12-02T18:26:54+09:00",
+"found": "2026-12-08T22:34:31+09:00"
 },
 {
 "title": "LINK Live Streaming The Cong-Viettel vs Persib: Misi Pertahankan Poin Sempurna",
