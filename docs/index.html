@@ -1,0 +1,113 @@
+<title>FC서울 언급 레이더</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* layout: 검붉 세로줄 머리띠, 실시간 검색 버튼 묶음, 날짜순 언급 목록 */
+:root{--bg:#f7f5f5;--card:#fff;--fg:#171213;--sub:#6b5e60;--line:#e3dadb;--red:#c0102c;--on:#fff;--black:#120d0e;
+--head:'Black Han Sans','IBM Plex Sans KR',sans-serif;--body:'IBM Plex Sans KR',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120d0e;--card:#1c1516;--fg:#f3ecec;--sub:#a89a9c;--line:#34282a;--red:#ff4a5f;--on:#120d0e;--black:#000;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#120d0e;--card:#1c1516;--fg:#f3ecec;--sub:#a89a9c;--line:#34282a;--red:#ff4a5f;--on:#120d0e;--black:#000;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 var(--body)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.stripes{height:14px;background:repeating-linear-gradient(90deg,#c0102c 0 28px,#120d0e 28px 56px)}
+header{padding-block:28px 8px}
+h1{font:400 clamp(32px,8vw,52px)/1.1 var(--head);margin:0}
+h1 span{color:var(--red)}
+h2{font:400 22px var(--head);margin:28px 0 10px}
+.sub{color:var(--sub);font-size:13px;margin:6px 0 0}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button,.go,input,select{font:inherit;font-size:14px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:7px 12px}
+button,.go{cursor:pointer;text-decoration:none}
+button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--on)}
+.go:hover{border-color:var(--red);color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.group{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.group b{padding-top:7px;font-size:13px}
+@media (max-width:520px){.group{grid-template-columns:1fr}}
+input{flex:1;min-width:180px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+li{background:var(--card);border-bottom:1px solid var(--line);padding:12px 14px}
+li a{color:var(--fg);font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+li a:hover{color:var(--red);text-decoration:underline}
+.meta{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.new{color:var(--red);font-weight:700}
+#more{margin:12px 0}
+footer{padding-block:24px 40px;color:var(--sub);font-size:13px}
+</style>
+<div class="stripes"></div>
+<div class="wrap">
+<header>
+<h1><span>FC서울</span> 언급 레이더</h1>
+<p class="sub">FC서울 · FCSEOUL이 언급된 뉴스, 블로그, 커뮤니티, SNS를 한곳에서 확인하는 비공식 팬 페이지</p>
+<p class="sub" id="state">불러오는 중…</p>
+</header>
+
+<h2>지금 바로 검색</h2>
+<div class="row" id="terms" role="group" aria-label="검색어"></div>
+<p class="sub">버튼을 누르면 해당 서비스의 최신 검색 결과가 새 창에서 열립니다. 일부 SNS는 로그인이 필요합니다.</p>
+<div id="links"></div>
+
+<h2>모은 언급 <span id="count"></span></h2>
+<div class="row" id="types" role="group" aria-label="종류"></div>
+<div class="row" style="margin-top:8px">
+<input id="q" type="search" placeholder="제목·매체 검색" aria-label="제목·매체 검색">
+<select id="lang" aria-label="언어"></select>
+</div>
+<ul id="list"></ul>
+<button id="more" hidden>더 보기</button>
+<footer id="foot">비공개 계정, 카카오톡 대화, 폐쇄형 카페 글처럼 공개되지 않은 내용은 어떤 방법으로도 볼 수 없습니다.</footer>
+</div>
+<script>
+const TERMS=["FC서울","FCSEOUL","FC Seoul","FCソウル","FC首尔"];
+const G=[
+["뉴스",[["구글 뉴스",q=>`https://news.google.com/search?q=${q}&hl=ko&gl=KR&ceid=KR:ko`],["네이버 뉴스",q=>`https://search.naver.com/search.naver?where=news&sort=1&query=${q}`],["다음",q=>`https://search.daum.net/search?w=news&sort=recency&q=${q}`],["Bing 뉴스",q=>`https://www.bing.com/news/search?q=${q}`],["Yahoo Japan",q=>`https://news.yahoo.co.jp/search?p=${q}`],["Baidu",q=>`https://www.baidu.com/s?tn=news&word=${q}`]]],
+["블로그·카페",[["네이버 블로그",q=>`https://search.naver.com/search.naver?ssc=tab.blog.all&sm=tab_opt&nso=so%3Add&query=${q}`],["네이버 카페",q=>`https://search.naver.com/search.naver?ssc=tab.cafe.all&query=${q}`],["티스토리·다음",q=>`https://search.daum.net/search?w=fusion&q=${q}`],["구글 전체(24시간)",q=>`https://www.google.com/search?q=${q}&tbs=qdr:d`]]],
+["SNS",[["X",q=>`https://x.com/search?q=${q}&f=live`],["Instagram",q=>`https://www.instagram.com/explore/search/keyword/?q=${q}`],["Threads",q=>`https://www.threads.com/search?q=${q}`],["Facebook",q=>`https://www.facebook.com/search/posts?q=${q}`],["Bluesky",q=>`https://bsky.app/search?q=${q}`],["Weibo",q=>`https://s.weibo.com/weibo?q=${q}`]]],
+["영상",[["YouTube",q=>`https://www.youtube.com/results?search_query=${q}&sp=CAI%253D`],["TikTok",q=>`https://www.tiktok.com/search?q=${q}`],["Bilibili",q=>`https://search.bilibili.com/all?keyword=${q}&order=pubdate`]]],
+["커뮤니티",[["Reddit",q=>`https://www.reddit.com/search/?q=${q}&sort=new`],["디시인사이드",q=>`https://search.dcinside.com/post/sort/latest/q/${q.replace(/%/g,'.')}`],["에펨코리아",q=>`https://www.google.com/search?q=${q}+site%3Afmkorea.com&tbs=qdr:w`]]]];
+const TYPES={all:"전체",news:"뉴스",community:"블로그·커뮤니티",video:"영상",sns:"SNS",record:"기록·자료"};
+const LANG={ko:"한국어",en:"영어",ja:"일본어",zh:"중국어",es:"스페인어",pt:"포르투갈어",de:"독일어",fr:"프랑스어",it:"이탈리아어",id:"인도네시아어",th:"태국어",vi:"베트남어",ar:"아랍어",tr:"튀르키예어",ru:"러시아어",other:"기타"};
+const $=id=>document.getElementById(id);
+const el=(t,text,cls)=>{const e=document.createElement(t);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+let term=TERMS[0],type="all",limit=50,data={items:[]},seen=0;
+try{seen=+localStorage.getItem("seen")||0}catch(e){}
+function chips(box,entries,cur,set){box.replaceChildren(...entries.map(([k,v])=>{const b=el("button",v);b.setAttribute("aria-pressed",k===cur);b.onclick=()=>set(k);return b}))}
+function links(){
+  chips($("terms"),TERMS.map(t=>[t,t]),term,t=>{term=t;links()});
+  const q=encodeURIComponent(`"${term}"`);
+  $("links").replaceChildren(...G.map(([name,list])=>{const d=el("div",null,"group"),r=el("div",null,"row");
+    list.forEach(([n,f])=>{const a=el("a",n,"go");a.href=f(q);a.target="_blank";a.rel="noopener";r.append(a)});
+    d.append(el("b",name),r);return d}));
+}
+function render(){
+  chips($("types"),Object.entries(TYPES),type,t=>{type=t;limit=50;render()});
+  const q=$("q").value.trim().toLowerCase(),l=$("lang").value;
+  const rows=data.items.filter(i=>(type==="all"||i.type===type)&&(!l||i.lang===l)&&(!q||(i.title+" "+i.source).toLowerCase().includes(q)))
+    .sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+  $("count").textContent=rows.length+"건";
+  $("list").replaceChildren(...rows.slice(0,limit).map(i=>{const li=el("li"),a=el("a",i.title),m=el("div",null,"meta");
+    if(/^https?:\/\//.test(i.url)){a.href=i.url;a.target="_blank";a.rel="noopener"}
+    if(seen&&i.found&&Date.parse(i.found)>seen)m.append(el("span","새 글 · ","new"));
+    m.append(`${(i.date||"날짜 미확인").slice(0,10)} · ${i.source} · ${TYPES[i.type]||i.type} · ${LANG[i.lang]||i.lang}`);
+    li.append(a,m);return li}));
+  if(!rows.length)$("list").append(el("li",data.items.length?"조건에 맞는 글이 없습니다. 검색어나 종류를 바꿔 보세요.":"아직 모은 글이 없습니다."));
+  $("more").hidden=rows.length<=limit;
+}
+async function load(){
+  try{const r=await fetch("data.json",{cache:"no-store"});if(!r.ok)throw 0;data=await r.json()}
+  catch(e){$("state").textContent="목록을 불러오지 못했습니다. 새로고침해 주세요.";return}
+  const when=new Date(data.updated).toLocaleString("ko-KR",{timeZone:"Asia/Seoul"});
+  $("state").textContent=data.mode==="auto"?`마지막 자동 수집: ${when} (한국시간)`:`${when.split(" ").slice(0,3).join(" ")}에 한 번 모은 목록입니다. 자동으로 갱신되지 않으니 최신 글은 아래 검색 버튼을 이용하세요.`;
+  const cur=$("lang").value,o=(v,t)=>{const x=el("option",t);x.value=v;return x};
+  $("lang").replaceChildren(o("","모든 언어"),...[...new Set(data.items.map(i=>i.lang))].map(k=>o(k,LANG[k]||k)));$("lang").value=cur;
+  if(data.status?.length)$("foot").textContent="수집 상태: "+data.status.map(s=>`${s.name} ${s.ok?"정상":s.note}`).join(" · ")+". 비공개 글은 수집할 수 없습니다.";
+  render();
+  try{localStorage.setItem("seen",Date.parse(data.updated))}catch(e){}
+}
+$("q").oninput=$("lang").onchange=()=>{limit=50;render()};
+$("more").onclick=()=>{limit+=50;render()};
+links();load();setInterval(load,300000);
+</script>
