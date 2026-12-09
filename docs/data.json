@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-10T00:51:56+09:00",
+"updated": "2026-12-10T02:41:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -53,6 +53,15 @@
 "found": "2026-12-10T00:51:56+09:00"
 },
 {
+"title": "Borneo FC Dibantai Kuching City 4-0 di Shopee Cup, Jerome Mpacko Cetak Hattrick - Sukabumi Update",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmV3eHFwU1hWcDA3R25wTVp4TnFlSklza21rUGh0ZTJ1R1lTcjd3RjhPeXM1Um9zbWZGUVhIbGRjMUZYYmpqXzJJcjFwanlKc2FUdUp4M0RmX1lReDFWQkIyNTR6Y0NRSHVpbzB0VFhMVTBKTGZvU1RsTlNNYVZ3ai1ESHI2NHgtUHYwUndZaU4yRllQS2h6enZJMUp3OHFvWG1sNml6WllvTnNSRWh1TXMxNzgwY3l2eDRtOGxhMHlxX2fSAcMBQVVfeXFMUE5VejdzOW5fejZsQXU2eWs4VjBVUFlvYjNaZG80ZVRnSW1NeHVocWE0eWJLdXhmWjd6cjVmX1hXc3VkbC0xN1BrZVNYWGxyTFdvTUhuVVo4RXhWS0hnUzJYZW1QSTFOMk5tVXpyQ1FHckFDSmFUYi0yUDNGN0RFWlJncE92US1xLW51c3RrNW9PSk1uSTBVWGtsb29JMWVjdXBKeVl5emFjVW5HVWhYcF9PdTFmYlZSc0VtOGliNkc5MGlr?oc=5",
+"source": "Sukabumi Update",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T22:56:00+09:00",
+"found": "2026-12-10T02:41:48+09:00"
+},
+{
 "title": "'잔류냐 강등이냐' 광주FC, 서울이랜드와 1-1…홈 2차전서 최종 승부",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1udzVIMjNLbWFJa2Q4QVgxRTF5dUZkSnVLUXhETVUwVkJFdXJYa0ZpeXlyeVR3bzZPMXlGLVMyYkgyTldLRWRlXzJPWWxkTW5kRUI4dDRNX285UU9JcDI3cQ?oc=5",
 "source": "KBC광주방송",
@@ -80,6 +89,15 @@
 "found": "2026-12-10T00:51:56+09:00"
 },
 {
+"title": "Lịch thi đấu và trực tiếp AFC Champions League hôm nay (04/11) trên VTV: Thể Công - Viettel thử lửa trên sân FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzkybURySU83dF80RlpFcXA4Y1ZIeE1JcjJSSnRxcXFjbmVRSUxTY0dFNzFlR1pCSlI2YlFHTVU2TUE3aUJpWmZ2RHJ6cWJXZE8xUUdFVXB4TFdOLWtBT3BiLXBMRTBWZTZrVzVrTmY1OFkyWWpGRE13M01Ncy12Q2NpSFJObUdIZS1EV3UyV2ZlS2MxWXBMVnVSNXNBcmQ1d3YwNXdfY0RyY3dBSkZ4aGNkWWVvRUQ3bHhkT0VvdlByWlYtazZzdmRSMzRYUElDNDFNWg?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "th",
+"date": "2026-12-09T20:59:54+09:00",
+"found": "2026-12-10T02:41:48+09:00"
+},
+{
 "title": "江原FC 対 水原三星ブルーウィングス 試合結果・スコア（1-0）｜スタメン・順位・スタッツ・Kリーグ1",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5heXpRWEw3enRkNzNKdDdnNm9TY1p3NzVVcWd3NkpFa3dybVRmZThNTW9XY3NSeWhQUENKbFJTeU1FbDhYN0JMM0xHcElqdzFsTjdB?oc=5",
 "source": "懂球帝",
@@ -87,6 +105,15 @@
 "lang": "ja",
 "date": "2026-12-09T20:54:19+09:00",
 "found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "韩K联前瞻：FC首尔已夺冠或轮换，蔚山HD需取胜保住亚军",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnR0R6QWlhbXFMR2JIYmh4Qm9QWFJtMmRwNTgxVkZiS1lWVUZWQkJIVjRCTEM3Qlc5QjQ3WFZWNEZINEJqVlp0T1BMQlIwVlAtbHZhS1JzY2swY2pYZ3ZTUw?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-09T20:16:41+09:00",
+"found": "2026-12-10T02:41:48+09:00"
 },
 {
 "title": "Bek Tangguh Persib Patricio Matricardi Catatkan Sapuan Terbanyak di Fase Grup ACL Two 2026/2027",
@@ -897,6 +924,15 @@
 "lang": "ja",
 "date": "2026-12-08T10:03:00+09:00",
 "found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "Kim Gi-Dong、SeoulをKリーグ1優勝に導く 契約延長交渉中と明かす",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54OEhDM1B0WENZTnBraWc0dWFZVmZWb1JzWThlREtjYUZCcE1jX09zVHJoWTJfeFk5Tk9xNkdCOHFPcTkzZFlXYS1WM01WMkU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T09:47:00+09:00",
+"found": "2026-12-10T02:41:48+09:00"
 },
 {
 "title": "金基东李正孝将迎首次超级德比_足球新闻",
@@ -2852,6 +2888,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Photo] Announcer Bae Hye-ji hosts K League awards ceremony",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHNHWVNrcDYxVENtQnQ5UEFBdDJpdVoyaUF4UkQzT0QxanRPZ0NUQkJNNU5kbzN3a3lZN3lXaERlMGNWY3QxNUlOVUxPUk95dGpsUGlSeXRiam5MSE4yVnZPbkFEYVhpallDNG5jcjBkeVlETWVackhRakNEVUJaaTNwWdIBlwFBVV95cUxQUzNjNEpEa2pPWUtMWEFDbDBnTmk2MWpnX195R3JPdi1ISHdud3V5ejQ3clVDSWhGQ3gyM2NYYWFwZUlxNTV6dHFCR0paY25GbmI5ZkdkamZldTB5cUw4UWlrczZmZGR4Mm5zb29fdmRmcm1GeDNBNTc2S1U5cjg4NlFMQ0lZakJCZF9XemZpYk9aaDdTWFFv?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:30:00+09:00",
+"found": "2026-12-10T02:41:48+09:00"
+},
+{
 "title": "[Photo] Best XI forward Klimala celebrates joyfully",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVdWR0Q3Tlo0QllrRWoxZWhGZG1CRS04YUtKdWJ0MGpiTDFHNUluT19raW9BTVFmdHpBanZPVEFUQjRIOTZfdXRIR2NuRWN1QXItM21ubm5ReGIzMG8wbGR4QWRPOFczaEdmN3dNZzdXaV9WeE1UZnRwWHRRWXdPR0tVX3pKN0pzMEFRMExXYUpZVzFBMTRF0gGXAUFVX3lxTE5lV1ZHRDdOWjRCWWtFajFlaEZkbUJFLThhS0p1YnQwamJMMUc1SW5PX2tpb0FNUWZ0ekFqdk9UQVRCNEg5Nl91dEhHY25FY3VBci0zbW5ublF4YjMwbzBsZHhBZE84VzNoR2Y3d01nN1dpX1Z4TVRmdHBYdFFZd09HS1Vfeko3SnMwQVEwTFdhSllXMUExNEU?oc=5",
 "source": "Chosunbiz",
@@ -2895,6 +2940,15 @@
 "lang": "en",
 "date": "2026-12-07T16:21:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Photo] Glorious Best XI of 2026 K League 1",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQam1rR3NFdzMwdk42Nm1vZmotSWhnTWdoaDNQemxxN0IxX0tNQVhtem9VemFlaDQ5QXBVemhVaEh0d2pWTjkzNW9Sckc0ek9TaDFNTU5XYmRESDNvcmpsT3BNQ0paS0haQnpxZmpvNFhYYjRPWXNZNHg0RW9qSWxzTlBqaUE4YmxxOXVYZW5BYzk1U2FISHhN0gGXAUFVX3lxTFBqbWtHc0V3MzB2TjY2bW9mai1JaGdNZ2hoM1B6bHE3QjFfS01BWG16b1V6YWVoNDlBcFV6aFVoSHR3alZOOTM1b1JyRzR6T1NoMU1NTldiZERIM29yamxPcE1DSlpLSFpCenFmam80WFhiNE9Zc1k0eDRFb2pJbHNOUGppQThibHE5dVhlbkFjOTVTYUhIeE0?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:20:00+09:00",
+"found": "2026-12-10T02:41:48+09:00"
 },
 {
 "title": "[Photo] Best XI Kim Jin-Su beams as adorable daughter and son congratulate him",
@@ -6649,6 +6703,15 @@
 "lang": "id",
 "date": "2026-12-04T07:22:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Persib Dongkrak Peringkat Indonesia di Ranking Klub Asia",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0td0NlR2t2S05peTlyRXhNMGRjMFQtV21na1F1TDhseHdzRmZEc1VVajlfQ3FXT0lIWEctbkxGVUpsbVAySHUwdEtpaHN1eUpmVHZYVmU3c2lMamtxeTJYejd0WGRQSkxaUDJvbg?oc=5",
+"source": "CentralBatam",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T07:15:00+09:00",
+"found": "2026-12-10T02:41:48+09:00"
 },
 {
 "title": "운명의 목동 원정, PO 앞둔 대구FC···서울이랜드 상대 2026년 2패, 역대 전적 3승 4무 3패",
