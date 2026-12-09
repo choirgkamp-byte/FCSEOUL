@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T10:30:19+09:00",
+"updated": "2026-12-09T12:27:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Pelatih FC Seoul Soroti Belanja 50 Miliar Won Klub Indonesia Usai Dua Kali Kalah dari Persib",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV0J2SndZUEJDSkxneU1PdnpmRjRTb2R0OUdTTmxwLVpDWWJTbDBYbFJMeG96VC1IXzVwOWVNNkI0RXdyUlhCT05Hck5CRWVSMFZNcURlU1hrUnB4S3hPV2VxclZqdkJQem5IRjRESGFfQ0ZxZkxESmU0MjdTbkNsc3UwMUlWYV85bWdjcV9mamZlUGFVaDl1QVZrZGlVUHc1Ykx0dkhTamR2WWFMQmNQRlJmRUp4NkZNcWJiQnhGTWF4MFEzbEtlZDVaSDNtZw?oc=5",
+"source": "JournalArta",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T11:33:59+09:00",
+"found": "2026-12-09T12:27:43+09:00"
+},
+{
+"title": "Dae-won Kim: Sự ổn định 90 phút của các đội Nhật Bản là điều Gangwon cần học hỏi",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiZEcxd2FqWjdDZGNWaTNHTFgyV1JaaWdSTjVGMk13U25DaHVLTk5iRkMwQ2thWGN2bHpMX1hEb2IzOFQzMkhfX2ZfcENicnhEbGdBS0dIbw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-09T10:58:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
+},
+{
+"title": "FC서울 10년 만에 우승 시즌…관중 1위·굿즈 ‘품절 대란’",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOamxGU1BIZHlJOWpCdXhoT3BsMFFmYkJCcTZ0SmgwaHNYRTh3SVFGOC01X1k0ZVNHYjNzekd2VUw4WFZXbllsN3ByUDNTSHZPSmRtRFpFLURwYkIwSXJCU2dmekM3dmtDcGR6bGU4RnFycmlEd3preUxoSUlzYUg2ajE4cWh1RVBPR3VDMVN0UUJGZU1QOXBpR3ZGVVpIcVVscC1KV0JMQUdtbGRWVE5KZVhIYVAyb1JMN190aC1vVkpfZEludzhmVllDUzBMSnhuVThJUlRuSU9scXpZd1VDalRGYk44QmY1bnF3ZQ?oc=5",
+"source": "데일리안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T09:01:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
+},
 {
 "title": "Foto Dua Kali Dikalahkan Persib, Pelatih FC Seoul Akui Klub Indonesia Tak Bisa Diremehkan",
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFBDME1SMDUzaS1CVERfemxmZldXa21sbzR5ekhadk56SkU2VzJ2R25qa01jZ2NBcllibTlNVFFucC0zRVpIa2o2X1c2ZFU0US1lSFE1eU55OHBDVmd3T0pnaGVpR0w4TVhjaHVYaFNldWlzeDNYTXZGZzBuRXFfc0dTS04xSmFycC00QUNnMWFmWXVLT0NIYWhpOWRHOHhwdE9iZTVtOTBhRG9nNU9IZEM1blhRNnp3VExN?oc=5",
@@ -87,6 +114,15 @@
 "lang": "it",
 "date": "2026-12-09T02:51:27+09:00",
 "found": "2026-12-09T10:30:19+09:00"
+},
+{
+"title": "FC서울 10년 만에 우승 시즌…관중 1위·굿즈 '품절 대란'",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18caaf652f4a27b0ebd2962d6ddfb6&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584-%25EB%25A7%258C%25EC%2597%2590-%25EC%259A%25B0%25EC%258A%25B9-%25EC%258B%259C%25EC%25A6%258C-%25EA%25B4%2580%25EC%25A4%2591-1%25EC%259C%2584-%25EA%25B5%25BF%25EC%25A6%2588-%25ED%2592%2588%25EC%25A0%2588-%25EB%258C%2580%25EB%259E%2580%2far-AA2j9lXo&c=17748870240916575317&mkt=en-us",
+"source": "데일리안 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T01:01:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
 },
 {
 "title": "Livestream - Videos",
@@ -413,6 +449,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "罗斯助首尔时隔十年夺冠，盛赞K联赛水平_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIRVdBODJleUJLNGdibmQ2QlFYQS1tX1FCdW4yVXFiTElRSW8xTlFIRXFjaC1QRGVkRWthV2pJWjlkRGNzZGRzSmwwTzNndw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T12:03:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
+},
+{
 "title": "羅斯助首爾時隔十年奪冠，盛讚K聯賽水平_足球新聞",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5paTFCeThrZlJVeDIyTm01Q0xjM2lSSXMxTTlqblo5Y0RHZ2tzVlFvTVRKVnFKWXQ4OHoyWXlrNFVDRVBsbllFX0YwSTV3RlJyT1E?oc=5",
 "source": "懂球帝",
@@ -483,6 +528,15 @@
 "lang": "ja",
 "date": "2026-12-08T10:03:00+09:00",
 "found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "金基东李正孝将迎首次超级德比_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42MlNfbjBqUzdkZ2hBenBNRUltVy1pSVVncS14NEVkWVJkdTNiQWpROWw3VTZuX0pQOXNRR1hVZlRRemF3eUJvZjkxamQ5QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T09:32:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
 },
 {
 "title": "Lotte Innovate’s Cottonseed Expands Fandom Platform Business Beyond Sports",
@@ -627,6 +681,15 @@
 "lang": "en",
 "date": "2026-12-08T06:40:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "ベント氏がKリーグへ？ イ・ジョンヒョ監督「私は便乗するだけ」",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HNGlMM3pTNUZNNFpQWjJueW16amJZYjZtYndUckY1aGtDZFUtdWVlazJZYU51ejdYV3NvYmxNeHZrZW1YLS11YUV6WGtULVM3NzJ1M1dBd3FJOEdGa25Sam9vREZKNmluVEFwLTlsNG54OVR1bmhwaHc5VndXSFE?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T06:34:00+09:00",
+"found": "2026-12-09T12:27:43+09:00"
 },
 {
 "title": "'Bento tới Jeonbuk' — các danh thủ K-League trả lời... Huấn luyện viên Jung Jeong-hyo và Jung Kyung-ho: \"Động lực phi thường\" [Quảng trường Dong hiện trường]",
