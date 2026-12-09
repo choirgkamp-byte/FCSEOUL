@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T08:10:02+09:00",
+"updated": "2026-12-09T09:10:53+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Foto Dua Kali Dikalahkan Persib, Pelatih FC Seoul Akui Klub Indonesia Tak Bisa Diremehkan",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFBDME1SMDUzaS1CVERfemxmZldXa21sbzR5ekhadk56SkU2VzJ2R25qa01jZ2NBcllibTlNVFFucC0zRVpIa2o2X1c2ZFU0US1lSFE1eU55OHBDVmd3T0pnaGVpR0w4TVhjaHVYaFNldWlzeDNYTXZGZzBuRXFfc0dTS04xSmFycC00QUNnMWFmWXVLT0NIYWhpOWRHOHhwdE9iZTVtOTBhRG9nNU9IZEM1blhRNnp3VExN?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T08:36:38+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "Lee Geun-seung’s Mixed Zone: Moon Seon-min Wants to Be a YouTuber, Not a Coach",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01bU9TXzhiSlhJRXB4Vzh5b3hhdnNWd1JJTDlaeGo1czNSQlg3c1RXNTU1RzFEVmNSM1JjejMtNF96Mm9zeEJDeHRMQTJOUHNT?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2026-12-09T07:54:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "“退役后不想当教练，想做YouTuber”——与风趣的“超级爆点”文宣民畅聊足球【李根升的混合采访区】",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8weUJUanlhZ1FieFhrak1BSDctR1FvSV9zeWRlS2l2NnpXVnJJdnpzZ0kxd1JXZUEtSFFCMUZJWkZ2OGR1b1BUVjdwUHlEVUMz?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-09T07:54:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
 {
 "title": "Lingard não bate meta e deve deixar o Corinthians",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSTBkc1lkOExFX1pESlVpYkMtNGJqcGNMci1DUjRWWjd4blVaR3BQMXM3MHNXdUg1bnl5VW10UnEtdjlPZWhpQnNkUW5Kd0l5TDFwVjkxS1V6Q0lhdko1NTRmOGdxTWVUOVBoUGY3bTVtQQ?oc=5",
@@ -413,6 +440,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "SeoulのJeong-beom SonがKリーグ年間最優秀若手賞、Jin-su Kimへの感謝を語る",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MekEyaXRXWG5sUUpETXJJV0xUS2JfeGZTT1g1anh1YUVfUkdCeVotdTRSRklwYXNvMW9JRC1fZVhzQzY3WUczMVdVb0hwYXc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T10:03:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "Lotte Innovate’s Cottonseed Expands Fandom Platform Business Beyond Sports",
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2OEt1N3FZTE1VZXFHQUpQNzAyWWJndzRlVF9jQnJlc3huNGRtdXNvUTc0eU5pNVZfcl9WMmtCMnNUS1NFYmYwWlBtNTEtam8tcElHMXVYbUI?oc=5",
 "source": "파이낸셜뉴스",
@@ -593,6 +629,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "金珍洙：想守住巔峯需匹配冠軍的投入，希望亞贊和羅斯留隊",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xVjl5eTZvVUx0NmtrQW5COVNOV3hYa2JZVW1HelY2ZGFKSy1IS3JoSUl4ZEgxc2g3WFRmd1dCdDM3cFFockVaUzN0N1RkMzhNd2hHeGpNU2RjVVE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T05:12:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "金珍洙：想守住巔峰需匹配冠軍的投入，希望亞贊和羅斯留隊",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GOWdqZWl5Q2wyVXlVNjh6ZTdOZkxpMGFFR21OY1Z5WldmcWd6dllZa2xHSmRkQ0xiVEVRcUJNVXRYbk5kNzRlQVBMcENxcm53UXFaMGIzWnIwN28?oc=5",
 "source": "懂球帝",
@@ -647,6 +692,15 @@
 "found": "2026-12-08T18:21:16+09:00"
 },
 {
+"title": "GS25, FC서울 우승 기념 한정판 굿즈 출시 및 온·오프라인 축하 이벤트 진행",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41TDlkTG1CeFlfdlNHNnJlRVJzZGxaNzhpLUsteHJVdVB0bXNPMFhwY2s0SEplM052X29Md3ZLRUNZc193WEt5Tk8yazJJUDF5VmZ6UmhmZExFRHBZSkF3Q0doLTZ1U2s?oc=5",
+"source": "씨원뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T04:19:27+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "Ulsan HD's Lee Dong-gyeong Named K League 1 MVP for Second Straight Year",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkRlOVBEOEJwWFFtR0FQR2VaOGtPdkJZMGxWeERGRHVDT2dGN05paDRjVGVYeERDVGlmUzdDUld0Z0htTWhldG1Pc19aVm5WWmNFZE11Z05hV01oVW1xeEZweTNKS0hWSEs5YTJTamtTYl9uRWVDeG9BbnNRU1MxV29nMjR5UQ?oc=5",
 "source": "조선일보",
@@ -681,6 +735,15 @@
 "lang": "zh",
 "date": "2026-12-08T02:04:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Admire Dong-gyeong, the Star of the K League",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaandHdlN4VVdEdmpoMmloWDJmR0k5LU10amlTLXN6T3h1aERiUjNOVXNNTnk5bW0tdktyUFozeS0tVTN0Y19qSGhmYzZ4Y0RQbGIxNUd0WVBNTVpy?oc=5",
+"source": "국민일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T01:44:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "金基東：和妻子3年幾乎分居，想成功得把自己榨乾",
@@ -825,6 +888,24 @@
 "lang": "ko",
 "date": "2026-12-07T23:39:01+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[포토] K리그1 베스트11을 수상한 FC서울의 바베츠",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SOG9BVmpaLWdmWVVpUnhqTS02Q1VhUUE0eXFnRGlQRzFGUkRnb0ZKMHU5UEhKUjViSVNkQ29pbFE4eVBVR1dYaUFBYXVBaHUzdEl5RXRwN0tqbXlPRlhDNGZhd25tdnVUZ0dPalNTTjU?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T23:26:56+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "[포토] K리그1 베스트11을 수상한 FC서울의 야잔",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBX3Q3d0NScFJfV094R3RBcmxiQkxiLVRMa2dRaEFEWUFUZnU1NHdBMUZFVW56WXRRaWtJMWE4dVJhcVh1SmI3cThjczM1SmJaazdHMG5jOTNtYVJMMmRueVFxTzNaeFhmQXkyMWJPX1Q?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T23:24:34+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "FCソウルのKim Gi-DongがKリーグ1最優秀監督賞、Jeong-beom Sonは年間最優秀若手選手賞を受賞",
@@ -1961,6 +2042,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[포토] K리그1 베스트11 선정 소감 밝히는 FC서울 클리말라",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYnd6aFBEcVNYTGFWM1oyc2FNS1VYaWpsSHhSTmxpaXRRVVRNaTZ2SGNNMHdXSnhqTHZwYWI4UG1HOWVPZDZhOTZ2ZlVvY0R1TUxsajRmckNkRy1LV0RTQ3p5R2I1VHRqQTNQMg?oc=5",
+"source": "파이낸스투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:38:39+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "[Фото] Сон Чжон Бом, красивый новичок-чемпион",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RTkd3Z210V3FtRmJnY3VEUk85X0ZlcEd5b2VRazhscl96VWo1V2J0a3JiUDVPQWVrUzlucTBJRHJlYllvTWM1dTRidE9mcnBpSWMtUVU5WFlDMWFHTUJIREtrVks5bF9CRklKTkF6b25KVU5XaEFqY0hB?oc=5",
 "source": "스타뉴스",
@@ -2339,6 +2429,15 @@
 "found": "2026-12-08T18:21:16+09:00"
 },
 {
+"title": "GS리테일, FC서울 우승 열기 잇는다…한정판 굿즈 4종 출시",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wNDFoX1JoVE44QWZjSm5IYWxfM1poT0JBdHluYnlaemJUUElTR2lzNXJJQkFnRFhWdTRGUjFlRURRcmE2eGt4UmVoQ1NNMm5xd3NxQ3JDTGJWMVk5UGw5X0ZRYVFiWWExZ05lTmVCcw?oc=5",
+"source": "이코노미사이언스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T15:27:12+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "金珍洙：克利马拉真该好好谢我",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEdXpXQnFtcGxaX0xPenVkTnN4WGhWM29NU1pHM1A2Y1JPZGVsenBWa2l3X08xVGlRcGJ1M3kyWjhJZng2TWJMay1naWFpS3RsREFSWHJB?oc=5",
 "source": "news.qq.com",
@@ -2589,6 +2688,15 @@
 "lang": "ko",
 "date": "2026-12-07T14:01:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "K리그 챔피언 FC서울, 구성윤-김진수-바베츠-클리말라 등 리그 베스트 11에 7명 배출",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTTVHOG1MWk4tRUJodm93TjJCTnJfOVNjVllhVHJPaDQzU192bkdySldCWHBzNGphRzBrQktIQU1aZFJ0b0hSbXRQOHVaVG9jMnd1MTRpRXVfNWthSGpYd3ZtTnBHdWh5Y3dicjcxdHM?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T13:55:26+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "K联赛最佳11人首尔占7席，雅戈、李东炅包揽射手王助攻王_足球新闻",
@@ -3925,6 +4033,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "대구FC, 서울이랜드 꺾고 강등 1년 만에 K리그1 복귀",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MeHdZUFRSeFRVRTNES25aSXdHVGlSLXg3RldZLUhQTW00OVBfYlBMZXNzMTVucWE5QUo4Ri1xMkh0X1JScFo1d3EwMG93YjhhY0dDdDFlMUMxbC1TWmNnSTdJYmNJOUR1?oc=5",
+"source": "대구일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-06T13:07:28+09:00",
+"found": "2026-12-09T09:10:53+09:00"
+},
+{
 "title": "【韩K联】江原FCvsFC首尔首发阵容名单(2026年12月06日)",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvRV83WU8tRWtiT0JzOWxzc0s2VVNJTV9uWWdPU1UxYzFrSWxRMXA0QURTcTNpQlgxMC1jOGJRZUdueGNQYUNiaUlDcl9tUVk0ekE?oc=5",
 "source": "球迷屋",
@@ -3941,6 +4058,15 @@
 "lang": "ja",
 "date": "2026-12-06T13:03:00+09:00",
 "found": "2026-12-09T05:17:52+09:00"
+},
+{
+"title": "Live Streaming FC Hirakata vs Minebea Mitsumi – Link Nonton Bola Japan Football League Gratis HD | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ieW1vUmg1NEZ4akNjTkhuZklNbU5nRi0wNW9tQUZ1SkJHODh1bGY1MGhSdXVISy1GemM0dzg3dkFQMDVYeXNsREFMOEJZUFM3?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T13:00:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "【韩K专栏】精选赛事，内附比分+胜负详解",
@@ -4256,6 +4382,15 @@
 "lang": "de",
 "date": "2026-12-06T05:09:12+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Marcador en directo, H2H y alineaciones del Gangwon FC – FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByMWdTZ1cwbUhicGdIS2NBZjJjblROV2tzVURvd0lmbzFrY0dtbnNLWW9nVHJ3N3JFZTdsTTJaalpDV2xpWDZhWGEwLUtjMGhRdExvU0oyTjNIczJzM2JMSURiRndEcXZiNExKaEhobjJoZnQ3ejBkNFJGRQ?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "es",
+"date": "2026-12-06T05:00:00+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "Gangwon FC x FC Seoul placar ao vivo, H2H e escalações",
@@ -5434,6 +5569,15 @@
 "lang": "id",
 "date": "2026-12-04T07:22:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "운명의 목동 원정, PO 앞둔 대구FC···서울이랜드 상대 2026년 2패, 역대 전적 3승 4무 3패",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BYnJmRUUyM3Z1RFREdmR6ZF94UkFudGZqeU55NWdLTDZpenVuMElpcFB5WFUyVVdHZV9Ddm92ZmZndjBzNU92ZVNxbG8?oc=5",
+"source": "대구MBC",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-04T07:02:15+09:00",
+"found": "2026-12-09T09:10:53+09:00"
 },
 {
 "title": "全北現代が大阪ガンバを1-0で下しACLE東アジア8位浮上、FCソウルはACL2 16強入り",
