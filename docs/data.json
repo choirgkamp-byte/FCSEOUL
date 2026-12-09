@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T16:58:38+09:00",
+"updated": "2026-12-09T19:02:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "Phnom Penh Crown FC x Phnom Penh Crown ao vivo",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2c1BuclZBbFdXVElTM2FyR05sZmgtSWxLNHlXSkVvREx5Q0hjeWJ5TWFTN3pMaXY5bTNnbmVxUXRsZmRxSDFVRzRXWlVLV3R0?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T18:19:27+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "【韩K联】首尔衣恋vs光州FC首发阵容名单(2026年12月09日)",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SNHJsSFJzUklUTGJNRUdxNjFOc3VHX2w1dlRfeWhhbHBjZG9aR2xjTVllSWtmMHIwY2JpVmF2NWtKc0VRUW1henQ5VUEtcHNQMzZqRw?oc=5",
+"source": "球迷屋",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-09T18:02:39+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "Dua Kali Tak Berdaya Lawan Persib, Pelatih FC Seoul Dapat Penghargaan Bergengsi",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXdfc1NnTS1fMjFWVUFNUVNHZ1gtazdaM2ZNZ1pJNlZIeXpodlAzaGRhRFd2amYteWFfd2M4eHBLV2FRLTFWTWxOaERtLURoeVk2a0ZpQjhaQzJmTzFXZzRRTk5mdkttd3BtQVdfZkNtVnMwajh1WVR0dkdSN2N5ZVE2MWY1YV9EMFpBMWE2aDhacEp0blVVc1NUX2l2Q2RnNGVnX2otTEdlekpaVXpzWGF3bGVGZ9IBtAFBVV95cUxNTFVYdnJHci1xQl9sYzZOZVJkOWQ3WldIcTRKZlZnWUJhcXYyb2FuT3VuRnd1dWFlcXlpRThhMTZUSFFaWktHbWI5SmJQLW9YdUV0eFNET2dyY1VPejI4ZXE5cV9qNGJPSk9pSXB3NWVpSHJSRWtrSXREZFVOYjV1dTlXUDc0STAydzN0Ui1yaG5vSXU1c05aUmpLa2JTZzBaTkJXVEd0aEJKNmxLVnJKME1Sb0c?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T18:00:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "مباراة Siem Reap ضد Angkor Tiger FC بث مباشر اليوم – القنوات الناقلة ومشاهدة Hun Sen Cup مجانًا HD | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TNXo5aDNMcU5XdnkzXzAxRU9hN2tlQW9CQ0FLQmtrODkweFU1WDIxNVJ1Q0s3Umc4QXR3VjlHRng3enNZcGNrTnhCV1RMem1B?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-09T17:51:29+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "Wilujeng Sumping Persib Bandung Jelang Paruh Musim Nanti? Ganti Djanur Eks Pemain Atletico Madrid",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUI2dHJfemRWRUM3bTNUY0ZWVG5nMjBnOTkyRXphWmNUZTUtc1U5eElkdFI5UTNXMjMtbG1tMWtDUEhJbUxNVjMtSFZodFhGV0I3MVNWWWdnbjhxZE1xUEV0bVA4TnB5TEdaVVotQmtkdGU2TUJERFMwREh6eDlTOHQwaG5MRWxEdlNhRGcyMU5xRGFRNVhJbTF6ckZTZW5IVmJ2WTh6X2ZOUUdQM09uT192VXZQV0tsSDZzOHhPV2IyQXc5WVJHTFljMDl0eE0ydW9yVXp1aw?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T17:15:22+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "Mariano Bracamonte FC 27 Reytingi: 63, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtaHF4enFYTTNNQy1laTljeEZNcGJSVVpLMmZtOWJwUll1THVYWk9KbHFManlacTNiejVES0dQYjBxTjQwY2t5enRSRHZvcG54Nno4YVIxcXpLWXJVTlFWMGhzb0xCMVFRWDZZWUVnOW0?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T16:43:53+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
 {
 "title": "Oficial: Hwaseong FC renova contrato com Cha Du-ri para a temporada de 2027",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NOXpBXzRlMndTWDhrbnRtOXIyR0pEcTJld3hQVHI0RUNUZ3Z4RkJtdjlCNHROTXpLXzVwTzVPTU9Kelo2ZE1tODR0a1lpZlY5b0J0amFhSQ?oc=5",
@@ -179,6 +233,15 @@
 "found": "2026-12-09T10:30:19+09:00"
 },
 {
+"title": "FC서울 10년만 우승했는데…‘김기동 재계약’ 감감무소식, 무슨 일이? [SS포커스]",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19272515954aaebbc1572679cdeabc&url=https%3a%2f%2fwww.sportsseoul.com%2fnews%2fread%2f1655497&c=2149307981287165607&mkt=en-us",
+"source": "스포츠서울",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T01:49:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
 "title": "FC서울 10년 만에 우승 시즌…관중 1위·굿즈 '품절 대란'",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18caaf652f4a27b0ebd2962d6ddfb6&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584-%25EB%25A7%258C%25EC%2597%2590-%25EC%259A%25B0%25EC%258A%25B9-%25EC%258B%259C%25EC%25A6%258C-%25EA%25B4%2580%25EC%25A4%2591-1%25EC%259C%2584-%25EA%25B5%25BF%25EC%25A6%2588-%25ED%2592%2588%25EC%25A0%2588-%25EB%258C%2580%25EB%259E%2580%2far-AA2j9lXo&c=17748870240916575317&mkt=en-us",
 "source": "데일리안 on MSN",
@@ -213,6 +276,15 @@
 "lang": "id",
 "date": "2026-12-08T23:20:00+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "Gwangju FC target away win over Seoul E-Land in K League promotion-relegation playoff first leg",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tYUlwRmVKZ2ZPNjdkRjdCbV8tUDdVaUt6eG1NWk9ZajZQb2NmRHNDcDRoa0thclZxUVZXMHJWYkUtSExZbmxxczVUaWRTa2s?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T21:35:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "仁川ユナイテッドFC 対 FCソウル 試合結果・スコア（1-5）｜スタメン・順位・スタッツ・Kリーグ1",
@@ -303,6 +375,15 @@
 "lang": "ko",
 "date": "2026-12-08T17:46:02+09:00",
 "found": "2026-12-08T18:21:16+09:00"
+},
+{
+"title": "Risultato Chittagong City vs Foutou FC (1-3): tabellino, gol, highlights e classifica (Bangladesh Cup) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydzA2bklxWG5jUjZSZkIzT3E2bkR6QXNycDlueDN5b2lKVndsa0pxQjJNdy1PN2FoQ2JBVzFiRm9pcXUyMUlTZFJCdzA4LW9O?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-08T17:30:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "Why the Super Match in 4 Years Is Already Anticipated... Kim Gi-dong and Lee Jung-hyo's Unstoppable War of Wits",
@@ -447,6 +528,15 @@
 "lang": "zh",
 "date": "2026-12-08T14:19:00+09:00",
 "found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "Cha Du-ri re-signs with Hwaseong FC after guiding club to first playoffs",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQaFlRdW8zZVN2MHpDMWVVUm55WWcxRkN2c1MtWVFCX2pKSVNubWVDb3FmQmFYRXEybnRVS20yV2ZBclRTSl9YMUItNzBvLVd4QTRGQlBfN3dGb0VMOU8wejVacGRpbHBWU1Z6UjhuNVpPblFLZXlaekpVbEMzaGvSAZMBQVVfeXFMT0poMmtuMnFLZHpkQWYxbGQ2aGswc0IxeTBCcmtDMk9pdnlFdkJrUC01Z0JtcHdHM1JuSEZRWXE2OTRKUlpXQllLdWNjZGtoQXB1S3Q0ZVpOcGV6ZkRJTFBKTlhMSTA3UlBWMVNUOWJMYzQ5OWd4VnpmQmlwMzBWMFNWSTk1VHQ0OFZpM0U4Y1lVTWQ4?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T13:40:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "華城FC、チャ・ドゥリ監督と再契約…プロ参入2年でプレーオフ進出",
@@ -1527,6 +1617,15 @@
 "lang": "ja",
 "date": "2026-12-07T17:43:44+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "李東炅蟬聯K聯賽MVP 蔚山連續五年獲獎_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBX1pFbGhaVWJkbDhqcG5DRXIyd091Nks3elhDSk5vMFhFMFpfVGJ3dXFHMjQzOWdva202Y3k2TW40XzBhS245cTVaSThlemVBWmc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T17:35:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "李东炅蝉联K联赛MVP 蔚山连续五年获奖_足球新闻",
@@ -3925,6 +4024,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Trực tiếp bóng đá Taipower vs Taichung Rock",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGNm94SmR3aVdVeW9ZcWVmNDhnUzM5dGhIYnE1bVZ2djlZLXRnemNxRHZXbEExa2w2aUVpUEZYMnFvRHBvYkJfQW1qWXVnQVAy?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-06T16:19:42+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
 "title": "【韩K联冠军附加第38轮】江原FCvsFC首尔比赛结果：江原FC(1-1)FC首尔比分战报(2026年12月06日)",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZVGxpQTNfMnl2d2Z6NU9MT19ZR3JIMGdMRGVzWDkwbUg0N1NlVk41bHlzSXlsTUxtbThmV3lnNmd6Vy1ORTN4eGRCazMyYzFVb1FwcA?oc=5",
 "source": "球迷屋",
@@ -4078,6 +4186,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Yoon Jung-hwan Puji Lee Chung-yong yang Tampil di 38 Laga",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4NmFEb095VE1YcXNjdEg5VlJGT1RhNFJIWG5ENUVMVHA1VHRkTHI5SGNHR0hRWkloUDRQRHFRandFWXkxdGttc29PYmJpRHVBck1qaC1LWGhGeVJH?oc=5",
+"source": "Limapagi",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T14:42:24+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
 "title": "Yoon Jung-hwan Puji Lee Chung-yong Jelang Laga Kontra Jeonbuk",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80emNyVWExZTBHcV9Bcm15WUI2N2RkbnZXRTFiMjdOVHJVZWk3Q2ZBLVo0RnhKaHVKX1VvSVVmenh2a2YxTEk0YlZGY0JzeXo0OTRhUy1Jb0dfY0RfLWc?oc=5",
 "source": "infotoday.id",
@@ -4094,6 +4211,15 @@
 "lang": "id",
 "date": "2026-12-06T14:41:59+09:00",
 "found": "2026-12-09T16:58:38+09:00"
+},
+{
+"title": "Yoon Jung-hwan Puji Lee Chung-yong Tampil di 38 Laga Liga",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QelEtQ2trb2Q1Zk1xUmNqNUNiYnFvZU9kOEpOYi1oQ1BDdTd5aEF0cTlBcFNsZG5NMDN4dERQWWs4eUpaT1hEVmNHcTNQTFBRa1dUSEg4WTlYaElESzRxdw?oc=5",
+"source": "CentralBatam",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T14:41:33+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "Incheon United Bidik Posisi Lima Saat Hadapi Jeonbuk",
@@ -4346,6 +4472,15 @@
 "lang": "ja",
 "date": "2026-12-06T13:03:00+09:00",
 "found": "2026-12-09T05:17:52+09:00"
+},
+{
+"title": "Mie Fourteen vs ReinMeer Aomori en direct et en streaming",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByWm5Od3RWQUV6SWFBWFpyUGFMOVJ6YTZvRzVUcGlGLTNIMDFNbm92MDVFb3I5cDhLXzVWeGE4X2dMQldLbG1EN3NYdUNpaWVy?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-06T13:00:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "Live Streaming FC Hirakata vs Minebea Mitsumi – Link Nonton Bola Japan Football League Gratis HD | All Football",
@@ -4661,6 +4796,15 @@
 "lang": "ko",
 "date": "2026-12-06T07:17:59+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Live Streaming Gangwon FC vs FC Seoul – Link Nonton Bola K League Gratis HD | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSdXZjMlZSOXNKVnNvcUxVcHR3SmNzNGxXNWgxUWF1QnpjSjdja2pUQVh6ZGZMaGtKTGlXWm8tZ3pTTEZDdUtsS0pCVlR4Z0FO?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T07:05:41+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "Deportivo Táchira vs Carabobo FC Live Stream – Where to Watch Venezuelan Primera División Free in HD | All Football",
@@ -5535,6 +5679,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Persib Bandung Bangkit di Asia, Teja Paku Alam Ungkap Peran Pelatih Jaga Mental Pemain",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3g5dXZnS3NRaHlqOVpHT1pqM1d4Q2tXRlFWc21HZFl5ZGdhVVNpMy0yQmZzUHdneFBsalpUTmNKSkM2OUFLNUJLYmloRzBFRGJXTTVKWWNNVDdlcUp4ZW1DeXJnMWV5dGJ6cFBieURxSGJuOW11eFdENVZLeEJLVnZ2ODFQR21YdlpPYkdqRXMwLVJ2a3pkMjBkWk41eE9WT0tQOXJKVmFDcTd6TDF4N0twLVp4LVdWcG5Rb1AyUkkxdDZqSVNjV25qYi1tU3FjeFdObmZxN1VlbkFuNmdhWWNIaFk?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T16:33:15+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
 "title": "FCソウル 対 全北現代モータース 試合結果・スコア（1-2）｜スタメン・順位・スタッツ・Kリーグ1",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12SlpIRTFvWkx3M1FhbTAzWHFnSE5rNWRQelNsYldzbjlXeWNSMC0waEdQcFJNc1VKRl9zQlRSYzAyQnZIZlBVazE0bWpYc0FHU0RJ?oc=5",
 "source": "懂球帝",
@@ -6156,6 +6309,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Igor Tolic Alihkan Fokus Persib Bandung ke Super League Usai Sapu Bersih ACL 2",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUVoUkN0SEhkdURRLS03ZWtMY1FpWFQ4YllBbk9vdmFTNkZFX3BoUUJGaFJqb1g3UU5mZWNiOTRKdU5ySWh4dmJGSVBjM3k2YUpDUHhacDN1RllpZlV4c2tZc09DTjhTRGcxUjRKS0V4aVVvZ2dwR0hUNlM4WnlOSFEzSTZjTm5MRVZrcnlraUZEblozUzE1SVRXYk13X2tuMHl1dVpUU2xXZTc0cEJYWEFOa1R2ZEE2Zmo0?oc=5",
+"source": "NTVNews.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-03T18:15:00+09:00",
+"found": "2026-12-09T19:02:13+09:00"
+},
+{
 "title": "Assistir Gangwon x FC Seoul, no Campeonato Sul-Coreano (06/12)",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTlNUkgzTDJJcVBFZ1poZDlQcnV6TXB1QnRmRDdmdU5MWmRhZEVjbFhHRkdjLVdHdE5vN0l6Z0JkTlp4NU1qTm5QSXFvYTNCSDcwNWtnWmE3TlNaS2QtUnB3UXZFeUdXOXFlY0E0WEFjU1BuU1Vab1pSSk9wRlI0Wl9vMHVUTkIzLXlyUjJVcTdlZE8tZ2lRM0hWOW1hajFMNWtV?oc=5",
 "source": "APWin",
@@ -6685,6 +6847,15 @@
 "lang": "en",
 "date": "2026-12-02T21:38:13+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Persib Bidik Kemenangan Keenam di Markas The Cong-Viettel",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ITGVxSlJoUlBNNTFldC1LajFCRXhrSUZqd2V5ZzF1dWpuWjVyMmtKUVZvcTNMU3dlVEdaNDZVektGa1c5X01TdTVKSDllb29GNU52NHlkR2xBTjQzMDhsUDNORG1KbzMwcWUyVkJya1A?oc=5",
+"source": "infotoday.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-02T21:30:41+09:00",
+"found": "2026-12-09T19:02:13+09:00"
 },
 {
 "title": "Persib Bidik Kemenangan Keenam atas The Cong-Viettel di Hanoi",
