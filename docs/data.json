@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-10T05:36:07+09:00",
+"updated": "2026-12-10T07:23:25+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "韩媒：文宣民本赛季36场5球8助，助首尔时隔10年夺冠",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95Qjk0ZGpsZ2M4SnM2R1ZNQW5HQkg5alJXWFhpa21UUC1GZUM3WTRYVHRBYzdQSmFUbU9MTzhoYnZPVmxVOFpXeUdLd04wbnJwOFUweXpQYw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-10T07:08:00+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
+"title": "Aperçu Viettel vs Persib, AFC Champions League 2 Journée 6",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQi1RM0VzYW12ZE5RYjczMTRQcGNFV2JwRnNXYml3NDRfRlJsa0JJNGFlcHNGQ2xzbWR2VFNSYU15cmhNd25lMEcyLTJPazVtaFhheG91NUtmNEhncGpTTTJ0a3lvY2ZON3pXazY5NFJwcUFkNGZoNDJ3?oc=5",
+"source": "BeSoccer Livescore",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-10T01:44:49+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
 {
 "title": "[K리그] 광주FC, 서울 이랜드와 승강 PO 1차전 1-1 무승부...12일 최종전서 잔류 결판",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50NnUzdVRFVzh4WnFUVHEySVoxNjFvaUNGbE4yRHRZZjhtT2RfbnJYendHRVROTjhjNnlaMjFWRHExRlJ1LWttT1FBTk5PWVFZNWhYZ3BoRkVOclZkTlkyX0tCNnc0ZVJ6OXVSMnV3?oc=5",
@@ -105,6 +123,15 @@
 "lang": "ja",
 "date": "2026-12-09T20:54:19+09:00",
 "found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "首尔衣恋主场迎战光州 奥斯马尔称疲劳不及梦想_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sZ3FvWDk3aldCSmRZdUxTRHN0Z2JuOEkxQlNvZHY2MkpqaTA3ZzJWTWljSi11X1BlNkVCVWtzMGVPenZQVjNOWDlvYjV2QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-09T20:19:00+09:00",
+"found": "2026-12-10T07:23:25+09:00"
 },
 {
 "title": "韩K联前瞻：FC首尔已夺冠或轮换，蔚山HD需取胜保住亚军",
@@ -312,6 +339,15 @@
 "lang": "id",
 "date": "2026-12-09T17:15:22+09:00",
 "found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "Mondiali Under 20 2025 Finale: risultati",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUbWVaUHNvSjVWWHQ3M3VUTWNHRXkyVzVyczhXRnZIdHphZ19YYVFWaFVBU0VsalBtaFphc1JxcDRYcExTTnQ0X3JzRmZVSFc1bXc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T17:11:30+09:00",
+"found": "2026-12-10T07:23:25+09:00"
 },
 {
 "title": "Valoraciones FC 27 de FC Petrolul – los 22 jugadores | All Football",
@@ -3671,6 +3707,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "이정효의 수원 삼성, 베스트11 4명 배출…10년 만에 K리그1 우승한 FC서울 ‘베스트11 7명’",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zUThSV2lJUXcwUWVVRE93UEd1Y1RtVXVYZVowMDExbEh1cXhHR3Z3eG1jUmZiMGFfUUctZ0Z5dkdETTU2aFNNQnJzaC0wenFSODFrYWVaQ2NRaWtBTlJHaFpIS2xOZXBDX3V2WklZYWE?oc=5",
+"source": "SPOTV NEWS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T13:15:22+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
 "title": "GS25, FC서울 특화매장 '연남한양점'서 우승 기념 한정판 협업 상품 출시",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0taC02ZFFhU01hM1FmbzVsRDBFSEJMT3pNV1FSTlpTaUJ6MFdDTXVnWU1QaUtNZktYOUxrTXphSUd5S3VNOHJHRjhiWF9jdw?oc=5",
 "source": "전자신문",
@@ -3878,6 +3923,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "‘챔피언’ FC서울, K리그1 베스트11 7명 배출⋯골키퍼ㆍ수비수 싹쓸이",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qZ1NycmhjWTFRRmsxOWhsUEJRY1NtTlpJaHc1bGpRQmFVZll5WjhEZGNyMEZxRkc1WkJ3NU15LU1LRng0WVgzYkh4LU15TnFTZXVsRg?oc=5",
+"source": "이투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T11:10:00+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
 "title": "韩媒：金大元时隔4年重返K联赛1最佳阵容",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QX1dZdEpWQXYzRU1sSTR3QmRFaVdiVlIxSG82WU5Sa2xRcm5OeEc2THpheUNkTlpRU2ZKOUJtOVdOT1BnaFR6bVlxVXNSLTJ2QW83Nl9oQQ?oc=5",
 "source": "懂球帝",
@@ -4002,6 +4056,15 @@
 "lang": "ko",
 "date": "2026-12-07T10:28:15+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[오피셜] 2026 K리그1 최다득점상은 ‘17골’ 야고· 최다도움상은 ‘13도움’ 이동경, 울산이 득점왕·도움왕 석권… 베스트 11에는 ‘우승팀’ FC 서울이 7명 배출",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVFNGblJWQ2FJZVJ6TjZsRWkzSnZzM0NlQVhOUUJPZFByY1ZIMUVqUWRmZGlBUjI0M25KMmlZc2JLb2lQNGVHZFluMXBkalQzU0tLZXVLaURYYmVHNV90ZDh1T0ktMXcyRTAwWXB3?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T10:24:34+09:00",
+"found": "2026-12-10T07:23:25+09:00"
 },
 {
 "title": "Seoul claims 7 K League 1 Best XI spots as Ulsan stars win scoring awards",
@@ -5302,6 +5365,15 @@
 "found": "2026-12-09T16:58:38+09:00"
 },
 {
+"title": "Live Streaming Bola Okinawa SV vs Yokohama Sports & Culture Club",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxX0pUMGt1SEd0VW4xejdDQ0RiU2hCbjRXSHlMQUZBdzN3aXM5YVJsVmRUUEVZakx5MERDS2lkckVEX2lJS1JZRV92bTVUWUVX?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T11:58:54+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
 "title": "Pelatih Persebaya Bernardo Tavares Akui Persib Punya Catatan Impresif di Kompetisi Internasional",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRmRDcDFNMFdKbXV2U3kwQTlzcHJqT0dGNl9UcU1iOExhLWY5RlpPQ0ZxMTNRM1VBNkp0NGwtWXFpMExOalZFWi16a29mb0EyZ2I2UC1UaHhGcTMzb2NTUU8xVkREeEp1UkVmQmZ4Ykd0SklocjVLMkEySWljS0NaQmYwYWpsR3V2MHluSnNuNDlZR0FYVTllaUtMaE9LWEYyVlVlLTZXOUNHaGt1bWdWZHFtSjVoTmplMU9jMm56Ry1aS2V1M0Q5SjlfS3h1NWhzd0s3OHlncXZMVXc?oc=5",
 "source": "Tribunjabar.id",
@@ -5932,6 +6004,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "‘세라핌·고재현 골’ 대구FC, 서울 이랜드 꺾고 감격의 K리그1 승격",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwWmxKcTFfU3hpREVkNTdPY1BkRzR1RzZJWFo5UnlQV0NlQWVGdmluNlBLTmxwZ1dMZ1MzRHJraUtUU200SGhROTh4Z1g5MW1ucXYwSE41QXVsN1d2OFB2cE5rbw?oc=5",
+"source": "쿠키뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-05T18:25:52+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
 "title": "[속보]대구FC, 서울이랜드 꺾고 한 시즌 만에 K리그1 복귀",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sS0ItVW1GUkRDZFByQXdiYm9DNEt2LUFTUVl2SGVwYTZkVnFpRnRNbUVpWFpUUGt1WTlMNjNXU05aVmtwa2c4WmVoWEtITk5NTHM3UE1JMXcwOEV5QXQwaNIBeEFVX3lxTE5zZ21ITXgtLXJqM3BWZmlOZkhNbU50TUgzVkVCS2ZJcXhYMVdSOGFOaEJRYWFKOUpTVDZEc181cjJfUS1QVEFfQVhrQjgxaUZfdmpfOVB3X1dYOXBIdEMtbFRQY1REU1VicTdoRlp0OWhzSVVvc1MxQg?oc=5",
 "source": "뉴시스",
@@ -6343,6 +6424,24 @@
 "lang": "zh",
 "date": "2026-12-04T21:06:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC Seoul - Daejeon Citizen : résumé vidéo et score en direct",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hN2pqbnBjdEM1WVdaZGVuek1kNkh5b0xCUWhJVno5VlRybkFLaWRNc0xicHpaVzJkaVl0V0dvYlJBRzRzRGpHZDhka2tzNHUyT2VEQVZaYU5DdXdHVDdWczg1SkpCYWtPaTV4MVFXMktEQ25Gb0xN?oc=5",
+"source": "ScoreBat",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-04T20:51:20+09:00",
+"found": "2026-12-10T07:23:25+09:00"
+},
+{
+"title": "3 Calon Lawan Persib di 16 Besar ACL 2: Maung Bandung Bisa Bertemu Chanathip Songkrasin Cs",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTTh2MkdnaUVhU2hPOWl1SmZXTFloTnZXSHdSRUZMazhFYmFPUWMzUVpzQVBoSFpwbC1TWEdaUXVxU2tWRldVQkl4d1JmeVF6VHZybThUa2lxQVVYaU9VT0tQTmNJSE5weUNuWVdSZzFtSVdJSmVodmxjOGxMMGN0cENOMlFKeFnSAYYBQVVfeXFMUFhac2pGYTMyQ3RkTzRlcjFCUWs1MnFzSXB2eVFIZWRoYjd1OVRjVWFhWUhRLUIwaW9ZZjFabEFnVEZXbm5falE5aEZucFZIYzFzVmxQMndRdk5tNVpTZWt6b2c5b3o0SzNfY1VxZkVJbHJpOVhYM0kzeFd5VGNBM1daOE1kV2c?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T20:30:43+09:00",
+"found": "2026-12-10T07:23:25+09:00"
 },
 {
 "title": "Osman urges Seoul E-Land to win promotion and prove he belongs in K League 1",
@@ -8866,6 +8965,15 @@
 "lang": "ko",
 "date": "2026-11-27T11:29:00+09:00",
 "found": "2026-12-08T21:14:36+09:00"
+},
+{
+"title": "Watch Persib Bandung vs FC Seoul live today: Who is broadcasting the match on TV and via live stream?",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19d4dcc2af42379a04b9bcfda3b96b&url=https%3a%2f%2fwww.goal.com%2fen%2fnews%2flive-stream-online-tv-where-to-watch-persib-bandung-v-fc-seoul%2fblt70ad11e753b66922&c=2766520998898585652&mkt=en-us",
+"source": "GOAL",
+"type": "news",
+"lang": "en",
+"date": "2026-11-24T13:15:00+09:00",
+"found": "2026-12-10T07:23:25+09:00"
 },
 {
 "title": "FC Seoul treats 100 families with 3 or more kids to K League title celebration",
