@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T14:47:13+09:00",
+"updated": "2026-12-09T16:58:38+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Oficial: Hwaseong FC renova contrato com Cha Du-ri para a temporada de 2027",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NOXpBXzRlMndTWDhrbnRtOXIyR0pEcTJld3hQVHI0RUNUZ3Z4RkJtdjlCNHROTXpLXzVwTzVPTU9Kelo2ZE1tODR0a1lpZlY5b0J0amFhSQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T14:16:14+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
+"title": "Oficial: Cha Du-ri renova com o Hwaseong FC após campanha histórica nos playoffs",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xZkFLVjk2UGg3M1ptMHdwUzJnRnRtSEpCSlJHaVA5eE5oQjA1OGlFVDB2WWVLNnptY2RrMmdxa0VSR2w0NTZ2TjNCMUhBY2gyVndBbktXNA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T14:16:13+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
+"title": "광주FC, 서울이랜드와 운명의 승강 PO…\"1차전 기선 제압\"",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nYURiRHVVeUhLNTlGTkdiYWY5X0NVNXdXVGFLRl81emZOQ1JwMTNGTGUtaUhVSFF4alJpOWUydFRIYVhKM1JUQ0VyN3Ayc3BhRFRuV2NidDNkSDE0LTdlTTZ3?oc=5",
+"source": "KBC광주방송",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T14:11:52+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
 {
 "title": "Pelatih FC Seoul Soroti Belanja 50 Miliar Won Klub Indonesia Usai Dua Kali Kalah dari Persib",
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV0J2SndZUEJDSkxneU1PdnpmRjRTb2R0OUdTTmxwLVpDWWJTbDBYbFJMeG96VC1IXzVwOWVNNkI0RXdyUlhCT05Hck5CRWVSMFZNcURlU1hrUnB4S3hPV2VxclZqdkJQem5IRjRESGFfQ0ZxZkxESmU0MjdTbkNsc3UwMUlWYV85bWdjcV9mamZlUGFVaDl1QVZrZGlVUHc1Ykx0dkhTamR2WWFMQmNQRlJmRUp4NkZNcWJiQnhGTWF4MFEzbEtlZDVaSDNtZw?oc=5",
@@ -123,6 +150,15 @@
 "lang": "zh",
 "date": "2026-12-09T07:54:00+09:00",
 "found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "พรีวิวการแข่งขัน: เอฟซี โซล พบกับ เดอะ คอง เวลา 17:00 น. วันที่ 4 พฤศจิกายน: ปัญหาถาโถมเข้ามา",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV29PaUtiS1hNd2Eybi1xdXJ3c1pZZEtEaDU4bUhpcURzalp3UExfbzdVZE5zajFYT0tBXzVmTzFZUmtzQmdDRWZ2b1VENmFzRm5CczBqanNFZXRmTmZYODZiTHEwQlBpaHJBLWQwTmpGQ1NBb3FmdXkzcmEyUVhXcWF0UUJ3MFdHUWhkVVhQS2otNjllTU1yTGh4Wi1BQ0VNT19V?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "th",
+"date": "2026-12-09T06:56:28+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "Lingard não bate meta e deve deixar o Corinthians",
@@ -908,6 +944,15 @@
 "found": "2026-12-09T09:10:53+09:00"
 },
 {
+"title": "金基东：和妻子3年几乎分居，想成功得把自己榨干",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HUzNDN1MzVDFHd2tNaXJoNUlVSjFIeWMyby00WDZiMnVOazYyWV9iUW94Z21nS1FKcHFqMU5wWUktWE1qWmtNN2dxeVYxc2FERGZ2RVBn?oc=5",
+"source": "news.qq.com",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T01:36:12+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
 "title": "金基東：和妻子3年幾乎分居，想成功得把自己榨乾",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3WHRhQkppY25mb2pkd3Y0RDZOd09HSU4xcEphMDBYY0d4QjRGci1RU2lESDBUdy1NWS1RNGFGUlBsTFp6dWNnVUs0NFktQnVrMUJtbllxREN3bFk?oc=5",
 "source": "懂球帝",
@@ -1134,6 +1179,15 @@
 },
 {
 "title": "官方：李东炅蝉联K1年度MVP；金基东当选本赛季K1最佳主帅",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsTkZhZzJvRURXcXN2Y1ZJdk9tbjFkSmlSQ1RERmlFX2xKOWlnVzlxQTNKYmhxSURVWlRnZ3JoakY0LVZubThwMDFPdC15STExOWw1eVBn?oc=5",
+"source": "腾讯新闻",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T21:04:06+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
+"title": "官方：李东炅蝉联K1年度MVP；金基东当选本赛季K1最佳主帅",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BckZyREhudno5QVgwUGZHQmxBWWpCZnJ0YUZWX2Y4TGxvOWg1V2NyalJXcmt1dkdxclRWOG51cnptSWxzU1ZMZTdoZGRuYU5PeFQ2RlhPWlg0ODdYRndXMQ?oc=5",
 "source": "企鹅体育",
 "type": "news",
@@ -1176,6 +1230,15 @@
 "lang": "ja",
 "date": "2026-12-07T20:30:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "金基東：首爾預算僅聯賽第4，請老闆多投資",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDSHkwZXVZVDNPNUFNM21aNTJvX1hacU9heVExOURtZDZ4SFVHdGczSTRRUTlmMGVtWl9wcHgtSWFZT0JMcW1Ldm1mR01tUXByOHdmMVBmNGtNNTg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T20:08:00+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "金基东：首尔预算仅联赛第4，请老板多投资",
@@ -1797,6 +1860,15 @@
 "lang": "en",
 "date": "2026-12-07T17:00:52+09:00",
 "found": "2026-12-09T10:30:19+09:00"
+},
+{
+"title": "Dong-gyeong Lee يفوز بجائزة أفضل لاعب في الدوري الكوري للمرة الثانية على التوالي",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UOGVRR25wckNxWDczLWI5eEcxamgtV0I5V1M1eWowR29LTjFLYm5MbHkyY3ZCcGdldS1US0xRMU55Y3dCR2VyWWxVTEtIems?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-07T17:00:00+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "Kim Ki-dong Wins K League 1 Coach Award After Leading Seoul to Title",
@@ -2591,6 +2663,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "金大元入选K联赛1最佳11人 时隔4年再获殊荣_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xcW1nMFpxVEhXRXlqOHhidWVSZFRZelEwc2FYNnlkeFFpMTdZU3Z6bzBlZGR5ZnNvRDhoTGlOWEFQX2RCUXFqdmpaSnd5Zw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T15:34:00+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
 "title": "金珍洙谈队长心路：最操心克里马拉_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOeDhOcFRfZjhtYzNiUFJSc2ZFRXVrbG51Qk9qOTh5a0xXUzh3TTRKX1hCOWJZYVViZXBTNjY0MmdjbzF1ZDR3Vk5PU2R4QQ?oc=5",
 "source": "懂球帝",
@@ -2841,6 +2922,15 @@
 "lang": "vi",
 "date": "2026-12-07T14:16:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "金珍洙：比起MVP，首爾時隔10年奪冠分量更重",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSTJycDJCbk5sNndCMl9Dd0NSNWp2SnJtMTJKam9WNkVkWVlmT1ZoOFhsOEhtNnFacXpqS1FlSEwteFVCR0FsdTZvZ3lfclFGeUg0WVlocGZoaFE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T14:10:00+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "金珍洙：比起MVP，首尔时隔10年夺冠分量更重",
@@ -3997,6 +4087,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Yoon Jung-hwan Puji Lee Chung-yong yang Tampil di 38 Laga",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85VDNqWW45Y2V5S1VsQjZ1NW5xVUg0dVN1MzVRWXVjSTVTa2xsV09hQ2NCTDl2VmdSb2Nsand6NjYtbWY4X3cxUEFkSzFLZWFXWjhMeXlR?oc=5",
+"source": "bsinews.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T14:41:59+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
 "title": "Incheon United Bidik Posisi Lima Saat Hadapi Jeonbuk",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96RzZRTEJwZzM1VUI4akZBZHNYUGtFWkZmcnc1VUJLdm92elF0NGw1YjdYYV9xODI4M3RRazJjc2UwblNjcTBPUGl3a1JkUFJSdTJGMGE5RHBGcld0WXA1T0RlUFg?oc=5",
 "source": "SuaraGarut.ID",
@@ -4355,6 +4454,15 @@
 "lang": "pt",
 "date": "2026-12-06T12:02:51+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Sabah x Melaka FC ao vivo",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IUzZ6UFlVMUNVLWJjU2RIYVF0TmRXSUloeUZ0NVNkWjVrUW9vLVJtYkFiVDBueWxFTFFXYTdpOWdOOGJUOUNWNUZQOWhBWWNl?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-06T12:00:55+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "Pelatih Persebaya Bernardo Tavares Akui Persib Punya Catatan Impresif di Kompetisi Internasional",
@@ -5733,6 +5841,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Bawa Persib Sapu Bersih ACL Two, Luka Menalo Dapat Perpanjang Kontrak 2028?",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUNweC0tZm1RTE4wRmFNVnhMS1ltMUItdU5KTUI4MThuTnhnQl9uMEpTSEl1Skxfbmp4LWFhOTBkM0FVdGRtb041MzNTMi03NTJoSXMzbXR4c2NqUk1UNHdwZEtNTTNFWnFaUzVUS2w0dU52SDFkNGRnSlVrVmRlTFJxVVRhSURiS05fS3FOUEYxU3pLbkpMSnRNQjMwTXZQaFBCTXByWlloVnVtQnljQTV3NmQ0Mm1BdWNpUk83bDUwQzZfYTU0enNR0gHKAUFVX3lxTE9VQ3B4LS1mbVFMTjBGYU1WeExLWW0xQi11TkpNQjgxOG5OeGdCX24wSlNISXVKTF9uangtYWE5MGQzQVV0ZG1vTjUzM1MyLTc1MmhJczNtdHhzY2pSTVQ0d3BkS01NM0VacVpTNVRLbDR1TnZIMWQ0ZGdKVWtWZGVMUnFVVGFJRGJLTl9LcU5QRjFTektuSkxKdE1CMzBNdlBoUEJNcHJaWWhWdW1CeWNBNXc2ZDQybUF1Y2lSTzdsNTBDNl9hNTR6c1E?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T10:10:00+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
 "title": "Tin tức sáng 29/10: Thể Công Viettel để thua trước FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB0dTJleVNtbG1qdG01ZlRTMWlmRWZfeVZXdG14X0tFZUNqVEh6MXZ4VXpQdlA0ZDhwa21XX3Rjc2w?oc=5",
 "source": "VTVgo",
@@ -6570,6 +6687,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Persib Bidik Kemenangan Keenam atas The Cong-Viettel di Hanoi",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVpEQzNNVUpIR0xUYXlYOHpCeHlfYk04UWc4SWdoRnN4eW9UNEQ1XzJXS0pfS3VOLUR5ay1LUmJTd2FqQURCSHVsWERpajZ3dHFnOFF6N0pwSFNLQTl6WllXZGpFOWJhczhtdzFWaXhqcy1BUGtUM21PYlk4elZ4ZDJ0Wk5SSTJaMWVPOE1R?oc=5",
+"source": "Limapagi",
+"type": "news",
+"lang": "id",
+"date": "2026-12-02T21:30:01+09:00",
+"found": "2026-12-09T16:58:38+09:00"
+},
+{
 "title": "Singkirkan Wakil Australia, FC Seoul Susul Persib Bandung ke Babak 16 Besar ACL 2",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDNqTkpndnFJa1BVOHpiZnRtbk95ZXg5M1dkWmhBVXZsYldaNjlna0tpcHpiU2lTYmdHUTBJNUVtc0lCSjEtZXp4OElTTFlXSzNsMFRkYmhnVnUtamZfMFhBSU1ROVNta2ZxVnFVSW54QjZaZnktZXlLdGphbGxJWjJkMFdkZ2ozaHlTQU1sZzhIZk9JaFFVd2FzMzJHelNDNE00?oc=5",
 "source": "Bukamata.id",
@@ -6784,6 +6910,15 @@
 "lang": "en",
 "date": "2026-12-02T20:20:01+09:00",
 "found": "2026-12-09T05:17:52+09:00"
+},
+{
+"title": "Persib Bandung dapat bonus 219.000 dolar dari Program FIFA Club Benefits",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXhPYl8zV3M2bUg5LWdTc3RxdXk3WlhLcGp6WW9TY0o2bThmLWJqX25aZWxVaTQ3U09ZbjZybWt3WmFvay1Qb3JpZy12NTlKczgwWXZBcE4yeEV6WHFMS3dqcUd2dnB6UmtXR28tM0NZLUswLWVDTTRRN1dVYVBxOWZ2TEszMVZnUGY4b1N1cnQtbGZGZzk4UXpIVHByVUlCZU1HVTh3am1TTDV0eFRBeDJOZGVMd9IBuwFBVV95cUxQVzVGaE45dFM0ZmFDdFVVaXIyU3M5TzIwY3F2RWljVmFUSGhYZDEwRFA2cTA0alllczZ2TFVkR2NfWTJ6VFhfSTI1VHlrbTVZRnhES2Nvb1VJY3BxV2JGdmtpTkFNT3pqQkZwbndNY2hwSllKcENSQVdzYmF0VThyQ2RpVU1WLTBuUHRvZVl3a2ZyeEtqQUEtWHV4SzlRc0ZXcDhCUVlyOERTSTdxRjJNcW9ObmhRMzZZWmZB?oc=5",
+"source": "ANTARA News Banten",
+"type": "news",
+"lang": "id",
+"date": "2026-12-02T20:08:41+09:00",
+"found": "2026-12-09T16:58:38+09:00"
 },
 {
 "title": "슛하는 FC서울 후이즈",
