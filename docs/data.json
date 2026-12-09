@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-09T20:50:44+09:00",
+"updated": "2026-12-09T22:51:44+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "江原FC 対 水原三星ブルーウィングス 試合結果・スコア（1-0）｜スタメン・順位・スタッツ・Kリーグ1",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5heXpRWEw3enRkNzNKdDdnNm9TY1p3NzVVcWd3NkpFa3dybVRmZThNTW9XY3NSeWhQUENKbFJTeU1FbDhYN0JMM0xHcElqdzFsTjdB?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-09T20:54:19+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "Bek Tangguh Persib Patricio Matricardi Catatkan Sapuan Terbanyak di Fase Grup ACL Two 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR3NvU2phcjBqSFJuRDVlQ05teXRmZFd0Q3lBVDY2TjNnLThtbkZRTHFDT2NmY3lfSGpSSGg2cTFKWkxQZlBwX08xcDNDemtDVFpTNENqVHNwUk9lMG1SeGFjM3RKN1I0VkRoY0k2V1VoX19lMUlFX1RaNlk1bVRHdU41RmhibXZPdTIzb2tMempHYXBGUXZqOG5VRXJ1UEZSN21Ec0U1c2ZnLVA3Vks0UndmcGxleFJ5TWFNa3NHMExGRV9yMXV5b1JkNXpVZWxuOVZ5ZlQyZ3M?oc=5",
+"source": "Tribunjabar.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T19:08:26+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Lịch sử đối đầu Gwangju FC vs Seoul E-Land FC: Gwangju FC thắng 10/14 trận",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFV5b21Ja2dmeGhIdDlZVXJ6YlBkRjJoUXBVT3JabFBmbUFDTDJmaXJITTVNUTZmVkQ2SWxGRXRpOGtxUF83NW0tRWl1aDQzenRTRjBhR2VxaTZ4Tmh1eU9wQ3lqZGF4cmRERXVSTUpqYkpjYjBHS3ZxR3BVeWVjNw?oc=5",
 "source": "Báo Lâm Đồng",
@@ -42,6 +60,15 @@
 "lang": "vi",
 "date": "2026-12-09T19:08:00+09:00",
 "found": "2026-12-09T20:50:44+09:00"
+},
+{
+"title": "مباراة سيدات أذربيجان ضد سيدات السعودية (3-0) – النتيجة النهائية وملخص مباراة ودية | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZT1IwX3lhb2lGR0c3b25QZlA5Uzh2dms3VFptUlV6S1dzQS1xenk3SVdqOHh6aGxuX1FIb3BUSVdJNkZ4NkJiT1ZIa1lDZE1X?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-09T18:33:36+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Valoraciones FC 27 de Lituania – los 8 mejores jugadores | All Football",
@@ -60,6 +87,15 @@
 "lang": "pt",
 "date": "2026-12-09T18:19:27+09:00",
 "found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "نتيجة التنس Nuno Borges ضد Felix Auger-Aliassime (3-6 6-3 3-6) والمجموعات | ATP Tour",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMVnFYMFdBZUlXNkdVemthVGtTa2NiWEZQZ2ZGVWRHdFVidG43WlIwa0VuVF96ajFoNkE2c3E3YW82NElsTUg2YmdZVm5RNlJ5Y0k2ZXZFXzluOG5R?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-09T18:17:09+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Resultado Tenis Hugo Dellien vs Thiago Monteiro (6-1 6-3) y Sets | ATP Tour",
@@ -348,6 +384,24 @@
 "lang": "ja",
 "date": "2026-12-08T20:54:15+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "Seoul E-Land - Gwangju FC Resultado 1-1 - K-League (futebol) - 9 de dezembro de 2026",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFEwQ1J0ZThEMTRsMVItRGxwYWRiT3VNdHV1aWFJcTVIREhtRVhQRmF5SnBtMmtNMTZoLVg1QU1UYllzejY0WE1lRU8zQ2NYWmZTM3B5UERjYlFSQXpBSEJpaGxKQnFaY0hiSThTRkJJMnhYdlpYUWRLNzl3NHdHeTk3cjJoUQ?oc=5",
+"source": "SportyTrader Portugal",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-08T20:46:27+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "Jadwal Siaran Langsung Isenmulang vs Persija di Indosiar: Macan Kemayoran Berburu 3 Poin!",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd19FaC13YXo3NGFpNkhFTnVEcEFfdzh6V3RneXlna2JrNlB6YTJRSDVlRFVWS1Iwb01CX1hkSld1RnVhbUtHUDFpci10R0dPOGNCNEVXRWg5QzhlZ3A1LXI4c0c3dGZvTmpISUhxcDkxcmF2WUh2OE9KVGpDUU42NHlOLVY4aFlvVGFLR0ZiUjlXNm9ueHNYejViODVDa1JaVG54QVlxWVJBMk1hSEE2YU5GODlOTHJLNnZ0YWotbmk3OEZyS0paZ3dJSkJwVkRwT01GOXIzNk5OcTdDYjFDMHljM1_SAeoBQVVfeXFMTjFuNlREanNJNkd5OHpGZWNQOXBVajVUN0NFYUQ0dWE0M181THQyeFZZNWxkeUNlZkc1ek1nYjljTEkxY0hsRlRfWEdzSGdNLS1xeGNrTHpKWWJVTmdCMDVKOW5ZTGlBcE1ST0NmNkhSb1dWcmctRlRzVjAtbmlXRl9QbTFQeXB5MEswb1dWaHBtNkprQUR2UTR0dWtCdWxPUGxuUnJoN29HZVpRbjBRT0RCWW1oUFBUbVNrTk5EZVpLdHhYRVFGdWh1SnloRWdZNlRHTnpfVEoyMjJJRmJaNUtma2pRX1E3QVNB?oc=5",
+"source": "KaltengPos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-08T20:08:35+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "เกาหลีใต้กำลังเปลี่ยนกีฬาให้เป็นแหล่งดึงดูดใหม่สำหรับอุตสาหกรรมการท่องเที่ยว",
@@ -1412,6 +1466,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Фото] Климала, намеренно выбравший смокинг",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10c0U5dm9XRDRMRmgyVlJVUEQ4MXpwazktbkFHWGhHZnpOS2dTN0MwNGxSbGpxR3E5cUNBVUV2VDFIaHFXby0zVU9SeTFnRVNDaUxrRlNtR2lJcWZCbU92WWtvNFZBNG10Rl9CYUZoUkpIOW5VY1lBRmxB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-07T19:49:25+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Lee Dong-gyeong eyes 3rd straight K League 1 MVP award in 2027",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3VnV1pwWExGZm5HRDZMeHNFTTBPMjAzdDBwLUl3NUJUOU1UZzE2V2pUbFVseHRab3hUNWFVa3g3REk4Yjc4Y2N6dmxxVDRRNnU1Z3poZU9tT3dING56VzZla1JzWmlvR3NLWHpCcWZYZWRsbnR6aVV6X0V1QWVJUlBJc0RadC16dEE4Vy1ONkhoUXNwcTgzR2JVNDA0bkpiTE1VZ0ZuWTV6aG_SAbABQVVfeXFMT25heDBmQ0h2ZnF6UjVVMXJTRDFDYUtYUXBpR0UtZWdtanFQdDlvNjVwaF9lUFdvU3B6QXI4cFpCR3ZsVTNOd0ZRQkJIanlZUEo3TUk3eU5oT2d3ZmRoUFZ0REw5U0xTbGZzYzRRV0hSZEVyYXRmQXU2NHpqd3Y2emt3VktJUzBFVmRTa0hxQWRJa2ZOTC03OTJLd211c0plUkdUR3FFV0xGSXFpaXlZMlQ?oc=5",
 "source": "The Korea Times",
@@ -1473,6 +1536,15 @@
 "lang": "en",
 "date": "2026-12-07T18:59:26+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC서울 우승 이끈 김기동 감독 \"MVP는 우승팀서 나와야 하는데\"(종합)",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWnhaZFJBaWloRVVIWFo1bi16ZDZoUDhTSHY0X3ZUTkhLZlBvUXYycF92d3RzOFRySnZOUUo2UUhSaVZ0Tmp4OVN2NkxqSGlMVjV1Qjhn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T18:57:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Lee Dong-gyeong eyes 3rd straight K League 1 MVP award in 2027",
@@ -2015,6 +2087,15 @@
 "found": "2026-12-09T08:10:02+09:00"
 },
 {
+"title": "Lee Dong-gyeong Wins Second Consecutive K League 1 MVP Award; Kim Gi-dong Named Best Manager",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Rdm1hVjZFRk9waHZvc0pSYml3QzRzWVUtQ3RBT00wV0Etcm93Y2pnRXZ6WVh6d0NCX1RoaGt6cGRHNHhsVk0yUTZfQXprT1VDeW91VHZQWXNaX0F3RXViRkpUNTF2X21ybmM0LVpn?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T17:01:21+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Ulsan attacker Lee Dong-gyeong voted K League 1 MVP for 2nd straight year",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EcS1zbHVoYkplVlg1bVRWWWQ4aVJnRVp4MXdjVGM5MDJfUmh6Y2EyTi13TWluZzdQWDdDYnlpT1RyMnJxM1lEXzVNdkI4RXBtaklQOGtQQjBuUQ?oc=5",
 "source": "Yonhap News Agency",
@@ -2384,6 +2465,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "'11자리 중 7자리' FC서울, K리그1 베스트11 독식...김진수 세 번째·야잔 2년 연속 수상",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kdm9uZzlvVjVBQmFucDdGcXpZTEJhMERGZG40UHZWc2c4T0NHV0ZMcHBLbFkweUN4N3FQMnRQR1pUbEJtOEM4NGtDeHRVdW05SUJUY25nZGd6S19ObVF6SW4wbzBTNVQ5b1o2TGdUYTNXV2dZQTZ2NkNFOA?oc=5",
+"source": "마니아타임즈",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:40:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Kim Gi-dong wins Coach of the Year after leading FC Seoul to title",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abEVBLW1OWm4zb2stUnl5T3Vucm5jX0Y0cmZtbGNnZERhOC1Mb29RLUZqNmFYYVNBZnpPNm1jamV1TjYxdFcwSTBhNGY0ZnNOdVJCSk1uQ1hoeHAzMkJBbW90WUd1MHUzWjlKdFN0V3VUaGJVejZXVE1DQ0ZiN0HSAZMBQVVfeXFMUGNKQXlXdnFCeGxaejZ5UUVsLThHNXJuZjdVdFBfUEoycmx2NWFiR1hxZkNhR0hMZ0JFYjhJR0ZDRWZvRGRDVGtSU1k1eGZsZ3Uyd0tEWG1aaUJneG9BUkZrY2ZYMzROUDhJekxuaGJaMmdKb3kwdm9wbGlYNTZsMnhzZkZuTmNEVV9sQVVXWWx2bU1r?oc=5",
 "source": "Chosunbiz",
@@ -2645,6 +2735,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Фото] Ку Сон Ён, внешность, не уступающая актёру",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GSGo2YlY3V2ZRcmROeGdpUWUyM3otcU9vejVTUGFURDBUWDRBOXZoN19mYWM3YzFiN0NOdE9ybzJ0Vnd4RE1pRXhfTVZYb090VFNLY2ZkWV9OR2hCcUdTaTMzRlFhMjV5Tk1YVmlPVkg1VDNfT2Z4bzNR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-07T16:28:24+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "FC서울 수비수 김진수, K리그1 베스트11 수상",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MlRKMVhieHJudkt0SEVnTC15NmE3V1JOaWZzSGxlUzVva00xSzBXVnZCc2V6NURVeGpVUGF2bjNaZ1RfOTVDRzE1eG5tVGc3OWJiaS1iTm05MDhrNzM3ZF92djBudw?oc=5",
 "source": "뉴시스",
@@ -2681,6 +2780,15 @@
 "found": "2026-12-09T05:17:52+09:00"
 },
 {
+"title": "[Фото] Язан — «модник церемонии награждения K-лиги»",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GaVFrRjE3cmN5ak1LSXhMWDV0NExnNk5qMm1QTF9xdFc4bDNldHREb05xVlAyeUJyTTNiLVdmRXBKWktLdXpMTkRwdnZ1ZUpEU0MwU0FGdzA1TEV3OWc0ZXhLQUZZaHMtY0c5ZkhqVjNsUEY0MEhpMFFn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-07T16:18:04+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "【图片】亚赞“K联赛颁奖典礼时尚达人”",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xeDBKR1NoUUdNNWptTU00RjZBWHNpMkhKSm1PNVl0a0JlMVRUeXhIejVNZ2ZYTEV3ZElxamRCTGtfS2lUUG1VMlE2b2VsQm5pWU11RWJnMEJGbHFyNmk2TGZqVWVLbFlxZmloT1RIUlBfM3R5bXh3S2p3?oc=5",
 "source": "스타뉴스",
@@ -2697,6 +2805,15 @@
 "lang": "vi",
 "date": "2026-12-07T16:18:04+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Фото] Ким Чжин Су, семья рядом — трогательный момент",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05MW1yU3R0S1ZpMFVLOTJ2ZmdwOE4taVhLSGRlNTczc1BfVmpVV0hCaGkwMldvQlg4MDR0ZEItSS1QSkhra0lIZzR0cDVhUTFIRXJoYWtqTFUwLWE0QXBqNG5xRm5xVjVxSDBRQnB1Y01LSUo1MXZ0UzJR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-07T16:16:36+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "[フォト] キム・ジンス、家族が一緒にいて心温まる",
@@ -2753,6 +2870,24 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Photo] Coach Lee Jung-hyo wins K League 2 Coach of the Year after leading Suwon Samsung to promotion in his first season",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0tWNS1TaF9JWHZDV0hkTDMzYkFjbEQ4cTZHbS02aG5UZEN2NFdIbFdHTkRvOG11Tm93VEMwNzZPZU1KME5fRUFOVTBfeTdDREsyUk0walVBRzRZTjFfVW9LcjAzRWZGTU50RVNPMkpsWmh2YUo3NlZKVlh3MEpEMnJNUdIBlwFBVV95cUxNd2s4blVPM3ZNXzJXM29Od0ExcHkyRjNGRGlhMHRoeUNiMWVCdDQxZ1ZoWTVYYnhaNkJyS3F0S0NRaXB0TTl1cVlGU2piSTEyelA3NG9ZQzRYd3ZWR0NsNVJuYURhRV9HTHBJcklGMHFOYVRrVTEtc1h1VXBDdWVjOEs4OE81Snl4TFVkVkN2T1UzalR3WDV3?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:00:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "[Photo] Seoul E-Land FC's Euller gets emotional after winning K League 2 MVP",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzlxUTBfTTlKdEVmR3BYVzRsTUlqMHZTN1ZOSE9GaXNENVkyRXc2d2QyeU1KNGl5WTRmby1hTWozcFp2YVFlR1l1X1FVTGtSSk9jZTk2N3BIUTl1cXZGTmVpZ2R2NGU1TFlPZVR1Q0xxd2U1WEpxaDdLTTNXYjJzWWJTMFJxSVNXQkE1WXc1MTlaQThDVHpz0gGXAUFVX3lxTE5HOXFRMF9NOUp0RWZHcFhXNGxNSWowdlM3Vk5IT0Zpc0Q1WTJFdzZ3ZDJ5TUo0aXlZNGZvLWFNajNwWnZhUWVHWXVfUVVMa1JKT2NlOTY3cEhROXVxdkZOZWlnZHY0ZTVMWU9lVHVDTHF3ZTVYSnFoN0tNM1diMnNZYlMwUnFJU1dCQTVZdzUxOVpBOENUenM?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:00:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "비싼 정장 맞추고 온 FC서울 손정범 \"처음 해보는 경험들 많았어, 풀 시즌 소화하니 힘들더라\"",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wdDdsbXdxek1WZnhDT3NTbmpkWFNmR0ZDUVpPZWhxRHFnb0xmUGdYMlRIazQ0Z0QwZWRvcFZDcm9lV241LVdOMUpoVFFaWFdBdlFZOWUxYVl5azlQUEVyQXdPRFk2VmJDU0E?oc=5",
 "source": "스포츠니어스",
@@ -2760,6 +2895,24 @@
 "lang": "ko",
 "date": "2026-12-07T15:59:31+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[B11 현장] 사실상 ‘서울+α’… 베스트 일레븐에 선수 도배한 K리그1 챔피언 FC 서울, 7명이나 배출",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUQ3pmTmxTeDVEUWxoTDR1MFZnZktRaGY2RUhwZEwxblJiWWZNR2tpMDd4aFhES1lSRTNGZHYzcDl1ZjlzelI5RmxHdDZSb2xvTUFERjZ3YmEtS2Qwd1BCUnRpM2tNenI0VUxVcUd3?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T15:59:11+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "[Photo] Shin Kwang-hoon, Lee Yong, Han Ji-ho and Hong Chul receive Distinguished Service Awards at 2026 K League Awards",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUpMd3ZpV3RLRGp4RTI1YkZHY3NGbzB3UVNvX3NnNXZsV1dORkRQZ3dEQTNNYm1Hd2tZaFZHV3dVT2Y3ZjlIMUIwNEJLYnZDSzgwbXlaMnNURFFxSVhJWDlIUzhJOFZHTlQ1OUNQaVpQMFEzdm9aX2k4RkZyTlV3Y3VjanRQNnRrY2QyZlBKSUxtUWhOdDhV0gGXAUFVX3lxTE1lSkx3dmlXdEtEanhFMjViRkdjc0ZvMHdRU29fc2c1dmxXV05GRFBnd0RBM01ibUd3a1loVkdXd1VPZjdmOUgxQjA0QktidkNLODBteVoyc1REUXFJWElYOUhTOEk4VkdOVDU5Q1BpWlAwUTN2b1pfaThGRnJOVXdjdWNqdFA2dGtjZDJmUEpJTG1RaE50OFU?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T15:51:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "孙正范盼金基东留任首尔，称愿明年继续共事_足球新闻",
@@ -2922,6 +3075,15 @@
 "lang": "zh",
 "date": "2026-12-07T15:15:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Photo] President Kwon Oh-gap delivers welcome remarks at K League awards ceremony",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTV6UEExTFByc2pBVEk1Tk9pTmtrQVB0YndyY0xYeHdlaVBhZE8xU2VKb05ycExKVDBLcTdaam5zcWx3VUgwMlRJUDAwRjNkWkxia0J0S2lYQUVIa1IwUV8zLWRLdExMZHFSLTBiV1AzZk9Ybm96ZklTOXM0WV9SdGhHbkhRREUtZFYyeV92NVh0X0FCN0VR0gGXAUFVX3lxTFBxNXpQQTFMUHJzakFUSTVOT2lOa2tBUHRid3JjTFh4d2VpUGFkTzFTZUpvTnJwTEpUMEtxN1pqbnNxbHdVSDAyVElQMDBGM2RaTGJrQnRLaVhBRUhrUjBRXzMtZEt0TExkcVItMGJXUDNmT1hub3pmSVM5czRZX1J0aEduSFFERS1kVjJ5X3Y1WHRfQUI3RVE?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T15:10:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "[프로축구] '10년 만의 챔피언' FC서울, K리그1 베스트11에 7명 배출…수비진 싹쓸이",
@@ -4330,6 +4492,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Résultat Tennis Talia Gibson vs Viktoria Morvayova (7-6 7-6) & Sets | WTA Tour",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fM1dhSklCWkRMcEF4YXJ5dFNnWGFaYmVGWUtMR2dIRmcxQmRoZjQxeTdsWDZJZF9lVk9TNDBTZHlaTVBUV3I5WXI3d1BjRDhGOFpWS0t6anBLU0Z2?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-06T14:37:29+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "FC Seoul Juara K League 1 Usai Penantian 10 Tahun, Bidik Gelar Asia",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWt2SllIMTdBX21HTHVCOXk4ZDZ1dEY0Q0RkbXpKdWkwelFjY3VHMzNEY0xpdFcya2dQMnNNU3B5RWdNNGxVdUJoR09EaVJPMkwtc0REbzZzYzdFWWJpZWVjcTBaeFYwSk5UM2FoN2Q3cGhNdm9Yd1Q5ZU50WGlzMQ?oc=5",
 "source": "gadget.qoo10.co.id",
@@ -4400,6 +4571,15 @@
 "lang": "zh",
 "date": "2026-12-06T14:04:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Live Streaming Vegalta Sendai vs Shonan Bellmare – Link Nonton Bola J2 League Gratis HD | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53b3BXVk1WVjk4TDRxdWd6OFQ5NWRQWjRkSG02N0RZdXZfOVRSUWJ3RGl4S001Tk5wSlhTdE9CM2FRLUZqdTlQSy01TWFXN1hw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T14:00:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Nara – FC Osaka – live · stream · lineups | J3 League | All Football",
@@ -4537,6 +4717,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "대구FC, 서울 이랜드 2-0 완파…강등 1년 만에 K리그1 복귀",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11OXV6a1NzTjhkamRObVdENzNycnowcGJ0Q0lVYW5IMllISTlYRmhRaFhzblhJdDE2UTBldUVEV0pEN2ZKUXpEX0FzZk5qWVBSRFk4MjJZQkxKRFI5eEU1ZVd0X0VKQTBXTXFLZzFNdzhHc21lQjlaWU5iRdIBf0FVX3lxTE1IcG92c0tMcDlIRHNWUlRQQzFQWHEwQ25CMDA5Zm9MOUNkczREQjJ5aDQtWXFmM1R1a1lhb1c5eHJOS1BjSGVoWEkwblYxakpER1Znd0dYd3NTazFEMEdpMk1FamR2SlVQcENZQ3FjQzN4RHVQSjNacWxqbGxPOG8?oc=5",
+"source": "데일리스포츠한국",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-06T13:27:09+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "FC Seoul Raih Gelar K League dan Bidik Dominasi Asia",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSWNnV3NTSHk3MFh6VmdOTkM5Rmt1VTNvVlM1UDNHdEp2UVd0b3RCRzRpQmRZN1VwcEpaZ05sempzR2oyLUhSNmhSd1VmQzR6RmlxYUxmNnE5Y2JOeVhhZ3hEa3JyeWR0S1Y4?oc=5",
 "source": "SuaraGarut.ID",
@@ -4670,6 +4859,15 @@
 "lang": "en",
 "date": "2026-12-06T12:39:20+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "Maruyasu Okazaki vs Yokogawa Musashino en direct et en streaming",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUTF1ZXpkRFpQNTgxLW9sdmlBOXFrNEhBcVJoUlFyMzFSNGEzbDBIbEpnTVNScmxzeUhfS3RyRTNMVU1HdjllZF9qSDV5VU1m?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-06T12:35:04+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Trực tiếp bóng đá Shinjuku Create vs J-Lease FC",
@@ -5320,6 +5518,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "대구FC, 서울 이랜드 2-0 완파…강등 1년 만에 K리그1 승격 달성",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWWpVaUQ1Um5DVmNHTGpZSV9FMWxFSm1xcmdJcDVfNDROM1R2VzFHbFluZkFLTXV2a3dfaTFpRkw4Nl93TkxSWHF4ZFZtWkN4QjZFV2M3SGVrRTNNZzN6TFpJTnk2YWs?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-05T18:35:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "광주FC, 서울 이랜드와 잔류 놓고 맞대결…9일 원정·12일 홈 승부",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YWUdsNGU3M2JGOXdMQm9jNDJuZlZrVGExRXJqYVc2dzlJRjVDWjl5ZFB1ZmpTRjhOdzI1VzhKRDB2TmNGSWxQZS0zdHVjUVhRcWhNanBZY29leHJQRENOTHd5emNUM2ZuMV9zc2hvZw?oc=5",
 "source": "전남일보|진일보",
@@ -5363,6 +5570,15 @@
 "lang": "vi",
 "date": "2026-12-05T17:30:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "対戦成績 大邱FC 対 ソウルイーランドFC：直近3戦（1勝0分2敗）・前回0-2・通算記録 | All Football",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nanl4Ti11cWRuVmhXUU9GTTJISUl0S2x5cldCRDJHeGNuOEdSVDcyZGw2TjNYUFlDOVRzUnFLaUdrdDhYU1VMNjZlY285NU5rZWFCSVM5TVNGcGcz?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-05T17:00:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Torjäger FC Seoul | 27. Spieltag | K League 1 2026",
@@ -5444,6 +5660,15 @@
 "lang": "id",
 "date": "2026-12-05T14:37:43+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Risultato Tokyo Verdy vs Kyoto Sanga (1-0): tabellino, gol, highlights e classifica (J1 League) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3dGdQaEFyTU9CeWc5ZGJKMmpXM0V1QjQxZmY1aktxcGF6QnlTc0praXAwajVtOG1MQjJmdE94UU9FMExNZWxrZGRONFdjMlhw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-05T14:00:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Risultato Fujieda MYFC vs Blaublitz Akita (1-0): tabellino, gol, highlights e classifica (J2 League) | All Football",
@@ -5841,6 +6066,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Cara Nonton Bhayangkara FC vs Persija dan Link Live Streaming Resmi Malam Ini, Kick-off 19.00 WIB!",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmpzYnY5QUUwbzZxc3lzeEZTU1ZwTTdkQ1VfWHUwS0NLdms2MENCU2xscXIxcm51aVh6cmJZZFN0S09EQ28tTG42QWRDb29UR1ViRXhXMEd3MUZmREZpV2psbGRWUk5aN045Z0dhTG81ZDRMSDBoa0w4cjNaNTdBc1VuYm9vZ05SbEZzTUxBa0FuY1dIMkVYR3NfcHN4N0YwTmhGSzRnNFXSAacBQVVfeXFMTkwzQnNtM0lUVDg3bGRNeWpmd3c1d2N6bm5GN1ltX0dYNE90dUs1bThMOHZqQUVfOWVmNjZNTmZVdVlYUmc1TnkwREdiY0taUGxVOEl6VDV3NzRXTWtlSS1xWWc0Q2Z0cEJFZWNGT1VkM3FlODl0TDNKYkNZeEJEVktLUm9VQVRzVExuQ3FzMldOZ1Zzbnc5ZGp1ZDZkZHVxVVdzdjJXVjg?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T16:28:03+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Spartak Kostroma vs FC Ska-Khabarovsk en vivo",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QU1hLVXEwcG1QUk9QYXYwNUVUQ1B4alJSYVNPcWNrVGpYYk9sU1R4TTJfd0hmaG1XUUNJcEs1azZuTjJFcW1pSTkwS1hRTGtk?oc=5",
 "source": "懂球帝",
@@ -6138,6 +6372,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Persib Bandung Jadi Satu-satunya Tim Sempurna di ACL Two 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1EyMmtQQU1GT1VoXzVUNkdoNjN0VHB6R1IxT00wdVgtaF9mN0xhQ2JsSG9jVXJTQTQwdDc4WjZocDhKMUJkQmp4WUhOUUFfaktYZk94azVaZWV0NlhSOUdfRTJVSlBvZUEzam04Z05MY2RCMUp2TVFJUTNVVVRYT1dSYjB4ZHBxbnM5eVZ0TnJNNEphYW1pVTZTY21lQWxXdXJQTGN5QzNBVE9KSTdBZmdxZGQ1bElvZWR5RGh30gHDAUFVX3lxTE1ad2Jta2d3N3ltQmNvTFhaMUZDbEVaNDdLTzdhVkZJb2tuc0FKVjJleEdoLXQ2dDJGVmgxS0NRTjhQTXpDWGJwblVUN3gwRkEyU2dZS19SWnRLTGtWSEZqZ2YxUnktVUdBVklhVjNZVTR1bDhNT2VOZGpGT0ZldEdzRFRNTTNXUVVPbS1GZXBTR29pYm9INklMbjFTQzNtMDBybkZUZDBBUF9NWnBNSUo0REh5VV9KTGxQQXNFZVAtZ1BBRQ?oc=5",
+"source": "Metro Pekalongan",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T10:55:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Bawa Persib Sapu Bersih ACL Two, Luka Menalo Dapat Perpanjang Kontrak 2028?",
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUNweC0tZm1RTE4wRmFNVnhMS1ltMUItdU5KTUI4MThuTnhnQl9uMEpTSEl1Skxfbmp4LWFhOTBkM0FVdGRtb041MzNTMi03NTJoSXMzbXR4c2NqUk1UNHdwZEtNTTNFWnFaUzVUS2w0dU52SDFkNGRnSlVrVmRlTFJxVVRhSURiS05fS3FOUEYxU3pLbkpMSnRNQjMwTXZQaFBCTXByWlloVnVtQnljQTV3NmQ0Mm1BdWNpUk83bDUwQzZfYTU0enNR0gHKAUFVX3lxTE9VQ3B4LS1mbVFMTjBGYU1WeExLWW0xQi11TkpNQjgxOG5OeGdCX24wSlNISXVKTF9uangtYWE5MGQzQVV0ZG1vTjUzM1MyLTc1MmhJczNtdHhzY2pSTVQ0d3BkS01NM0VacVpTNVRLbDR1TnZIMWQ0ZGdKVWtWZGVMUnFVVGFJRGJLTl9LcU5QRjFTektuSkxKdE1CMzBNdlBoUEJNcHJaWWhWdW1CeWNBNXc2ZDQybUF1Y2lSTzdsNTBDNl9hNTR6c1E?oc=5",
 "source": "tvOneNews",
@@ -6327,6 +6570,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Sapu Bersih Grup Neraka ACL 2, Ragnar Tegaskan Itu Bukti Persib Layak Bersaing di Asia",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGpOWGJTU3hwbHdJcWRPcnB1T0Z4TE9RNTZHcmF1eXhBRl9KbWtONTBsQnpfdUJoLV9ETVpQR2NENEhBNjFPVTVPT2R6U3c3eHJrY0FrMlJ6amNxU3RvQTlkYkRQa3I4cEZaOXh5VWFzUzlwXzJEenF0OGFQQjVxOWJwcWVHTFZVczgwSEo4cW9yVEFOaDZWWlQ1eUpEa09RUWhuRGNCXzVnaU4zLXlkUVFZcWNxTW11QmRKbkdYS1Q5ZmUtVGZuOWdYOF8?oc=5",
+"source": "Tribunjabar.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-03T22:31:12+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "Persib Bangkit Usai Kekalahan, Teja Paku Alam Ungkap Peran Penting Kepercayaan Pelatih",
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWXNMT3JIWEY5N2l6WFNoRHVsM2Rla1NwYU4yMjN3c21hMVdBc1ZOOHpaMmwteENJcHpHQmJMYjZMWjN6eWM1YUhING5sX04yWl9uRlNUcGc4WTJ6SFFScF9xR3p1aDlnQjVtMDhaTHVjcktzbnVHOHZaVXBSZ3dNM2VHTEhndFRjcGsxUHVpZk4wVnlwTTA1cnItSHV6R1FKZkJHRzRCclF6V1pVN1E5ZW05WDV0RDdjejI0STFmU3JVMTJmSnVuVDltSGMtVGh5bjdlbzdJLTNIOE9vRVhGSEp3?oc=5",
 "source": "Radio PRFM",
@@ -6480,6 +6732,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Victory knocked out of Asia",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRExhOWltWndyVjRkTWpZYnpRUTlaYkptbWZvUDBVZUhXdXdjaWlRbXNRdzY0VXQxcVZYaXpDTUt4aWxtdUl5Ulp0LVR6MTJJTmZfT2xCcHNIM19KdF9oNmt2aVBPNDV2ZDBxS25WM1l2dE5KTF9EbTQ0Y1dOQ2dFNV9wOFh5bkc4aFJpMHBadjhROFpzcHgyUGVXV1RwaXhzQ25RWjY0OU9WWHk1djZfSkNralp0akJJWVhCY3NrRVVVY2xGcDJVRUxLZVZ5YWJHVE9Bb0d5ZFVnLVd5X2VKMlZkNDZOaWdES1BfMTNjV2RYTFRVM0htMmhOa1FTLVQ2Qm5IZUdWWTlSQ3pNSHc?oc=5",
+"source": "Herald Sun",
+"type": "news",
+"lang": "en",
+"date": "2026-12-03T16:19:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
+},
+{
 "title": "كيم فخور بتأهل نادي سيؤول",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYTR5ZnZSZ0RzbnZ1aDhzQl91aVpGN1dKOVZHcC1zNkZZT1NmWktSYkhtbFJNUUMwU2QwRG9yRzhoN0ZmZGwtdV9tX0JIR2Ytd1gya1Q2SzdrM05GV0VzbGh1dFpzMmRmd1Z5T1JrYUJsZmFSeG9BYVBheXAzaVV6UlNQSHlyQ0pybFhmcE9hNE93V2dPMEZZWFhUWmc4R0k?oc=5",
 "source": "The AFC",
@@ -6496,6 +6757,15 @@
 "lang": "en",
 "date": "2026-12-03T11:49:07+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Rekor Gila Persib Bandung di ACL Two: 6 Kali Menang, Tanpa Kalah",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnNyS3dRejZsVXQ2SlRCa1M2bFRyc2ZYN1QtUHk4V0NGSEt3amp6b2kyc3gyQkxVMHNYZEZYaEU2bmg5Q0x3LVZWT0d4bWNweUJ5OXNRcUR6RjQ1TlBVMi1pNVh2U2RRT085ZzlIZG9iajRHeGhEcFRyWnBxaFI5R21XbEdBbDVsSEYzQWtMVjBzN0VZSVFVOFZyTDg3UnZFeFA3QzZpbGduMU3SAasBQVVfeXFMTnVQT25URmlEVkRHdUQzTXJFZzdCWTZZTDR6TlZnbHZub1dia1RlUVJEd3UzUlZHRVN4ci1aODBXMFVlY1FjZ0RrU2hSZFF3Y1JyYndWUFBfWVlyZjFNOTR6WWtKaWdQeTJOX0JibXVfekZ6UXpJNHRfN0x4UVRoQnhUX3VEbmdGRlIyT3FJdUtwTWw3OTMwcGhZVlBPQ2RRd0toV2dreWdzZW00?oc=5",
+"source": "Suara.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-03T11:46:03+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Seoul Fc",
@@ -6640,6 +6910,15 @@
 "lang": "ko",
 "date": "2026-12-03T08:59:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Persib Sapu Bersih Enam Laga Grup E ACL 2",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ZGtObnFOZl92Uy04R3ZnRE5kLTJTQUlCdG1OU19pRjA4NHFTS1lPVmdUWDJ4ZnU0ZjU3RVZXZ2YxWW5JcG1rWkJ3TVp0OURGZG5EZU00Ym5jOG00Vk5sT09mRQ?oc=5",
+"source": "Lensa Hukum",
+"type": "news",
+"lang": "id",
+"date": "2026-12-03T08:52:00+09:00",
+"found": "2026-12-09T22:51:44+09:00"
 },
 {
 "title": "Savarese proud despite Melbourne Victory’s frustrating ACL Two exit",
