@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-10T22:59:54+09:00",
+"updated": "2026-12-11T00:55:37+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "キム・ギドン監督、ベストイレブン「今年のビアイコン」に選出… 史上3人目の受賞者",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HN0NDNkdFU1c5WW0zYkhjOGpxTFVXb2dKcjhQci1HX0RfbkpQa0RuYXZfcUdtUnNFdjZVZkNIdmY4bkE3eGVoRXlVN2cxTHp3S1RXUXJnT0RDUzVJcUFvRDJYWHdvWjhMVkhqZjRQNF9lX0dRY3dBRE9R?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-10T23:52:16+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
+"title": "Kim Ki-dong được tạp chí chuyên ngành Best Eleven bình chọn là \"Nhân vật của năm\"... Người nhận giải thứ ba trong lịch sử",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TZFFnWE1WNnN6TEp6QzVrTU9xdDNtRk0wNTJkSnl2cVZGbXRQZF9jaFNHaUkwbURjTUhhcjk4QVZvSUdqeG1lNFdhVUFLVEQzaXNvRFF1SkxzeDV5aGFnM09CUTFjaWFqeU4zb2F6OHdzYk9qdXY5ajR3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-10T23:52:16+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
 {
 "title": "Pemain Senior FC Seoul Sampai Terpesona, Mariano Peralta Dinilai Layak Main di Liga Korea",
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVB2SHZNMTBtNTdQd2NaM2FlWTB5Mi0ybm9paDdJTk5QR3Q2QUhldGEyNE5ZMV9Vd2xtTjN4YlMxUndZOTdTTnhqTG9mUHVnakp3Rk54MlRCQ2VxeGxDMjNITFByM2k4UlZMU25zb2ljWkVMN0M5QTEwN2k3b1YwczZUOGUwLW13WEhPY2ZDbzN4QmFISHlnSnd4c2FlUzVaMmQ1bXBFSlFCWjM1YzBxRm0xRnh5MVkzZm5OSHl2dnJvWlNkN0J4YnlJUlpYZXpxLWtSek9uZ2hwTVM0cFHSAeMBQVVfeXFMTjVPVzNzZkNLV2RIeU1JZWtqMzFXRmF5OEJjRmRRNE96UTFwVDZCRG13OHZYOUR3Vjl0ZEEteExzRFhqUHBibVhldEtFZm13OUdCMUNyaE1qaW83eXY4XzBQcXktYWNZby02S2dtck05YUxDZVBNczB1Z0ViOFNkLXZkcWhXX21KXzh4Ujc4WUtoemRhSVFlbXFseHAtR2ZMY2Jkak15Yl8xLVoyRXNNejVrbk9YXzBfNjZoTFhrbkU5NkN0SGxXczhUVVkzTDJOTmljakludFpKSXl0bVMyVFJORVE?oc=5",
@@ -141,6 +159,15 @@
 "lang": "ja",
 "date": "2026-12-10T17:06:00+09:00",
 "found": "2026-12-10T18:22:38+09:00"
+},
+{
+"title": "안방서 운명 건 광주FC···서울이랜드 넘어 K리그1 잔류 노린다",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9adk1Tb05VOTRheU1say1PS055WTFKZWlPeWFtTTNyU0dOdERETzFZT0VsNk84TUtKQVlVUUNsc3YxSGFYOXRaY2pDZ08?oc=5",
+"source": "무등일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T16:55:00+09:00",
+"found": "2026-12-11T00:55:37+09:00"
 },
 {
 "title": "韩媒：首尔主帅金基东当选年度偶像",
@@ -332,6 +359,15 @@
 "found": "2026-12-10T13:58:26+09:00"
 },
 {
+"title": "Min Seong-junが8本のシュートを阻止、昇格へ決意：E-Landは光州と1-1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zalc0bHRZeUlySE5zTmpKMjdvMFRHdFNJZzA5V3hWbTRCY0xUSHl1bU9lZ1ZoSF9vYjRVT21kUVpNQ19qNDd1VmZUbHNqRW8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-10T10:48:00+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
 "title": "Opening leg of K League promotion playoffs ends in draw",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFI1akZ4dE9peHUxRmU1WVlmWFBHMHA5VWxmbUFwOFdpdDlfUnFzRHVyQUwtRVd2d0V3UUgzRWdfa1REX2xEVFViWXZCZlhVaGlYUkNNTFdJVGdPN0ZOYTBLRXF3ZXRaVlFiVzczU3B1UHBjRjNMWVNaajdFZmwydUZxLUV0ZmF1aEVCT0NDWUNUYi1YM3V4X1JuaFJtVEtFT0HSAacBQVVfeXFMTVVqVXY3aEFHM19DU29udUdEOGkxWTBkNEVlWlNKU0RDSWRGYV9FOGpmVG9uZlFPajE4TVZfX3RCLW1fQ1hvWmZiZjQyNnBEZ3hCaEY3ZGIwWGJ0MzFXMHVITEhTdkc1X1BTN2NfYlVaaHpWT1VKaS0yN0FKT0N2VjlReWFRZUNhajB2eGlWM2tLMExldUJab3FnZjAya1dfVURDcHFvUEU?oc=5",
 "source": "The Korea Times",
@@ -483,6 +519,15 @@
 "lang": "zh",
 "date": "2026-12-09T21:35:00+09:00",
 "found": "2026-12-10T18:22:38+09:00"
+},
+{
+"title": "비교 FC 서울 대 서울 이랜드: 어느 팀이 더 강한가? 우승 횟수, 스쿼드 가치, 최근 성적 | All Football",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WbEVQUDYyenZJQWtiMjh6YXZiTjMwN1RQNWNGRmJGVHhLWGpycVBFVms4WVVmLVRiZDktekJ1YzVTZkdtaEhsTm9tUUFsbDNtbU5PSWpIRWtOcjRZMzRPU3VjNTRnYk1O?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T21:33:58+09:00",
+"found": "2026-12-11T00:55:37+09:00"
 },
 {
 "title": "'잔류냐 강등이냐' 광주FC, 서울이랜드와 1-1…홈 2차전서 최종 승부",
@@ -1007,6 +1052,15 @@
 "found": "2026-12-09T16:58:38+09:00"
 },
 {
+"title": "'The Awards Ceremony Wasn't Even in My Imagination': 19-Year-Old Son Jeong-beom's Dynamic 2026",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YcDF2UWZNWGxEcTUtRlVTTl9OQTRFbFJqSGJYcFJwMzV3V19zb05nUFZxQ1hyQmk0ZkNtbTJVZGJMTUVUSHBzRHk3LTgzZmZoTUM0?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-09T05:44:31+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
 "title": "Lingard não bate meta e deve deixar o Corinthians",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSTBkc1lkOExFX1pESlVpYkMtNGJqcGNMci1DUjRWWjd4blVaR3BQMXM3MHNXdUg1bnl5VW10UnEtdjlPZWhpQnNkUW5Kd0l5TDFwVjkxS1V6Q0lhdko1NTRmOGdxTWVUOVBoUGY3bTVtQQ?oc=5",
 "source": "Real News",
@@ -1248,6 +1302,15 @@
 "lang": "ja",
 "date": "2026-12-08T16:50:00+09:00",
 "found": "2026-12-09T10:30:19+09:00"
+},
+{
+"title": "잔류 걸린 180분···광주FC, 서울이랜드 넘고 K리그1 사수한다",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxY0NISWNyTXpod0ttYkgtUjZ5ZTNkR3B6WmVIMTVMWlNUdkVEVzBBNUl5UXlCdHp4THBqbkdwT0QyNDI2Z2hPNko3Yzd2WE0xMURr?oc=5",
+"source": "무등일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T16:16:00+09:00",
+"found": "2026-12-11T00:55:37+09:00"
 },
 {
 "title": "Foto 2 Kali Ditekuk Persib, Pelatih FC Seoul Singgung Sindir Maung Bandung sampai Bawa-bawa Shin Tae-yong",
@@ -2202,6 +2265,15 @@
 "lang": "ja",
 "date": "2026-12-07T21:59:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Liverpool siap lepas Wataru Endo pada Januari, lima tawaran mengantre",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10NVhnRnR6aERoRVFTckE5LVVRaC1feFJ5NWtvQW5YSnNQOTh4bHBWSnpMX1R4TXNlVDRWSUZpeXc4NWZnWlU2T3hCNktNZ3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-07T21:50:00+09:00",
+"found": "2026-12-11T00:55:37+09:00"
 },
 {
 "title": "Kim Gi-dong vs. Lee Jung-hyo: Super Match's War of Wits",
@@ -4913,6 +4985,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "GS25, FC서울 특화 매장에서 우승 기념 특별 행사 연다",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwOE1UZmxKYkJwWWtXYW5uTTNkUF8zQldJNUZNaEFiNk5TR2s1dUpKTW9ycjlOZFJYWWJGX0txT1VDc2c5Z2pKZ2dHUzdfWXgxZ1hKMl9CdzF1TGdsSENmbHBtU0VtdDNPblZ3YjFUY3M?oc=5",
+"source": "이머니뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T08:26:53+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
 "title": "GS25, FC서울 우승 기념 행사…공식 굿즈 70여종 할인",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ya3JNbng5c1VhX3ZwY2JTU2oyRndLaFpxVlp4NGVWcm1XV3JhcjJuNmNySlR5NmxHdlF3ZHdHOW1LcmdVWWQ0ZW9seHZZeTB5X2N4aXNPOUxLVnlV?oc=5",
 "source": "뉴스핌",
@@ -6211,6 +6292,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "대구FC, 서울 이랜드 2-0 완파…1년 만에 K리그1 복귀 확정",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44a2hub1pJRWxuR2YtVUxqWFZVdmhIN0dNQ2RKRXdBdFBVSnVROGVMaEVBRktidkNjUVF4Unh2enRnc1NXYVdGN0tKZkwxVlZPSGRIak01LVI3SmNoLUtZVm02TWZxMWwxLXRZR2RFTVBsdU1wRzd3dQ?oc=5",
+"source": "더피플매거진",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-06T11:03:31+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
 "title": "Dalma Galfi vs Sorana Cirstea Tennis H2H : Bilan 0-2 & Scores | All Football",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uQ3h2anhGWTNGVHhYdDNkbU0yVzlvR1JHdUNMOVpaV24yUlpnMnpqOGUzZGpxT09VOG16czg2MmdMQ21CU3lQeU9Jc0VQSFJwV250Q0NmUm1pRmR0ek0ySFVQdWY2Zw?oc=5",
 "source": "懂球帝",
@@ -6499,6 +6589,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "대구 FC, 서울 이랜드를 상대로 2대 0 완승을 거두며 K리그 1 복귀",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PakdWaE41UldkQ200b0M4N1N1NzFmd0hCUTFmbW9OMTBDTzFPTkRqTFp5M3dRUXBTNTRHakRROFEzWmtpdzdaQmt5YTlKT3VkT2VKZWExS3dfZGpGdkhBRWdnOTU0blhHVHJYeg?oc=5",
+"source": "데일리25",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-05T23:56:35+09:00",
+"found": "2026-12-11T00:55:37+09:00"
+},
+{
 "title": "FCソウル 対 済州SK FC 試合結果・スコア（1-0）｜スタメン・順位・スタッツ・Kリーグ1",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mOWpaYnMwTC1nRGQyLUt2ZmE5TWFLbTk1T3hkTW9MeC1nNXp4dllkcHlCcmdhWkJmQ3g5NVZSMW5IZWdsTXN5RHVHRzFtLWFEQjNN?oc=5",
 "source": "懂球帝",
@@ -6560,6 +6659,15 @@
 "lang": "ko",
 "date": "2026-12-05T22:06:34+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "대구FC, 서울 이랜드 2-0 꺾고 1년 만에 K리그1 복귀",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vQVpJNlg3Ny1fQnZSaGdILVdWNlpCd3NpRDFDakk0ZU8wZUt5bUE0b2JYVDZoQmp5dy1SR2lmMjlOQWlQYU1CX2w0aV96U2xicU1yd1laM1Yzb2NwTFJrNDJUTi05TU1aRHfSAW5BVV95cUxNdmhXUVJnelNOamc0UWs1ZnljYk84ZDQwUm9Sc0tYbXpUd2ZCUU53UFJ2VkRTSEdLOUVpUnl6S3lTUjFUQUdUT1c1aUI3V2hxWHZhc3JSbTZReUhuQ21haXJtREdBa09ZdmE0bE02UQ?oc=5",
+"source": "중부매일",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-05T22:01:00+09:00",
+"found": "2026-12-11T00:55:37+09:00"
 },
 {
 "title": "Risultato Verl vs FC Ingolstadt (1-1): tabellino, gol, highlights e classifica (3. Liga) | All Football",
