@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-11T06:30:03+09:00",
+"updated": "2026-12-11T08:35:06+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,33 @@
 ],
 "items": [
 {
+"title": "“I Never Once Thought, ‘I’m Envious’”: What FC Seoul Leader Kim Ki-dong Thought Watching Lee Jae-yong and Jensen Huang’s Kkanbu Gathering [Lee Geun-seung’s Mixed Zone]",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12Z2I5b1RpaGJydi1lTlI2YXlPcVlFRlZGSEphdmRyS0ZHWlJhTEVzSmtVRTZUbEJ6b1VhajZKVmRkbzViQTZ3V2lRNFhZSWg4?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2026-12-11T08:27:40+09:00",
+"found": "2026-12-11T08:35:06+09:00"
+},
+{
+"title": "Daftar Lengkap Tim Peserta 16 Besar ACL Two, Persib Bandung Resmi Peringkat 1",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRmpqZ0NiZWE4RjF2bmJsbXlTZlE3Vmx2djNFMEZGYnhvSFRGMVVBelI2RzZjQmlDTUdxbEZ3VmhkSGlpSmxrWHZQaHZkZGNxNXp0UGRNS0JLVGVSU0kxaFcwdnp4R19UdnJMc0ltdnVkZmZPUUJoejJnaWxYbEtUNFVQZ3dvR1hEVUQ0WjZ3Tk8tb2toS1h2UjBNNUZjdU1Wblg1N3I2NEhXa3Nfeml5S3g1c1AtQWo4dnhoR1Q1WVhmZ05tcU0tc9IBzgFBVV95cUxOTVVyMVZxRE9CS3NXM0NKVWdTa3NtRjVKREg1YlVmNXBtRm5YRi0xV2trbU43N2xWQV82LXJQSjVjQmVQVVhUakwxcWlzZGdvakdZRFZfZ0NSZ0pNazZsLWhmM1pqV19oME9Xc29hSDFWWFAwTmdYY0RiWm9iT2RxblhGb0lUMDd5SWF0eVJsRXpTelFaUVEyejdaRVZRaUZmV0JYSW02bC1OR05nRjZKcUpDaE9tRE5UNmxzZ2EwUWVCc01GY3B6dG5La3NNdw?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T08:12:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
+},
+{
+"title": "韩媒：首尔与水原三星明年重演超级德比，金基东对李正孝",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52UXhNbDFScTd5TGFnYUc5eEZ5ZkppQmJJUzVmVlJQNDhfTUhfeWNYTXlFbzZWYkdzMmpya1hXa0t3bDNMQktxZHB2V1VQVVVERzdBaUNhMA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T07:11:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
+},
+{
 "title": "Juan Antonio Ros: de suplente en el Albacete a ser campeón con el FC Seoul y entrar en el once ideal de la máxima Liga de Corea del Sur",
 "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRDU2OHl2aWgweXNUN2tEa3htWjNfSFpnaE55UDBXaGJvZWh6VDNWaWlHaWhGcVpxd1F5aldjYVZiWGxZRVJQRWp4YW54d29kNHNKMzVwNGRCT1BmZFNaYm9jakZtT1RMTTRUUndRWFBUZGM3Y1RyNlRZY01yMC15OWh6VnhpV0NMZzZCU3dTTlZ1VFpDUU1qLVJFMXE0V29yUUdNbW1LdHdDS2cxUXBUcl9hQ21mZGNmOUY3TG8xSTFlNW9LQS1Kd1VxRDhRTW5TWjZFdS1aeGw3XzlRR1pLeWttVm9qanlNc2R2U3Q4c3hrdzJGYWJQS3c0MlNhSzc1emtNdA?oc=5",
 "source": "5 más el descuento",
@@ -51,6 +78,15 @@
 "lang": "id",
 "date": "2026-12-11T02:02:00+09:00",
 "found": "2026-12-11T04:39:29+09:00"
+},
+{
+"title": "李東炅蟬聯K聯賽MVP 談留隊與歐洲夢_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oSWNTUGttWGc1RlIxQktQcTBOYXc3VWlSc3JWdkZfTUFSOW14TzRLdXVpSlhfZWloVHBMTnd0X1RYMFh2bkZmUFdKcW9oc0pxdkE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T01:05:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
 },
 {
 "title": "李东炅蝉联K联赛MVP 谈留队与欧洲梦_足球新闻",
@@ -141,6 +177,15 @@
 "lang": "id",
 "date": "2026-12-10T21:40:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "金基东率首尔提前夺冠 当选年度标志人物_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XNWpuaUluY25GbWU0Z2FNMWpMcC1peThueVhnVDR2dVpobmVNVGpHbzBzZ3Q0YWJCRmY3dEQ2UEQ1RUpraEtfcVlUT1g1dw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-10T20:51:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
 },
 {
 "title": "光州FC主场再战首尔E，力争K联赛1保级_足球新闻",
@@ -1014,6 +1059,15 @@
 "lang": "ko",
 "date": "2026-12-09T14:11:52+09:00",
 "found": "2026-12-09T16:58:38+09:00"
+},
+{
+"title": "「ガンバ大阪は最も優先順位低い」外国人CB巡りJ複数クラブ争奪戦！市場価値1.8億円",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZV96NzVLYU9jZ29jUnMyQklMUzRTUlI1RE93aU1XZXNRbU9za0ZBYU11Q1h1LUZuZWZhZGcwOGgxdVNIWjJYcXpaRkg4Y1FsYl9yV1FLSnFOUXJ2UVlRZw?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-09T12:12:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
 },
 {
 "title": "Pelatih FC Seoul Soroti Belanja 50 Miliar Won Klub Indonesia Usai Dua Kali Kalah dari Persib",
@@ -4023,6 +4077,15 @@
 },
 {
 "title": "'10년 만에 우승' FC서울의 빛난 외국인 영입 전략",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mVnRSRXVKVHo2cDhQTzVKMVpZV0g0VFcyMjlnY2YxMHBILVNoaUtBdzVtS2JlNlJ0MjItTThyS25tT2ZqX3JSY0ptYS1TallRYlAzbDZEWkliUXhIWVNqOGxJeml2ZFdHTU5aLW5FdmozM1J3aGE3TlhlNkZHUdIBdEFVX3lxTE9teXhnQWNqaWZyLW9mNGZicUUtSm1oV1hKeVZ4TkZraGxqOHNVdWMtV0xBOWdVdWJmbmhOZ2ZxYjdWLUpXc1BtTWp2dlVlRDc5cm5uTjZlc29SalpyaTdCSmFaMjlPdjJqT0N5NjdQNF9FMnZQ?oc=5",
+"source": "오마이스타",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:03:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
+},
+{
+"title": "'10년 만에 우승' FC서울의 빛난 외국인 영입 전략",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9teXhnQWNqaWZyLW9mNGZicUUtSm1oV1hKeVZ4TkZraGxqOHNVdWMtV0xBOWdVdWJmbmhOZ2ZxYjdWLUpXc1BtTWp2dlVlRDc5cm5uTjZlc29SalpyaTdCSmFaMjlPdjJqT0N5NjdQNF9FMnZQ0gF0QVVfeXFMT215eGdBY2ppZnItb2Y0ZmJxRS1KbWhXWEp5VnhORmtobGo4c1V1Yy1XTEE5Z1V1YmZuaE5nZnFiN1YtSldzUG1NanZ2VWVENzlybm5ONmVzb1JqWnJpN0JKYVoyOU92MmpPQ3k2N1A0X0UydlA?oc=5",
 "source": "OhmyNews",
 "type": "news",
@@ -4929,6 +4992,15 @@
 "lang": "en",
 "date": "2026-12-07T10:20:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[공식발표] '베스트11에 서울 선수가 7명' K1 집어삼킨 챔피언 FC서울, 울산 야고·이동경은 나란히 2관왕",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YME9lVjZUYm9ZUEpVOXRHQVJDQzBYWmJqOXZreVhQNFVJd2c1bmdxZ0xyek1xZnJnbkRFeG1OQW9XckhIdEFDWkFfU1Zjd0NtNllmWGE1REFXbmtfVG85ejVxLUdMRVJrSWfSAW9BVV95cUxPSlNRTGRxdmVGcjJ3WW81UlVYYVE3dzFiOWhtcFc2NHZtVEpkUTN1azBHSGF3T1pBdzlnRWdjZVNnRE1QNnE2QXpnQ3VGWkp5akU1R2ZZVVc2NGVwU01jUm5ZNGVKeDVZVnpmdDU4X3M?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T10:17:00+09:00",
+"found": "2026-12-11T08:35:06+09:00"
 },
 {
 "title": "Kリーグ1王者FCソウル、ベスト11に7人…蔚山ヤゴら2冠",
