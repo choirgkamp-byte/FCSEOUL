@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-11T08:35:06+09:00",
+"updated": "2026-12-11T10:51:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "'K리그 우승→사상 첫 월드컵' FC서울 야잔의 화려한 피날레 \"꿈꿨던 모든 것을 다 이룬 해…구단과 계약 관계 존중\"",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52SnRZcm94Mlg3NDlRRzUzNktULTVYa1pzYVBWanlzbG83MlVVZkN2VzNwbEdCTHMzNVA5QmpTNVNBMlpxNVl5Wjc2d0VQbEZtSzJWcS1IY3VxMVktWXdWWUsxXzJiWmUtNnhidlN6SWhwQmlMM0lyNE1vUTVPQQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T10:27:00+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
+"title": "「うらやましいと思ったことは一度もない」李在鎔・ジェンスン・フアンの「カンブの集まり」を見て、ソウルの指揮官キム・ギドンが思ったこと［イ・グンスンのミックストゾーン］",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RU3NoZmxFSjM4YkFaSGpfNFVMVENFdHkzNXlHc0JVN2JvamFvOFFIdFFETlBCemFiUHZVcEN4cWJYN2xtN2lvVkZDSzFUR3FT?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-11T08:27:40+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
 "title": "“I Never Once Thought, ‘I’m Envious’”: What FC Seoul Leader Kim Ki-dong Thought Watching Lee Jae-yong and Jensen Huang’s Kkanbu Gathering [Lee Geun-seung’s Mixed Zone]",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12Z2I5b1RpaGJydi1lTlI2YXlPcVlFRlZGSEphdmRyS0ZHWlJhTEVzSmtVRTZUbEJ6b1VhajZKVmRkbzViQTZ3V2lRNFhZSWg4?oc=5",
 "source": "매일경제",
@@ -60,6 +78,24 @@
 "lang": "zh",
 "date": "2026-12-11T07:11:00+09:00",
 "found": "2026-12-11T08:35:06+09:00"
+},
+{
+"title": "Aperçu Gwangju FC vs Seoul E-Land FC, K League 1 - Play-offs Promotion Finale",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHRYWVlVYjM1WE84cmIzYURHX2xMMnk4S3BjM0ZWM25NU0t0NmFDUUFReVR2eVdPMEhPdU5xRXdmR0Yzazg0cjhIX0g2X3p2RExGUENUcVpucWMxZmVHWnIxVjFSS2dCQU90ajBxRUNzbWtNd3pNY01qLVZNVW1YbER3?oc=5",
+"source": "BeSoccer Livescore",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-11T06:36:18+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
+"title": "Match complet FC Seoul - Melbourne",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VWdfYXRNbHBMWTNJX2o2b2g1dXVaSnFOQ1VQQkV1WmRXTS02clpxelRkRVBEakw5S2NZcDB4U0ZaWnU1THo1ejk4Nk9uWmZ4bUE?oc=5",
+"source": "YSscores",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-11T03:52:45+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Juan Antonio Ros: de suplente en el Albacete a ser campeón con el FC Seoul y entrar en el once ideal de la máxima Liga de Corea del Sur",
@@ -204,6 +240,15 @@
 "lang": "zh",
 "date": "2026-12-10T20:51:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "Full Match FC Seoul - Melbourne",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Pd3U2UWNLclI0Ung4V3hzZjhWWmdKcFNjNm5ycGgxcFFoWWsycE9MdUhJM0lYeVZxdVdMQUlwUUg4RFF2X1p3d1lRQXpnUmZaVGc?oc=5",
+"source": "YSscores",
+"type": "news",
+"lang": "en",
+"date": "2026-12-10T19:52:45+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Partido completo FC Seoul - Melbourne",
@@ -881,6 +926,15 @@
 "found": "2026-12-10T00:51:56+09:00"
 },
 {
+"title": "Himeno Sakatsume vs Anastasia Kulikova (6:2 6:3) Tennis Ergebnis & Sätze | WTA Tour",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54LTBEMEFJbHNtNGZFUXo0T0ZJRFp6eElJZ2s4VVF2UUh0VlpnZ0g3MnMtRkk5cUIzYmZyaU9jWlFpajQ0QlNWbWJ0SEhaTEswblZrZ0xwcV91NVRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T18:14:03+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
 "title": "Resultado Tenis Hugo Dellien vs Thiago Monteiro (6-1 6-3) y Sets | ATP Tour",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yejc3QUZYMVZ4MjVTQzMwVGMtWnFTWkJYRV8wNExFWTRHb1hhcU5oa21zUXRFZlR1SWlfbE1wVXhVUkhVdExsUjhyV1Zrb2czcFNYVGJBLXp1cFJS?oc=5",
 "source": "懂球帝",
@@ -1005,6 +1059,15 @@
 "lang": "it",
 "date": "2026-12-09T16:53:25+09:00",
 "found": "2026-12-10T15:57:46+09:00"
+},
+{
+"title": "AI Maç Analizi: Blackburn Rovers vs Norwich | All Football",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yT0FOVGtBVGpMYm1mcFJxb3QzWXQ0dFdBOTBLVjAxVXo1VVFKWHpZdXhiWXFIVE5mbjN3NmhBMHE2dnNIenVzM0prOWVuY0ZzYy1LemZWcm9MNFItSUVyUA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T16:44:50+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Mariano Bracamonte FC 27 Reytingi: 63, Özellikler ve Oyun Tarzları | All Football",
@@ -5608,6 +5671,15 @@
 "found": "2026-12-11T04:39:29+09:00"
 },
 {
+"title": "강원FC, 서울과 1-1 무승부…3년 연속 아시아 무대 오른다 : 스포츠",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JRkhBc2t4U3hMakNQN1J3TE9NbDljNndQelhSdklWVHhCUFdTMnVMUFowekpnUFJpOWcxdldPZTczMWtrcERWcy1aYw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-06T17:38:00+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
 "title": "Persebaya vs Persib Kick-off, Dapatkan Link Live Streaming BRI Super League",
 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMURtM1kyY1gzUEdNdHlyUGdWalc4ZDVMaUh1NVQ4dGxMRlp6aXk1VUNRYzZFQzltcjdidlpuUDhSdm9rbWk3TlJwOXU3a1Nmb0Vod18yYTlUUXk1S3ZzTVRWQzVxTjlXRjlQNkNXS1Bzd05OdlNzdjB6QU52Wk01Zi1UQVpxWDFXNzFMdlZUcktpOWRoQWxDMDBQUjlRZnJBS3E2V0JENGppWDZPT0JrdmxwcU8xb0JE0gGwAUFVX3lxTE4xUVVjc1Z4anN6RDdYRnc1NnpyRi1nWkoxTkxLcE9rVXd3UEVEalBPcXZpeGFVbngzMzV2ekU1aXh5S1VCYURYSTJJemdxWnMtdlVQS081MzZoTmM2amVmYjBmTEVncExFX1J4SHdBaV9uX1A1X0dEY21RMGhnNzlFT1F2dnVxLXV5YnJBRWhncmRlOGxreVBQY1ZQSGhwRE5DdmY5emVZU1pNVkNGRlIw?oc=5",
 "source": "Liputan6.com",
@@ -5984,6 +6056,15 @@
 "lang": "fr",
 "date": "2026-12-06T14:37:29+09:00",
 "found": "2026-12-09T22:51:44+09:00"
+},
+{
+"title": "Inter Santa Tecla Maçı Ne Zaman? Inter Santa Tecla - Firpo Tarih, Saat ve Kanal | All Football",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HcTRPUjAtaE5LcWFRdEJJMk8xUDZpcjVUNTBYVDFYb1M3WVJWX2J6TmYyWUJ4RU0zRm9mRHFlaU9HZFJ6SjRVQUdCRDFTQzJQRnQwejc4b0lpdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-06T14:34:19+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "FC Seoul Juara K League 1 Usai Penantian 10 Tahun, Bidik Gelar Asia",
@@ -6562,6 +6643,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Aryna Sabalenka vs Nikola Bartunkova Tennis H2H : Bilan 1-1 & Scores | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FNUR1NUc4V3RWVXV0c2tNWkVoTUNXTjZaQV9LZ0ZYWTBsenQ2N1ZSM0FEdURqOG5vajlVU0VqVHpRWkNYTnBZNlduUzFtTWFEa2tOODEwWGsxX09fektRTE1zSFFTdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-06T10:10:19+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
 "title": "Seoul striker Patryk Klimala hints at J.League move over Poland call-up hopes",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ydE9DekJ0bWtIQUhJdVdsZURjSkR1em50emI1bHNhNmFMaExEVXNiX2lKUEFpRjlSR3BnNHRWLXZkZnJfaVVWVjA3ZnIyZ1E?oc=5",
 "source": "懂球帝",
@@ -6578,6 +6668,15 @@
 "lang": "zh",
 "date": "2026-12-06T10:02:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Modern Sport Club vs Al Qanah FC live: Anstoß, Aufstellungen & Ergebnis",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXV3VTVUS2g4ck16MHU4SHpOaG5YaDhYTzBjWmM5Y2RYZF9YRldlbG9oYTUtQmhJWmpCbW1UOU11MW53X3hEZ1VrZUpDZ2dYV0Y4WUhvYldSRDBNbWRNSUtEVWllRWVId2x3WW9VUGNCQ0RXNkI5ZnFkU0M5QUhmU2hPR1RKT0pyRGc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-06T09:33:46+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Daejeon Hana Citizen x Ulsan HD ao Vivo – Onde Assistir Online e Grátis em HD (K League 1) | All Football",
@@ -6823,6 +6922,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "FC Augsburg vs 1. FC Köln (2-0) – Endstand, Tore, Highlights & Statistik (Bundesliga) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4aS1vUlBPTUdXU1ZtN25tUV8yaTd3a1BHWUNaamJTUDFUNWJjTm1hdUJCTFNrLWllQ2J2bWRSUmFhUVFybUFKSzRINmxQVmdn?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-05T23:30:00+09:00",
+"found": "2026-12-11T10:51:24+09:00"
+},
+{
 "title": "Trực tiếp bóng đá Zemplín Michalovce vs SK Slovan Bratislava",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIaU4wRjh1THNqeXFqZmR4VGs0SFhreU5MVU4ybFVubHoyOHdGTEhIbF9pUVhVdDZxa1I5VUR3aU9waHg3Q2tfMlNodHVOQ29O?oc=5",
 "source": "懂球帝",
@@ -6965,6 +7073,15 @@
 "lang": "en",
 "date": "2026-12-05T20:53:31+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Risultato Adriatic vs Karlovac (1-1): tabellino, gol, highlights e classifica (Croatian First Football League) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CbDdCVFBKTF9XUWNOMDhYWFpiSl9mOXRZLVpvWXR1RGtKZHloVG1Nemt0Yjl3b3N0ekVCb251elRkVUFPbW1mV2ctS2lTbFNL?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-05T20:45:00+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Ko Pil Gwan FC 27 Rating: 47 OVR, Stats & PlayStyles | All Football",
@@ -7954,6 +8071,15 @@
 "lang": "ja",
 "date": "2026-12-04T15:15:53+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Prediksi Skor Persik vs Isenmulang FC Pekan ke-12: Tamu Lagi On Fire, Macan Putih Wajib Waspada!",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnBiaGdsVDRHN2h5NnNtN1puMGFRZjBDUzIxSHB3LWZDbHBsbVJEVkpseGVLS0VpWXNWbEtNMXFZelVQQnJtcllLSk1mRUdmVEdTOExlQUUyeVJlWEE1YmFKTC1ma0V4TVpiaXJ1SUNPcF9Gc1g3dTA5ZWpUS01DTmNDOUk1b1I2YTk1bkcybk92bFp6Y0hn0gGWAUFVX3lxTE5ZSVNhdFdUaEpTeVRKS1Z3OXBRa3Y2X3pJMmxkeG5YeVNzdXNULUJnMDFFV20xYUhTTlpGYUxVQ0p1ajNpeTdDMHN4TUtOZ2ZlcHBlT2xVTjAxWms2amtqSU1hM2tPek5qaHh2UUJTZnRSUFNSODNvdXByTEE3ZnhBVk5RMHN3WC1wSlBmVzNNMUx2YXVmUQ?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-04T15:15:00+09:00",
+"found": "2026-12-11T10:51:24+09:00"
 },
 {
 "title": "Melbourne Victory out of ACL Two after 2-2 draw with FC Seoul; Savarese wants two signings",
