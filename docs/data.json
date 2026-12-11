@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T04:35:27+09:00",
+"updated": "2026-12-12T06:21:15+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "リバプール遠藤航が来年1月に退団か…移籍先に「Jリーグ浦和、町田、韓国FCソウル、サウジアラビアのアル・ナスル、マレーシアのクラブなどが関心を寄せる」と英専門メディア報道（RONSPO）",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pRGRGUUhDQ0ZZSXNlTGI2aHdPRDU4UWx2aTdCRWNQS1BVVHdHWE01RldHdnN4VEZHaUpaWEdRZ29xNk1kcmZUS0FDTTZNeDRycWdGOEpiWU9qSXd3ZHktdVZybXg2VElUQ0U0d1UyLTk0dWpWZXlJQ0JsclNXRnM?oc=5",
+"source": "Yahoo!ニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T06:06:15+09:00",
+"found": "2026-12-12T06:21:15+09:00"
+},
+{
 "title": "博主：林加德此前拒绝了首尔的回归邀请，目标重回欧洲足坛",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTUpnRDVlRmk1LW5Wel9vT3BZYWxaSk5EbGppZUg5Mm9pdjdJRHNZWjN4aDJHQm81UmFCbVZOem05eE5vX0FqX1hJTl9XUXpnZ1hBMkFYcDJYVm5pNVNTUQ?oc=5",
 "source": "企鹅体育",
@@ -60,6 +69,15 @@
 "lang": "pt",
 "date": "2026-12-11T23:47:52+09:00",
 "found": "2026-12-12T00:46:15+09:00"
+},
+{
+"title": "Persib Masuk Pot 1 Dalam Drawing 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xVnBlTU4yaWFNUFNoMjI3a0tMQnRMTFhUQjlUUng0M1hkaDdjeWNsU2tadmc5REZmcDg4cnlnUTdsWm1KNnh3dUJRREFCTm5PY0ZZVURqQ2RwOE8xWnBqQ1FUTjhBMElmSVV5TW5UYTNKZGlheU5vTm5EQkhaQ2s?oc=5",
+"source": "Football5star",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T23:31:26+09:00",
+"found": "2026-12-12T06:21:15+09:00"
 },
 {
 "title": "Casagrande \"dedura\" maiores culpados por crise atual do Corinthians",
@@ -161,6 +179,15 @@
 "found": "2026-12-11T16:58:55+09:00"
 },
 {
+"title": "Gwangju、ホームでSeoul E-LandとのKリーグ昇降格プレーオフ第2戦に臨む",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10V1hmaEFHM29sRGxHSDhXb3dOREpydE5GS2Z0NENLMHZlb2tBaGdJVHd1YXp6Qno1b2RLc0JLUjdqVGlvRGRRUlZsNU81Nkk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-11T14:33:00+09:00",
+"found": "2026-12-12T06:21:15+09:00"
+},
+{
 "title": "FC Seoul Defender Lee Sang-min to Wed on 12th",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQajBBLXVXTE5WTU1RMlY4Vy1MMTlqUEdFRTlBV2ZKUkY3VE5TVE9YcDI2WDlGLUhHbFZBcWRxUy1NX2hqUDA0Ri1xYWVtcUFaNE5JRDRVd1N4elJSY0ljNlJpUnZBTnZQeGNpaDA3Tk5JekVMeXdJTXpKYkNCZlZIYm1sM2lkUQ?oc=5",
 "source": "조선일보",
@@ -231,6 +258,15 @@
 "lang": "id",
 "date": "2026-12-11T13:30:00+09:00",
 "found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "Seoul E-LandとGwangjuが昇降格プレーオフ初戦で1-1、白智雄のオウンゴールで同点に",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3elJ1R2VrRy1DRHU2SDh4ZUtmcFNoQnYyT3R1cWd5M2d1VFZBdUpUZ25JclZwQnMyR3Y1U01QS2IxbnlFRnIyamFodUpTWFU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-11T12:48:00+09:00",
+"found": "2026-12-12T06:21:15+09:00"
 },
 {
 "title": "光州FC升降级附加赛首回合1-1首尔埃兰_足球新闻",
@@ -5849,6 +5885,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Jin-su Kim: el título de Seoul tras 10 años supera al MVP en la K League 1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSUkk5MXhMRlJ5SWI2VWVOY0VXSHp0d2pEWGR2bVRvYTBwWTVJRUJLNVc5djVoNFNZcDItc1pWVzExU094M0YxQzBaZ09TY1E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-07T07:18:00+09:00",
+"found": "2026-12-12T06:21:15+09:00"
+},
+{
 "title": "GS25, FC서울 우승 기념 프로모션 개최…특화 매장 굿즈 20% 할인",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DNzBJVF80UkhKdmlKX1BSSVYxUUJFWlJrZDBNVUR2SHBsU29aelV4eG92UHZsS1gzS29WYUsxWGFlNkg1TU5FaUlZcnlMRFA1R0dST3hZWlZsUmwza0pNc2t6QVZlMWdvMEMzX0o5QlpZZ9IBckFVX3lxTE1DNzBJVF80UkhKdmlKX1BSSVYxUUJFWlJrZDBNVUR2SHBsU29aelV4eG92UHZsS1gzS29WYUsxWGFlNkg1TU5FaUlZcnlMRFA1R0dST3hZWlZsUmwza0pNc2t6QVZlMWdvMEMzX0o5QlpZZw?oc=5",
 "source": "팝콘뉴스",
@@ -7127,6 +7172,24 @@
 "lang": "id",
 "date": "2026-12-06T11:58:54+09:00",
 "found": "2026-12-10T07:23:25+09:00"
+},
+{
+"title": "Bolivya Primera División 2026 30. hafta maç programı",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZWNJRUp0UXlPZ3JXckFHNEpfQl9IMVRIX1h5dFZXOU0zRGNJcmhLSTJqRmEwVm5RSUoyNmpZZXlfcEs2ZG5nemNZUjJ1ZTBaR0I4?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-06T11:42:51+09:00",
+"found": "2026-12-12T06:21:15+09:00"
+},
+{
+"title": "Ichihara Kizuna vs Verspah Oita canlı izle",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aSnd6VGxDa09wLTBzdUdJOXR6MUlxRjRablZLampsTUx1WDBPVWVtbExUaWpPWnJPODZjcnZCQ00xWWVjVXl3Tld6VE1DbndY?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-06T11:40:52+09:00",
+"found": "2026-12-12T06:21:15+09:00"
 },
 {
 "title": "Pelatih Persebaya Bernardo Tavares Akui Persib Punya Catatan Impresif di Kompetisi Internasional",
