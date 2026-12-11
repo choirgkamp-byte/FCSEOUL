@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T02:43:25+09:00",
+"updated": "2026-12-12T04:35:27+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "博主：林加德此前拒绝了首尔的回归邀请，目标重回欧洲足坛",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTUpnRDVlRmk1LW5Wel9vT3BZYWxaSk5EbGppZUg5Mm9pdjdJRHNZWjN4aDJHQm81UmFCbVZOem05eE5vX0FqX1hJTl9XUXpnZ1hBMkFYcDJYVm5pNVNTUQ?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T02:30:52+09:00",
+"found": "2026-12-12T04:35:27+09:00"
+},
+{
 "title": "Persib Berada di Pot 1 Drawing 16 Besar ACL Two 2026/2027, Ini Jadwal dan Calon Lawannya",
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmswWkFYTzVkVnotbjhrZ2NpT1hPVmkxR19MUFFRTXVFenJSaGVEa2U0bm0xMzRCTUt2RmtKYUZNR2VGMFhwX2RRU0NQRmpBOEVESHhwTVdxdktvOVV2OGRsQW1reWdxU0RWR3RQWlhLb0w5TGdaTVlEUzFmWGRrRW00T3JXQlBxZkIxdmdpY1JuWlprR1NvRi0zUHFxblhLUHYzQ0JZNjN6bHRZWEFzWEktRWNSR2VNc0VOMEMtckd1V2NlU21FWHRR0gG7AUFVX3lxTE54ZHpGdUNsRFp0V0V5alVUWHRCWXp0cDZuX1BLNDNicmg0MDdOZnB1X0JpbjZ0VlZVYlF1Y1FsWjVWSVlSX1B0YUVKLWhsTG1kaWItRG4xRWUzMEtEUGZPdVp6SFd4TkdSMVYyWTlzY2hmSFVKQ2cxUlNFZ2JnOTFWMXI3WHFMZnVDWFNkUFhhclVhRVlUWUpYd2w0bHpTOWl1NExrS2tPYmtnSS1oUG5rX0tDYmtydjZicEU?oc=5",
 "source": "Bola.com",
@@ -51,6 +60,15 @@
 "lang": "pt",
 "date": "2026-12-11T23:47:52+09:00",
 "found": "2026-12-12T00:46:15+09:00"
+},
+{
+"title": "Casagrande \"dedura\" maiores culpados por crise atual do Corinthians",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vYlJVMmZraGpJV3FOMjhFUF81Z1lwMTc0RnJ5MWtaNXg4MFpKWk9qa3AtLVphbDFuYnEzUUVJRXJKWGo3QVNmZmVUWTBwU1RQaU83TnplZFN3X2V5eFptMVdScHNKWmlT?oc=5",
+"source": "Bolavip Brasil",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-11T21:39:28+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "Moon Seon-min Rekomendasikan Mariano Peralta Gabung K League 1",
@@ -231,6 +249,15 @@
 "lang": "zh",
 "date": "2026-12-11T12:39:10+09:00",
 "found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "大邱FC时隔一年重返K联赛1，关注度登顶_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGTHVoUENZTmdQdjFQSnZSN241ZEhoeGRlZUpMRXRlUzZULXVRMXZaNjFGdkFZcGNKNW9nYlRsYm5RM2Q3ZzBwT3RXSUdGQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T12:03:00+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "大邱FC時隔一年重返K聯賽1，關注度登頂_足球新聞",
@@ -1187,6 +1214,15 @@
 "found": "2026-12-11T16:58:55+09:00"
 },
 {
+"title": "Fred Onyedinma FC 27 Bewertung: 67 GES, Werte & Spielstile | All Football",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySkVlYUJJUXpUeXMwbW1OS0ktejl5WkpmNVRfbHd5SGlONkgyUUdsdzVmTkYwN1lyZU5hQlpWU2U5QVdBaUhydndXaHdfbVV3VkxUQXMzQVN4SkVIU0sxVGRrQ0Nvb1h4enlQNw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T18:54:23+09:00",
+"found": "2026-12-12T04:35:27+09:00"
+},
+{
 "title": "Al Gharafa vs Al Nassr FC en vivo",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HVmg5bFRmc2wydnhoV3dHazlEVk5NVHZXVTJmSWRCZ3VOR05tVE1xUlF5QWgtaG5jYlM1NHo2WXZKUEs2Wi01Ty12QVFaS0Ri?oc=5",
 "source": "懂球帝",
@@ -1437,6 +1473,15 @@
 "lang": "it",
 "date": "2026-12-09T16:53:25+09:00",
 "found": "2026-12-10T15:57:46+09:00"
+},
+{
+"title": "Diegem Sport transferleri: dönem dönem gelenler ve gidenler | All Football",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycGhHRVVVWERreUFOR0stckFHdUdzOEEtWGYyb05HbWVvN3ItLTFLd0M4QzBIdkQ0cENldTl2bWEzZE9JRnVDWjRLeVk4dmVySUhFMVBOeTA5TTNTWkxB?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T16:45:54+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "AI Maç Analizi: Blackburn Rovers vs Norwich | All Football",
@@ -2348,6 +2393,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Lotte Innovate's KottonSeed expands fandom business beyond sports into entertainment and retail",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Mb2tldjhBTGNVakE5cTkyTVdKQzRjLXRRamdMblNfX0RlS19kSkl0eWtjWkJLMkVRNF9zbFdOZjh1WEc1NkJCaVNycFlyYnl4QmNveGxlWWhXVU5XeWN4a2otTHBGd3FrZzhF?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T09:08:25+09:00",
+"found": "2026-12-12T04:35:27+09:00"
+},
+{
 "title": "Jesse Lingard Faces Exit From Corinthians After Less Than a Year",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2t0UVNHZmttN1hibGpEdjYzSGs0TWxnWGxtc0Z1YmJnZmRFdy1tWHlYSFhqbUVlT1RMWW45MjNsNXNBNzVDSnplRVhJZ1lOclhGU3lCR0FvQml1TkJDQzc1SEl0QWktcHA2cjVpSkNnT21FVncwYmtNcU5HQmJ6NWtZUF9DZw?oc=5",
 "source": "조선일보",
@@ -2400,6 +2454,15 @@
 "lang": "en",
 "date": "2026-12-08T07:53:50+09:00",
 "found": "2026-12-08T18:21:16+09:00"
+},
+{
+"title": "韩媒：金基东对阵李正孝，K联赛超级德比明年上演",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFb3o5aU8wVWJwb0l1cTVVX01jZnVGa3RqMF90aHlUZ3NvclZYZnd2MS1WaHNnMDVOOHdHSUtzR0hRWlo5VDdHUXFxd0xseDhneHZSREln?oc=5",
+"source": "QQ News",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-08T07:46:12+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "韓媒：金基東對陣李正孝，K聯賽超級德比明年上演",
@@ -3453,6 +3516,15 @@
 "lang": "en",
 "date": "2026-12-07T17:30:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "金珍洙：当首尔队长不是靠球技压人，而是多想怎么激励队友",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03Vkk1QjlRUnhTSzAzZ1ZFRHZTSXk1b1d4cEE3RFFMUjRLeDdic1BJckhPLTNldF8tWHRTbllnSXF3LXE2bHJpdGFlTVE?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T17:27:10+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "'FC서울 유스→올해 프로 데뷔' 손정범, K리그1 영플레이어 선정",
@@ -7118,6 +7190,15 @@
 "lang": "ja",
 "date": "2026-12-06T10:26:56+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Résultat Tennis Grigor Dimitrov vs Nuno Borges (6-3 6-4) & Sets | Indian Wells Masters",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZRXByMHlFS2UxZkZTaVVLbjFqSzZORUVwblRuTEc1cnFMeE1OVVNwOWNZd0FRaHRsYnY1N2hZNXJPeVFhS2FxMDVZZ3J0dEhtMUU5clU0YzhzbHZU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-06T10:12:54+09:00",
+"found": "2026-12-12T04:35:27+09:00"
 },
 {
 "title": "Nara x FC Osaka ao Vivo – Onde Assistir Online e Grátis em HD (J3 League) | All Football",
