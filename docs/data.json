@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T00:46:15+09:00",
+"updated": "2026-12-12T02:43:25+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -213,6 +213,15 @@
 "lang": "id",
 "date": "2026-12-11T13:30:00+09:00",
 "found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "光州FC升降级附加赛首回合1-1首尔埃兰_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ueG9abVRmOXlNUVJJZXFoUmdVTVM1QmtUaXlKTXQzdkRTd1otRlllTkJMZlBhRE5UUWdCekw4bzBIWkR0VFNVZ0R0Mm5nZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T12:48:00+09:00",
+"found": "2026-12-12T02:43:25+09:00"
 },
 {
 "title": "韩K联比赛前瞻：光州FCvs首尔衣恋预测分析(2026年12月12日)",
@@ -2006,6 +2015,15 @@
 "found": "2026-12-08T22:34:31+09:00"
 },
 {
+"title": "'Hwaseong Whirlwind' Manager Cha Du-ri Renews Contract... \"Aiming Higher\"",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHVTF0WEFIOWV0OGp2LUhnUTVRQ3IyaWk2dERoYU9jcUlIT3JBTmpBdVFBN0M5M0h1eXVTTkFlV2E3dzJtdGtQaEFqc2dJbDRTRS1TSGJKR0xiLWk4TmtMYlhGVzh4dmIyVlpVbklB?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T15:05:37+09:00",
+"found": "2026-12-12T02:43:25+09:00"
+},
+{
 "title": "تقييم Bård Finne في FC 27: 68 – الإحصائيات وأساليب اللعب | All Football",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WLXptNG81NlBYMGdtYXdRTFp6WWdmSXc0eUZQMGQ4NEptMjR2TDExOVFBMl9tZFIwcUdxX3p1NFlOX3NNbWNCSUtJS0NUZzRHNzJXajZEcWZJV0xfdmh3bi1ISF9aTDg?oc=5",
 "source": "懂球帝",
@@ -2247,6 +2265,15 @@
 "lang": "ja",
 "date": "2026-12-08T10:41:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "ロッテイノベート、ファン向け事業をグッズ・体験に拡大",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaSzhqdTZhUW1oUHRfQlAtWUw0aV9hS2ppeE9tQ0xQT19ac05kQVl4WmFDd09yTDVBazh2RjAzWEZwUVdtSjc2UVRwOHZmR09EQmJGVDI3a1NZZjhNXzVjX3pCU3pSRDhrSTJXakg1ODBDVHdWdGJxZFF30gGOAUFVX3lxTE5MUE01TTAyOEtPVmxaOFV0Ni1kX2Qzd1h5MmkwUXVuU2hucS1tb2tBM0FkekpNd1ZINVZELVhXRVZld3lSQS1OblJ6SDNHS3AwbEVEcTlKX215Wl9fMFF5ME1ONmktLUlZQUpLUWpmWEtJdExmM2trZE0yLU1Vc0Q0YTRQUm43T25fNmVlWmc?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-08T10:12:00+09:00",
+"found": "2026-12-12T02:43:25+09:00"
 },
 {
 "title": "Lotte Innovate to expand Cottonseed into merchandise and fan experiences",
@@ -3138,6 +3165,15 @@
 "lang": "es",
 "date": "2026-12-07T18:28:02+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Lee Dong-gyeong Becomes First Player from Non-Champion Team to Win K League 1 MVP for Two Consecutive Years",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PZEtUaG5ybGhIRmZXWW1yZFZiVDNoYUNoTHk4cU9wYS1xXzNfOHlGYnBMWXVMSHhNaHNRWmtja3hmdkJZMXVUSzFiaDY0WGFsMmFwODZubGpSb21mUlAyUFZn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T18:27:59+09:00",
+"found": "2026-12-12T02:43:25+09:00"
 },
 {
 "title": "«Смяли награды за лучшего тренера и лучшего молодого игрока» Сеул, лишь одно глубокое сожаление: «MVP должен быть из победившей команды…» [С места событий в Квангвандон]",
@@ -10875,6 +10911,15 @@
 "lang": "en",
 "date": "2026-12-01T11:00:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Photo] Captain Kim Jin-Su hands championship trophy to FC Seoul supporters",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c363d08704c79b072b2e2b6f83982&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-photo-spo%2f2026%2f11%2f28%2fOUDULTH2NFGLXIZOKITQN7QNB4%2f&c=1473164779552923507&mkt=en-us",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-11-29T00:10:00+09:00",
+"found": "2026-12-12T02:43:25+09:00"
 },
 {
 "title": "FC서울, 10년 만에 우승 대관식···마지막 홈 경기서 손정범 첫 멀티골, 4 대 1 대전 완파",
