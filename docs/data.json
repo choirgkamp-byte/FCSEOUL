@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-11T12:50:01+09:00",
+"updated": "2026-12-11T14:51:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,69 @@
 ],
 "items": [
 {
+"title": "FC Seoul Defender Lee Sang-min to Wed on 12th",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQajBBLXVXTE5WTU1RMlY4Vy1MMTlqUEdFRTlBV2ZKUkY3VE5TVE9YcDI2WDlGLUhHbFZBcWRxUy1NX2hqUDA0Ri1xYWVtcUFaNE5JRDRVd1N4elJSY0ljNlJpUnZBTnZQeGNpaDA3Tk5JekVMeXdJTXpKYkNCZlZIYm1sM2lkUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-11T14:26:44+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "FC Seoul defender Lee Sang-min marries after return from injury",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ME1wdzVQT0hnVkNiY2xNOFFGSXcwbXQ4VllZTUZYUVROYTJjbEJJNFVpdm9YZWp2ak1TaGNKREFsRkVsNkxmVXRIZ2xxZTM4dEpCTHU4RGJQSDlzbUh1N2syQ2ZXWUY5RFFXTXVIZ2gwWUpqWTBSNHowYkRBZ3fSAZMBQVVfeXFMUDQ5TFBWY0RwTG9jMVdkNnpNVnE4YzVicWNtVExUSFgxYXRuYTk5ejJ5SktkYmo0WUhSbzg4RUNzMlJlZDFlSjlTUFluSlBzZ0FQcU5VOXhqY3VjdDVxajNudnl6MmZ4d0lGdlpjaHBUdVNyY3hTSWZfLUstSGpzTks4cUxnSWFxQngyZ2NkdkI2ZmU4?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-11T14:21:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "\"가장 힘들었던 시기에 빛이 되어준 사람\" FC서울 수비수 이상민, 12일 백년가약 맺는다",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9naHpYUVBVc01DRmlJWVlJU0lodDgwcXlwMmVWaXlzQUp3eFNlTVVweV9ZcFg3UWNXNElyOUF1dUhmZUM0VnNuOUM0TEs0Y3lMRUphX0FaaTVKXzZCSzRSRXlMQ0tXSnJHR2fSAW9BVV95cUxPTHBoWUhyNTFJTlI4RkhBYlBENzVWS2pQdTBQNjhmTEEwRDhTejAwZHlFVzliUlBuQTdDQTJ5c2dZWlFNOTBTTENVQV9EaGNQOGdsZFpxWlNiSG9JeFZGTHhkOXhCeFpKRFdZS3NiclU?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T14:13:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "\"가장 힘들었던 시기에 빛이 되어준 사람\" FC서울 수비수 이상민, 12일 백년가약 맺는다",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56aVk0cFJsOFBmcmFMdlVPQnU0c2o4cmRzZzRVZVRROW0yMlBQVTQ1eGRFejlLelRVLVJwblR4XzFjWHFNUVNvN25BS2ZYZ0pNNFNwZg?oc=5",
+"source": "OSEN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T14:13:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "Drawing Babak 16 Besar ACL Two 2026/2027 Segera Digelar, Persib Masuk Pot 1",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWRqSnBHSFlwUFRpc19OR1VjakF6MVlYWnlHWnlGRmZLVzlQTEktOHBaZ1VpelNNYk5JQnNkUlZiWEpyRU5nZEVKbHAwelJiaGZrRjFHQUZ4Zjl1OFBVYkNBTzk1aUpuTmdHdHoxaWk0ZFZJckJiWklzRUtWMDdlUUxRZlBYendWbHVOYllvVms4VDI5Vlh3N05qTS1WMkd1d0FISTU4R1FVSFhUanRGZDBZVE9PdkVOZ3fSAboBQVVfeXFMTk1kakpwR0hZcFBUaXNfTkdVY2pBejFZWFp5R1p5RkZmS1c5UExJLThwWmdVaXpTTWJOSUJzZFJWYlhKckVOZ2RFSmxwMHpSYmhma0YxR0FGeGY5dThQVWJDQU85NWlKbk5nR3R6MWlpNGRWSXJCYlpJc0VLVjA3ZVFMUWZQWHp3Vmx1TmJZb1ZrOFQyOVZYdzdOak0tVjJHdXdBSEk1OEdRVUhYVGp0RmQwWVRPT3ZFTmd3?oc=5",
+"source": "Bolasport.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T13:30:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "韩K联比赛前瞻：光州FCvs首尔衣恋预测分析(2026年12月12日)",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92VnlvUkhtUWZPc1l4NExaSWlJLUo0bkdVdmZpcnFKQUlfRXRxSXF3RW1OdVNtb3JQbjhXQ0lsMVdoY3F2cm8xS2JDVWFGTWFrTkpRTw?oc=5",
+"source": "球迷屋",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T12:39:10+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "Daegu FC dẫn đầu mức độ chú ý sau khi thăng hạng K League 1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xMHliWW42aXJfSkdObkdKUHR5NWUwT2gtRGNtMjVMaHVFNmJPUTBJZkxsVlktUS1aV0ZianlnemZ5VlJiRy1oVjdsZk1uSVE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-11T12:03:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
 "title": "FC Seoul's Yazan Reflects on Historic 2026 Season",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3M5R01yLS1rQ0ZuTHdRalplOUw0Z1RwTGxRS2dXNmMySEg0dUl1bHJBNHZya1pFVGVxNmxCdVRQZmFab2RhRkNBNE1qeExGbU83OXBoU2VMTzFvRUl0NzQwVFliRUhfVnlleVhzckNpQW9oaFY1SmR1aHA3M0JMTjJLb1I2UQ?oc=5",
 "source": "조선일보",
@@ -60,6 +123,15 @@
 "lang": "en",
 "date": "2026-12-11T11:15:08+09:00",
 "found": "2026-12-11T12:50:01+09:00"
+},
+{
+"title": "Hậu vệ Seoul Yazan: Mọi giấc mơ của tôi đã thành hiện thực, tôi tôn trọng hợp đồng của mình",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3VkF5ckkzQ0EtQ0dsT2Q4N0J1S1NFdzEzaFZVV0o3Z3AyYlh1X2FUWDdYZm5hVGZWaEJmZVB3dE9FRGU3LWJlLXR2d1MxVXFxUGRFV2hKcw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-11T10:36:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "'K리그 우승→사상 첫 월드컵' FC서울 야잔의 화려한 피날레 \"꿈꿨던 모든 것을 다 이룬 해…구단과 계약 관계 존중\"",
@@ -114,6 +186,15 @@
 "lang": "fr",
 "date": "2026-12-11T06:36:18+09:00",
 "found": "2026-12-11T10:51:24+09:00"
+},
+{
+"title": "Pemain Senior FC Seoul Sampai Terpesona, Mariano Peralta Dinilai Layak Main di Liga Korea - galeri foto",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMURQM2VSZlNlVlhwZ0dCSGltT20xT0x1SVFlSXYyZi1KVS0zR05HeHR2amtXOXU3aS1qdldOLUdXSnpJUzJDUHlUaWZlMGZrSS1hejFzaFVPa0FnZllrMDdXcGdPQkFyRWpYR0kwTE1lVVppcjcxQVBySGFrMi14dlZLcm8zakpxbDdWenJISndkbXVUVUdBb0NCVWgyQW44SV9xVmpMbm8zdm02aDcxT0RsVmNzRTlNVVo2MzdUMUJ4UGZtNVZaTUYwd0lSTlR0R3dRZU9pOThLaEkzX2c5aExEdHFDN2hER09hbjMxSQ?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T06:31:01+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "Match complet FC Seoul - Melbourne",
@@ -206,6 +287,15 @@
 "found": "2026-12-11T00:55:37+09:00"
 },
 {
+"title": "\"가장 힘들었던 시기에 빛이 되어준 사람\" FC서울 수비수 이상민, 12일 백년가약 맺는다",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b8f5f242042279901fa141b5a8e54&url=https%3a%2f%2fwww.koreadaily.com%2farticle%2f20261210211423395&c=4293813442095500314&mkt=en-us",
+"source": "미주중앙일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T22:13:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
+},
+{
 "title": "Pemain Senior FC Seoul Sampai Terpesona, Mariano Peralta Dinilai Layak Main di Liga Korea",
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVB2SHZNMTBtNTdQd2NaM2FlWTB5Mi0ybm9paDdJTk5QR3Q2QUhldGEyNE5ZMV9Vd2xtTjN4YlMxUndZOTdTTnhqTG9mUHVnakp3Rk54MlRCQ2VxeGxDMjNITFByM2k4UlZMU25zb2ljWkVMN0M5QTEwN2k3b1YwczZUOGUwLW13WEhPY2ZDbzN4QmFISHlnSnd4c2FlUzVaMmQ1bXBFSlFCWjM1YzBxRm0xRnh5MVkzZm5OSHl2dnJvWlNkN0J4YnlJUlpYZXpxLWtSek9uZ2hwTVM0cFHSAeMBQVVfeXFMTjVPVzNzZkNLV2RIeU1JZWtqMzFXRmF5OEJjRmRRNE96UTFwVDZCRG13OHZYOUR3Vjl0ZEEteExzRFhqUHBibVhldEtFZm13OUdCMUNyaE1qaW83eXY4XzBQcXktYWNZby02S2dtck05YUxDZVBNczB1Z0ViOFNkLXZkcWhXX21KXzh4Ujc4WUtoemRhSVFlbXFseHAtR2ZMY2Jkak15Yl8xLVoyRXNNejVrbk9YXzBfNjZoTFhrbkU5NkN0SGxXczhUVVkzTDJOTmljakludFpKSXl0bVMyVFJORVE?oc=5",
 "source": "tvOneNews",
@@ -240,6 +330,15 @@
 "lang": "id",
 "date": "2026-12-10T21:40:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "獨立球隊FC里諾瓦成立 柳歐蒙出任首任主帥_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pMkdhVTMtWXFYR0RRdTJINEFsUE56UTN3VlliTGdUT0pLS0l1TWJ5T2lfWU9vdFlBRXFPVS1RQmF2clBSOUI4eGlxQndRTHJiX2c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-10T20:51:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "金基东率首尔提前夺冠 当选年度标志人物_足球新闻",
@@ -447,6 +546,15 @@
 "lang": "ko",
 "date": "2026-12-10T14:53:12+09:00",
 "found": "2026-12-10T15:57:46+09:00"
+},
+{
+"title": "Korean blogger: K League 1 average attendance this season was 8,490",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxVXJMM3V1SFEzd1JEdE4tRFJjMEd3aDFrdVBJa0ktZ1R1cmlNZUdCaUVuT0ZJU2J3eUNDWlE3N0YtYnlUUGl1S2Jsd3FuQ1FpOG5TZ3BTaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-10T14:26:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "Blogger Hàn Quốc: Lượng khán giả trung bình K League 1 mùa này là 8.490",
@@ -951,6 +1059,15 @@
 "lang": "ar",
 "date": "2026-12-09T18:18:13+09:00",
 "found": "2026-12-11T12:50:01+09:00"
+},
+{
+"title": "Andrea Pellegrino vs Tallon Griekspoor (6:4 6:7 3:6) Tennis Ergebnis & Sätze | ATP Tour",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcG1rNG5GNW5ZZWQtOTgwRE55Z192d3AzVGljVVRiWE5UbUlBWG9uWXpjZmJiVldjM1R0M0NfRUlqWXlQZnd5RDYtSEtnc1p4ZTg2TDlpNjJZOHlG?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T18:17:44+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "نتيجة التنس Nuno Borges ضد Felix Auger-Aliassime (3-6 6-3 3-6) والمجموعات | ATP Tour",
@@ -7909,6 +8026,15 @@
 "lang": "zh",
 "date": "2026-12-04T21:06:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Resultado Clermont vs Metz (0-3): marcador final, goles, resumen y posiciones (Ligue 2) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RTlM4Ym9mdl9qUUk1RzRubjFudk1RYlNGSlpqS1duNVpMcHljaTlJUkhYR3F4S1lPeU5oTV9jNnIzMjFxYTlZOVRPeE96M19h?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-04T21:00:00+09:00",
+"found": "2026-12-11T14:51:28+09:00"
 },
 {
 "title": "FC Seoul - Daejeon Citizen : résumé vidéo et score en direct",
