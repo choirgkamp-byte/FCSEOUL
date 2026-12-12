@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T20:17:16+09:00",
+"updated": "2026-12-12T22:29:37+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "光州FC加时2-1逆转首尔衣恋，惊险保级_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03clktZW95ZExkMGc2aEZmM2JlbXNIa3VDNjhRcDFHWG9FS3JfSUg4c0tza0U4bEtPY1k2NzZ4RmZVMk1KRjVLdXVaTmFVZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T21:50:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "FC서울 떠난 선택이 맞았나…'옵션 달성 대실패' 린가드, 브라질 생활도 끝이 보인다 → 9개월 동안 2골 1도움 추락",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NYzdnVkJSZVJLckdsVkJ1R2RIS1VWdUtCNEJSV19OQnhYVk5IVVhqTUhQOTBqcEp2SWdoaGRxcFNkdkFoS2lYNi16NldWS05HRFUweGNORWpDQzJNQUI5SkRFdDhmR0dBUEFreUpIMFU?oc=5",
+"source": "SPOTV NEWS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T21:32:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "광주FC, 서울이랜드에 극적 역전승…K리그1 잔류 확정",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zakxMcWdZbGp1N3pOc3MybHJwb3RzVVNzY3JYQWhHNThud2JSc1dBT1M1U1RWcWl4TDR6eGhBMVB2bnlYNUhNSUtnOHI2b09WZUYya2MtYi1qT2VmZ0Yya21n?oc=5",
+"source": "KBC광주방송",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T21:25:56+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "Gwangju FC Bertahan di K League 1 Usai Menang Dramatis atas Seoul E-Land",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkhlUG8tcEVlVGR1dU56WTRnTkctWkEwdkZCNFNhU1B2dno5OTdVb0o5c2w2bE1Jd01wQW5wMXpxWlc0MEUzcTdpWHZwbUVsZlpyU1FJZ2gwR3Q2aXh4Vk1wbEdPdDRPSjRrdkUxNFNaMlp0bGZzU1poS2JISmgtaGI5SWJDM0hwTlZ2cGM1QmJuXzFJNUFqdE5pVXhzRWo5N184eA?oc=5",
+"source": "Inforiau",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T21:21:20+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
 {
 "title": "Persib Bandung ชนะครบ 6 นัด 18 คะแนน ลุ้นจับสลาก 16 ทีม ACL Two 17 ธันวาคม",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKNmdKa3lBNUVLeXVXcE9uaXc5RWZ3d1FpLUxFdGF3RWJlZ2JuT2MyQVhTOXJKSWxTRjJxM1dPN0JuVTNsT0FBaC1EME1yaWs?oc=5",
@@ -78,6 +114,15 @@
 "lang": "ko",
 "date": "2026-12-12T17:55:00+09:00",
 "found": "2026-12-12T20:17:16+09:00"
+},
+{
+"title": "FCソウル 対 サンフレッチェ広島 ハイライト・ゴール・試合統計（4-1）| All Football",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mdmdteHVqUWN5UDBCQ1RBalZEZFE1ZTh0akRHRFhlR2lvTl9zVFhaTW05c3JMSGZUS0Y5a01uN0l4bERtWFBZOERPaHRrQ0hzalZqTGVvdGROZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T17:28:16+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
@@ -143,6 +188,15 @@
 "found": "2026-12-12T18:34:04+09:00"
 },
 {
+"title": "Gwangju dan Seoul E-Land Siapkan Strategi Penentu Promosi",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pTGh3OFA1YXhOdDB6SzBlS2EtYkVOY0gwdnRvYjBjeGpaa3N2QUNPSkxleGVfUk9ZVVpuZ0ZtdW42Wi1zdHpYOGJxLWZ2QUNwaGwzVC0wRGlXSkk0SFlPbUI3WWg4dWFG?oc=5",
+"source": "SuaraGarut.ID",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T15:10:07+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
 "title": "Gwangju dan Seoul E-Land Berebut Tiket K League 1",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ySVBVMlJCX0l5RHpZZURNRW5TakpDb2kwMVFhZUQyQ0I3RlA2SUlWX3lLNnBBRWg4VnNQNnUyRjB4UzdYbU9ycTJGUnVIUmxsOHpIRGowYUo3Ri02ZnNpUVhZdHk?oc=5",
 "source": "bsinews.id",
@@ -204,6 +258,15 @@
 "lang": "ja",
 "date": "2026-12-12T14:00:00+09:00",
 "found": "2026-12-12T16:45:34+09:00"
+},
+{
+"title": "FC서울 떠난 선택이 맞았나… '옵션 달성 대실패' 린가드, 브라질 생활도 끝이 보인다 → 9개월 동안 2골 1도움 추락",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d4c40da1e4605a79c013b4f096db2&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fnews%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EB%2596%25A0%25EB%2582%259C-%25EC%2584%25A0%25ED%2583%259D%25EC%259D%25B4-%25EB%25A7%259E%25EC%2595%2598%25EB%2582%2598-%25EC%2598%25B5%25EC%2585%2598-%25EB%258B%25AC%25EC%2584%25B1-%25EB%258C%2580%25EC%258B%25A4%25ED%258C%25A8-%25EB%25A6%25B0%25EA%25B0%2580%25EB%2593%259C-%25EB%25B8%258C%25EB%259D%25BC%25EC%25A7%2588-%25EC%2583%259D%25ED%2599%259C%25EB%258F%2584-%25EB%2581%259D%25EC%259D%25B4-%25EB%25B3%25B4%25EC%259D%25B8%25EB%258B%25A4-9%25EA%25B0%259C%25EC%259B%2594-%25EB%258F%2599%25EC%2595%2588-2%25EA%25B3%25A8-1%25EB%258F%2584%25EC%259B%2580-%25EC%25B6%2594%25EB%259D%25BD%2far-AA2jpnwg&c=8797696412525609916&mkt=en-us",
+"source": "SPOTV NEWS on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T13:32:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "Persib Tunggu Lawan di Babak 16 Besar ACL Two",
@@ -285,6 +348,15 @@
 "lang": "th",
 "date": "2026-12-12T11:32:32+09:00",
 "found": "2026-12-12T12:38:14+09:00"
+},
+{
+"title": "Persib Bandung sapu bersih grup ACL Two dengan 18 poin, tertinggi di antara 16 tim",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ETVZDRGlmUllxSEQ3Y2tfT3lsQWVZcGlqYnpHMlJCbzQ0azRVY3JvQzQyUk9LTWlJbld4MkJ0a0YwcjZibjJqekVSTlZQZmc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T11:18:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "Persib Bandung top ACL Two group stage with perfect 18 points",
@@ -2051,6 +2123,15 @@
 "found": "2026-12-09T20:50:44+09:00"
 },
 {
+"title": "AFC Champions League Two",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRjhibVZCVEx5MlNjZ0JTWU4tbU5HX0JHbmRobFEwNXFGSFpWYmNxODZ6TkpiSG1QSWpGaDZaYldqZjZJQWhZX2VGcWpmaUE0ZF9iNVVSeE1LaTNJbTd2MWZ0REgyemxBaDZ4dmZuUEpJNXlkTkJiX1ZyYUJTNFNKNFltaUZPV3h5blE?oc=5",
+"source": "ScoreBat",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T15:40:53+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
 "title": "FC서울 10년만 우승했는데…'김기동 재계약' 감감무소식, 무슨 일이? [SS포커스]",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ibnpVbGEycFRJdkZnZENQUVloSE5QcnZQOEJxUDJvajR4OGdTRHo2eHhvd3NIMnEwSEFxUFRlX2ljRUlxTS1DZ1J4Mkp3VU1oZllaWW5B?oc=5",
 "source": "네이트",
@@ -3401,6 +3482,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Al-Qadisiya vs Al Shamal (3-2) – Endstand, Tore, Highlights & Statistik (AFC Champions League Elite) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxWi11LUhBb05uNGZLLTJWRkhLVHVwOXhsQUQySWZNaUpfb0NpVzFkZ2xRMFZQak9nVEhjOXpPbUdhQ2Q4X192cFdsblFjclNW?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-08T01:00:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
 "title": "金珍洙：最近仍與本托有聯繫，若以對手身份相遇會送球衣",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSXlRajhMR1F5Y29OSWVjczdSX3k1QkpZUDhib1RMdkZzUTdzMm5rZzVEM2tENWVpYXlqZ2d6MnM4cGxHQXA3S0MyV3hMOWRhSWhSTjJxV0dGWmM?oc=5",
 "source": "懂球帝",
@@ -4085,6 +4175,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Photo] Honored figures who shone in 2026 K League",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTFyQ05JS0h5UXp2ZE9oTjA1dDhmLVFYOThzeGxiVG5Ib0FEcUFQUDdDaGdzT2FraUYwbFYtSUh6bDZpdGdXZnNBaFZrcDI2aWJ1WXhDdFViNGh3V3BOdzVzVmo3TkpVTWp2a0dpUkF6NlRnNzM0aDdmUklrbXYwcXJFZ9IBlwFBVV95cUxON0JBQUVwcDI1VU9sZG1SWmVTcDNEQ096a19vYXpGc1F3S3NiUEF2NGZseTJWYW9fd2ZYbWFXMkJBamRPU25YcWZ5clpjV01DbDZ5SW5uOXRnVHNWNlMzdDdZcm83OUc3NVZmRU82cXdlMGw4dlpYWXUtbWNkVTFCSkYxM1RkMWN2VmVIWVVVQzFWaEpxUTlv?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T17:31:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
 "title": "2026 K리그 FC서울 영광의 얼굴들",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LSXRYbXVZM2pKNnRjNEFHOWRaaTlhWWVISnZHZTlHYXRWZ3h1d2FMZ2xqY2ZMVXJZUWp6cTlFREs0TXhqakRuNzJzSXVSc0xYcVBuZXBQc0FFRm9TYVRXRQ?oc=5",
 "source": "뉴시스",
@@ -4470,6 +4569,15 @@
 "lang": "en",
 "date": "2026-12-07T17:00:52+09:00",
 "found": "2026-12-09T10:30:19+09:00"
+},
+{
+"title": "US Virgin Islands FIFA-Weltrangliste – Punkte, Platzierung & Verlauf | All Football",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tNVZEcExfYnFUWDQ2by1hYV9jUjVyUGtxRW4xNzBwYWFmSUgtd0o3Zldrck5FcHBZaUVPelljZnBQRGVKQ21JOGFzdWVpVmF3ZWg4akNaaXpobGo4U0E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-07T17:00:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "Al Nassr يستكشف ضم Wataru Endo من Liverpool وسط منافسة أندية آسيوية",
@@ -7712,6 +7820,15 @@
 "lang": "id",
 "date": "2026-12-06T12:55:21+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Formazioni Milton Keynes Dons vs Chelsea FC Reserves: ultime sulle squadre e infortunati | EFL Trophy",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PNnF2UVJqRDE0aDdldDVQV2NjaDlXY0NId2tRbExrVTVnaFNCSEpPcUdDWE1NYWtGMFJhVHExcUM4RXVBTU5FY2hvZmt2Mi1lVEhEOE1B?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-06T12:55:09+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "K League U18 Cup 2023 | Toutes les infos, stats, équipes et joueurs",
@@ -11769,12 +11886,30 @@
 },
 {
 "title": "\"김기동 나가\" 외치던 팬들 환호…10년 만에 웃은 FC서울",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d4c40da1e4605a79c013b4f096db2&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%ea%b9%80%ea%b8%b0%eb%8f%99-%eb%82%98%ea%b0%80-%ec%99%b8%ec%b9%98%eb%8d%98-%ed%8c%ac%eb%93%a4-%ed%99%98%ed%98%b8-10%eb%85%84-%eb%a7%8c%ec%97%90-%ec%9b%83%ec%9d%80-fc%ec%84%9c%ec%9a%b8%2far-AA2ipg0k&c=10412040984827008794&mkt=en-us",
+"source": "한국경제 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-28T19:32:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "\"김기동 나가\" 외치던 팬들 환호…10년 만에 웃은 FC서울",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17afa7eb4445d7a0b69c26cebce256&url=https%3a%2f%2fwww.hankyung.com%2farticle%2f2026112861877&c=14481411223389876423&mkt=en-us",
 "source": "한국경제",
 "type": "news",
 "lang": "ko",
 "date": "2026-11-28T19:32:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC Seoul celebrates first K League 1 title in 10 years and targets eighth",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d4c40a9f941be8eb75b0da0272302&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-sports%2f2026%2f11%2f28%2fGZ6I7K6IZJFCDMQ325BYJWCDB4%2f&c=18400005083659669492&mkt=en-us",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-11-28T18:31:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "FC서울 '우승 파티'서 대전 4-1 제압…손정범 첫 멀티골",
@@ -11880,6 +12015,15 @@
 "source": "Star News",
 "title": "FC首尔“姐妹俱乐部”情义尽显！金基东：多亏GS加德士传递了夺冠的运气",
 "url": "https://www.starnewskorea.com/zh/sports/2026/11/14/2026111416180294232"
+},
+{
+"title": "'10년 만의 정상' FC서울, 문선민 우승 확정 득점공…K리그 기부 경매 역대 최고가 낙찰",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d4c40da1e4605a79c013b4f096db2&url=https%3a%2f%2fwww.sportschosun.com%2ffootball%2f2026-11-03%2f202611030100018710001688&c=13858352037190245133&mkt=en-us",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-03T15:19:00+09:00",
+"found": "2026-12-12T22:29:37+09:00"
 },
 {
 "title": "FC서울, 10년 만에 K리그1 우승…인천, 스플릿 A 막차(종합)",
