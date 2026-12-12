@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T00:15:16+09:00",
+"updated": "2026-12-13T01:24:02+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -123,6 +123,15 @@
 "lang": "ko",
 "date": "2026-12-12T17:55:00+09:00",
 "found": "2026-12-12T20:17:16+09:00"
+},
+{
+"title": "光州FC加时2-1胜首尔E-Land保级成功_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OSlNjZnZydlpKbTg5Q0hZSmNTdGwwT0FPU0YzVnVrNW1NR3dINkktUHphUEZrX0dlTGNZdFdPYjRfaTh1eGtrLVk4QUhIZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T17:35:00+09:00",
+"found": "2026-12-13T01:24:02+09:00"
 },
 {
 "title": "FCソウル 対 サンフレッチェ広島 ハイライト・ゴール・試合統計（4-1）| All Football",
@@ -2922,6 +2931,15 @@
 "lang": "zh",
 "date": "2026-12-08T12:03:00+09:00",
 "found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "Daejeon Hana Citizen beat Ulsan HD FC 3-1 to seal second; Sun-hong Hwang targets title",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VRTdlMmJMd2IzWkprQ1hYQ2pFc2VNR2hfQU1ySVctYUlpQWZaUGJLeVdCVkdFUG4yanplejd5UVlZQVFCVU5KV1VIbGVKVlk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T11:48:00+09:00",
+"found": "2026-12-13T01:24:02+09:00"
 },
 {
 "title": "Klimala: Transfer rumors are a misunderstanding, no plans set",
