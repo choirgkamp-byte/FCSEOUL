@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T22:29:37+09:00",
+"updated": "2026-12-13T00:15:16+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "'120분 혈투 끝에 기적의 생존' 광주FC, 서울 이랜드에 2-1 극적 역전승...K리그1 잔류 성공",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5feWltN1pEYXNUdU9JejRiQUUxbXVteldETnRQcTFWSUJ3Wnh0NEd6dTltSzRnMC0ta1lJU1RXOElxR1lWZk1MU0R0dm9SeC1nUnhDSEZVQ3dnWGVVck1uVXloRmpyVmJFQnZ1bFN3?oc=5",
+"source": "국제뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T23:57:38+09:00",
+"found": "2026-12-13T00:15:16+09:00"
+},
 {
 "title": "光州FC加时2-1逆转首尔衣恋，惊险保级_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03clktZW95ZExkMGc2aEZmM2JlbXNIa3VDNjhRcDFHWG9FS3JfSUg4c0tza0U4bEtPY1k2NzZ4RmZVMk1KRjVLdXVaTmFVZw?oc=5",
@@ -258,6 +267,15 @@
 "lang": "ja",
 "date": "2026-12-12T14:00:00+09:00",
 "found": "2026-12-12T16:45:34+09:00"
+},
+{
+"title": "Persib Bandung, ACL Two grup aşamasını 18 puanla tamamlayarak 16 takım arasında en yüksek puana ulaştı",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jVTNPY3Z3dnh5ZHBxenc1TEhQNzNMZTY3djdSaWpVQWxhUExkSUwyVzBkbks1V2lXNnR5X1ZLQk01VENrQTg1cDVrWWRnZ1k?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-12T13:43:32+09:00",
+"found": "2026-12-13T00:15:16+09:00"
 },
 {
 "title": "FC서울 떠난 선택이 맞았나… '옵션 달성 대실패' 린가드, 브라질 생활도 끝이 보인다 → 9개월 동안 2골 1도움 추락",
@@ -5703,6 +5721,15 @@
 "lang": "zh",
 "date": "2026-12-07T15:19:00+09:00",
 "found": "2026-12-08T21:14:36+09:00"
+},
+{
+"title": "李正孝：以现在这套阵容，我不认为能赢K联赛1强队",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZM1QtMUNCR1o3YmJkdEM3ZUJ5eFI1X3dyV3VyTEZkVGo2M0NQQ1FzSC1aQU5KWHdsSUhoU0VWV01iTXpYN3UzNjRNZFB6MUVmQ0VnX3Vn?oc=5",
+"source": "腾讯新闻",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-07T15:16:14+09:00",
+"found": "2026-12-13T00:15:16+09:00"
 },
 {
 "title": "李正孝：以现在这套阵容，我不认为能赢K联赛1强队",
