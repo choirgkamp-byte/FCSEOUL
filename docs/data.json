@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T10:48:27+09:00",
+"updated": "2026-12-12T12:38:14+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "Lingard deixando o Corinthians em 2027 tem nova atualização",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODQySzRCdjZibktPLWZjOGMwQVNmdG8wVHVPdG4xSVdycmgwcWhhU0M2STBFb1BwTzNLS01jUjMxd3Z1QlZ2Z1ZNZFZWclNVMkY3dURwenYwWXpIVWhQUm9RV3k4Y0xMR2NxM3BDSVBKcDk0Y2dGWU1GVTdDdG82NlhCcTdtd0NlcC1rRHNLWdIBlAFBVV95cUxQR3BwRG1kelZhbVV1WnE2VElfS1NBNmE4VWV6dlVSMUdLSVpFLU1RbHBmZjBVTHlqTFptb1lwV3MxR1hWRHdIQXFvaDV1cVFYVDZmby1MNE9pVVVLc0xMRk9BWWlxRlJQSWJCMDBHZ1Y4ZC0wdGw2WllLeEFoLVI4RjUtLWE1eXE4YmFjMnhQTWx3QVJx?oc=5",
+"source": "TV Foco",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-12T11:59:00+09:00",
+"found": "2026-12-12T12:38:14+09:00"
+},
+{
+"title": "Gangwon จบอันดับ 4 Kลีก1 สามปีติด เข้ารอบ 16 ทีม ACL2 หนที่สอง",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xT2FOUV9uWUh5Mk1tSF9aOVpSeG4zUTNTTVdZRUlseFFSeTRrMmlhcEhheWRVZ3M2SE1wM1dOQzNvMEZ1VWFpWFJ0SFg3bDQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-12T11:32:43+09:00",
+"found": "2026-12-12T12:38:14+09:00"
+},
+{
+"title": "Persib Bandung เก็บ 18 แต้มเต็มจาก 6 นัด เป็นทีมคะแนนสูงสุดใน ACL Two",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sOTVoelh4MHk2azJfUTBUR09fMXpHdHNpeU9yVWRIeFFxbTJpNmx0RXZ2ZUJoWC15Q3ZKb3F3WlYzWXVrUGJLZm9McDByUkU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-12T11:32:32+09:00",
+"found": "2026-12-12T12:38:14+09:00"
+},
+{
+"title": "江原FC连续三年进争冠组并晋级亚冠二级16强_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSc0ktaWlBNmUyaktlS3lFS2luMF85anhjNGJsWnVSM242RmtSNEE4TmF6OFVteWRiUGVJS2FpUnItRlpaTkc2b2U3aG5hdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T11:18:00+09:00",
+"found": "2026-12-12T12:38:14+09:00"
+},
 {
 "title": "Persib Amankan Pot 1 Drawing 16 Besar ACL Two 2026",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JQko4akpNWklMSml1a2NiVkZtZk9URHBHcnMxQm1SYWVRYkZFUlo5VFJteEVJNUpVZHBZR1BvLXR5WmF3S1NLWXVuWGpIQXM0VlNweXdNQUhnRG93T196OXhHY2dRaEdVRXc?oc=5",
