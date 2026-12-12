@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-12T18:34:04+09:00",
+"updated": "2026-12-12T20:17:16+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -35,6 +35,33 @@
 ],
 "items": [
 {
+"title": "Persib Bandung ชนะครบ 6 นัด 18 คะแนน ลุ้นจับสลาก 16 ทีม ACL Two 17 ธันวาคม",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKNmdKa3lBNUVLeXVXcE9uaXc5RWZ3d1FpLUxFdGF3RWJlZ2JuT2MyQVhTOXJKSWxTRjJxM1dPN0JuVTNsT0FBaC1EME1yaWs?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-12T19:32:10+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
+"title": "Thống Kê Gwangju FC và Seoul E-Land FC ngày 12-12-2026",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1hYTWdNMHVxOGxiS0lPSGlualRLdW52cXUtVnlKbjg3T1BkRklCX0ZrWkpQZlA5R3JjbFpKX2x2STFncHN4dVBIbUhwZWFrYmZjZkc3ZHhEN2ZnNGIzbjh0U2VPTmIydFA1SVA5c3ZCN0R5cURFOFBiTEkzNWVuZWpaNi1tRzJkQVNTOUdiSjROTlU4WXlRc2xlaUQ1UQ?oc=5",
+"source": "bongda.com.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-12T19:00:11+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
+"title": "Diễn Biến Gwangju FC và Seoul E-Land FC ngày 12-12-2026",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZk5icDYzLWRVVkVkbjVMN3pRTFJMSzBOd0U2MHhMX0NkMS1ULTZRVFlPaFRocV9xeFMtQjNWai11dS1hT2g0cWtQZ0lLckFBYlBLTlYxS0lTTVl5RmRrQVRiTjVHUktkbVBpNGU1d0J0M1EtbWNwbXdaNGxLbElPelVuOEJucTd6SW0yZU10Y2FEbmZEVXp1WXZGOUloZw?oc=5",
+"source": "bongda.com.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-12T19:00:11+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
 "title": "Persib Bandung Sapu Bersih Grup E ACL 2 Usai Tekuk Viettel FC 1-0",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnRaakxrQzVzeVVsdE0wS2lmWjh4Y0VyZlNVd0ozMlN5OVdfeGJQcDA1cFloeC0wVnA3WGhTN2lscFhZdEkxbkQ5eXhkVjNrLURMaWozWk5JenlGVWlZZEwyWlJ2dEVqdWd0T19iNDRqdmhXUFNHSkJnSnNubmc4dnh4R0JqQkdnVnlFdzB5TjJxYmh0QVZvYnRIWQ?oc=5",
 "source": "Inforiau",
@@ -42,6 +69,15 @@
 "lang": "id",
 "date": "2026-12-12T18:21:51+09:00",
 "found": "2026-12-12T18:34:04+09:00"
+},
+{
+"title": "광주FC, 서울 이랜드 꺾고 K리그1 잔류…“내년엔 공격 축구 보여주겠다”",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUGtGdXRibXNINWM1MFJnMUozQlNkSHRLblNMWUhLSmhWRF9talpqT2NBbXdIbDVQbW5uV25nLWQweWU0cDl0Yldmb3dOMldwbUpZMl9UZ3lKT3ZzWWlVR3Brdlo?oc=5",
+"source": "한겨레",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T17:55:00+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
@@ -143,6 +179,15 @@
 "found": "2026-12-12T16:45:34+09:00"
 },
 {
+"title": "تقييم Ko Pil Gwan في FC 27: 47 – الإحصائيات وأساليب اللعب | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqMy1VcEdsdXphU1p0M1N4MHp6T0UtMHlKbzJXSzFScm5PSVU1RlZMdkNYT21SWEo2QjB6ak5SclNhek9vbTRWRnBNNGtXdTBfMzB2OEVIcTVvMjdHZFVRc0V5Y215NjA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-12T14:11:50+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
 "title": "Gwangju FC 0 - 0 Seoul E-Land FC (12/12): Resumen del juego",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTBldkdkVDJPYzdrMDFUbDNad29FVVhxVFlabkdDNmVfMmV1NXEyX2RfZDhPdWRDZW5fYnRVdmJPbG5leVBjcG9MYmFRMEtHR0REeEhlOGU3OElrLWNhQVprZW5sS0VFNnVsSmF3UnBKcWphdkhkTU92QzRtX3dtWGEtVTFNYmVtdXFuanpTaWVNc01fd1F0eldRWkZzc2FYenc?oc=5",
 "source": "365Scores",
@@ -195,6 +240,15 @@
 "lang": "id",
 "date": "2026-12-12T12:41:35+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "Persib Bandung Masuk Pot 1 Jelang Pengundian 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVjgyYS1Oejh2dDVwNUpVNFJlMzJfSzU1dHQ4UjZBZWN6VjZ3Tk02TkJQcHV3N3N5VzM4UGZXTjAxTFBjY0tXc2syU200em9BaU04ejV3YklSNmhybEV3elRieS1TeWY5YnAzZF9RV0ZLZi1Eb2I0MVdDSE9HTlUzRnhrX3o2ZEp6T3Q3SGZKZTNUWHMt?oc=5",
+"source": "BeritaJejaring.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T12:40:56+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "Persib Bandung يتصدر المتأهلين إلى دور الـ16 في ACL Two بستة انتصارات و18 نقطة",
@@ -258,6 +312,15 @@
 "lang": "ko",
 "date": "2026-12-12T10:32:47+09:00",
 "found": "2026-12-12T16:45:34+09:00"
+},
+{
+"title": "Gwangju y Seoul E-Land definen el último boleto a K League 1 en el partido de vuelta",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95S1ViUnVCd3paUHBIazFlb09hR2ZoSVZWRzlpdllhTGVNb0ZGeWNlS0lsWktjRWFxUEZxZWt5OElzNlh5bmoxQ09XYWVEODA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-12T09:27:46+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "光州与首尔E-Land次回合定K1席位_足球新闻",
@@ -339,6 +402,15 @@
 "lang": "pt",
 "date": "2026-12-12T04:54:26+09:00",
 "found": "2026-12-12T08:20:19+09:00"
+},
+{
+"title": "Liverpool พร้อมปล่อย Endo ในราคาต่ำเดือนมกราคม Urawa Red Diamonds จ่อคัมแบ็ก",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56VERxQ3dUaWdVWF9OTmJJeVcyQW56Smw3cENKVFlXaEs0X1Z4bkpPdHd6bjFVOEx5aWh3Ymd1OG5mam9aR3hoNmtGS0ZPLUk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-12T02:56:53+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "博主：林加德此前拒绝了首尔的回归邀请，目标重回欧洲足坛",
@@ -953,6 +1025,15 @@
 "found": "2026-12-10T22:59:54+09:00"
 },
 {
+"title": "‘우리의 자리 지켜낸다’ 홈에서 K리그1 잔류 위한 마지막 결전···광주FC, 서울E 상대 ‘승강 PO 2차전’...",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aUGZSY0p4c2hPQmswM05MZ0ZJRzV0VUFaLVlmdllKT0VpSEwtLXNFVUpLZmdZckVwZTg4RFdGWFlQMkl4ZTZJXzVaNm1ZY09jaDBFZDZHd1UtQU1uUEHSAWNBVV95cUxPZ3FORVJydnRfeHdzUVNkZ3FjQ2Rmd2FQWndGNy1RbzNfM19YMDF5RTlpS2V5TFJYbFd2ZjMzUUg4eFZaNkVRZ2tTMUtmYW1xNHVfZ2lpdFRqYl9NTFJ3eFh3MjQ?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T19:53:00+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
 "title": "Full Match FC Seoul - Melbourne",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Pd3U2UWNLclI0Ung4V3hzZjhWWmdKcFNjNm5ycGgxcFFoWWsycE9MdUhJM0lYeVZxdVdMQUlwUUg4RFF2X1p3d1lRQXpnUmZaVGc?oc=5",
 "source": "YSscores",
@@ -996,6 +1077,15 @@
 "lang": "ko",
 "date": "2026-12-10T18:58:00+09:00",
 "found": "2026-12-10T20:55:35+09:00"
+},
+{
+"title": "K리그1 우승 이끈 FC서울 김기동 감독, 올해의 비아이콘",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSVpBVGs1Wm94VG1MM3BwZUZDTGwtMUtnZkVCZ1JDdDVraFhmbkQ1SFFKdDZRTjdhM01mTUF3ckxob0Mta2xHdUFpeWpzeS1rMDZpUkFTcEcxS0tJU2V1ekVvZnBMSkZ0V0RiZFlCTVdBUVVYTU1qcg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T18:26:00+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "K리그1 우승 이끈 FC서울 김기독 감독, 올해의 비아이콘",
@@ -1556,6 +1646,15 @@
 "found": "2026-12-10T20:55:35+09:00"
 },
 {
+"title": "Chico Lamba FC 27 Reytingi: 71, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtUmNRemQwMHF4YWwxbkFBdE9iQ3lWTTBlcXFpY2tqQmtDV2tEa1hfOEFlWG9GdUwzaWhwYUx4RUkxMS1FaktSS3dqMFV3d0FhUjdDeS03V0tiYWJiR0ZyY2VIbmxNOTZj?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T19:29:52+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
 "title": "Liel Abada FC 27: valoración 70, estadísticas y estilos de juego | All Football",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TcHlSU3c4cE5ZaTZLT0t5V2RGUDFob0FyNnBMNTh0TEhVOGl3UGxWbWZOVjVwdm4xYS1JdWxZd2VpQkd5ZGs0eHRjTURkSG5saGk1ZnZ0LTBpMXRCSHdtUktCMXJQUFk?oc=5",
 "source": "懂球帝",
@@ -1790,6 +1889,15 @@
 "found": "2026-12-09T19:02:13+09:00"
 },
 {
+"title": "Obolon vs Kryvbas Kryvyi Rih live im Livestream",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qRGRvS1hodzZndGh6dkJFVmdPeVp4enlVYkFlYkhNZjZzTEsteVN3X2JfVkpnZERWbVFKRVVfeGxtRlBvd3pYb01HcG1RVDNn?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T17:50:22+09:00",
+"found": "2026-12-12T20:17:16+09:00"
+},
+{
 "title": "Próximo Partido de Yokohama FC: Yokohama FC vs Tokyo Horario, Marcador en Vivo y Agenda | All Football",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LUndfemRsdjVtY0RmV0hOYlpRMVNETHN5NkpDVmtiN0lrQXhLMkctbUJOQXZMZlNrSW1jQUtwSi1yZUo1RUt4RW5VR3VLVTBNcUotZ3NIcFEzNW9zaUdlNUxCeFV1UQ?oc=5",
 "source": "懂球帝",
@@ -1842,6 +1950,15 @@
 "lang": "it",
 "date": "2026-12-09T17:11:15+09:00",
 "found": "2026-12-12T10:48:27+09:00"
+},
+{
+"title": "Campionato tunisino 2026/27 11ª giornata: calendario e orari",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrZklUSEhwaFo4MmlxY2ZLY2gxc0RPelFsamFFVjBSZDJYdDZnR1dVbVloQ3AwcERIMGtZRHNXYW54dlM0MzFYWWE3RkRSRjZKYUw4?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T17:10:50+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "Kim Jee-Hyuk: Statistiken zu Toren, Vorlagen und Einsätzen nach Saison | All Football",
@@ -2211,6 +2328,15 @@
 "lang": "id",
 "date": "2026-12-08T23:20:00+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "'FC서울 떠나 브라질행' 린가드, 9개월 만에 결별 수순! 자동 연장 불발→코린치안스도 재계약 X…\"체력+강도 부족\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jczdkZVZhTUZaT3ZRVlhEMEZ3QmNoQUN6SEhDTGp0M1JUdTVtWGFwYS1oZVFyQWxPLVYtdlhRWHptVmFjMzRBcUx1SDFPMVhzU3IwRUJ3?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T23:04:00+09:00",
+"found": "2026-12-12T20:17:16+09:00"
 },
 {
 "title": "'FC서울 떠나 브라질행' 린가드, 9개월 만에 결별 수순! 자동 연장 불발→코린치안스도 재계약 X...\"체력+강도 부족\"",
