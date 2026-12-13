@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T18:55:01+09:00",
+"updated": "2026-12-13T20:31:50+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "林加德巴西失意 首尔有意免签带回_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54NHY1Q1NzeUhuY2VKbTB5UmgzQ2FkQ2xjT2V2Y1VlZHpmU01vNUg5WXJWVHlMNXVOSzZnRW1tSUkxb2ZEb2dTcHZ0aG9fUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T19:49:00+09:00",
+"found": "2026-12-13T20:31:50+09:00"
+},
 {
 "title": "Drawing 16 Besar ACL 2 2026/2027: Ini 3 Calon Lawan Persib Bandung, Ada Wakil Thailand dan China",
 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0N5ZzMxMC03YThBaXBJaW5RbnZidWFieVVHZHZKYXVWeGNiaXFlUUw0aXlON0tMZlU4d2l0UTNMZ0pXWmNkT0lXTnlFdWphYmZHai1ha0N2Y2FvMk1TWmI2SzYxWmFJVE1YMzZ6c2xYZ2ZFOFM4ZTJMU29lZnF5dXN4UEZQSEhaVkNuanhCS29UWl9WVDBDbFZuLWpiU1k0NG92Q2pqbDdpTXpjT0Y2NzQ3dHZ2SFU2Mlg4S2t2TTdXanRsUGR0Ujg5ZUdBS0duOVpuZjV6cXpXVWJ6T1R2dmpyQlNLTTRw?oc=5",
@@ -96,6 +105,15 @@
 "lang": "ko",
 "date": "2026-12-13T10:18:00+09:00",
 "found": "2026-12-13T11:00:34+09:00"
+},
+{
+"title": "제시 린가드, FC서울 관심에도 유럽 복귀 우선",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xb3FLckV6ejVMNzBxYlMtY0lsWTBHSFgtMVh3RDROTEJCa2lIRkJHMkFfajFScXUyOVoyU1d6cmswTUI0NHFObmRUTQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T09:17:52+09:00",
+"found": "2026-12-13T20:31:50+09:00"
 },
 {
 "title": "Cek RCTI Hari Ini: Monchengladbach vs Frankfurt, Terikat Janji Eps 244, Ketika Hujan Pergi dari Musim Panas",
@@ -944,6 +962,15 @@
 "found": "2026-12-13T09:16:04+09:00"
 },
 {
+"title": "Prediksi Susunan Pemain Persib vs FC Seoul di Matchday 1 ACL Two 2026/2027 - kumparan.com",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGF1aENBSVJ0ZVotNHpjX2R0aVZEVlBOMElIdHpnaWVOSktQdDAxaFlGNURBTC1rNGlqRWZ6d2RPTzlCQUFicGVBbVB0eWU2eEdYMnFIck56WkJET2wzc1h5ckJqTFo4WWlObzBTM0hRanhKR0x6eV93Y1F6eE9Icnl5Nkc2T2c3TkxhUml5UnZ1V2xiLVdhZG14b0lhenpOeXlOdTVTMlZNdk5GM3RRckZvakJCTWdKYnJXLWd4dU3SAcgBQVVfeXFMT0VuY1VKT3hPaU9palJoNEZPLTFlbHhVWkdYcFh4ZjA3STJhS25mYXZmb3lINS1QYnYwTWVmRmt5aGc3S2Izd3V3YmZ5SWtIM19iRGhLcmFmLWJPQ0FsM0EwT3lpSlQ2bVBCbXd5c3c3dkFvaWhZaXM2RFljSlBVLTdiZktSbTk1QW9FdUsxblVJZ20ybDU2YVNDTXR6ZVRWU3lsQmFiVUMtemJ3N0pWMEF5T0RtU2RNdGxqaF9zQ01TOXlEWjZuUXA?oc=5",
+"source": "Kumparan.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T17:00:00+09:00",
+"found": "2026-12-13T20:31:50+09:00"
+},
+{
 "title": "艾代尔：对阵旧主首尔E-Land感觉奇妙，次回合全力争胜_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rS0loR3IyRk1CNWVtZFJrZlE4N3ZRRXVSYkNoeUY1UmpmdGJya1I0SDFidV9HYnBmVTNJLTU3MVRPQzR4UWtCNGU5V2tLUQ?oc=5",
 "source": "懂球帝",
@@ -1329,6 +1356,15 @@
 "lang": "id",
 "date": "2026-12-11T01:03:31+09:00",
 "found": "2026-12-11T02:47:13+09:00"
+},
+{
+"title": "Wataru Endo vers un départ de Liverpool : cinq clubs intéressés pour le Japonais",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BSUxJTC01MFdPeGZweVBRZzhIQ2laQkpVU0FRWXdYRUNITnBud1ctMkpaejBlMWl6M0VFZ0VRVFhROGNnQ3hBMW5mMy00azQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-11T00:20:00+09:00",
+"found": "2026-12-13T20:31:50+09:00"
 },
 {
 "title": "Programma e diretta della AFC Champions League di oggi (4 novembre) su VTV: Cong contro Viettel si sfidano allo stadio dell'FC Seoul.",
@@ -12663,6 +12699,15 @@
 "lang": "ko",
 "date": "2026-11-03T15:19:00+09:00",
 "found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "\"FC서울 알바레즈를 꿈꾸며\" 정현우, 미래스타상 수상 \"반짝 빛나기보단 꾸준한 선수 되겠다\" [2026 퓨처스 스타대상]",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e82250d384ebf9bf301c4af107fef&url=https%3a%2f%2fwww.mt.co.kr%2fsports%2f2026%2f10%2f27%2f2026102616553160277&c=11381250799883193176&mkt=en-us",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-10-27T11:31:00+09:00",
+"found": "2026-12-13T20:31:50+09:00"
 },
 {
 "title": "FC서울, 10년 만에 K리그1 우승…인천, 스플릿 A 막차(종합)",
