@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-14T02:19:10+09:00",
+"updated": "2026-12-14T04:22:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "1Kembali Main di GBLA, Teja Paku Alam Pastikan Persib Siap Kalahkan PSS Sleman",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMndkVnJwbVNTQ0dFVFRxZUFNX0htUjNXSW9RbjVsMWc3UDcxa1VfUnRHdnU3RWhqUlU3Qk5Qa3AwQnFuTWg3aE9JNjBKUUJOMVdrWXkwc2JXWm1DMnpKcGhHS0Vjc3RhcFduUDZKWnlVZ0RiQ0JQQW1yS1JBQTFEY01KMEVBOFZEeE93cVFhbzd5UGt3OW1XR1ZUel9VTDFTeFhpc1FkZ0RZamMtZjlyMXdPU0ZXSWlPaFlXbFVBVmhrX2ZITmp4YzhrWTBUNGx0NFE?oc=5",
+"source": "Sumedang Bagus",
+"type": "news",
+"lang": "id",
+"date": "2026-12-14T02:17:57+09:00",
+"found": "2026-12-14T04:22:20+09:00"
+},
 {
 "title": "“FC서울 복귀보다 유럽 복귀 열망” 브라질 도전기 대실패로 끝났는데…린가드 꿈은 여전히 크다",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xWTlqS2NBTzVFX0xvcVNEUUp5WkxJa2xlU0kwYkFpa0szQUdPb3hNbndwM2pCQzJhTGRDcHhoOGFwc252LVQ3STZYa1RZa1dRb0VuUE1YQ2N3VzBZRVhvTVNQc3dMa25vLW16TDI2UnB6QQ?oc=5",
@@ -69,6 +78,15 @@
 "lang": "zh",
 "date": "2026-12-13T23:21:00+09:00",
 "found": "2026-12-14T00:20:09+09:00"
+},
+{
+"title": "韩K联前瞻：全北主场御敌盼破荒，首尔分心亚冠战斗欲望成疑",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ONlh5bVhZX1JTcTVhaG9Ub2wzQXptNVpaWVhrRTBTd3RoMUh2QkZ3QkNPWktHRWZqb3B2Q3otam05SU85Z0ZKLUdZbXI1T1o2RktpbnVaU0Y?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T21:52:51+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "林加德巴西失意 首尔有意免签带回_足球新闻",
@@ -476,6 +494,15 @@
 "found": "2026-12-12T18:34:04+09:00"
 },
 {
+"title": "光州FC加时2-1逆转首尔E，总分3-2保级成功_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80dDl5djlHdDFyQU1Zck1TMW9wMHVJenl0YnVuZU52ekpzTHNJZ2Z2dFNZLWRNVmpJYTRMTmM5aGhkZ0NKQTNtTU9jd0l5dw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T17:05:00+09:00",
+"found": "2026-12-14T04:22:20+09:00"
+},
+{
 "title": "'극장골에 연장 역전골' 광주FC, 서울이랜드 꺾고 극적 K리그1 잔류",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpa0QzVWZvdkhkaHE1WUN3TTFfWGhxUW1IcExIWG1vU3FnazJ0OEhmNnhBSFgxTldyeGVEY0M1Xzc1MXNIY0hmTHJ1VEZfc2hvTnNaSEVTMW9Sdkg5alFvcQ?oc=5",
 "source": "KBC광주방송",
@@ -854,6 +881,15 @@
 "found": "2026-12-12T08:20:19+09:00"
 },
 {
+"title": "江原连续3年进争冠组+亚冠2十六强，郑暻镐第2年更值得期待",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjMmNhRVk3dzZqaWZ6UWNxNlkzSFdranB0RVBTRnVzQXJnT3VLTUZKQnhZYjFjanpVREttaVJtcUhZVF8xdW1FU3o5cmZMcklMZHJXOU1B?oc=5",
+"source": "QQ News",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T07:16:21+09:00",
+"found": "2026-12-14T04:22:20+09:00"
+},
+{
 "title": "リバプール遠藤航が来年1月に退団か…移籍先に「Jリーグ浦和、町田、韓国FCソウル、サウジアラビアのアル・ナスル、マレーシアのクラブなどが関心を寄せる」と英専門メディア報道 (RONSPO)",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTM3X0ZUUzZzV3lLb3BxMHhFZFNaYndvU2ZTUXlxNzRYM2JiVS1IZ205SFM5ZmdnTDQtM0FWeV9JSFIxaHVOZEw5c0hibW80aEZCVGJramxnclRCc1FLTDlvR3JlSDJDWkdkazQ2eVVGeWlCUXozMDc5dUVmUHZ4cWFSRnhxeDhjR2RmcUd3?oc=5",
 "source": "Yahoo!ニュース",
@@ -1194,6 +1230,15 @@
 "lang": "ko",
 "date": "2026-12-11T14:13:00+09:00",
 "found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "Drawing 16 Besar ACL Two 2026/2027 Digelar 17 Desember, Persib di Pot 1",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenZzUS1wYzNXNHVzYkhIYncwT0czaFFrNVFNdkJMamRVaVVHSVZnVllXN1dCNk0zY3dQd01YTG83blYwTE5ubXgzcmJ3VHV1dDVLNmhmQU1rMjRKcUpvSWVXeWFFeEQxX1VEYlVncVNCS052LXk2ZXRSSy1WNUtCaWl0M0hFWmhxVGdIeg?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-11T13:31:46+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "Drawing Babak 16 Besar ACL Two 2026/2027 Segera Digelar, Persib Masuk Pot 1",
@@ -2544,6 +2589,15 @@
 "lang": "it",
 "date": "2026-12-09T17:22:38+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "Scottish Premiership 2023/24 28. Spieltag: Ergebnisse",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54M2hVd0Z2MEU5WlRXZEF1anU0YkI0LVhINzV3el92dTU3c25OZjhMQVRvTHF0M19LSkRkVGp6ZjhXR0pyUmU1dFRLbnI4TFE3NFZF?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T17:22:21+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "Kyoka Okamura vs Katherine Sebov (4:6 2:6) Tennis Ergebnis & Sätze | WTA Tour",
@@ -5481,6 +5535,15 @@
 },
 {
 "title": "[포토] 김기동 감독, FC 서울의 질주는 계속됩니다",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNjZ0M2t3UHNMMHFqUl9kQy1uVlhPNjBGVFBYTk53V0h3cDJ1RnBwYnJZXzVoN2FhMUFGeGhpMEZWNkVLZVJRWm1UT3QzY3pQTEdUVmliLXlYc0lzRFFXajIwUEJJOXozcjhHNHZveEtXZVRkN1E?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:41:19+09:00",
+"found": "2026-12-14T04:22:20+09:00"
+},
+{
+"title": "[포토] 김기동 감독, FC 서울의 질주는 계속됩니다",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NaU91U1RDTEtCR192amRXY3pyNWlEUml1T0VEWmNtNFVJOV9EQkNBWFBncGRWRTV0eGhiVVlabGVZTU00YXB6REpvQ29aYUFoN0xjR0E1ZzRUUVJ1eDN6NUN0RnBsX2xLTXfSAW9BVV95cUxOUS1wcUg2ZXhJR3NKdUFsaUlLczA4TlpyTzhWLW14ZE5MeW1NcUZxVlJHVEtmTksyN0xxQnp5U2RjM1VGdlZFX21TM3plczJhYzh2LUMzdDQ0b0pyV1pRbndyT3hmclVhZ1dyNXExTDA?oc=5",
 "source": "머니투데이",
 "type": "news",
@@ -5811,6 +5874,15 @@
 "lang": "ko",
 "date": "2026-12-07T16:35:41+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[포토] FC서울 손정범, 신인왕 등극",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWHhkRDNTQjgzWVNscVVnTXRDcmNramRrUFNDYzhaUFUwOTNjWGlqUTlxSlJJLXNkMm5wWmc1Y1hsbktjY2FkSzgwWW5EbmFXYnExb21iUTFkdGhZM2dUX0VPeWU3UmRyZVhTX0swalFUUGlBU3c?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:34:05+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "[Фото] Сон Чжонбам из FC Seoul — лауреат награды лучшему новичку",
@@ -6513,6 +6585,15 @@
 "lang": "en",
 "date": "2026-12-07T14:40:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "'FC서울 잔류하나요' 김기동 감독 직접 답했다 \"오랫동안 지휘봉 잡고 싶다... 의견 좁히는 중\" [광장동 현장]",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10TTFrZVpteXkwTGl0TklZcXNTQlNnRFdCOHJSTVY0SlZhRkdlakZHemgtYjBYdm1PX0s2ZnFFWjZCckhBZ3QwWi1mZmxubUE0UUJ0elc5Wm9WUTNBdGI4NTZaaVNKblk2SktyLXh4N2wwcjloclE?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T14:37:50+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "'FC서울 잔류하나요' 김기동 감독 직접 답했다 \"오랫동안 지휘봉 잡고 싶다... 의견 좁히는 중\" [광장동 현장]",
@@ -12675,6 +12756,15 @@
 "lang": "ko",
 "date": "2026-11-28T19:32:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC서울 우승 파티서 안도의 한숨 쉰 김기동 감독 \"약속 지켰다\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ef06b88d944e985a47b8346bdb3e5&url=https%3a%2f%2fwww.yna.co.kr%2fview%2fAKR20261128045000007&c=6434937731541232716&mkt=en-us",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-28T19:01:00+09:00",
+"found": "2026-12-14T04:22:20+09:00"
 },
 {
 "title": "FC Seoul celebrates first K League 1 title in 10 years and targets eighth",
