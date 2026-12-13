@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T20:31:50+09:00",
+"updated": "2026-12-13T22:35:38+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -132,6 +132,15 @@
 "lang": "fr",
 "date": "2026-12-13T08:21:43+09:00",
 "found": "2026-12-13T09:16:04+09:00"
+},
+{
+"title": "K League Tembus 3 Juta Penonton untuk Keempat Kali Berturut-turut, tetapi Rata-rata Kasta Teratas Turun di Bawah 10.000",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SY3hLVXFRZWJjcFNDRHNyb09PdmpBeEEzNEphOGUyODA3S0F4eHFOUDZrNlRTR2pJOUJWRm45QkhkdEFtYk1qaU5YUmwtcmFENHFwWS1aOA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T08:17:00+09:00",
+"found": "2026-12-13T22:35:38+09:00"
 },
 {
 "title": "[프로축구결산] ①서울, 10년 만의 대관식…수원 형제는 나란히 1부로",
@@ -627,6 +636,15 @@
 "lang": "id",
 "date": "2026-12-12T12:41:35+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "Persib Bandung Tunggu Lawan di Babak 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vNTJKbk1xTEg5MXA2cDF4VVFIaF9DbThIOFVleHVuUVJ5Q3hNeGxaSUQ5dEppOTVhLWxIbmllT2RKVVo0czRUSFpDZ1FJeG9IZklIMDlyVEVNWUdiUWd5Yk95b0g?oc=5",
+"source": "Demokratis.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T12:41:30+09:00",
+"found": "2026-12-13T22:35:38+09:00"
 },
 {
 "title": "Persib Bandung Masuk Pot 1 Jelang Pengundian 16 Besar ACL Two",
@@ -2292,6 +2310,15 @@
 "lang": "de",
 "date": "2026-12-09T18:17:44+09:00",
 "found": "2026-12-11T14:51:28+09:00"
+},
+{
+"title": "Análise de Jogos com IA: Ittihad Alexandria x ENPPI | All Football",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PVEdTSWJOQzBDUnBXUnlWNm51TWFiMzBIWDhrd2xhaUVvbVNDVExvY0g0ekswMEVQcWtxNDgxRVNJVXU0b0xPZ1RTQ0wzQmJBTGdBSHBwR3hSMGlXQ3l6Vw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T18:17:17+09:00",
+"found": "2026-12-13T22:35:38+09:00"
 },
 {
 "title": "نتيجة التنس Nuno Borges ضد Felix Auger-Aliassime (3-6 6-3 3-6) والمجموعات | ATP Tour",
