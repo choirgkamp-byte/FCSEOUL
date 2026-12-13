@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-14T00:20:09+09:00",
+"updated": "2026-12-14T02:19:10+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "“FC서울 복귀보다 유럽 복귀 열망” 브라질 도전기 대실패로 끝났는데…린가드 꿈은 여전히 크다",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xWTlqS2NBTzVFX0xvcVNEUUp5WkxJa2xlU0kwYkFpa0szQUdPb3hNbndwM2pCQzJhTGRDcHhoOGFwc252LVQ3STZYa1RZa1dRb0VuUE1YQ2N3VzBZRVhvTVNQc3dMa25vLW16TDI2UnB6QQ?oc=5",
+"source": "포포투",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T01:15:00+09:00",
+"found": "2026-12-14T02:19:10+09:00"
+},
+{
+"title": "プロ野球・バレー・バスケは観客増、Kリーグ1だけ減少",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RYTdRWUFyQVNmeVB1bThvbDREQUFpcVFlYnpaVzhBVGFlb0FfRllUR3RpUTFpTGlTUWdpanVoX3h2a1JLclotLWs0bXlsZ0ZLcWZTVjdHMEFSWEppSXJNTm1MbklSaWNTZG5ac1Mxdk15b1AyQXhjVWpEaldVT28?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T00:42:00+09:00",
+"found": "2026-12-14T02:19:10+09:00"
+},
 {
 "title": "Suporter Persib Bandung Pilih Mana? 2 Pemain Berlabel Timnas Montenegro Masuk Lis Beli Pangeran Biru",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmFRQmF6cjZFZlAwV2pSMUh6Y0xadkdEQ2hZY0oyZ2Y4Y3o2clpfeGJlLVIzNWg3R3A2R2MtOXgwUV9OclNOQTJuNEVYeWJSMVBRb3NsczRrcmJOOUM0TFdEQTZDZER2VTFvUUFqWGEwSDNzdUJTcE1TYk9EVlVlTWxlYjhBWHlyNDJCWG9qelhITDA1bjg5WkdNaFRhaVA1MnNwNzhwRG9XUUxFdVBEV3BmZWktdU85T1g5TGxXMkJmTW5veVJiOUl5LXU1NkU2ZWtrclc3RDFTems?oc=5",
@@ -249,6 +267,15 @@
 "lang": "zh",
 "date": "2026-12-12T21:50:00+09:00",
 "found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "AFC Tetapkan Jadwal Drawing 16 Besar ACL Two, Persib Masuk Pot 1",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWd2cldZRldaS1pvR2R5QUVlQ2tmS0lia25kWC1ZeVBHc3JhOVBMNmVlRndjWFVQWFFscTBPNVpsdmlnRXJRc0Z2ZkdhRWM2V2I0YzU1R0F3RVRHSV9KMTFqMnJ0RlVNbE1UM2xIUWIyZTVjTElTRC1VdHI2QjJaUEo1bDdCZkZqYnc4UXBkNWVCcV9EVWZYN05iVEhWMXpDbWI2RNIBqgFBVV95cUxOczBlN1BSM2VCRUMxRE9OV3EwaGtFQ2VhZ1JIMVBVNXA0WHdjSC1WZjNVWFRfQXNRVTBBZG1JQUVVbkhJLTFkMUNZMVh4SGRUajd0WDhNRFRhMjZLRHNVdUJEZl8tMHlwYU53ZHJHQmdMMkFvc3BTVmtIaVZ6amZyNmwzWDhVNjVtQ3A4R0JUdGtkVnJpeU9BS3g0dFhHQlp6ejhWRXB1SUhQdw?oc=5",
+"source": "Republik Bobotoh",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T21:36:17+09:00",
+"found": "2026-12-14T02:19:10+09:00"
 },
 {
 "title": "艾德爾加時逆轉舊主 光州FC保級成功_足球新聞",
@@ -996,6 +1023,15 @@
 "lang": "id",
 "date": "2026-12-11T18:00:00+09:00",
 "found": "2026-12-12T08:20:19+09:00"
+},
+{
+"title": "Persib Bandung entra al Bombo 1 del sorteo de octavos de la ACL 2 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4V1c3SUxheGxFRWZJNFVCaDlwQlBRdE5ybUxZQ0VFVzltWXFONTQ3Sm9XNGNHdzdjRFlCZ3lVSzY2UDNxMldEaG1aUUdjLXM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-11T17:51:00+09:00",
+"found": "2026-12-14T02:19:10+09:00"
 },
 {
 "title": "Bocoran Gebrakan Igor Tolic untuk Persib Bandung Paruh Musim: 2 Identitas Mulai Terkuak, Bobotoh Cek",
