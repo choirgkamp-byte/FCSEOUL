@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T09:16:04+09:00",
+"updated": "2026-12-13T11:00:34+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcWp6ZFNvYnotME50ZHlvU1pDRTJpekl4clRabUNiRWRCLXRHd0lKN19UaHlmQXIxSG9FSTJ1YndNMURvN0NyTEd5aWd5YW5JUzEtYllwY3o4ZXpuU2Q0UFNKZ0tFM1E?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T10:18:00+09:00",
+"found": "2026-12-13T11:00:34+09:00"
+},
 {
 "title": "Ikromzhon Alibaev : statistiques, buts et transferts | Yalla Shoot",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CTTdoTEg4TnJFRW51UUpTSml3UkprZE94SFFuU1VhOGNuM216V0t6MVlkbXVJNjdvYnBKa0Q5ZjdjYzc4Tm8tLTYtWW9PLW1GSHBXdHkzSGdfczBheFFmQ09ERm1ldWFUSXZJ?oc=5",
@@ -152,6 +161,15 @@
 "found": "2026-12-13T06:17:40+09:00"
 },
 {
+"title": "FCソウル 対 仁川ユナイテッドFC ハイライト・ゴール・試合統計（3-1）| All Football",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VLXBBM1RLNlJteERienJFdHBZelJHV1QzY09hbDJVZG8zeDEtWXdjVDNPdXNmN2EwUm91ZURCOGFNVVU4Q0M1R2Z1SHRFZkFLTUViX0xRRW5fZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T21:07:06+09:00",
+"found": "2026-12-13T11:00:34+09:00"
+},
+{
 "title": "“FC서울 영입 관심” 린가드 전격 K리그 복귀? 브라질 현지 보도...하지만 선수 마음이",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1db9f4892d45da835a866fe5e1c707&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EC%2598%2581%25EC%259E%2585-%25EA%25B4%2580%25EC%258B%25AC-%25EB%25A6%25B0%25EA%25B0%2580%25EB%2593%259C-%25EC%25A0%2584%25EA%25B2%25A9-k%25EB%25A6%25AC%25EA%25B7%25B8-%25EB%25B3%25B5%25EA%25B7%2580-%25EB%25B8%258C%25EB%259D%25BC%25EC%25A7%2588-%25ED%2598%2584%25EC%25A7%2580-%25EB%25B3%25B4%25EB%258F%2584-%25ED%2595%2598%25EC%25A7%2580%25EB%25A7%258C-%25EC%2584%25A0%25EC%2588%2598-%25EB%25A7%2588%25EC%259D%258C%25EC%259D%25B4%2far-AA2jpW4k&c=12940212756618455349&mkt=en-us",
 "source": "스포츠조선 on MSN",
@@ -222,6 +240,15 @@
 "lang": "ja",
 "date": "2026-12-12T18:54:26+09:00",
 "found": "2026-12-13T06:17:40+09:00"
+},
+{
+"title": "16 Besar ACL 2 Persib Bandung: Bertemu Lawan Relatif Mudah Buka Kans Maung Bandung Melaju ke Babak 8 Besar",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUXd1RHdiOUVHb01KSEYyeXRQZkZEc2ZKTTZyYWU5Ynh3V05pTjR4ckVSb2lSa01ReVR5NlZvYktLZmZROEdHUS0zdEdwNXFPQ2lGZURVWXlINVdfQndSQS0tT2g5RXRMcWJtdnJIYTNPUXBwZlE1RENsUmhwTWJJcUp2RE9ISEEtdGFpUld5aEdqbzRjcUV2S0lCWkxQRHlSNndTa1lrd2FrWDRhZTRWTi05QnEyVC1CTENJaTF3aVhNMkk0V29QdUVIc1NsYk9fZmd1bHVTWTU1eFNwcDdB?oc=5",
+"source": "harian fajar",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T18:52:48+09:00",
+"found": "2026-12-13T11:00:34+09:00"
 },
 {
 "title": "Persib Bandung Sapu Bersih Grup E ACL 2 Usai Tekuk Viettel FC 1-0",
@@ -1563,6 +1590,15 @@
 "lang": "id",
 "date": "2026-12-10T14:09:02+09:00",
 "found": "2026-12-10T15:57:46+09:00"
+},
+{
+"title": "LINK Live Streaming Lion City Sailors vs Persib Bandung: Jadwal dan Siaran TV",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdlJYQmE3ZWRmcGNrbHVjcjZDSDVTSi1Db25QNUtXNWc3Sjl4Yi1tZThiZFRqNjJUbmZkUVZuUGZ2RkhVR1VzTmRjYTZCeHRPTDF5SDNxOUNGTVBQOE1hZTFmUVZOTDAwelFRblY3QUQybkM1ZGx1MlBiWktlNWltQkt2VE5WeDluWUxsSG1XdzhLbTk0Q0kxdGUyVU5waDE5Wm5WdE9kSnJmanhhOXkydk0zdnpJTFdCR29oU1NCZ244SEZMU0pSXzRWONIBywFBVV95cUxPdlJYQmE3ZWRmcGNrbHVjcjZDSDVTSi1Db25QNUtXNWc3Sjl4Yi1tZThiZFRqNjJUbmZkUVZuUGZ2RkhVR1VzTmRjYTZCeHRPTDF5SDNxOUNGTVBQOE1hZTFmUVZOTDAwelFRblY3QUQybkM1ZGx1MlBiWktlNWltQkt2VE5WeDluWUxsSG1XdzhLbTk0Q0kxdGUyVU5waDE5Wm5WdE9kSnJmanhhOXkydk0zdnpJTFdCR29oU1NCZ244SEZMU0pSXzRWOA?oc=5",
+"source": "Radar Pati",
+"type": "news",
+"lang": "id",
+"date": "2026-12-10T13:54:27+09:00",
+"found": "2026-12-13T11:00:34+09:00"
 },
 {
 "title": "Persib dan Real Madrid Jadi Dua Tim di Dunia yang Sapu Bersih 6 Kemenangan di Kompetisi Antarklub",
