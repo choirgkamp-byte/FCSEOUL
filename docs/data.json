@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T11:00:34+09:00",
+"updated": "2026-12-13T12:55:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Gwangju FC to stay in K League 1 after come-from-behind playoff victory over Seoul E-Land",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXhXMWl6Q0lDWEsyTXF4QkRIbE9YX2tzakVDZ1BTaC1Rd3hKMURwMUdoRWhDZUNpOUxCOWFaZnJvQXdWM2Q2NGl6cEp2OEZCTEdwWU1ZbW90RTFvOG8tbWRuc2R6RWg5T0ZYRlEyTnlUcUtrUXZNQ0l5OEk3TlJVdmM0VGpUTHE0YVd3MWlYekRSbmtYcGdoN1dBM2NvUm5RbWg1STduMEJPaGxqbzVZOWpENzhKSXc2WEpRNmI4ajBPSzBDc01fX1VUbjhYaU02RDk0?oc=5",
+"source": "Korea JoongAng Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-13T12:20:02+09:00",
+"found": "2026-12-13T12:55:20+09:00"
+},
+{
+"title": "Persib Masuk Pot 1 ACL Two, FC Seoul Dicoret, Ini 3 Calon Lawan Maung Bandung",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG96YS10RWdMQ01VU1BTNVc2TEJHQXh4aTJpUmVJOHVBcFNKcXJEQzRMZkpRUGtsb19zRTAyaHRhdEZXZF9YaDdrczhsVm9nMml4TE0yRWZHdWZFY2xFTVZtM2ZRT09RMEhyTlVnTUFrYUFNVFd5WC1pNWRXc2J6UXU2OW83YWJSaUFfXy1MQ3ZUX1lyMWhxWkQ0by0?oc=5",
+"source": "Bukamata.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T11:32:00+09:00",
+"found": "2026-12-13T12:55:20+09:00"
+},
 {
 "title": "지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcWp6ZFNvYnotME50ZHlvU1pDRTJpekl4clRabUNiRWRCLXRHd0lKN19UaHlmQXIxSG9FSTJ1YndNMURvN0NyTEd5aWd5YW5JUzEtYllwY3o4ZXpuU2Q0UFNKZ0tFM1E?oc=5",
@@ -5462,6 +5480,15 @@
 "found": "2026-12-09T09:10:53+09:00"
 },
 {
+"title": "[フォト] ソン・ジョンボム、ハンサム新人王",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BWmdhWC12RzhUdWZlZXVkX0xBY1hWSldDUDJCa2Q4ZEFhWVBPSmFSQmg2QUJkaHFwNXJnbWFzS2g1LTRKUDc0bEpHOENBR3VUTXc4LVpCSy1YUGF5T2UxczJKZkFtbHdla3dvdElXcmhqR1lBamxHWDB3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-07T16:36:47+09:00",
+"found": "2026-12-13T12:55:20+09:00"
+},
+{
 "title": "[Фото] Сон Чжон Бом, красивый новичок-чемпион",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RTkd3Z210V3FtRmJnY3VEUk85X0ZlcEd5b2VRazhscl96VWo1V2J0a3JiUDVPQWVrUzlucTBJRHJlYllvTWM1dTRidE9mcnBpSWMtUVU5WFlDMWFHTUJIREtrVks5bF9CRklKTkF6b25KVU5XaEFqY0hB?oc=5",
 "source": "스타뉴스",
@@ -8072,6 +8099,15 @@
 "lang": "id",
 "date": "2026-12-06T13:50:32+09:00",
 "found": "2026-12-09T20:50:44+09:00"
+},
+{
+"title": "Prediksi Skor Persebaya vs Persib 6 Desember 2026: Kandang Bajul Ijo Jadi Ujian Maung Bandung",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHdTUWxKSllMUU5mR3JsNDFhdV9MNjVOSTNtUzAzRXh3bzcwQnpSd3RMNzRNT094anhMV1V3VW5XSkpKOG9wRVdsdEU5RXZxVUo3Um1GLUIzajFIdkl1S21lT1B1dDZXYXN1X1FhMGkwYzdKMktIbU9OS09Bb1JOYkE2blNjZXdHMEFLVl8wTdIBjgFBVV95cUxQVjJoTWxfVmYwQzcwTUVEOXdyak9mcmh3WExkTGZzX1Y4c0dKZGd6NWhwTzJzOEhtZFNORlZaaHpOcUp5ak1sY3hXWXpoelJJV1hvM3dhTlN1MlZ3dkV2aVFVQS1COUhPZ1Y3c21HYkt3SklmRVFrcW1zYjNFM3I0ZTVVQWI5emFUbXlJZ0tR?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-06T13:48:00+09:00",
+"found": "2026-12-13T12:55:20+09:00"
 },
 {
 "title": "Résultat Tennis Catherine McNally vs Liudmila Samsonova (6-7 4-6) & Sets | Indian Wells Masters",
