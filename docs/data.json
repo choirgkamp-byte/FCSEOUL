@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T12:55:20+09:00",
+"updated": "2026-12-13T15:13:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "光州FC加时2-1逆转首尔E，保住K1席位_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TbFlHdTFtQjB4TGREeV9Md2tna2xJN3F4eTM2ci1qREJNZTBPUThyQ2oyVUI2RDA4Z3o2WHdfVnFyZk9ZQ1lsYktkRWQtQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T13:04:00+09:00",
+"found": "2026-12-13T15:13:56+09:00"
+},
+{
 "title": "Gwangju FC to stay in K League 1 after come-from-behind playoff victory over Seoul E-Land",
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXhXMWl6Q0lDWEsyTXF4QkRIbE9YX2tzakVDZ1BTaC1Rd3hKMURwMUdoRWhDZUNpOUxCOWFaZnJvQXdWM2Q2NGl6cEp2OEZCTEdwWU1ZbW90RTFvOG8tbWRuc2R6RWg5T0ZYRlEyTnlUcUtrUXZNQ0l5OEk3TlJVdmM0VGpUTHE0YVd3MWlYekRSbmtYcGdoN1dBM2NvUm5RbWg1STduMEJPaGxqbzVZOWpENzhKSXc2WEpRNmI4ajBPSzBDc01fX1VUbjhYaU02RDk0?oc=5",
 "source": "Korea JoongAng Daily",
@@ -60,6 +69,15 @@
 "lang": "ko",
 "date": "2026-12-13T10:18:00+09:00",
 "found": "2026-12-13T11:00:34+09:00"
+},
+{
+"title": "Cek RCTI Hari Ini: Monchengladbach vs Frankfurt, Terikat Janji Eps 244, Ketika Hujan Pergi dari Musim Panas",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQWtxVWU5dUZELXFpM05MQWxLMXNWM3FIMThNbW85Z3lMX1RWN1VWUlFBMHA2QXAwZDVLTmM0QlNsNFkydDVMMnI2X3dUTWhkM1M5YUhTRW85bEc2VkRsaGVEd1dOYy1icnBSYkpPYjdIdURid2J1LUEyYjJlNkhNeThub2VOZWlRYUY5WUJVRTNJS0lwaUp4TkNJT3hRR3lscWNDZGJvRWZ2QnNvLUt0VGVRMkU4a0xSSS03UEVqLTBRRVl0bTVlbE1MOFVtVlBqUUQtbTZnRkJBcDhtSDFISDlhV0gySktaRDVLOGJsNlFyQURNVGtHb3B5bGFEOUIyOHc?oc=5",
+"source": "Zona Priangan",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T08:28:15+09:00",
+"found": "2026-12-13T15:13:56+09:00"
 },
 {
 "title": "Ikromzhon Alibaev : statistiques, buts et transferts | Yalla Shoot",
@@ -213,6 +231,15 @@
 "lang": "ar",
 "date": "2026-12-12T20:26:31+09:00",
 "found": "2026-12-13T09:16:04+09:00"
+},
+{
+"title": "AFC Umumkan Jadwal Drawing 16 Besar dan 3 Calon Lawan Persib Bandung",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUllLVVkand6X2dueEg3REdIVlN0S0tqQzhLTmQ3b0lOSTBONkxMNTBIaGVLS0RUVk1RUjVaMTF2eU9hSXRUTC1FS01pRFNPZHV3VzUwYk55SlEtdXJUcVdDUEtPZElTVG1tRVN2YTVJeFY3aFRFRUJyUjlZOTlUcGZFdjNhUncydmRncmJyWjVfM1phdzM4WWhNelZwdjlCUEJj?oc=5",
+"source": "Hasanah.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T19:47:00+09:00",
+"found": "2026-12-13T15:13:56+09:00"
 },
 {
 "title": "Persib Bandung ชนะครบ 6 นัด 18 คะแนน ลุ้นจับสลาก 16 ทีม ACL Two 17 ธันวาคม",
@@ -744,6 +771,15 @@
 "lang": "es",
 "date": "2026-12-12T02:00:00+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "Persib Bandung Masuk Pot 1 Undian 16 Besar ACL Two 2026/2027 - Indonesians.id",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUpzT21yTHRFQlRpOWotNmJ0djlPZ3haRkhvWGN1bXgyMktYT0FScENPQzZLRkkzZmFwNkliRmJRVXA2eEdmTGhZQWJsUmk4akN2UzE0MDZGNGRDVHNwcG9iT2c4ay1FWU01RUNsMk9ici1ucjduQldLeE9SLUdQdjBVdU1mOUhiSnpQT2EzWVgtYkNKMlFGWWZlZjJNMkQ4aV9sWEF6N2NaczBib21Z0gGvAUFVX3lxTE5RSnNPbXJMdEVCVGk5ai02YnR2OU9neFpGSG9YY3VteDIyS1hPQVJwQ09DNktGSTNmYXA2SWJGYlFVcDZ4R2ZMaFlBYmxSaThqQ3ZTMTQwNkY0ZENUc3Bwb2JPZzhrLUVZTTVFQ2wyT2JyLW5yN25CV0t4T1ItR1B2MFV1TWY5SGJKelBPYTNZWC1iQ0oyUUZZZmVmMk0yRDhpX2xYQXo3Y1pzMGJvbVk?oc=5",
+"source": "Indonesians.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-12T00:32:00+09:00",
+"found": "2026-12-13T15:13:56+09:00"
 },
 {
 "title": "Persib Berada di Pot 1 Drawing 16 Besar ACL Two 2026/2027, Ini Jadwal dan Calon Lawannya",
@@ -1979,6 +2015,15 @@
 "found": "2026-12-10T02:41:48+09:00"
 },
 {
+"title": "Lion City Sailors vs Persib Bandung Shopee Cup 2026 Main Jam Berapa dan Live Dimana? Ini Jadwalnya",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYTBxNVlYeGR3TXZRa3hvajZ3SHJLVmh6N2FFZl82NmtNOVFmRUM2N194QnJHN2VxOU5lRkZYMHhEUE9seUZRSHVYeWk1Q0x6bFJnQzV6ZEZBYzVNVDlWdHd6YTVYdmhBVlJ6R2pzX0R0VldrTDJFajlSX0VIc2NXX1hBWDZyMkZnVWtLWW91NlRqLXBhQkU2SXduLVA4Z05JTzZOa3lnUkpwd3hUUnNvNlNTek53ellndVhOUVFLSk0zZGJUU3Qxa1c3bXZFMjBTSzhpMzQ0WHZhUlFoR2diWThNaVhzVnBzMTJr0gHrAUFVX3lxTE1hMHE1WVh4ZHdNdlFreG9qNndIcktWaHo3YUVmXzY2a005UWZFQzY3X3hCckc3ZXE5TmVGRlgweERQT2x5RlFIdVh5aTVDTHpsUmdDNXpkRkFjNU1UOVZ0d3phNVh2aEFWUnpHanNfRHRWV2tMMkVqOVJfRUhzY1dfWEFYNnIyRmdVa0tZb3U2VGotcGFCRTZJd24tUDhnTklPNk5reWdSSnB3eFRSc282U1N6Tnd6WWd1WE5RUUtKTTNkYlRTdDFrVzdtdkUyMFNLOGkzNDRYdmFSUWhHZ2JZOE1pWHNWcHMxMms?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T20:05:02+09:00",
+"found": "2026-12-13T15:13:56+09:00"
+},
+{
 "title": "Rating Gu Sung Yun FC 27: 68 OVR, Statistik & Gaya Bermain | All Football",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03U00wYWhrbGlaREU5N0drVzNRMTVCLW9zLUZoUTBfaHpZWkhjLVpFdmRRY0V6WkdtMmtYaUM0R0FQd25lODNwTTUxM2ZiQ3Rvc01DOGc2dkZjSG12aEZMN044dnZjTmpT?oc=5",
 "source": "懂球帝",
@@ -2580,6 +2625,15 @@
 "lang": "id",
 "date": "2026-12-09T10:28:15+09:00",
 "found": "2026-12-09T14:47:13+09:00"
+},
+{
+"title": "Klasemen Al Nassr vs Al Gharafa : Al Nassr Naik ke Peringkat Empat",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU25GcmhGeXFHTGtEdHlLTks0SlBsQmV4SG5FSXhDNHp0Uzdsbl9QS0xkZVdDNW9iV1U1aXFHRS1RRXpYN3l5LXppckdIUlh4RUI3LXBBTXNORFJMaW1EQVI5ZUQ1N1lPeG0xT3d6dTFuaE5IdnZlTEx2eEdMWkZ5M0NqVlRHa0V2OE93SW9sNjNJbXIzalc0T2EtU2dwLWhubVUyVndIOVhtZjVnRTdN?oc=5",
+"source": "Media Indonesia",
+"type": "news",
+"lang": "id",
+"date": "2026-12-09T09:45:00+09:00",
+"found": "2026-12-13T15:13:56+09:00"
 },
 {
 "title": "FC서울 10년 만에 우승 시즌…관중 1위·굿즈 ‘품절 대란’",
@@ -5435,6 +5489,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Ảnh] Kim Ki-dong, nhận giải thưởng Huấn luyện viên",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdUpmeTVQc3JqOGxwWElTdTFXYjBKX1VfX3VmNDY0RWZWWnVjaG81Q09RTGRiS2RfemdOdE1Va3JWZE11RVVvZVMwdDltWEFvekhIazVDMURIUnp6VE4tTHZtcGJLYTBIdnNkeFpyck1uQ1lOVDZPeld3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-07T16:39:03+09:00",
+"found": "2026-12-13T15:13:56+09:00"
+},
+{
 "title": "[Фото] Ким Ки Дон получил награду тренеру года",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBncDdJRE5yTXhCeVBTa2RWWWNkdXVRQmxoSF9XMWlsYWlsZ1UxVUdjTDJPd0xkdDZaek9FcHVhXzhmTXhrN0F4c3FsVEMtMGtlVmoxRUhYQ2Y4MmIzSFgxRHRzTFhZb1BFbWxpeXR3SU1wblJtMFlmNW5B?oc=5",
 "source": "스타뉴스",
@@ -7397,6 +7460,15 @@
 "lang": "zh",
 "date": "2026-12-06T19:19:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Sun-hong Hwang leads Daejeon Hana Citizen to second straight K League 1 runner-up finish",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTWp1RmltUWZIdTRLbWRiRFJGUmU1WV9pYjRXX1YxWl9ocmk0MXRfc092NURQbjJYUlp0cUJCYTBaU2VtQk5mUkhCRUxhS2c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-06T19:04:00+09:00",
+"found": "2026-12-13T15:13:56+09:00"
 },
 {
 "title": "大田逆转获亚军 江原创历史连续三季进亚冠_足球新闻",
