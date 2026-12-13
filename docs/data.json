@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T17:13:18+09:00",
+"updated": "2026-12-13T18:55:01+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Drawing 16 Besar ACL 2 2026/2027: Ini 3 Calon Lawan Persib Bandung, Ada Wakil Thailand dan China",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0N5ZzMxMC03YThBaXBJaW5RbnZidWFieVVHZHZKYXVWeGNiaXFlUUw0aXlON0tMZlU4d2l0UTNMZ0pXWmNkT0lXTnlFdWphYmZHai1ha0N2Y2FvMk1TWmI2SzYxWmFJVE1YMzZ6c2xYZ2ZFOFM4ZTJMU29lZnF5dXN4UEZQSEhaVkNuanhCS29UWl9WVDBDbFZuLWpiU1k0NG92Q2pqbDdpTXpjT0Y2NzQ3dHZ2SFU2Mlg4S2t2TTdXanRsUGR0Ujg5ZUdBS0duOVpuZjV6cXpXVWJ6T1R2dmpyQlNLTTRw?oc=5",
+"source": "Galamedia News",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T17:26:00+09:00",
+"found": "2026-12-13T18:55:01+09:00"
+},
+{
+"title": "Suwon's Return and Bento Arrival Set to Lift K League",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlJzNzBZbDU0NV9EemFUVkoxNHRETkpnLVJmUU5TV0cwT2J3cmZGX1gxZ1VXVnFFdENxbEhyMHotZEIycWhxNWhGOEdlR2tlaDVPZXI2bVMyUm4tUW81LS15aVp2Uy1SczRmTjYyckZqb1ZlTjFfQUZhdnIzVnl0LTlwdWphR0c2alVaSENYcVVScmFTMDZ5NQ?oc=5",
+"source": "Seoul Economic Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-13T16:41:11+09:00",
+"found": "2026-12-13T18:55:01+09:00"
+},
+{
+"title": "Gwangju ile Seoul E-Land, K League 1'in son bileti için 12 Aralık'ta karşılaşacak",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVVh0YVRzNlltWC1qMlFUMGpxMW5pTDdDWXN2ZmZTVjhSM2VmcGM2aXdvNzNRVVJ4UHE0NmprUGw0M053ai1FRlRsLVZ5UW8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-13T16:19:04+09:00",
+"found": "2026-12-13T18:55:01+09:00"
+},
 {
 "title": "光州FC加时2-1逆转首尔E，保住K1席位_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TbFlHdTFtQjB4TGREeV9Md2tna2xJN3F4eTM2ci1qREJNZTBPUThyQ2oyVUI2RDA4Z3o2WHdfVnFyZk9ZQ1lsYktkRWQtQQ?oc=5",
@@ -114,6 +141,15 @@
 "lang": "pt",
 "date": "2026-12-13T04:45:00+09:00",
 "found": "2026-12-13T06:17:40+09:00"
+},
+{
+"title": "Gwangju FC beat Seoul E-Land 2-1 in extra time to stay in K League 1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HcUlpNWtpQlVTbmU1YVdJcy1qUENGeGRUVXd3WHRiMmNkOG5WSzRtVVlNMlhoLXlYZ3JjWVNWMmZmbXNwOVU2UF9GMFYteGs?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-13T03:53:00+09:00",
+"found": "2026-12-13T18:55:01+09:00"
 },
 {
 "title": "28场不胜到附加赛上岸：光州保级路_足球新闻",
@@ -5343,6 +5379,15 @@
 "lang": "ru",
 "date": "2026-12-07T16:41:19+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Photo] K League 1 Best XI MF Lee Dong-gyeong",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzZnbEZfZmdNNUxDc3RTbnNsaldnZHBBMlM3RXVFbHNBYVNGcFBVeVlSSUdqcnRydVFPR1lzSVFUdlFnZHhvME5VWEotX1c2OHNpX0p3Z2dKR1FhMWNTckZyRVFjWEQ0MmZQTDJ5VEdXNmpuMWU1Z0cxcWUzejdUX3BYMNIBlwFBVV95cUxNYl9KQ0VwQ2FuRFYwdlEyemhwWmoyZ2NzaDBNcDZKWURwTmQyWElZZC1uQlRkYjdKdUVRT1JrZXJjQ1dyN1pLdUxKa19aMkZMQkFqQTFyU1h3YW5pQlRRek9DQktSV2Jyc3FYZFFNMGJMU2t6akQyeGw1S2NfWmVWNGpKU2dzSmlUSlJQdFRrZU1aZzFhQVBR?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:41:00+09:00",
+"found": "2026-12-13T18:55:01+09:00"
 },
 {
 "title": "[Photo] K League 1 Best XI Babet’s smile",
