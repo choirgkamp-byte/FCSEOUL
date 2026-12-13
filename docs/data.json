@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-13T22:35:38+09:00",
+"updated": "2026-12-14T00:20:09+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Suporter Persib Bandung Pilih Mana? 2 Pemain Berlabel Timnas Montenegro Masuk Lis Beli Pangeran Biru",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmFRQmF6cjZFZlAwV2pSMUh6Y0xadkdEQ2hZY0oyZ2Y4Y3o2clpfeGJlLVIzNWg3R3A2R2MtOXgwUV9OclNOQTJuNEVYeWJSMVBRb3NsczRrcmJOOUM0TFdEQTZDZER2VTFvUUFqWGEwSDNzdUJTcE1TYk9EVlVlTWxlYjhBWHlyNDJCWG9qelhITDA1bjg5WkdNaFRhaVA1MnNwNzhwRG9XUUxFdVBEV3BmZWktdU85T1g5TGxXMkJmTW5veVJiOUl5LXU1NkU2ZWtrclc3RDFTems?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T23:36:28+09:00",
+"found": "2026-12-14T00:20:09+09:00"
+},
+{
+"title": "首尔E弃将艾德希尔倒戈，助光州保级成功_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CXzZNRmhZRlYyZ1FyYXVzR0JqalJhREVrZ2JrMEg2dk5teXBwY09TOEppV1IwdE9qLVozY2NwNnAtUHRXTWd4ZjAwcnNrUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T23:21:00+09:00",
+"found": "2026-12-14T00:20:09+09:00"
+},
 {
 "title": "林加德巴西失意 首尔有意免签带回_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54NHY1Q1NzeUhuY2VKbTB5UmgzQ2FkQ2xjT2V2Y1VlZHpmU01vNUg5WXJWVHlMNXVOSzZnRW1tSUkxb2ZEb2dTcHZ0aG9fUQ?oc=5",
@@ -96,6 +114,15 @@
 "lang": "id",
 "date": "2026-12-13T11:32:00+09:00",
 "found": "2026-12-13T12:55:20+09:00"
+},
+{
+"title": "지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LUltNTh3ZUI1TVVVNHh1ZzIxYXhjMkZWVnhfOWlNeE1EWFVnNElTaXBlM1o1UDJvbnhEc285d1kwRzV0N2ZVYktyY2ctVjRPanNXZzY0aTJvN2_SAWBBVV95cUxNMm1LWVVoSjlzSTdTeEFWMnFOYjlmRHZFOWF1N0Z6NGNzdDhvZHU1X2Q4YkhpalMzc2VfYWRVd3pLRTV2N1lBY0lNS1djSVNwdnZHTnF5a2hocG5pQmdJUFA?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T10:18:58+09:00",
+"found": "2026-12-14T00:20:09+09:00"
 },
 {
 "title": "지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존",
@@ -222,6 +249,15 @@
 "lang": "zh",
 "date": "2026-12-12T21:50:00+09:00",
 "found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "艾德爾加時逆轉舊主 光州FC保級成功_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KX3RmdDRpYU55c3BhLVNYMVcxRHNoaXMtMjI2X2pZbVFXNFVUTnB4b3hiVjcyd05sQUlMSjlscGdUQzhnWm1saUt2aXFiMmprR3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T21:36:00+09:00",
+"found": "2026-12-14T00:20:09+09:00"
 },
 {
 "title": "FC서울 떠난 선택이 맞았나…'옵션 달성 대실패' 린가드, 브라질 생활도 끝이 보인다 → 9개월 동안 2골 1도움 추락",
@@ -852,6 +888,15 @@
 "lang": "es",
 "date": "2026-12-12T02:00:00+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "Persib Bandung in Topf 1 bei Auslosung des ACL-Two-Achtelfinals 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51bXZoemtOd3ZLRHprNkNyU1RuMGpOM1dEQ1U5dGJVNXhtVmkzbjJtU0xrZjdjM0l5RElTTk5BRXlFV0xOOFBsRUMyVnJ4cjQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-12T00:51:00+09:00",
+"found": "2026-12-14T00:20:09+09:00"
 },
 {
 "title": "Persib Bandung Masuk Pot 1 Undian 16 Besar ACL Two 2026/2027 - Indonesians.id",
