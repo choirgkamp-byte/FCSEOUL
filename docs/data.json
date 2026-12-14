@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-14T21:53:51+09:00",
+"updated": "2026-12-15T00:04:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -69,6 +69,15 @@
 "lang": "ko",
 "date": "2026-12-14T13:37:00+09:00",
 "found": "2026-12-14T15:00:13+09:00"
+},
+{
+"title": "Super Match · Lịch thi đấu",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bzZwV2V3TVNDVWM1WTItYlk4dWpVMTB3OVVCTHhCeTY3OVd0UE5MNnZoYlp3V21nU19UVDNmTTdCVDQwbWZ0cVdyOUxIY09MTEhUNE1n?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-14T12:35:47+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "FC서울 vs 수원 삼성 '슈퍼매치' 부활→파울루 벤투 K리그 입성…'굿바이' 2026년, 더 기대 모으는 2027년",
@@ -476,6 +485,15 @@
 "found": "2026-12-13T22:35:38+09:00"
 },
 {
+"title": "Dong-gyeong Lee Raih MVP K League Dua Kali Beruntun; Yago Cariello Rebut Sepatu Emas dengan 17 Gol",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RLXdTdlBFZkJoOHBnMXdfMXB0bEJfajFBVGlaWFpwaTlacmNGNUJ1Z3RyaF8yZ28wSEY2R3VNUURpWTV5OU1TMkUyUGNUWFZ1aFhEMXk3aw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-13T08:14:00+09:00",
+"found": "2026-12-15T00:04:58+09:00"
+},
+{
 "title": "[프로축구결산] ④14개팀·슈퍼매치·벤투…더 볼 맛 날 2027 K리그1",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyX29SV1Q1RmtvVkw1RGZoZ3pFbDk5MDRQblVkS2dIZUR0Q2EzT2dZb1RmUmRSdU9JVDFUYS1MTUc3dUlyUGkxRmhoamhzeDBBYW5pMVp3?oc=5",
 "source": "네이트",
@@ -546,6 +564,15 @@
 "lang": "zh",
 "date": "2026-12-13T03:53:00+09:00",
 "found": "2026-12-13T04:23:29+09:00"
+},
+{
+"title": "Il Gwangju FC batte il Seoul E-Land 2-1 ai supplementari e resta in K League 1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bmF6ZzFHWklTaUFmZ2JsNS1kbXRCbjNfMXVPbExQR3VwNDNDZW5ITWgwWnpkRE1MbTFRWXFtUzQ5dTVnbk8xOVBMczgxT0k?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-13T03:52:00+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "광주FC, 서울E랜드 2-1 제압...K리그1 잔류 확정",
@@ -636,6 +663,15 @@
 "lang": "zh",
 "date": "2026-12-12T21:36:00+09:00",
 "found": "2026-12-14T00:20:09+09:00"
+},
+{
+"title": "K League U18 Championship 2026 | All the info, stats, teams and players",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJWFU2UVh4T21WWHdrUWI1SGF1NXNqbFhCVUphNk1Jc1l0dkY0NnczcjBuWGNrVnV5bXQySWFtNFJubS12YlBERU5QSEJJOEZ6Q0xHR0QyejFrSlh5QUIwYnJSWXpDSmVGbWpnZVdiS0w4SGxJZl9vTm9QNlMzdHc?oc=5",
+"source": "BeSoccer Livescore",
+"type": "news",
+"lang": "en",
+"date": "2026-12-12T21:32:54+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "FC서울 떠난 선택이 맞았나…'옵션 달성 대실패' 린가드, 브라질 생활도 끝이 보인다 → 9개월 동안 2골 1도움 추락",
@@ -888,6 +924,15 @@
 "lang": "ko",
 "date": "2026-12-12T16:52:00+09:00",
 "found": "2026-12-12T18:34:04+09:00"
+},
+{
+"title": "광주FC, 서울 이랜드에 연장 2-1 역전승…K리그1 잔류 확정",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUVFicXc1TkhnakxlTTV6RVA3bHc3OTZXOWgtdkRrTTJiZjl3Szc5dUhlZzM5R0g4YkZzWHpCWEM2NmJKVF9CXzdaLXVYT2NjTFA4TTVOQmNKaDd2ZUx4dC1UX2VKRTR5RVlrTU1TcDN0QQ?oc=5",
+"source": "톱스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T16:51:49+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "Liga Champions Dua AFC 2026/2027: Persib Sempurna 18 Poin, Drawing 16 Besar 17 Desember",
@@ -1410,6 +1455,15 @@
 "lang": "id",
 "date": "2026-12-11T23:31:26+09:00",
 "found": "2026-12-12T06:21:15+09:00"
+},
+{
+"title": "Bardsley: \"Con il Park Ji-sung in Corea del Sud non riuscivamo nemmeno a uscire dall'aeroporto\"",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PSDVRQlpqZnVpWHNTaTNIVS1pN2h4QjQyaEg5VnpYQkJ0X3huUDJtb1hPSFo5ZnBIQXc1bG1tZF9hRE9JempOSFFZUHNpNjB2MjZGODFJbw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-11T23:09:00+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "全南ドラゴンズ 対 FCソウル ハイライト・ゴール・試合統計（1-2）| All Football",
@@ -2787,6 +2841,15 @@
 "lang": "ko",
 "date": "2026-12-09T21:13:00+09:00",
 "found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "광주FC, 서울 이랜드와 승강 PO 1차전 1-1…12일 광주서 승부 결정",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DaGlBS3p5clBtbEdRVG1UdFNTejF1UFBxREk0T0xQTGRhbThUbDd6dEhfMFdmWWNtUDBmNHBqT3lybERFUVl6VzRaRGx1RU95V0JjdHpQVFJEbF9pZHpJZTAtNmFyQllMcDZOTUJCNkI1UQ?oc=5",
+"source": "톱스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T21:12:38+09:00",
+"found": "2026-12-15T00:04:58+09:00"
 },
 {
 "title": "광주FC, 서울 이랜드와 1-1 무승부…잔류 승부 2차전으로",
