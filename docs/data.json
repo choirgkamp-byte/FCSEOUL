@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T05:32:36+09:00",
+"updated": "2026-12-15T07:20:39+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "水原三星ブルーウィングス、Kリーグ1復帰へ江原FCのDFカン・ジュンヒョク獲得",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DSXBGNldqa29QM3d5OWR5V0FyV2E1ZHJCR1dSekJiOTZXTHpTT3BZcFE0U1d6SDZrTzZOdERYLVM3SHdBbGU0WXM5QWY3OUhmbHcxalQ3OA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T20:40:00+09:00",
+"found": "2026-12-15T07:20:39+09:00"
+},
 {
 "title": "申光勳：退役後還不習慣休息，明年該做點什麼？",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ya3pjSHo1YXVMdGNIMk9ZOV9GTnZfVmhGT0xyRVdoZFRCanBNcXFWUmdEc0ZNMHpSOE42S0Nvbks4SU9QR2ZmaTkxQTVRcnZmNHIyWExZOEZwSXM?oc=5",
@@ -987,6 +996,15 @@
 "lang": "ja",
 "date": "2026-12-12T17:03:22+09:00",
 "found": "2026-12-15T05:32:36+09:00"
+},
+{
+"title": "＜サッカー＞韓国1部2年連続MVPイ・ドンギョン、Jリーグ移籍説に「絶対行かない」―中国メディア",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RLVhDOFpmcGxENjYxc1JDd24wU3E0SS0tdTN5MEUyUWJzNjBHcVh5MURMNkNMeFZGWG5YX29TMFpzVzhIRVhLR3l1cWJOYll6SjNyNW9KU3E2aWtoWi1wQnIwNzJYczA5?oc=5",
+"source": "Record China",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T17:00:01+09:00",
+"found": "2026-12-15T07:20:39+09:00"
 },
 {
 "title": "'연장 승부서 뒤집었다' 광주FC, 서울이랜드에 2-1 짜릿한 역전승···K리그1 잔류 성공",
@@ -3147,6 +3165,15 @@
 "lang": "vi",
 "date": "2026-12-09T19:08:00+09:00",
 "found": "2026-12-09T20:50:44+09:00"
+},
+{
+"title": "柏レイソル vs ファジアーノ岡山 ライブ配信・ネット中継｜天皇杯を無料視聴・速報 | All Football",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43aXAwMEVlQkZNN0VuNjNPMVhORV8zQ3pVaW9iR01xQlZQajRILXZuLVlCWHp5bUwxOWJqTmNzZ0hYcnVETF8tYWxsOVdWY1hP?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-09T19:00:00+09:00",
+"found": "2026-12-15T07:20:39+09:00"
 },
 {
 "title": "Resultado de Seoul E-Land FC x Gwangju FC: 1–1 — 09/12/2026",
