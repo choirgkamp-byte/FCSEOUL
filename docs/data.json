@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-14T09:09:17+09:00",
+"updated": "2026-12-14T10:52:49+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Persib vs PS Sleman Malam Ini, Igor Tolic Pastikan Maung Bandung Siap Tempur",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFFtVXJtbmhjeG1hUVlMcEFvVkx1YXJPNGVwQ0NEQTk2bE14YktFS05sZy1CUmNzM1VLbmFlWVF5RmpEREg1ZG15OTVxRGxRNlgzQWprYkhKV0lkdm41MGxtTGptWnFySUpHSGJRZkQydVRRNkpBMVI0UGdUVVlzWFhIR21XRElGUXIzN3dham1TRzdPM0tXVnhZQ2dvdE9IRkhoLUxGWWl3XzhXaFBOZ2dKeHZNSDBySGhjSktBcVpRVVU?oc=5",
+"source": "Pikiran-Rakyat.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-14T10:30:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
+"title": "'EPL 리버풀 스타' K리그 입성? 린가드 품었던 \"FC서울 영입 관심\"…'日 축구 간판' 이적 허용 방침→호날두의 알나스르와 경쟁 가능성",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1S0RYY1hYV1ZzMGxtUlN0N0IzN05iMUdEVFpxekNENjFiMDBhQTFoNEtNSU55c3BXSnFMZVgzbUJfZkl5QTQ2VlJmZjVNemRtMTdWWldPcDZ1ZExWcHFfeXVNT21HUUl6MEFTX0lEWnU4dHkwY3g5MU9sZk9pdw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T09:44:22+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
 {
 "title": "Kembali Main di GBLA, Teja Paku Alam Pastikan Persib Siap Kalahkan PSS Sleman",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmhaTlUzVnpZcm1kazloMERBQUFmV0s2UjRhT0t0b0FPN21QcmRPdzZsQll0U1hQY24wS0tsQ2VzUUNkZzRvaEdVbDQ5MnBUbUpYbi1MZHpnRzU3Y3ZiQllyYnR5Z0JWU2d6VWVuSHI2dlRCYi1OZ0FwRmVmZjNKVjlXUVJHZm5STTFzRVBaSXlsZ0JmM0ZvMGxOMGNZU3lVaVcwT1d4OGYzVi1RM2JQbHZRcW5NZTNmOXhKa1BiVGxzUTRuRzVlVTB5MTBkQ292?oc=5",
@@ -114,6 +132,15 @@
 "lang": "zh",
 "date": "2026-12-13T21:52:51+09:00",
 "found": "2026-12-14T04:22:20+09:00"
+},
+{
+"title": "光州逆轉首爾Eland保級 2026賽季K聯賽落幕_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NWZMcVJFYmY4QlphS0N5dkExVDFVVTdUZmp5YWIxdXVqREVzcFY1NHZEaUhqV3NKYXQ5TThFZEE5dlNERk9tZEhjVVU4NGRzLWc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T20:36:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "林加德巴西失意 首尔有意免签带回_足球新闻",
@@ -278,6 +305,15 @@
 "found": "2026-12-13T04:23:29+09:00"
 },
 {
+"title": "Resultado de Gwangju FC x Seoul E-Land FC: 2–1 (prorrogação) — 12/12/2026",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUhjVldnbS1fclNNYjhqX2JCZXpoTElpZzlMZC1zRFd6Tl9fekJfcXFoZmNxX1hCRHl2VURQc1RwaVJxM01sMDJsMWZ6OUF2UTJiRFdLanJlNTdyN3dZelhidEkySzloRU1ZM3ZxZnkwaVF2a0RhYVFoZElxZldQbzdvR2VRUnc?oc=5",
+"source": "ApostaganhaBR",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-13T02:12:46+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
 "title": "하이라이트 FC 서울 대 인천 유나이티드: FC 서울 3-1 인천 유나이티드, 골 장면과 주요 장면 | All Football",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03enVlV3lqVHdxblJaREdYTXRudkluQ0U0eS04Y0NBdGl5X1JwR1ZfaTZlY1JRNHp2cTZaMy1sczhyVDVrYUZIQUlWWFpNX2JhNUNjMUZldi1MQQ?oc=5",
 "source": "懂球帝",
@@ -285,6 +321,15 @@
 "lang": "ko",
 "date": "2026-12-13T01:00:08+09:00",
 "found": "2026-12-13T08:08:38+09:00"
+},
+{
+"title": "광주FC, 서울E 꺾고 K리그1 잔류 성공",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FQkZ5QzdaS3dyeWpRU1lISUoxNldkUFp3NWFFUjJCN0dnSFY2QXIxclRsNHoteVUzWmNGZzFXeVJJcW1tcG1HbVhOa1FlTWI5emwydldPY25GUEk3a1lFXzZaUTl6UmtqYmwwQm5WZ2ZYTjdh?oc=5",
+"source": "아시아뉴스통신",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T00:00:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "'120분 혈투 끝에 기적의 생존' 광주FC, 서울 이랜드에 2-1 극적 역전승...K리그1 잔류 성공",
@@ -521,6 +566,15 @@
 "found": "2026-12-12T18:34:04+09:00"
 },
 {
+"title": "光州FC加時2-1逆轉首爾E，總分3-2保級成功_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oUXJ5dFJ2QVZ0dEpUelhKSDJLWWUwcm9LTUdHOThlMzBQSkJZWUhmODQta2ZVMlBsMWE0aTIweERieDh0RnpiTHhMMEFHWlhDY3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T17:05:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
 "title": "光州FC加时2-1逆转首尔E，总分3-2保级成功_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80dDl5djlHdDFyQU1Zck1TMW9wMHVJenl0YnVuZU52ekpzTHNJZ2Z2dFNZLWRNVmpJYTRMTmM5aGhkZ0NKQTNtTU9jd0l5dw?oc=5",
 "source": "懂球帝",
@@ -744,6 +798,15 @@
 "lang": "id",
 "date": "2026-12-12T12:48:09+09:00",
 "found": "2026-12-12T14:41:15+09:00"
+},
+{
+"title": "린가드, 결국 韓 복귀? \"이미 한국 구단의 오퍼 받아\"…브라질 매체, \"FC서울 관심 감사하나, 유럽 진출 최우선으로 생각\"",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41T3dpd1MzU2FjcmhBNmNxVkFfQloxWXVGRHNJZnpBdTE2bVJzeVBsOXY4bXZRaldhZFFNNklwRFF6VEpUTFg2UWRxa0pScU1tQkJPYjlxNDNEb3Y5?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T12:47:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "Persib Bandung Tunggu Lawan di Babak 16 Besar ACL Two 2026",
@@ -2382,6 +2445,15 @@
 "lang": "vi",
 "date": "2026-12-09T19:08:00+09:00",
 "found": "2026-12-09T20:50:44+09:00"
+},
+{
+"title": "Resultado de Seoul E-Land FC x Gwangju FC: 1–1 — 09/12/2026",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmJ3V2YzX1c0ZFN0Zzc1QXNaTmVNRzdsbWpEUlRMS0FQLVZtWWxDTXlxVDN3aUx2T1ZUc0Y0d1BERGxSamprSDQ3ZnVtZ1NrYXJLcnRQSHhLWjVtc3NuNEx3MUhfRmtGSDRKdlZlX2ZWMndOR2p3MHVodXZOVjVleXdXMElBQms?oc=5",
+"source": "ApostaganhaBR",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-09T19:00:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "ソウルイーランドFC 対 光州FC 試合結果・スコア（1-1）｜スタメン・順位・スタッツ・Kリーグ1",
@@ -4301,6 +4373,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[포토] K리그1 베스트11을 수상한 FC서울의 최준",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pM195U1hUVElJRjdfcFpmcnUta1cyUmJNaHh3VmlLcjVfR2VOOURGRFBnbXBwNWR5LXVzVmVlaUlQNm9QWHFRWXg4aHhZRkxFZDlGQlBfOTdia1NxWUI2MUVwZnoyMjBESnBSUHpBTHI?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T23:28:48+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
 "title": "[포토] K리그1 베스트11을 수상한 FC서울의 바베츠",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SOG9BVmpaLWdmWVVpUnhqTS02Q1VhUUE0eXFnRGlQRzFGUkRnb0ZKMHU5UEhKUjViSVNkQ29pbFE4eVBVR1dYaUFBYXVBaHUzdEl5RXRwN0tqbXlPRlhDNGZhd25tdnVUZ0dPalNTTjU?oc=5",
 "source": "스포르티보 미디어",
@@ -4425,6 +4506,15 @@
 "lang": "en",
 "date": "2026-12-07T21:24:26+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[K리그 시상식] \"부상자 나왔다면 우승 못 했을 것\" FC서울 김기동 감독의 솔직한 고백…구단에 적극적인 투자 요청",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wdS1PcVpGbWlkSWJSSDJXbTIzMEIta1ZoSDREcVE0aDhJR3FyNXd0X3Q2bTMwVGxjVl84MEF6d1hmd0NiNTcxQ056dl9ZSHlhalM2UnZrUzBqOElrZXM5Y1JjbWFKQ1BPaEN5MGZkS0c5ZTVkbkVlUw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T21:21:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "官方：李东炅蝉联K1年度MVP；金基东当选本赛季K1最佳主帅",
@@ -5201,6 +5291,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "[Ảnh] Huấn luyện viên Kim Ki-dong 'Nếu Lee Dong-gyeong và Son Jung-beom cũng ở FC Seoul...'",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xdkE0SS03LUprRENuSEFVLXR1SUNzRVltQm96a1B5eklGc0l2YUtfeHNpNjh3aWlSdXFFTkM5OE9Zby10dkNwVXppcEhncUV4a3dhNXhzb0N0MUtlUGw0d29NSkpIeXduX1kwOGhKNFZ6QWRwRDNmYW1R?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-07T17:09:20+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
 "title": "[포토] 김기동 감독 '이동경과 손정범도 FC서울이라면...'",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxdWhnU1FvNy1BOXc0VTUzZTcyV0hvd3l4Qmh1alBManRkbElMTFp0Uy0zSFM2QUNEOE1RRmxGSFRDT19aT0w5YlVYQVpFcXNXUzAtS3FfZl9uTUJETDZPZi13U2ZYRkNldVZJRk40UzBRY0RaV1E?oc=5",
 "source": "스타뉴스",
@@ -5561,6 +5660,24 @@
 "found": "2026-12-08T18:21:16+09:00"
 },
 {
+"title": "GS25, FC서울 우승 기념품 할인…한정판 상품도 출시",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Hc0d1QlB5UnZTOUd5bWxUR0VYMF9hMkdpaWNtcUZ3ZHhERzMtWnd6enJPUlN2TTgtMnRRWTdqazlnbjhuUHdTVWJuejFPQXUyNUNnY2x4WEZ0eThQVExCM1VJSlpRN3RH?oc=5",
+"source": "문화투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:48:19+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
+"title": "MVP 놓쳤지만… ‘챔피언’ FC서울, 시상식서 두둑한 수확",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kc2RWVTdhMVpibjBBTEpsUHZiS0FPc3VZaG9JaVhIbnFVOEFFVDZ1MXd6TGtYcDdrNXlDanBzNWJVRTZIcjcyV0NtTF9qb2pHcHFRV3RFb2g2cjc4aUNHbjFB?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:45:42+09:00",
+"found": "2026-12-14T10:52:49+09:00"
+},
+{
 "title": "김기동 FC서울 감독, K리그1 감독상 수상",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zbmN2STl3alhoMkFHc2t5a3NyNzNITVByU0lUQjZwNmczNjJ2NG8tQTdHTy1SajlDTTd0S2xncXpGWVRVam1HS2hBNktJLTFuSlVzb0tEVThyYWUyQ0wyRGk1QWEtSlRVSWo1SXdkaEs5WlUtS043TtIBeEFVX3lxTE1zbmN2STl3alhoMkFHc2t5a3NyNzNITVByU0lUQjZwNmczNjJ2NG8tQTdHTy1SajlDTTd0S2xncXpGWVRVam1HS2hBNktJLTFuSlVzb0tEVThyYWUyQ0wyRGk1QWEtSlRVSWo1SXdkaEs5WlUtS043Tg?oc=5",
 "source": "뉴시스",
@@ -5595,6 +5712,15 @@
 "lang": "de",
 "date": "2026-12-07T16:44:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[Photo] Manager Kim Ki-dong, FC Seoul's charge continues",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YcTBuX3BPY0oyN0Q1cXZtQUlLVE42eFRvNzZOVmM2bWFXM0pLX2lXenpkN1FHYUMwMVpaSDdlOEhpczZ0T2l0Q2U5TDBNTkY5T0NwRzUxVzJuUUZNLURET1pRNU9fTWJwcXJXeFRHNnQ4Zkd3X1p6YjFB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-07T16:41:19+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "[포토] 김기동 감독, FC 서울의 질주는 계속됩니다",
@@ -6036,6 +6162,15 @@
 "lang": "ko",
 "date": "2026-12-07T16:33:34+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "베스트11이 말해준 FC서울의 10년 만의 우승 비결",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpZ0VFX0E5NGRITGpOTnRhYzlXR3lrX01GNUE1RGg1NTJDWnY4YXc5aVZmT0d0Vnk3amZ1dlBlWFhsOTdlRFJxLXZ2QWpnZ3pfTzJjWXQ4TmdvR1NVN0NScmlCLXlYSUxkVVhpNVR6d1I2WkE1eXhOZA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:33:00+09:00",
+"found": "2026-12-14T10:52:49+09:00"
 },
 {
 "title": "第4節から首位譲らず、キム・ギドン監督が圧倒的支持で6年ぶり監督賞奪還",
