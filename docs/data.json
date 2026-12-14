@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T03:32:20+09:00",
+"updated": "2026-12-15T05:32:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "申光勳：退役後還不習慣休息，明年該做點什麼？",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ya3pjSHo1YXVMdGNIMk9ZOV9GTnZfVmhGT0xyRVdoZFRCanBNcXFWUmdEc0ZNMHpSOE42S0Nvbks4SU9QR2ZmaTkxQTVRcnZmNHIyWExZOEZwSXM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-14T15:41:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
+{
+"title": "Kリーグ有望株204人が優先指名…パク・ビョンチャン、パク・ドフンら11人プロ直行",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MY0p3VHBoYjNjU1E5WlREa3lKTi1sYWF4NDA0NFNPcVV3Q0wzV3AtTU1raTdBQ3RoTE5ta2ZIZzdnQ09IZTM2X1dXVm1ONFNWaXQ2Sk9icVk1RVdHY3Y3RFNqWHEwcS1OclpnZDRvTFB5c05fMHZCc3NJVmM5Zkk?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T14:48:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
 {
 "title": "FC Seoul and Suwon Samsung Revive Super Match for 2027",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTgxXzRkUElKZXRnNXZKOFpjc1ZrVGd2bW1hNmhGR3ZrYUpuN0ZGVlhMckVvVklVWFRQNGZhVkZjY2c3aHI0RTJxY05RSXZiZXo5TWRZdGZTVG9KWk55U0ZGZC16ZmxxTnpmeGo2a3RvX0pRUmVoRTBYbVh3QnZxaGdvZWZfUQ?oc=5",
@@ -285,6 +303,15 @@
 "lang": "zh",
 "date": "2026-12-13T23:21:00+09:00",
 "found": "2026-12-14T00:20:09+09:00"
+},
+{
+"title": "Wataru Endo deve deixar o Liverpool em janeiro e sinaliza nova contratação para o meio-campo",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85NkFhX2NfTExtVURvQm1McHNBdFo3eTBFR24wLV9Dc0JsbGFzQWpXV18wMV9wUHBmV1I4RmhSOE9vOTh4RVFEaWwxZEJ1Wlk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-13T22:06:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "韩K联前瞻：全北主场御敌盼破荒，首尔分心亚冠战斗欲望成疑",
@@ -546,6 +573,24 @@
 "lang": "ko",
 "date": "2026-12-13T08:00:02+09:00",
 "found": "2026-12-13T08:08:38+09:00"
+},
+{
+"title": "残り3分で痛恨失点、ソウルイーランド初昇格目前で挫折",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tT2FLZk5PWF9ROVYyc1RRNXljY19xQlRuUkJMT0Vob2tzYzVoQW1ldEd2RWg1MXB0UlViQkJlc2ZHOEE0TWJOZFRmWHk5NlJ4bXJkak9iSTNGNWpWaWl3RkhnblNGQXc1WDlTVmN0V3RIX3pwR1Fpdjl5YWgtTXc?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-13T07:34:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
+{
+"title": "鹿島が獲得狙う外国人MFが注目発言！「Jクラブは最も…」G大阪と対戦経験も。市場価値1.5億円超",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BQ1NZcW51NVFmVF95SzBycFZyR1hsRi14R29kQ1NBTVVtRVBmZFBjS1JqUWUxbi1mdnE4ZG40blBUZlZMTEQzR1hocTNlNlFtZXFiLVl3YWNZelFqLUNuU2pOR3dxemI5RnNQdl9n?oc=5",
+"source": "au Webポータル",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-13T06:46:20+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "\"FC서울 영입 관심\" 린가드 전격 K리그 복귀? 브라질 현지 보도...하지만 선수 마음이",
@@ -935,6 +980,15 @@
 "found": "2026-12-12T18:34:04+09:00"
 },
 {
+"title": "＜サッカー＞韓国1部2年連続MVPイ・ドンギョン、Jリーグ移籍説に「絶対行かない」―中国メディア",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoTXNDR1k0Wjc2LTVsNnIzMlpHMlhrWVJBVjVOTUZCdngxcUx0ZURmMUNJdmh3dFJYbzlPaS1IZDBKLUkzaDRhN0xNRzZSbXVfcC1ZMFhJeUdkUGpCdGFLcG0zMFZOUUpxaldSd3JtQzNNTUk?oc=5",
+"source": "ニコニコニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T17:03:22+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
+{
 "title": "'연장 승부서 뒤집었다' 광주FC, 서울이랜드에 2-1 짜릿한 역전승···K리그1 잔류 성공",
 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tZHAxajQtdkhuakdHdmtuZEY3WkkzTUh5aWZiaTFNLVZ4dmt0d01KM2dTai1pRldzS1FJOGJsYmt0RDdGdjc5MmxWelo?oc=5",
 "source": "무등일보",
@@ -951,6 +1005,15 @@
 "lang": "ko",
 "date": "2026-12-12T16:51:49+09:00",
 "found": "2026-12-15T00:04:58+09:00"
+},
+{
+"title": "Kリーグ1最下位・光州、昇降格PO延長で2－1逆転残留",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XeUl2N0dHWVY2UG8tQmtiak10d1ZmNWF3djJlSnhVaHBmQkNqZ2wxTW5pQmNQUGtNQTdqa3NNU3pYd3lDWjNHeTJEY0tFQ1JuNUg4RzdMRVBJTGhvYlpld0FtaFNMY3ZaV1RpQ0g4dUx2WS1XQ1JmdzRjY2EtQmc?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T16:47:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "Liga Champions Dua AFC 2026/2027: Persib Sempurna 18 Poin, Drawing 16 Besar 17 Desember",
@@ -1311,6 +1374,15 @@
 "lang": "es",
 "date": "2026-12-12T09:27:46+09:00",
 "found": "2026-12-12T20:17:16+09:00"
+},
+{
+"title": "遠藤航　Ｊ１浦和や町田ら５クラブが関心も「本人は欧州残留を希望」…ドイツ復帰か",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02NTk4cm1LWG5uSE9lRGwtWVVKaDI0R2hEQ0Q4YThxU25CdXpuUG5QNGFsb19EVHdYTG51ZHFQSDlkeWNEWDlxTDV1UkpTMTdWdjc5SDZPNkc4N3lYRlFFZk9XS3BEUmJucFMtckQ3X0Nob0h10gF0QVVfeXFMTTY1OThybUtYbm5IT2VEbC1ZVUpoMjRHaERDRDhhOHFTbkJ1em5QblA0YWxvX0RUd1hMbnVkcVBIOWR5Y0RYOXFMNXVSSlMxN1Z2NzlINk82Rzg3eVhGUUVmT1dLcERSYm5wUy1yRDdfQ2hvSHU?oc=5",
+"source": "Infoseek",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T09:24:24+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "Gwangju FC gegen Seoul E-Land: Zweites Playoff-Spiel entscheidet über K-League-1-Platz",
@@ -2771,6 +2843,15 @@
 "found": "2026-12-10T20:55:35+09:00"
 },
 {
+"title": "[현장핫피플] \"K리그는 일본 J리그와 동등한 위치에 있단 생각\" 한국 생활 1년 돌아본 로스 \"계속 발전할 시 아시아서 가장 강한 리그 될 것\"",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuclB2ZlBGaGo2aGZKakZPNkVvTkVYRFRaZmVzel80MEFQMDBGcDltaHpSTEdVbzNkbWlOMXo1LTJES2FKTzRGVUtLQXR5eVItYXZ1VU9zaEVhNk5IejdVX1BRaXhlN0hvNDZ3OTNCbldkal8wWEE?oc=5",
+"source": "Your Field",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T06:30:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
+{
 "title": "Calendário e Resultados do FC Seoul – Jogos da Temporada 2026",
 "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYzRDbVU3bXZvZktiZDA0OHdMWHdCcDVJNTBVUHpzc0ptSjgzRThTTU5CVkdGWHV6WDBtTTBCcTZOU0RaNU1PekNoRmhuT2R0NVplYVlHQm05ejBtVjBnR2xycDg3MjQ5MHo5MUtqcHpiZ1I0UWdVWDgtZEwtMDdEVVZIN0oxaG92TWxxQUY2REQ3WUUtWl9hWG11U3FOdF9GX3pOM0UzRmZzS3g0cjZ4RjktcEJYbWxqLU5aaFg0S2tJeGdJNjlsSHVSdU5seEx2M014R2doYjQ4NzM3VlNMWk5Na0s?oc=5",
 "source": "zerozero.pt",
@@ -2796,6 +2877,15 @@
 "lang": "ko",
 "date": "2026-12-10T01:07:47+09:00",
 "found": "2026-12-14T15:00:13+09:00"
+},
+{
+"title": "アル・ラーヤン vs アル・タアーウン : グループC 第6節 をライブ 中継 | DAZN JP",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVd1MzNBUXptWHdQdWg4NFlDN09ERmxZNEpCRGM3cWMxUWtPMVpMUWNITHUyU2h4LVQzc1lGcVZPTHNuWFg5aVRsX1lvRG9fVGFUS1JUbTVzOGJiS1Q4U09sQm9OVmFtUUwzOHVfRTBYTW9jeTVQNjZDVUVneGR2Zzk5QWZLNTFHRXpjSg?oc=5",
+"source": "DAZN",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-10T01:00:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "Estadísticas K League U18 2026",
@@ -2949,6 +3039,15 @@
 "lang": "zh",
 "date": "2026-12-09T20:19:00+09:00",
 "found": "2026-12-10T07:23:25+09:00"
+},
+{
+"title": "公式：大邱FC、Kリーグ1へ向け崔成龍監督との契約を延長",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LUXhUUENIdVp0blJmYVhQM0w3bWE0ZXdFcEtBdDJpYTM3WlNWeFVwTmJuMmhGVndndkk0SHlLVW1RZFBtOUFyeVhYUW9wMDFrQWdvdlhVTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-09T20:18:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "韩K联前瞻：FC首尔已夺冠或轮换，蔚山HD需取胜保住亚军",
@@ -3120,6 +3219,15 @@
 "lang": "ar",
 "date": "2026-12-09T18:30:01+09:00",
 "found": "2026-12-10T00:51:56+09:00"
+},
+{
+"title": "Renaissance Zemamra Maçı Ne Zaman? Renaissance Zemamra - Amal Tiznit Tarih, Saat ve Kanal | All Football",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rNVB6RElHbkswdEFjMFFJSlI0VERuX2IyNW5sWXd5RkUyM2YzRDhENjhKN2hhbzU3TzQ0TjA3b1FIOHpnNDh6SXcxM25RTXlUaXI2Rl9zcm44QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T18:25:48+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "نتيجة NBA New Orleans Pelicans vs Philadelphia 76ers (112-99): الأرباع والإحصائيات | All Football",
@@ -3446,6 +3554,15 @@
 "found": "2026-12-10T00:51:56+09:00"
 },
 {
+"title": "Elye Wahi FC 27 Reytingi: 76, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKSDg2ZUhKWVZfbXNOd1dWWUR6M2dPVzI5cHcySzhTMFl3U3F5d2duLVAzZ2I5MDl6QmpkbzZuTk5DczJEQTAxZ2FKTmhxeVhXR3RqU1N2eDc4RUhtRXUwUXJwbE13QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T16:54:56+09:00",
+"found": "2026-12-15T05:32:36+09:00"
+},
+{
 "title": "Campionato moldavo 2025/26 Championship round, 1ª giornata: risultati",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00M0pXeXEtMGlOS2RkRW5FbGQtRHRINVZGbVNPMHNDOFZNN0dBX203dUVUWlUwd0k5OHJMYk5IRUZGMTdrNlRjR01MNzI3bUliSnNR?oc=5",
 "source": "懂球帝",
@@ -3732,6 +3849,15 @@
 "lang": "en",
 "date": "2026-12-09T05:44:31+09:00",
 "found": "2026-12-11T00:55:37+09:00"
+},
+{
+"title": "\"시상식은 상상 속에도 없었는데\"…19세 손정범의 다이내믹한 2026년",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3aWZDMmlzYWdvNk96VW9xZEJvQXFnV2F1cllSRnNLajhBaTBkeDNKbHViMUNLSlY3bzJRSjRYcnVFWmFrbWpLYm1hQWpud0drV2FNNQ?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T05:40:00+09:00",
+"found": "2026-12-15T05:32:36+09:00"
 },
 {
 "title": "Lingard não bate meta e deve deixar o Corinthians",
