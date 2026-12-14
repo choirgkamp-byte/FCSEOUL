@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-14T15:00:13+09:00",
+"updated": "2026-12-14T17:33:45+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -53,6 +53,15 @@
 "found": "2026-12-14T15:00:13+09:00"
 },
 {
+"title": "2027시즌 K리그1서 부활하는 슈퍼매치…'사제 대결'도 관심",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pU2pnN1dLWHVXY1lfX0ZHMmpDR2dZRFpnVWl4VmtYWmh5WmsxQUlXd0tVa2N3N2NiOU04Y1pPNU9DdVdiVHRVQmVOSkhHaUN0QXhsNWRuTmc4ZWw2UG80YtIBeEFVX3lxTE1ta3FSQVlNcEJ6and3d1hIeFppWjAwdndtQlRiQmtSVVJ5R1EySWJfaTFpeHB4VHN3TE9McDRvTlRfeGJSVHR5OEZOTVBqSGpOOU80UHZmZEFBSzlxSGZKQ2hFSXlUaEJDSlFVbmh0NmFfWEx6aUtydA?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T13:37:40+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC서울 vs 수원 삼성 '슈퍼매치' 부활→파울루 벤투 K리그 입성…'굿바이' 2026년, 더 기대 모으는 2027년",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUwwS3N6SVYxMnVGaERUeUw0VEttdmVmMEZvd3RIQmh3N0lNTWJ2czB2dDZwN2RvLXlWcWxmZHBKbVg0Vzl1ajNWZnBfWXFKVlNCMF8yOTN1ZlJ0TjVrWERveWxZcGxhYVkyQ3pOTjZZUTZRd3JBN1hoWmhyUkVkOXVWaw?oc=5",
 "source": "조선일보",
@@ -78,6 +87,15 @@
 "lang": "zh",
 "date": "2026-12-14T12:04:00+09:00",
 "found": "2026-12-14T12:48:46+09:00"
+},
+{
+"title": "프로축구 K리그1 내년이 기대된다… 14개팀으로 늘고 ‘슈퍼매치’에 벤투도 가세",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PTTkyaElScDk5c215UURzT3pWQ0RhTFMtN0FSZUJTbV9nclc5cm13YnBoR0phVVh1U09qVDBnRlFMY2pjZjk2M3RZdnlXN2lpcTA3WjBoelJIQWtTOHAtdGo5UmtvZTNDaWc?oc=5",
+"source": "천지일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T12:00:01+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "K리그1 광주FC, 서울 이랜드 꺾고 1부 잔류 확정",
@@ -114,6 +132,15 @@
 "lang": "ko",
 "date": "2026-12-14T09:44:22+09:00",
 "found": "2026-12-14T10:52:49+09:00"
+},
+{
+"title": "‘수퍼매치’부터 ‘영호남전’까지…2027 K리그 라이벌 전 퍼레이드",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaGlnckZTSng4M2Zycmh0cG1DRXdPc0pIUDRkZmhpajVscnBmV2hfWTJLdV9MOFBzU2d4d3Y3YU5oYVNYNmJNeHgxbF9DZ3ZlbzFYbVpUTlJuMl9UYlpXS2pMa1M5ZXoxM2d2Tw?oc=5",
+"source": "뉴시안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T09:01:29+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "FC서울 vs 수원 삼성 '슈퍼매치' 부활→파울루 벤투 K리그 입성…'굿바이' 2026년, 더 기대 모으는 2027년",
@@ -168,6 +195,15 @@
 "lang": "en",
 "date": "2026-12-14T00:46:14+09:00",
 "found": "2026-12-14T09:09:17+09:00"
+},
+{
+"title": "야구·배구·농구 웃는데 프로축구만 관중 줄었다",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVhyQkhyZndaNVpSUzNEZk1EY1dObVM1V2ZuSm1MNEswVXgwZUFCMlBZX2l2VTVmbjR1WXozX0lKcHhJc3gtN295R2QxNXpheU42OURPSXZqTHdkUHNQeDZwR3pjUVdHWHZIT2hmbjMzTkxHTURRdmdDUmdFOFZJVm9Kaw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-14T00:42:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "光州FC、辛くも1部残留…来季は14クラブ体制に",
@@ -233,6 +269,24 @@
 "found": "2026-12-13T20:31:50+09:00"
 },
 {
+"title": "‘광주 잔류’로 일정 마친 K리그1, ‘아쉬운 관객동원’ 내년엔 바뀔까?",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZY1JWM1k5cmdqeWlTUlRMMmdhVEdNVDQtN2V6eDhhaThMSWpfUFVVVHlQTWtuRE8zVnU0bDBydGpVU0JMdmh4U2lQZ1BXQi1XMnJDUzNjUl8yY2FIekNXM1c5N2MtWHllc3RGdnJQRQ?oc=5",
+"source": "STN SPORTS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T19:23:30+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "광주의 아찔한 역전극으로 막 내린 K리그…서울의 귀환, 이정효 돌풍 등 화제",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQVW91UTM2WndZT0hWX3dFT2dLNDZEMWkyWFdZMnh4UndLMjRUZks4ZDNGZmJoSVhkb29yRy1HWXBzZUpYWjJjQ1Z2WE1kU1VnZDRWazQ1eFBmdXY0cTRHU3RqaEw?oc=5",
+"source": "한겨레",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T17:51:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Drawing 16 Besar ACL 2 2026/2027: Ini 3 Calon Lawan Persib Bandung, Ada Wakil Thailand dan China",
 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0N5ZzMxMC03YThBaXBJaW5RbnZidWFieVVHZHZKYXVWeGNiaXFlUUw0aXlON0tMZlU4d2l0UTNMZ0pXWmNkT0lXTnlFdWphYmZHai1ha0N2Y2FvMk1TWmI2SzYxWmFJVE1YMzZ6c2xYZ2ZFOFM4ZTJMU29lZnF5dXN4UEZQSEhaVkNuanhCS29UWl9WVDBDbFZuLWpiU1k0NG92Q2pqbDdpTXpjT0Y2NzQ3dHZ2SFU2Mlg4S2t2TTdXanRsUGR0Ujg5ZUdBS0duOVpuZjV6cXpXVWJ6T1R2dmpyQlNLTTRw?oc=5",
 "source": "Galamedia News",
@@ -249,6 +303,15 @@
 "lang": "en",
 "date": "2026-12-13T16:41:11+09:00",
 "found": "2026-12-13T18:55:01+09:00"
+},
+{
+"title": "돌아온 수원·벤투, K리그 흥행 이끌까",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZdjNJYmVpR1U1bzdSWU1OSzNxRzUtZTJqc3h5Ylk1dEs1S19ELWwxZW04TU9ZU2UtZUllWHljdFNtSEQtOUdwSF9HUjdzMDhlTVHSAVNBVV95cUxNLWMzbHlHcFgzRE5sX21SeEtYajFRdG5PWEd4WFgtY3RTaXU1SENMVTNtbTVqX2RLckg0ZU0xUnNhdFUwT29xQUlkQ1BqdUFWVGRIdw?oc=5",
+"source": "서울경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T16:40:58+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Gwangju ile Seoul E-Land, K League 1'in son bileti için 12 Aralık'ta karşılaşacak",
@@ -285,6 +348,15 @@
 "lang": "id",
 "date": "2026-12-13T11:32:00+09:00",
 "found": "2026-12-13T12:55:20+09:00"
+},
+{
+"title": "관중 36만명 줄어든 K리그1…슈퍼매치·벤투가 팬들 불러올까",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYnhGZlF6TzY5SHZEY1RhVnFLS2ZVTVlIeHBXNVJ2anpLVlJBamZCM185ejBoemhNeVo4c2RyZUtyYjFqZUp4V1E5aUcyenBiQ2c1bldKTVVDMzNMSTdKeUttcHZhUFpSY0VLeEJkUXQ1bjJaOHBjZVNqR0tQeG5uUw?oc=5",
+"source": "이데일리",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T11:18:07+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "지옥 문턱에서 기사회생…광주FC, 서울E 꺾고 1부 생존",
@@ -339,6 +411,24 @@
 "lang": "id",
 "date": "2026-12-13T08:17:00+09:00",
 "found": "2026-12-13T22:35:38+09:00"
+},
+{
+"title": "[프로축구결산] ①서울, 10년 만의 대관식…수원 형제는 나란히 1부로",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLdFRiUkdNOUlZeEFnX0ZQbHNKT053S1NYdTJ0eGgxc0RXUHFmY2JWZXkzX0cxRllscmxkUkZhZkhHLUxWQ05FbFJwNkltanUxeUcwTHR3bGlUdlJ3aHNYOVRfdlhzSUEzdUJxTEZyWUxpVjliX3h6UQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T08:01:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "[프로축구결산] ③4년 연속 300만 관중 넘겼지만…횡령·임금체불 그림자",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzZTV1Vk96aDBwd0NRdXFrUVZocXVhYkVLTmNFR3NBOE9EOV9UWVNwSXoxSXJYdjVrNTRCaG15RUs2Yk9wNTg4dmE3ZWw1MVF4Vl9Jd1RsNU1qTE3SAWBBVV95cUxNU29QR3dXWTF2a0xsaTYtSmN0dl9oWkNDRG4xTkd6ZXdJR3NueTVoZ29fVXFWOW81bVktTHRwNm5WejRXQXA4UW56QzFZbERONGpxMTdzdktfZ2J1ZmNQQWw?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T08:00:10+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "[프로축구결산] ①서울, 10년 만의 대관식…수원 형제는 나란히 1부로",
@@ -548,6 +638,15 @@
 "found": "2026-12-13T15:13:56+09:00"
 },
 {
+"title": "울산 전북 서울 포항 경기 일정·중계 – K리그1 & 아시아 챔피언스리그 | All Football",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPZVZvTDUwVUtCX2NPY1JoUzc0YnpoVFdxZGNYSGxTa04xdmNVOGdwQmkzOWpJRFY0RnljOFNLVjVFcl9zVndZUGlLZTVwVVhlTzJ1VUtpN0lIQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T19:35:30+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Persib Bandung ชนะครบ 6 นัด 18 คะแนน ลุ้นจับสลาก 16 ทีม ACL Two 17 ธันวาคม",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKNmdKa3lBNUVLeXVXcE9uaXc5RWZ3d1FpLUxFdGF3RWJlZ2JuT2MyQVhTOXJKSWxTRjJxM1dPN0JuVTNsT0FBaC1EME1yaWs?oc=5",
 "source": "懂球帝",
@@ -627,6 +726,15 @@
 "lang": "ko",
 "date": "2026-12-12T17:51:35+09:00",
 "found": "2026-12-13T04:23:29+09:00"
+},
+{
+"title": "광주FC, 서울E 꺾고 K리그1 잔류…연장전 2-1 역전승",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15WlFaUEgzX0h6d2VvWHpjc2s4NmRFc2lGQ2FKb014Y1ZrTzhUSEotckdoLUc1MGRmeVUxUWQ1eU50bFFfb3dHZGtrVQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T17:50:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "光州FC加时2-1胜首尔E-Land保级成功_足球新闻",
@@ -773,6 +881,15 @@
 "found": "2026-12-12T18:34:04+09:00"
 },
 {
+"title": "광주FC-서울 이랜드, 승강PO 최종전서 잔류·승격 격돌",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15R2p1NGtBbVRxT2tjS0dXRHFuempucnR3TkpJdTJ4Q2owQTF5V0xqTV9kRXZGLVUxUnc4eWE0STkzMUtBbVV3Y1VrSQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T14:47:10+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Gwangju FC dan Seoul E-Land Umumkan Susunan Pemain",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sNVp0d2duYVIwY2hxQjRWcUY0aFMzRkdxMW52R0JwdlFtVXpiY1BjUTFjNDFLdFY1MTBxeUNqRE83NDVSb3MyVHZ5UXNOa0h3QjYzcWNPcl9ZVGNiYWptelJLY1YzZUE?oc=5",
 "source": "SuaraGarut.ID",
@@ -872,6 +989,15 @@
 "found": "2026-12-12T14:41:15+09:00"
 },
 {
+"title": "광주FC 서울 이랜드 맞대결 승강 PO 2차전",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rRGdYYVY2UjBfUWMxR2l2dU8waXNVWEthcWd1NmtMTlRDM3VEcUlGbktyVDRuMW5lSGxDTjdRYU1yUGhnNkx1cmlWdw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T12:52:08+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Persib Bandung Tunggu Hasil Undian 16 Besar ACL Two",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXeEJsNFMyR2FsNEdxUExndFBMc2hDUmFRRmdNcWJzWkU5cnNEdE8yaGpWSm1EN043SXdrcHRBVnlWMW5xdENxTXN4a2kwLXZWRW44?oc=5",
 "source": "شبكة تواصل الإخبارية",
@@ -960,6 +1086,15 @@
 "lang": "th",
 "date": "2026-12-12T11:32:32+09:00",
 "found": "2026-12-12T12:38:14+09:00"
+},
+{
+"title": "퍼시브 반둥, ACL Two 조별리그 6전 전승 18점으로 16강 진출팀 중 최다 승점",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yekNwSlh1VWF0S3Q5Q0JWakZTWlhiSlRwdFpkbjBtZ0k4VFhCMThkeF93ckdiUl8yR1kxa1ZOc0d5YWk2M2N5Nlh6Z0Zncms?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T11:18:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Persib Bandung sapu bersih grup ACL Two dengan 18 poin, tertinggi di antara 16 tim",
@@ -1313,6 +1448,15 @@
 "found": "2026-12-12T08:20:19+09:00"
 },
 {
+"title": "김기동 감독, 올해의 '비아이콘' 수상 \"버티고 이겨내니 좋은 결과\"",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBReGFIeThPTWhWMUo1ZkwycnRFb3dIS3ZnOEk5RHRQZ2JFTHpNbmVQNmduS2tENkVZc2ZnSnBudXEwRTZTS19JbHZSQ0h2dGpFcWQ3Nw?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T15:19:41+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Persib Tunggu Kendal Tornado atau Java United di Perempat Final ILeague Cup 2026/2027 - Koran Gala",
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTkZMdkJGdVdLYnUwSVBJV0lXbkhmR3lKUjFCT3V0R1I0dFotSklRdzM0Zk5ha1FBaDhocmlxM2RBNzZGSW1OOU8xcUpJZ3I5b0p5UnFlRjI2TkNzeG1nRFdsazhtQkF2RDBySWl2dnlVaVhoYzlNOU5iRGNEMlVQWVY3NnhtaDA0ZXJWYk5nZ1JJZkU0cG9ObUJNN3ZQWmdxRGFZbl9JZFM5SGh0eExlMWVPUGpMV19FcmxFOVhaMGszZ2t4UTRzcUJaeGlCM29SZ3c00gHTAUFVX3lxTFBORkx2QkZ1V0tidTBJUElXSVduSGZHeUpSMUJPdXRHUjR0Wi1KSVF3MzRmTmFrUUFoOGhyaXEzZEE3NkZJbU45TzFxSklncjlvSnlScWVGMjZOQ3N4bWdEV2xrOG1CQXZEMHJJaXZ2eVVpWGhjOU05TmJEY0QyVVBZVjc2eG1oMDRlclZiTmdnUklmRTRwb05tQk03dlBaZ3FEYVluX0lkUzlIaHR4TGUxZU9QakxXX0VybEU5WFowazNna3hRNHNxQlp4aUIzb1JndzQ?oc=5",
 "source": "Koran Gala",
@@ -1610,6 +1754,15 @@
 "found": "2026-12-11T08:35:06+09:00"
 },
 {
+"title": "[아듀 2026 K리그1②] K리그 흥행 불씨 살려라... 슈퍼매치 두고 김기동-이정효 ‘기대’",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YeDZhc1RxUTRKOUdMTEtQU2ZCNUtBVnBubW9LNnFtRjNZaHZTdTFMcUZIaVJ6S0RrN3FWODd1SXliOEhFQkJEOFRBX0hpeHIyWkRJeXFIVWVSMlYxaDZoYnBR?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T07:00:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Aperçu Gwangju FC vs Seoul E-Land FC, K League 1 - Play-offs Promotion Finale",
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHRYWVlVYjM1WE84cmIzYURHX2xMMnk4S3BjM0ZWM25NU0t0NmFDUUFReVR2eVdPMEhPdU5xRXdmR0Yzazg0cjhIX0g2X3p2RExGUENUcVpucWMxZmVHWnIxVjFSS2dCQU90ajBxRUNzbWtNd3pNY01qLVZNVW1YbER3?oc=5",
 "source": "BeSoccer Livescore",
@@ -1743,6 +1896,15 @@
 "lang": "vi",
 "date": "2026-12-10T23:52:16+09:00",
 "found": "2026-12-11T00:55:37+09:00"
+},
+{
+"title": "K리그1 베스트11 공개... 서울 7명, 전북 0명",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QYlZETm5aN1JBZUsyeFA0WF9rM3A2UzdqS19CaDU3MmR3eU5fMFJaQVZDbVRfMU1HVlhrNjQzS0VtcHl6ODgtemVlY0JveFBMMmJKNTk4QzMtTTFwajU5Z3pFSnNXWXhuZEE?oc=5",
+"source": "금강일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T23:15:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "\"가장 힘들었던 시기에 빛이 되어준 사람\" FC서울 수비수 이상민, 12일 백년가약 맺는다",
@@ -1880,6 +2042,15 @@
 "found": "2026-12-10T20:55:35+09:00"
 },
 {
+"title": "김기동 vs 이정효, 한국 축구 최고 감독 대결이 온다 [경기장의 안과 밖]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UMVJaWm9BSzM0QUhmLWRVb1NsMDlkdTdZY3Z4a1o1WDFKNlFHclFzdDljczFUbG4taWhWVUxzSkUwM0Z2YkZSWEhvQ2pwSzJnM1g0eWVuSkJaWWpxYjZiMWkzY2VXQWtuaHc?oc=5",
+"source": "시사IN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T18:28:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "K리그1 우승 이끈 FC서울 김기동 감독, 올해의 비아이콘",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSVpBVGs1Wm94VG1MM3BwZUZDTGwtMUtnZkVCZ1JDdDVraFhmbkQ1SFFKdDZRTjdhM01mTUF3ckxob0Mta2xHdUFpeWpzeS1rMDZpUkFTcEcxS0tJU2V1ekVvZnBMSkZ0V0RiZFlCTVdBUVVYTU1qcg?oc=5",
 "source": "네이트",
@@ -1961,6 +2132,15 @@
 "found": "2026-12-14T09:09:17+09:00"
 },
 {
+"title": "김기동 감독, 베스트일레븐 선정 '올해의 비아이콘' 영예",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1UVFvQS1HdG5nTjl1R2hjTTM4c1d0d3BvNFVVYU54QVhtb2Q5el9QNlR3XzByV0s4cFpwc19rVHA5eTZ6ZG9fQTAtQnJuZ2JsalZZY1lvdlQ4eGc?oc=5",
+"source": "일간스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T17:00:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "안방서 운명 건 광주FC···서울이랜드 넘어 K리그1 잔류 노린다",
 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9adk1Tb05VOTRheU1say1PS055WTFKZWlPeWFtTTNyU0dOdERETzFZT0VsNk84TUtKQVlVUUNsc3YxSGFYOXRaY2pDZ08?oc=5",
 "source": "무등일보",
@@ -2006,6 +2186,15 @@
 "found": "2026-12-10T18:22:38+09:00"
 },
 {
+"title": "[B11 인터뷰] “내가 진짜 흙수저였죠”...‘집념의 아이콘’ 김기동 감독, 연습생 출신 사령탑이 ‘정상’에 서기까지",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MYTZhMU8tX2taQmZyRWs1TDREUVZJNXg5NEZWdW1mNnFHSHMySEZaaW1CVGhYNFlZVDlISllsZnY4T1hRamg2bGdtNlJJM244NFl6WnBNb3JEZmV3SV9sSU1zM2NjNkZrUzVjbkRB?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T16:10:51+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "韓媒：鄭承原無緣MVP候選和最佳11人，2026年仍閃耀",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aSUR3QzJwbk9Jcl9lZ19WbWxONFphR2JkbmUwQllmbUVjbFJBTU16ZHBDaXJHWDFKWjNqSXp5MU1NWXMwQVJleE51QXdQRXdWSFJmWm9RanVDems?oc=5",
 "source": "懂球帝",
@@ -2031,6 +2220,15 @@
 "lang": "zh",
 "date": "2026-12-10T15:34:00+09:00",
 "found": "2026-12-11T06:30:03+09:00"
+},
+{
+"title": "‘MVP 후보 놓치고 베스트11도 좌절’ 불운의 정승원···‘커리어하이+국대 승선’ 2026년은 찬란했다",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9renR5T2c0WThsYXZxZXRIc3V6UGhORmtoSmpGTFYyeHFDcllTYWZCc2ZEeWZwY1JMaVBuOXFiYXFfbTNjaE9ZRzl3LVFVMVJLaTd2cW9fUmgwYWZBNUHSAWNBVV95cUxOcGNHYXlET2xfNEdHVWc2U2hBU0FlQV9TbU1NN1dCUks1STNaNHRtYjBhb3pHZ3FncGRkRzNZclNGM2xHakIwMkg0WlNtZzltTkxuamhCbjhISjhJbm9lb2pRdzQ?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T15:24:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "الأهداف المسجلة لكل مباراة - سيؤول إحصائيات الدوري الكوري الجنوبي-الدرجة الأولي 2026",
@@ -2303,6 +2501,15 @@
 "found": "2026-12-10T13:58:26+09:00"
 },
 {
+"title": "서울은 얼마나?…현대가는 누구로?",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JNVZJUkQ2REJubG9FY1NCNTZxcF9aVV9oRlJGclhCZm13UkdvLXV6RkQtWlJaWDY3NUNWcF9UdkRSQjlVcmlpakJDdVJadDFReGZJNVBmek11eTlrOGfSAWNBVV95cUxPX3EwVV80VTJ1X29DYzRMenRKOVBFNnRoZ0Y4VXlDNkRsUFBoM0JuWExpMjhLYlQ4RFloS0xFLTFiNHVtRDQtaXNjbFZTY19ZakRBSGd2S1JxR1dpX0NFOVhEUkk?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T07:00:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC Seoul's Ross: K League 1 is on par with J.League and can become Asia's best",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40M1NDalQ5cnc2UWs4VDQyNUhvTDNXeGZKU0NrTXlxYUFIejY5TzkyX2M3aDdEaFVpMk52V2V4X3hqVHVpdWhjMlZrYUNYSEx6YzhXQ0l1WQ?oc=5",
 "source": "懂球帝",
@@ -2427,6 +2634,15 @@
 "lang": "ja",
 "date": "2026-12-09T21:15:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "광주FC, 서울 이랜드와 승강 PO 1차전 격돌…1부 잔류 도전",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CNmFHazk0VVY0R1M4RjNuRVdYUzF1bV8tUWRCTVUydjBfUHotcEZTUV9NU2hKb1ozWnlfN2NsOTFpQmJnU1VlQk5JRQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-09T21:13:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "광주FC, 서울 이랜드와 1-1 무승부…잔류 승부 2차전으로",
@@ -2942,6 +3158,15 @@
 "found": "2026-12-10T15:57:46+09:00"
 },
 {
+"title": "Yishunsin Stadium: Kapazität, Heimbilanz von Chungnam Asan und Spielstatistiken | All Football",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rOXdPWkpja2dRckNja2pQbm4xREFnRlpoU1hCeHJvM0pwY2ZHVURvTnBTNFhjRVZjZloyWGpyUTBhdS1Ua2tnMHpYMUJ3SFVXXzZEZXVMTTg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T16:48:01+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Diegem Sport transferleri: dönem dönem gelenler ve gidenler | All Football",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycGhHRVVVWERreUFOR0stckFHdUdzOEEtWGYyb05HbWVvN3ItLTFLd0M4QzBIdkQ0cENldTl2bWEzZE9JRnVDWjRLeVk4dmVySUhFMVBOeTA5TTNTWkxB?oc=5",
 "source": "懂球帝",
@@ -3284,6 +3509,15 @@
 "found": "2026-12-09T05:17:52+09:00"
 },
 {
+"title": "슈퍼매치 귀환·벤투사단 더비…K리그 흥행 기대감 ’솔솔’",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SWlJcDlkbExucHNGS1F1VTdKNUt1VkJIWjZSYnprcFQwVlBnZkZFUUs0aUgxd3NzSjhWZlV0QUdldGpjc3o3Y3RGMWlET0UwTGh3RE0tVmd0a2JoM2JxZmxMYjB0S0U?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T23:26:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Dua Kali Dihajar Persib, Pelatih FC Seoul Malah Sentil Klub Indonesia",
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc29hMDRmc1FEdXJKV0VVVTFqV2NJbjZVeUI2d0ZWSUFGQmw2aWVqdU16R1NqXzgxcmVEbkNZRWxWaGlSRjJ5dkJ3MDNsbzI2NzNKX3B2M2RrNHdfMnRLM3pHRTNuU29lMll2R01LcFNKR3FtTU9semRId0FSNDM1SVZOR3NsZVhldUhWNFk1Y2dfNjJ0d2ZreXlFRFNJRUxDYVlvY1hJSWp3TmRGeGJtWTRXNnRKZ3PSAbwBQVVfeXFMTVoxZlJUMlFGY195bV9KUUdGNkFSWUlydFJ4cUlGQV9GUmFJV3ZjNUpRUUNRMWlIYmZQaXRIbXdjQW5OR2dhRndsbnRDN2dUcUVDVE5BYkE1c2I5NHhpMHRSSGp4aGtTN0tmMmpIWURRY0N6dmdlSkRGTTdrUTdEVnVSWG5xYlFRT3BidDlMamlyZDdTY1NqMlBvVDVSWFVOcG1LNV9QaGVhaG13S29SamhMVHY3Y2ZEN1VCZ0Y?oc=5",
 "source": "VIVA Bandung",
@@ -3617,6 +3851,15 @@
 "found": "2026-12-09T04:13:10+09:00"
 },
 {
+"title": "차두리 감독, K리그2 화성과 재계약…\"더 높은 곳 목표로\"",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQ1JKWEprQTRncWxyUjRrTkdubk1GckNDMzJiTkdqb2tRR3B6WmYtVXNFaFhCYkdzbk5SaFRiSjROT0x4VnNvNjdJRGNqdXNBVGZwY2ZYa3AwLTDSAWBBVV95cUxOYzZmMWJmZ1RoQ0RCQ3M0ZVZpUzZzaGg4bU9aOFlqS2U3a2VrdzBSRzBBLWtNSTFMMWVyenoxMzV1bVRtNDdLZ3JXbkRjNFc4VS1xZXBwb29iMXNBcDJKYmk?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T14:32:18+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "[Official] Manager Cha Du-ri re-signs with Hwaseong FC! There was a reason he chose to stay... \"An environment where I can focus solely on soccer\"",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iMXJnZUp6YVBvUzIxUFR0allpWXZYcEU2ajlfWGtVZXB6ai1udlRialI4S182a3ZidjJyTWFLckJDc0UtTUVGRXhtQWVvbjJCTEM3R0owWE8yR1ZNbXRVWnpaMWNJRXJPTzZHWWxEajRTM05PUWpSd2RR?oc=5",
 "source": "스타뉴스",
@@ -3795,6 +4038,15 @@
 "lang": "en",
 "date": "2026-12-08T11:48:00+09:00",
 "found": "2026-12-13T01:24:02+09:00"
+},
+{
+"title": "길어지는 재계약 협상…김기동 감독 조건은 '적극적인 투자'",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NN2pTN3Q2QVhyd2lmSW42X0xDblIwMWF3ZlJ2OTRMZ3dVMksxZUFGb2E2Q3BVX3lQVC1LMkJiVk5jWXlHV1U3NXJMZmhKUUJ3MlJ5b3ZhSm1nQ0ViN3VWV9IBeEFVX3lxTE9wejNQUXR4VzdHdGRKMWNicldDU2xzUjFGZUxtSnZhVlNGbmxIYlhoTGxXV0RsV3VPcFFkTHUxRGVEbTUwamlaNGRyMm5DS1hvTHFZUE1LLWlMS0JyMmNITmNGOEtIdmdqYUR4VUpaTUxJME5OZGZnWQ?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T11:33:30+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Klimala: Transfer rumors are a misunderstanding, no plans set",
@@ -4472,6 +4724,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "울산 이동경, 2년 연속 ’최고의 선수’…서울 김기동 감독상",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1a2lXdEZNSVM2MTNua1FiYm1CWnVtNlU1T0t6dkxiWDNCWWxSWVZkdFp2WS1KbVpoeWhKc1RMazZ1aVBHam9mMm5jX3otQ2dUbG92VzdMaU85RjZqRVVGeUlaN0p4ZDA?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T23:50:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "النصر يدرس التعاقد مع لاعب ليفربول",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42X0dkVzNyNmd2dEtTQS05ajNucVlxMWdvUlh1bTZ5MkpRT09MNE8tczNlQl9OcEhRYllIQ2dFVWh6dE1HZzVDQWFVY2F4WFk1RXV3?oc=5",
 "source": "شبكة تواصل الإخبارية",
@@ -4643,6 +4904,15 @@
 "found": "2026-12-11T00:55:37+09:00"
 },
 {
+"title": "우승 못했지만 MVP는 안 놓쳐요…이동경 ‘2년 연속’ 수상",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEUlpkall4OHhfZjVnSkFFU0pNRnhZVGwxU2ZsR2FJRDBvSUFGRElmNldzNFl5YnJnU2JlaTBNb2loejA2Qm81RWllTzdFaTZJalFhWQ?oc=5",
+"source": "JTBC",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T21:40:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Kim Gi-dong vs. Lee Jung-hyo: Super Match's War of Wits",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jOU1JblRTWV95Y3ozdWl0S0g1TXFNeng3QjREREJLT0hDYkduOFVQWWlBRVpFWENfNDBETmZRX2UxV3BrUnJtdU1xSnV6d0YtbEFGS3NfMno1ZjJDTGlPRnF4YnpYSWkwTGhlcTV30gFmQVVfeXFMUEd5RzZCTExTMjNVWWdHeHh4NEpLaHBTUzF3UkNuMFRMd3AxZDgtLVdGbFRyNm9IX00zcWE3SWxQTGZJeU4zR1NUOF8xeThPUDJZZ2o3UzZHMEh0c2ZYZ0pHNmJxQ1BB?oc=5",
 "source": "SBS 뉴스",
@@ -4688,6 +4958,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "수상만큼 '거취'도 화제‥\"내년에 김기동 감독님 볼 수 있나요?\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00bWNrUFpJb1JJczB2amxvTFpydUF4aUJiaURzUlhXa2o0dWdfRWd4b2l4SmtGSzdmSGliODN1U2I5ZnBpNVAxc0dmNGM5a210NW9HbjF3aTZRRjN5V2Zza01abFBFMFNpY2tqTUNQbmhkZVpSLXRSOdIBeEFVX3lxTE43aVVjWDFJVl93SEM2WWxwQW9SX3BZd1U1YTFYRFQ5NTFmY2hFU25zOTBLWVROcmtiRmpES21ISW42bGFxT1dqTU9TWjJZazhLYzkxVEx4YXdCYUotTHJ4RVVteFY0cHNiM0VFYXNfamY5Rk1rN1N3Tw?oc=5",
+"source": "MBC 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T20:43:01+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "Seoul and Ulsan stars call for investment to sustain K League title challenges",
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3ZwdmlTTnh2YzlGZ1NCSzVsbkNVbjlpLS1Id09mNS05TzB4OUpab0dxM05qb2c1aDIybTB5Zkc5STd1NWIwdlg0a2RRR0pCNEhER3hSaEFteXFmSm9JWGRVMVFoUE5WTjVtajBDdTdoRnBKVWFIbGR5VXhuLXdRb1dqN2VHamxEYlhyclVHRHZ0UlXSAZMBQVVfeXFMUDd2cHZpU054dmM5RmdTQks1bG5DVW45aS0tSHdPZjUtOU8weDlKWm9HcTNOam9nNWgyMm0weWZHOUk3dTViMHZYNGtkUUdKQjRIREd4UmhBbXlxZkpvSVhkVTFRaFBOVk41bWowQ3U3aEZwSlVhSGxkeVV4bi13UW9XajdlR2psRGJYcnJVR0R2dFJV?oc=5",
 "source": "Chosunbiz",
@@ -4704,6 +4983,24 @@
 "lang": "en",
 "date": "2026-12-07T20:39:09+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "\"이번 우승이 마지막이면 안 된다\" 김기동의 공개 투자 요청, 야잔도 '울산' 이동경도 같은 목소리 [오!쎈 현장]",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10ZWJkZmZ4QUE3MTNMS2J0ZWtFTURLMkZ2Z2hDUGJPLW5teDBnRUlXN3VfM3E5a29mR0tlTERJWVhLeThYRTN6ZzB0eWVqaVI1eldabU1EemoxOXd2Si1DUjFn?oc=5",
+"source": "미주중앙일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T20:30:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "\"이번 우승이 마지막이면 안 된다\" 김기동의 공개 투자 요청, 야잔도 '울산' 이동경도 같은 목소리 [오!쎈 현장]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QT2U1T3BuN01wM2FqM0M2YmhTZnRjQkpza1dGTF9nNXdKYmE1RHo4dDU4SlVvWXNMQjlteXRxLTNWTzdONVQtZHM3WGpCbXlqazY4SE55Y1ptTXhRellGcDVVd3JNc3QwdEHSAW9BVV95cUxNWUdja2dzQUdfdGw4bkNjTDQ2UXl2S0FpUHZUQXN1ODI0VWN5WnE2aEQxbS1Ca2FaOUhFV0M1Sk9uSUlzZ3h3ZGk0LUNpQzloWnJzNDdRdEYtYmtsbnNwcWN5OFE1eXRXQ0s1TU9rUHM?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T20:30:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "「今回の優勝を最後にしてはならない」キム・ギドン監督が投資要請、ヤザンらも同調",
@@ -4805,6 +5102,24 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "2026 K리그 ‘별 중의 별’ 울산 이동경…“한 번도 힘든 상 2년 연속 기뻐”",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oTzF5OTFwSm1NamNYVWpRVEc5XzZPSFl6Ul8zRjRvR1JWdEZTYVp2a19iMG9kVW1KMTJaVWVjeXRYMU1xcTFWcFVzamhkb1R1YWNOamhOdXpwaEpzdUExYUhDelo?oc=5",
+"source": "한겨레",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T19:25:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "GS25, FC서울 특화 매장에서 우승 기념 특별 행사 연다!",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZ09iTWJiU2NXWC04c0xmNlZJSWJlY1ppaXNGODhCbWwwM0J1REtheW9zcUl6TnBBNlZRU0xJRGhqbU52VlVNd1FFQWlFQVVJZHBXNm9zQW14V2JyNnpyUTFpNGliUQ?oc=5",
+"source": "이슈투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T19:19:41+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC서울 손정범, 최고의 신인에게 부족한 것은? [K리그]",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZWZPVTJLTURfcnFsMDYxLXFKc1hCTjJkTnhHQnNoaWM0Ym1wdTE0djZUX2VHSG52UFN6VDRTTXVENkJBZjlWWnNoYTB2RlFSamlveTgzVmd6UE5ockU1UDd6dTdpTFZGbXc?oc=5",
 "source": "www.newsq.co.kr",
@@ -4884,6 +5199,15 @@
 "lang": "ko",
 "date": "2026-12-07T18:37:10+09:00",
 "found": "2026-12-12T18:34:04+09:00"
+},
+{
+"title": "10년만의 우승 지휘 김기동 \"구단주님, 많은 투자 부탁드립니다\"",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZzlTb2lkOHJfbzNfX1JnRVhjWG44MjB3c1Vjc3J3TWFfSEx0UV9oZ1NzU09CaFpwRUFTQ2NtUkNPUzY2R1BFSU1rT0lUMmpkYldtemVLTG93Z0nSAWBBVV95cUxQcWdRQ2t3Y3VnYWVWUDZ4U3NfVzFMcENrT2EtMVhHXzhLYk01d29mVjd3Wk5zbnBfNWJtUVlNalV6V0o1S1hJa3dZR3VQMVJQY2g0N2tVMWR2aG55dC0wSTk?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T18:28:03+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Lee Dong-gyeong, el primer jugador de un equipo no campeón en ganar el MVP de la K League 1 por dos años consecutivos",
@@ -5111,6 +5435,24 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "“부상 없이 한 시즌 치른 게 행운”…‘우승 감독’ 김기동이 강조한 ‘더블 스쿼드’ 주문",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qN19IQWlGNXlFNHdqY2JMZWdnRTNCdVQ5T3NadDJXcnRXajlJTElyWGRaWXcwUUFNSTU3Njg0aE5FdGgxS09MMm9ndHA5YUd2NmRIREpIdnFBSjN4dFHSAWNBVV95cUxNTURZYXZoWDNPVDRUYUJKeWRxcnc3Um1XMm04Q3lfNmtLNDNSMjMteG1NYWtVbjFaeFpOSEsyMUJKSzVhQjl4T3JCWTNxNFdDSjgtMGZFdUoyZnU1S1ZfUVFkTHc?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T17:47:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "\"해외에서도 손정범 이야기 나온다\" 김기동의 솔직한 고백...\"지금 나가는 것보다 1~2년 더 하면 정말 무서운 선수 될 것\" [현장 인터뷰]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fbnREUHYwd3lScGlWTUNVdk5tSk5aRkhRMW4tTlpvZXhBNkdMUGhuY3hiWGd2UFdFOG1yZzNYZGRyZFNrcVU4Qk9FLWJQV2NRMXhBYXh4ekZFQnJVdWNQeFVkTjlUX3VHMXfSAW9BVV95cUxPalg4VVhWUXpEamtabDlVS1pfVUh2OTFiTEg3M2M0QUhoMVcwSHdsTkxnQW1UZlNxUEdrby1DTDBkbmZtSEZFMjAzMlpwcnZtM0VGajMxSFRaeHZOalB4eDMxUnYydmRsLThXN0RRYU0?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T17:47:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "キム・ギドン監督「海外からもソン・ジョンボムの話、あと1～2年で恐ろしい選手に」",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhYnRpRFpmenN6b1pvWW81U3kzTk1TamVJR3VHUXlQVzFhTFNTWl9yODl3NmtMSklDVHZMcWxMVVlrQXNHQWVuNThHSmlEYmpob2hWaE9sa3RzSklfRzdGdDFFY3d3Mm9IM2Y5aWpGeXZQSTZyTlBNcXg2ZDZZZDQ?oc=5",
 "source": "조선일보",
@@ -5118,6 +5460,15 @@
 "lang": "ja",
 "date": "2026-12-07T17:47:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "이동경, 프로축구 K리그1 2년 연속 MVP…非우승팀 선수 최초",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jLXQ1aWdlZWphZm5ZaC1hbTBiVTRUb0F5VXA4UEdVeElydUF2allDcFo2N2dzc3JCdXBxXzRRLWlaemJwcldvbndLeXJhc3RrYmJpSko4d2lkTEg5ZFhlb0E1ZTBIVFkyNGJGRWlVT0xwLUhmRFBKUw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T17:44:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Lee Dong-gyeong Wins Second Straight K League 1 MVP, First for Non-Champion Team",
@@ -5136,6 +5487,15 @@
 "lang": "ja",
 "date": "2026-12-07T17:43:44+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "[사진]이동경, MVP 트로피 키스",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CV3NJLUx5S0ZuZDNFWU9yN0J4VnYtckdZaVFRR1NSbldXemt0Zmx4UFViR0VvY2h1c095OXdpTGt1TnVSNjNMOFVrZ0hhN0RsT3VTaU96bFMwOEhYVU52V1d2ZEY5X0FPMHfSAW9BVV95cUxQZGF1UHg3ZnVaMm5XS1dHb1ZMZTBobjJyX1R3TExRNjRZYmNYekJ4Ql9uek4zeXhUSlhHWXJQbVM2a05sakV6VTVjYjJkNUo4OFFDVl9HdXhBWndhNTZSYlNzNjA2UXE0RXNlQkVvSW8?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T17:41:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "李東炅蟬聯K聯賽MVP 蔚山連續五年獲獎_足球新聞",
@@ -6515,6 +6875,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "FC서울, K리그1 베스트11에 7명 배출-수비수 4자리 독식",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e867714152806aaee70645a5f7&url=https%3a%2f%2fwww.mediafine.co.kr%2fnews%2farticleView.html%3fidxno%3d96506&c=17922913454747365566&mkt=es-cl",
+"source": "미디어파인",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T16:18:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "[Фото] Ким Чжин Су, семья рядом — трогательный момент",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05MW1yU3R0S1ZpMFVLOTJ2ZmdwOE4taVhLSGRlNTczc1BfVmpVV0hCaGkwMldvQlg4MDR0ZEItSS1QSkhra0lIZzR0cDVhUTFIRXJoYWtqTFUwLWE0QXBqNG5xRm5xVjVxSDBRQnB1Y01LSUo1MXZ0UzJR?oc=5",
 "source": "스타뉴스",
@@ -7557,6 +7926,15 @@
 "lang": "ko",
 "date": "2026-12-07T10:24:34+09:00",
 "found": "2026-12-10T07:23:25+09:00"
+},
+{
+"title": "GS25, FC서울 우승 기념 한정판 굿즈 출시·할인 이벤트 진행",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e867714152806aaee70645a5f7&url=https%3a%2f%2fwww.2news.co.kr%2fnews%2farticleView.html%3fidxno%3d34962&c=9784798093691215351&mkt=es-cl",
+"source": "2news",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T10:22:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Seoul claims 7 K League 1 Best XI spots as Ulsan stars win scoring awards",
@@ -11790,6 +12168,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "Resumen del partido FC Seoul - Melbourne",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.ysscores.com%2fes%2fvideo%2f400835&c=4418297415620890009&mkt=es-cl",
+"source": "ysscores.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-03T04:00:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC Seoul (KOR) vs Melbourne Victory FC (AUS) - Highlights",
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWm1iSUhXNzhPUC00VmhKa1Y0UlA0TUtLVEVEZUVPYl9lTEk4R3Jsd2w2VTZoTm40THBqTkhwRnFGeFBnOVhqRzZ6NWtMdGh5ajVmekZ2MGxnaThVMjMxeXBKdFRNVkFPaldsa1UtcGpKYnlRbDY2dl9JemtlWURPdWcxUGt1X3VJRDRfdGhRS0Q2UEU?oc=5",
 "source": "Tapmad",
@@ -13345,6 +13732,15 @@
 "url": "https://www.starnewskorea.com/ja/sports/2026/10/24/2026102414121530857"
 },
 {
+"title": "‘구단 최초!’ FC서울, 미래를 향한 새로운 도전···유스 선수 ‘5명 동시’ 준프로계약 체결",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e867714152806aaee70645a5f7&url=https%3a%2f%2fsports.khan.co.kr%2farticle%2f202608072150003&c=1985606106726314710&mkt=es-cl",
+"source": "SportsKyunghyang",
+"type": "news",
+"lang": "ko",
+"date": "2026-08-07T23:50:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "“기다림의 시간이 만들 기대감” FC서울, 윙포워드 정현우 영입",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17e55bae1d4c2fa83f20d80ffca5dd&url=https%3a%2f%2fsports.khan.co.kr%2farticle%2f202607012140003&c=17996284442918418605&mkt=en-us",
 "source": "SportsKyunghyang",
@@ -13361,6 +13757,24 @@
 "lang": "en",
 "date": "2026-03-22T09:08:00+09:00",
 "found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "FC Seoul 2-2 Sanfrecce Hiroshima Highlights, AFC Champions League Elite: Germain, Kinoshita's Late Goals Lead To Draw",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.outlookindia.com%2fsports%2ffootball%2ffc-seoul-vs-sanfrecce-hiroshima-live-score-afc-champions-league-elite-2025-26-group-a-matchday-8-updates-highlights&c=14700663591711463991&mkt=es-cl",
+"source": "outlookindia",
+"type": "news",
+"lang": "en",
+"date": "2026-02-17T18:35:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "FC Seoul unveils Golden Stars kit highlighting six championships",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-sports%2f2026%2f01%2f27%2fVINA7KTT2BH6VPHHI2LRVHRHRA%2f&c=15594255916832562607&mkt=es-cl",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-01-27T12:07:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Jesse Lingard: Former Manchester United, West Ham midfielder to leave FC Seoul",
@@ -13390,6 +13804,15 @@
 "found": "2026-12-08T16:20:08+09:00"
 },
 {
+"title": "FC Seoul vs Barcelona: alineaciones para el partido amistoso de pretemporada",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.mundodeportivo.com%2fus%2ffutbol%2f20250731%2f727112%2ffc-seoul-vs-barcelona-alineaciones-partido-amistoso-pretemporada-juega-lamine-yamal.html&c=10869604831668810862&mkt=es-cl",
+"source": "Mundo Deportivo",
+"type": "news",
+"lang": "en",
+"date": "2025-07-31T14:32:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC Seoul vs Barcelona: Lamine Yamal scores first as Barca no.10, woos fans with left-footed stunner in friendly - Watch",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183c15111944e990de20309f8df99e&url=https%3a%2f%2fwww.livemint.com%2fsports%2ffootball-news%2ffc-seoul-vs-barcelona-lamine-yamal-scores-first-as-barca-no-10-woos-fans-with-left-footed-stunner-in-friendly-watch-11753961398694.html&c=16249116806074962052&mkt=en-us",
 "source": "Mint",
@@ -13399,6 +13822,24 @@
 "found": "2026-12-09T02:19:17+09:00"
 },
 {
+"title": "(VIDEO) Todos los goles del FC Seoul vs Barcelona: Estreno de Lamine Yamal con la \"10\" y un golazo de 25 metros",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.beinsports.com%2fes-us%2ffootball%2fla-liga%2farticles%2f-video-todos-los-goles-del-fc-seoul-vs-barcelona-estreno-de-lamine-yamal-con-la-10-y-un-golazo-de-25-metros-2025-07-31&c=1650568930901051703&mkt=es-cl",
+"source": "beIN Sports",
+"type": "news",
+"lang": "en",
+"date": "2025-07-31T13:11:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "FC Seoul 3-7 Barcelona: resumen, goles y resultado",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fas.com%2ffutbol%2fprimera%2ffc-seoul-barcelona-en-directo-amistoso-de-pretemporada-hoy-en-vivo-n%2f&c=9427639807097536716&mkt=es-cl",
+"source": "AS Mexico",
+"type": "news",
+"lang": "en",
+"date": "2025-07-31T11:30:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
 "title": "FC Seoul vs. Barcelona: How to Watch for Free",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17afa700834a19bfdcdbb840ee2f7c&url=https%3a%2f%2fwww.si.com%2fsoccer%2ffc-seoul-vs-barcelona-how-to-watch-free&c=15677193953042851217&mkt=en-us",
 "source": "Sports Illustrated",
@@ -13406,6 +13847,42 @@
 "lang": "en",
 "date": "2025-07-31T10:00:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "Ver EN VIVO ONLINE FC Seoul vs. FC Barcelona, amistoso de pretemporada 2025-26: Dónde ver, TV, canal y Streaming",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.goal.com%2fes-mx%2fnoticias%2fver-en-vivo-online-fc-seoul-vs-fc-barcelona-amistoso-pretemporada-2025-26-donde-ver-tv-canal-streaming%2fblta7112935039ed1b6&c=4744349763755533582&mkt=es-cl",
+"source": "Goal",
+"type": "news",
+"lang": "en",
+"date": "2025-07-31T09:00:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "FC Seoul vs FC Barcelona: cómo ver el partido, alineaciones y pronóstico por la pretemporada 2025",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fwww.si.com%2fes-us%2ffutbol%2ffc-seoul-vs-fc-barcelona-como-ver-alineaciones-y-pronostico-por-la-pretemporada-31-7-2025&c=559885578279513614&mkt=es-cl",
+"source": "Sports Illustrated",
+"type": "news",
+"lang": "en",
+"date": "2025-07-29T09:44:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "Una introducción al FC Seoul para los aficionados del Barcelona",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fsports.yahoo.com%2farticle%2funa-introducci-n-al-fc-145500894.html&c=17844678868719274421&mkt=es-cl",
+"source": "Yahoo! Sports",
+"type": "news",
+"lang": "en",
+"date": "2025-07-28T18:27:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "FC Seoul partners with Bugaboo for family-friendly experiences in 2025 season",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e8943a43198a21fa7fadb4e1d9&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-sports%2f2025%2f03%2f26%2fVUW4HXT5RZFJ3LD53VRMKJPFPE%2f&c=10492050360239437713&mkt=es-cl",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2025-03-26T12:26:00+09:00",
+"found": "2026-12-14T17:33:45+09:00"
 },
 {
 "title": "Transfers: FC Seoul announce the signing of Moon Seon-min from Jeonbuk",
