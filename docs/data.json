@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T19:54:40+09:00",
+"updated": "2026-12-15T21:41:55+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -51,6 +51,24 @@
 "lang": "en",
 "date": "2026-12-15T15:19:26+09:00",
 "found": "2026-12-15T15:48:54+09:00"
+},
+{
+"title": "Foto Persib Bandung Bisa Kantongi Bonus Rp915 Juta jika Kalahkan FC Seoul di ACL 2",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFFMMFRxRWpFTXN1eENWMVJiMGZoeUt4UlU2R3dJOXN6MEU1TE9Qd3dTYkk5TTktOE81NEVXOGd2SXVUd3hEcEplZUVXeXlXTFg4Z3NKcFhVVXBiMmwwRlpCNS1vdlR6d3A1OGNVZ001ZnZ6THl6QWpxR05oMnA1SHJJUjJSVzNXVU04RVBhbl9jNF9lRnM1WkpIN2ZwZzA2bmhiandxUFFoNEJIcGprR2M4aw?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-15T15:13:15+09:00",
+"found": "2026-12-15T21:41:55+09:00"
+},
+{
+"title": "Penjaga gawang Persib Bandung Teja Paku Alam alami gegar otak",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWFpUVGdGbzJZTDRKMW05dG13WTdqU1IwY3dMdmJONTFoblN5ODhxR0l0SjdaZXZqUEhMc29zdC1MMUo4ejZqSGNxTmdqS1gydkIxMlNua1NoZlAzSEFFRm1lN2o3NHVsbzVUMUdwZmlmS0ViR1F3LVF6RkhEblZpQ0R4dHJrZlB3MWpJeklUYTU1ZmQ4QVZCNzJVVDdZeDdWcmFIQzZBRQ?oc=5",
+"source": "ANTARA News Kepri",
+"type": "news",
+"lang": "id",
+"date": "2026-12-15T15:06:01+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "[프로축구 결산] 수원 삼성의 귀환, FC서울과 4년 만의 슈퍼매치 부활로 K리그1 흥행 예고",
@@ -114,6 +132,15 @@
 "lang": "id",
 "date": "2026-12-15T09:00:00+09:00",
 "found": "2026-12-15T09:21:08+09:00"
+},
+{
+"title": "2026 K리그 화제성 만발했지만, 흥행은 뒷걸음 ‘평균 관중’은 1만 붕괴",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Rak12aDVoclg4di01cHVzYzlJSnRxcW5zeXVZVk05dllUckF1RHd1dDZBcjE0MXlYN1lUSTJBTnQteWZHcFZfcmlXVTFiVDZDMzRZc3lQdFhERUxfTFdNbFduRVNxZw?oc=5",
+"source": "KBS 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-15T07:06:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "'인생시즌인데 무관' 정승원, 소환당한 '22 엄원상-25 전진우'[2026 K리그 결산①]",
@@ -215,6 +242,15 @@
 "found": "2026-12-14T15:00:13+09:00"
 },
 {
+"title": "趙成煥：擔責不等於辭職，要為2027賽季做好準備",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14dnF4XzJZQUkxSUZyMlB5QnBzenhsSHVUNjFiUnkzVl9CTnI0VFZqaHdKeGlrOTFRWENIRTJGS3hhWnJpYzBITHF2aEo1RVI4Ym9iVjhWM0VYUjg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-14T12:48:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
+},
+{
 "title": "Super Match · Lịch thi đấu",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bzZwV2V3TVNDVWM1WTItYlk4dWpVMTB3OVVCTHhCeTY3OVd0UE5MNnZoYlp3V21nU19UVDNmTTdCVDQwbWZ0cVdyOUxIY09MTEhUNE1n?oc=5",
 "source": "懂球帝",
@@ -231,6 +267,15 @@
 "lang": "ko",
 "date": "2026-12-14T12:27:00+09:00",
 "found": "2026-12-14T12:48:46+09:00"
+},
+{
+"title": "アビスパ福岡など複数クラブ関心！イタリア人FWの移籍先決定へ「基本合意に達した」",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lNnU3enU5Qi15Q0NqMnUzdnBaTkVlT18yMVZOUXYtZ1VOaTBFMWxNNWYySGNtbUlFUFg0SndqdU9rS0lDMWRoTzBRXzZaTm9CQWFCN1FmLXJ1dXNfSy0tZg?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T12:07:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "FC首尔门将白钟范或转投J联赛，仙台等多队有意_足球新闻",
@@ -294,6 +339,15 @@
 "lang": "ko",
 "date": "2026-12-14T09:44:22+09:00",
 "found": "2026-12-14T10:52:49+09:00"
+},
+{
+"title": "Nominees für den Spieler des Monats November in der K League 1 bekannt gegeben – Byeong-chan Choe führt mit vier Toren",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43RXlEenlwRHVhT0JUYmpyc3RnNVNtREozX1pzNWdTQzhoMTRaVHlNQWxVZDM3ejNxR1Z0Rnphb1dVZUZUelJZWUNpRjlnM1dlU3NkSjJnTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-14T09:38:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "Công bố đề cử Cầu thủ xuất sắc nhất tháng 11 K League 1, Byeong-chan Choe dẫn đầu với bốn bàn thắng",
@@ -555,6 +609,15 @@
 "lang": "id",
 "date": "2026-12-13T17:26:00+09:00",
 "found": "2026-12-13T18:55:01+09:00"
+},
+{
+"title": "Paulo Bento Jeonbuk'ta yılda 3,6 milyar won kazanacak: 2 yıllık anlaşma 7,2 milyar won",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNVNKQVB1cWRKSG1xZUtDXzAxakdxR0R2OE9zRjhSSFpqQlF3Z0M2aTV0WmYyZzdfOWx6djB0N2prOWNjQ3V1Wk15eEhZR1pVUzV3S1VHdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-13T17:19:29+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "광주 FC 대 서울 이랜드 경기 결과 (2-1): 선발 라인업·순위·통계 – K리그1 | All Football",
@@ -3131,6 +3194,15 @@
 "found": "2026-12-14T17:33:45+09:00"
 },
 {
+"title": "\"FC서울·전북현대에는 호날두가 없다\" K리그 초비상! 사우디, 외국인 선수 무려 16명까지 허용→\"클럽대항전 완전히 무의미해질 것\"",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RdEpnc3NvU1ktajRlMnZXUG9FNGN2cVhhdEs4ejRrdl9sb2xvOVJSaHA2MFlXWnJTQU5MeVNaTllUcTcyZHB6bzhDbzNucVVETWxvQUQwenVpd0liLThIUVA2cnZxbkxSUXhjSktsWGM2MXc3Smc?oc=5",
+"source": "Your Field",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-10T06:50:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
+},
+{
 "title": "FC Seoul's Ross: K League 1 is on par with J.League and can become Asia's best",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40M1NDalQ5cnc2UWs4VDQyNUhvTDNXeGZKU0NrTXlxYUFIejY5TzkyX2M3aDdEaFVpMk52V2V4X3hqVHVpdWhjMlZrYUNYSEx6YzhXQ0l1WQ?oc=5",
 "source": "懂球帝",
@@ -3759,6 +3831,15 @@
 "lang": "pt",
 "date": "2026-12-09T17:43:24+09:00",
 "found": "2026-12-13T06:17:40+09:00"
+},
+{
+"title": "Trực tiếp bóng đá Phnom Penh Crown FC đấu với Phnom Penh Crown",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yMmIwZFBnTVV3a2Z0VjR0bllpR053QlpaU1NJc3lQeW5VOUhIbWZ0bzZqWEtJeU1XUGhrTzlERDdubGd0ajZfNXhDVFpkcS0y?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-09T17:30:00+09:00",
+"found": "2026-12-15T21:41:55+09:00"
 },
 {
 "title": "Trực tiếp bóng đá Siem Reap đấu với Angkor Tiger FC",
