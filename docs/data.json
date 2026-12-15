@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T03:29:05+09:00",
+"updated": "2026-12-16T05:30:21+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -42,6 +42,15 @@
 "lang": "id",
 "date": "2026-12-16T01:25:43+09:00",
 "found": "2026-12-16T03:29:05+09:00"
+},
+{
+"title": "江原FC鄭京浩監督：CB補強が最大の悩み、国内選手の年俸が高すぎる",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMGl2amlEbmFfUV9PT09lazlPWHN6M2lkRlhHT1NiN0V5LWZZUXc5RTJaLUhFU2hFWHdzTWV2bHNzMC1CYzM1b002bldxT005cDFOODRYUlhEaDJxbm96c2ZyVWpSdDg?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-16T00:34:10+09:00",
+"found": "2026-12-16T05:30:21+09:00"
 },
 {
 "title": "Lịch thi đấu và kết quả FC Seoul mùa 2026/27",
@@ -1410,6 +1419,15 @@
 "lang": "ja",
 "date": "2026-12-12T17:00:01+09:00",
 "found": "2026-12-15T07:20:39+09:00"
+},
+{
+"title": "Gangwon يحتل المركز الرابع في الدوري الكوري ويتأهل لثمن نهائي دوري أبطال آسيا 2",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FdkhHU21sS2pKZlg1OGhPZG9jNDZwSzVucFU1UkUxOFdtSTlEbXFsOHAyVVdvYkotYVpobEU1RlhnaUVTaG1vNzY2b2hPTjg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-12T17:00:00+09:00",
+"found": "2026-12-16T05:30:21+09:00"
 },
 {
 "title": "'연장 승부서 뒤집었다' 광주FC, 서울이랜드에 2-1 짜릿한 역전승···K리그1 잔류 성공",
@@ -14850,6 +14868,15 @@
 "lang": "ko",
 "date": "2026-10-27T11:31:00+09:00",
 "found": "2026-12-13T20:31:50+09:00"
+},
+{
+"title": "FC Seoul boss Kim Gi-dong happy to deliver on championship promise",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21a35d4e4e4dc5b439bfcdf4ba2a23&url=https%3a%2f%2fwww.koreaherald.com%2farticle%2f10913757&c=5675384087999129461&mkt=en-us",
+"source": "The Korea Herald",
+"type": "news",
+"lang": "en",
+"date": "2026-10-25T11:57:00+09:00",
+"found": "2026-12-16T05:30:21+09:00"
 },
 {
 "title": "FC서울, 10년 만에 K리그1 우승…인천, 스플릿 A 막차(종합)",
