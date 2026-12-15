@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T18:11:48+09:00",
+"updated": "2026-12-15T19:54:40+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "韩媒：水原三星接近引进蔚山后卫沈相敏，补齐边路短板",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtaS1NX01QWDZRTGFrR2hYOVoxeW1vdmQySW1ZdERlQlJmSlVUYVlIZ0l2MHh5X0dSNTJWeVJCU0ttMTdnQ3N0SjB0WDRNZU95N1NrX1JYWQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-15T18:22:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
+},
+{
 "title": "Seoul E-Land Parts Ways With Manager Kim Do-kyun After Three Years",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDIyd3FnejhGV09aMV9DbHZ0cGRreFlCaUgwVVEySHZqd0VoTnk3V18xVGVwb1U2NDlBVVFtd3VOVHhZeER5WVFqajJHcEh2ZEx4SW1jZE9ydFFMMFQ5LTdhWkpKTDVvckdoSm5iNjItSXpLandVSFlkYzVXZmdPWm9kM3B4UQ?oc=5",
 "source": "조선일보",
@@ -51,6 +60,15 @@
 "lang": "ko",
 "date": "2026-12-15T14:29:09+09:00",
 "found": "2026-12-15T15:48:54+09:00"
+},
+{
+"title": "프로축구 K리그 구단들, 동계 훈련 준비…이번에도 태국 대세",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCcHk4Nm10NUFZTzlpV1ducUgxU3cyOHZvR2ZUbUxDZkN2djhiRThIblM2V3JkNGxOeFpheFVtQmNxM1lPZEZleDY0aGFKeWJWa3YyNlVn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-15T13:20:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
 },
 {
 "title": "Seo Hyun-sook เชียร์ลีดเดอร์สาวผมบลอนด์ขวัญใจแฟนกีฬา",
@@ -314,6 +332,15 @@
 "found": "2026-12-14T17:33:45+09:00"
 },
 {
+"title": "Hyeon-seok Doo: Ich bin nur auf den Schultern meiner Teamkollegen mitgeschwommen, der ganze Verdienst gebührt ihnen",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LbWhQNGJ1YjcyellqbXJGbFBrS2RvTmRQSzJoa2pyV3VVLUVaM3hYRzBRZEdibUoydGlsVkhaV2tOWTZhVzM2amdDS3QwMzJxVW0xUVJJbw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-14T07:31:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
+},
+{
 "title": "「残念」「複雑な感情を抱かずにはいられない」サウジやJクラブから関心…“構想外”の33歳元日本代表MF、退団報道に地元メディアは寂しさ「もっとすっきりした終わりがふさわしかった」",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFMTRHZTB3NnV2WUlOUmdWaXNBU2ZlTFEyd1EtYVA3SnBVTFZySGlzeFlYYW5yVkJpUWZwVEhKeUlTdXVhcVgtaWRQTlBmQ3pLMy13Sk5aUjdVYTdpOTNvd3pRc2pKMnJZTm9Ic0J3?oc=5",
 "source": "au Webポータル",
@@ -458,6 +485,15 @@
 "found": "2026-12-14T04:22:20+09:00"
 },
 {
+"title": "樸泰俊退役即馳援 光州加時2-1勝首爾衣戀保級_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ibUlSMlpBTXViR1ZPOERWbzUwUjdyeWhFQlVYUHoxOVRsUy04dzU2ZktuSk5ZbnljM2JXUlM1RUF2NldwMVFIX3V1UFl0Y21fTVE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T20:36:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
+},
+{
 "title": "光州逆轉首爾Eland保級 2026賽季K聯賽落幕_足球新聞",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NWZMcVJFYmY4QlphS0N5dkExVDFVVTdUZmp5YWIxdXVqREVzcFY1NHZEaUhqV3NKYXQ5TThFZEE5dlNERk9tZEhjVVU4NGRzLWc?oc=5",
 "source": "懂球帝",
@@ -564,6 +600,15 @@
 "lang": "tr",
 "date": "2026-12-13T16:19:04+09:00",
 "found": "2026-12-13T18:55:01+09:00"
+},
+{
+"title": "光州FC加時2-1逆轉首爾E，保住K1席位_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yc3JBY1VMS1I2b2tMNV93MThrS3E1dl9zcWdsTUVJZ0J4ODY2ZEdKa0llVXBvMlNnZ1E1cFF3dGpFSXFKTkJwTFBBN1owcVZKWGc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T13:04:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
 },
 {
 "title": "光州FC加时2-1逆转首尔E，保住K1席位_足球新闻",
@@ -3410,6 +3455,15 @@
 "found": "2026-12-09T20:50:44+09:00"
 },
 {
+"title": "Gwangju FC - Seoul E-Land FC: Ver en streaming y en TV",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWstLTRaRWhzMnB6bDcwRUFhMlR1bThhaDdfRzZkV1c0UDJlZFlrcTg3Rzd2SFkzY3ZNZ25QZ1JQdVZRU2oyUXVHRXRhTG1iMWs5bE4zOGFMTzFFcHVwNk1iVkMyWWZKU2RFRG5uZDNvVjVxVThwZlhrRmJsalEyVUxpNlZkUQ?oc=5",
+"source": "JustWatch",
+"type": "news",
+"lang": "es",
+"date": "2026-12-09T19:00:00+09:00",
+"found": "2026-12-15T19:54:40+09:00"
+},
+{
 "title": "柏レイソル vs ファジアーノ岡山 ライブ配信・ネット中継｜天皇杯を無料視聴・速報 | All Football",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43aXAwMEVlQkZNN0VuNjNPMVhORV8zQ3pVaW9iR01xQlZQajRILXZuLVlCWHp5bUwxOWJqTmNzZ0hYcnVETF8tYWxsOVdWY1hP?oc=5",
 "source": "懂球帝",
@@ -4227,6 +4281,15 @@
 "lang": "ar",
 "date": "2026-12-09T00:19:27+09:00",
 "found": "2026-12-09T05:17:52+09:00"
+},
+{
+"title": "Police Shift to Formal Investigation Into 'Alleged Receipt of FC Barcelona Complimentary Tickets'",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91UXgtS2x3amFER2s0eElaRVpxVjRMTTNaUGd5bW1hQmQ4Z1Q0UGJEdTJhNnpIemJtOFpYc3ZVRWhyQmVqbkJha3dTUm1JUVhTLUZZVnhn?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T23:33:19+09:00",
+"found": "2026-12-15T19:54:40+09:00"
 },
 {
 "title": "슈퍼매치 귀환·벤투사단 더비…K리그 흥행 기대감 '솔솔'",
