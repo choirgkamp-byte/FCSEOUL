@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T07:20:39+09:00",
+"updated": "2026-12-15T09:21:08+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "3 Calon Lawan Persib di 16 Besar ACL 2, Lebih Baik Lawan Siapa?",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWt6LW15dkNKWkRDLUJibHYxcGFhbzFSTXU4MHN1cEFETlNJTW52NzBXUGhjTW1TaDlHWmdld2tyRlFjblhIaksySzl5ai13aGFxNnZSZmRpd1RZbWV3ZlBPd1RzWUZOX0hpNlBYMjVsbUlrOHJGVkdMSDU3ZXZLYXJBTVlJMTVCSUotQjhjc1d0aTZD?oc=5",
+"source": "skor.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-15T09:00:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
+"title": "'인생시즌인데 무관' 정승원, 소환당한 '22 엄원상-25 전진우'[2026 K리그 결산①]",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FVlZCZHowVG52RW9UeE1VZFFQLWJ6a24wbmtZMGd2Qm9PQ0RaUkFRNkRveUx2UWZGblVYX1QwX2pWZUxFSjEwZUgzVV9FOVl2eV9qZlZlM0xhS01zSE9fd213Vkp5elR5UmdWaWRiNWtnanAwZWJQTw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-15T06:31:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
 "title": "水原三星ブルーウィングス、Kリーグ1復帰へ江原FCのDFカン・ジュンヒョク獲得",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DSXBGNldqa29QM3d5OWR5V0FyV2E1ZHJCR1dSekJiOTZXTHpTT3BZcFE0U1d6SDZrTzZOdERYLVM3SHdBbGU0WXM5QWY3OUhmbHcxalQ3OA?oc=5",
 "source": "懂球帝",
@@ -42,6 +60,15 @@
 "lang": "ja",
 "date": "2026-12-14T20:40:00+09:00",
 "found": "2026-12-15T07:20:39+09:00"
+},
+{
+"title": "Kリーグ2027年優先指名204人決定 未来スター賞のGKパク・ドフンら11人がプロ直行",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9halpQcVhPRVg3MklUSUViNzFSZW1EdFNyQ2hCSjVsVGg0b1AtWG5Ba0ZtNGcxSEliNTN1aGFNX05yYm45NEJzMG13aGxHS3E3NEdxVEE0QjU3b1ROeVEyZ3VPekFFTFM1R2pSSm1kSWtPdU4tdkdtaXB3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T15:57:50+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "申光勳：退役後還不習慣休息，明年該做點什麼？",
@@ -188,6 +215,15 @@
 "found": "2026-12-15T01:49:23+09:00"
 },
 {
+"title": "ベガルタ仙台など複数クラブ関心！外国人選手が来日。J1リーグ戦を現地視察も…",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hZkxXa1VhNnRfOFEwSkVSWXN1Z3E1RFNqMU9Ib1F4clktNDBKZkJKRUo1S0NFZVVWT2M5RW1EbFI5djI1c1hPMVE1UjNZMFdEbUNCRVdTQUh2U2NqY255cw?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-14T09:20:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
 "title": "12월 14일 하나원큐 축구퀴즈 정답…K리그1 우승팀은",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xc0tDSFlvVWU2S09TT0lTbm1BLTdFbWVIRTNHcjA4Yk1BYjJ2WDdWRmZNR2ZtaVBRVTdVd1VxaXpxUmlvNGxsc3F2eFJrT2xvMjZJYy1jTUFhcm9IYWNHd1hyUlBodw?oc=5",
 "source": "비건뉴스",
@@ -249,6 +285,15 @@
 "lang": "id",
 "date": "2026-12-14T02:17:57+09:00",
 "found": "2026-12-14T04:22:20+09:00"
+},
+{
+"title": "Wataru Endo expected to leave Liverpool in January 2027 as Asian clubs circle",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11YmduQVVWMjhOWVhsSndNVDBBZXpqWV9Kbi05cFhKVFJoT200RlJiM3d2R3ZzNExJckpvQnBkZHVWNVBaR3JfUmFLR3p6V1k?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-14T02:06:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "“FC서울 복귀보다 유럽 복귀 열망” 브라질 도전기 대실패로 끝났는데…린가드 꿈은 여전히 크다",
@@ -402,6 +447,15 @@
 "lang": "ko",
 "date": "2026-12-13T17:03:45+09:00",
 "found": "2026-12-14T21:53:51+09:00"
+},
+{
+"title": "水原回歸、本托掛帥，K聯賽2027賽季能否重振球市",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GNHVSdlpDbVF4MTRRdnkyZTdQWEQ5X21rUFE1VjFxM1Mwc0hOSHVVY2lMSkc3NjVvYXZwRjBOT1JJUElybU5HdkpSelZITXhXcFRYelltWDVkXzA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T16:50:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "Suwon's Return and Bento Arrival Set to Lift K League",
@@ -602,6 +656,15 @@
 "found": "2026-12-15T05:32:36+09:00"
 },
 {
+"title": "鹿島が獲得狙う外国人MFが注目発言！「Jクラブは最も…」G大阪と対戦経験も。市場価値1.5億円超",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xWWRBVkNaeW5QckExSjNQQ09WTWRIQkNOUVNfQ2d2OFRrTlBITVRVTVc4dy1raG45dXloRjlxTDJJUV8xQ1FHajh0YjlwQm9YSVpBakJlSjltbEQ4Um5UQg?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-13T06:46:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
 "title": "\"FC서울 영입 관심\" 린가드 전격 K리그 복귀? 브라질 현지 보도...하지만 선수 마음이",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kc3AyajE5SW9XOEFCYXdoamI5X2FqZWpwZm5GVXdEWDBEV2p1VlJHSTZ4UWVObVl6UEpsdms5enRVdFBkSm9HYzJ3c0V1b2tSYU1DTGhSdXNjcTNaTUwxbzAzQ0F4MWJHMGI5c0kza3dwYnowRlA4cHREcXpBUQ?oc=5",
 "source": "스포츠조선",
@@ -636,6 +699,15 @@
 "lang": "zh",
 "date": "2026-12-13T03:53:00+09:00",
 "found": "2026-12-13T04:23:29+09:00"
+},
+{
+"title": "禁令解除後引進的四外援撐起光州保級_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XRl8tVXd2ZEM0OEs5Tmx3QlltNDNtX2MtLTN0Znc0VUFyQXB2eTRIajFzU3pzVkV0MENMUVh0ejgtSnFfWVB2NTZMSDd2NnFZSHc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T03:52:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "Il Gwangju FC batte il Seoul E-Land 2-1 ai supplementari e resta in K League 1",
@@ -1538,6 +1610,15 @@
 "found": "2026-12-12T14:41:15+09:00"
 },
 {
+"title": "Persib Bandung Seeded in Pot 1 for AFC Champions League Two Round of 16 Draw",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51X1JYZnhVOWJlQkZwYldLd1dzMHpvRmpwMWNGanhnSktBYTVTb1VkOW9maDZjVEtmQjFabTVEOWEwM0VLUDE0U0Z5WDd1TEE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-12T00:51:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
 "title": "Persib Bandung in Topf 1 bei Auslosung des ACL-Two-Achtelfinals 2026/2027",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51bXZoemtOd3ZLRHprNkNyU1RuMGpOM1dEQ1U5dGJVNXhtVmkzbjJtU0xrZjdjM0l5RElTTk5BRXlFV0xOOFBsRUMyVnJ4cjQ?oc=5",
 "source": "懂球帝",
@@ -1997,6 +2078,15 @@
 "found": "2026-12-11T16:58:55+09:00"
 },
 {
+"title": "申光勳：傾盡所有所以沒有遺憾，將融合恩師優點成為教練",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lZGQ0QzYzeDNsU2Fnd3dfRDdTMnljYzRjYTdaT2ZDSUhtUmxDWFh4OHRUaUVxdW5NZXc4a2dQNW55M3BvTFpiN0NXWjhRMV9GMkdlUWJfSGNhV2M?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T09:57:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
+},
+{
 "title": "Dua Gol Dianulir, Persib Bandung Tumbang 0-3 di Markas Lion City Sailors pada Lanjutan ASEAN Club Championship2026/2027 - Sporta News",
 "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWXpXMl9QVkc4aFJWZk8wc2FhQmx1R3ZmNU9uWHNJdmhBbnItY1ZkWC1CRDdmSDd2X09LeDhaYzU5SGhEUVNtUlZaek81dkdqVFJfd1lEaktyTmpTRlY2M0VkS0tuMlcwZ05odFpwZ2VXRFY2QV9zZzM4QnlZWElhWFd3Z2oxdE1lSUJmZW16NUEwN0V0SVJjMFJvT21scTF4UzFiQWtYRkQ5VlkzdmVDaVZFSUlKeVJtVVNKSXM4WDNiTjBITktEZVlCM0lPNmFTNmFId1B4WmNIYnpQcHAwajRRaTF0SDAzOGxZZlQtZnNuV3gzbXJVS0NUVzNROWdVbHpDODFpYTBKZ9IBigJBVV95cUxOWXpXMl9QVkc4aFJWZk8wc2FhQmx1R3ZmNU9uWHNJdmhBbnItY1ZkWC1CRDdmSDd2X09LeDhaYzU5SGhEUVNtUlZaek81dkdqVFJfd1lEaktyTmpTRlY2M0VkS0tuMlcwZ05odFpwZ2VXRFY2QV9zZzM4QnlZWElhWFd3Z2oxdE1lSUJmZW16NUEwN0V0SVJjMFJvT21scTF4UzFiQWtYRkQ5VlkzdmVDaVZFSUlKeVJtVVNKSXM4WDNiTjBITktEZVlCM0lPNmFTNmFId1B4WmNIYnpQcHAwajRRaTF0SDAzOGxZZlQtZnNuV3gzbXJVS0NUVzNROWdVbHpDODFpYTBKZw?oc=5",
 "source": "Sporta News",
@@ -2292,6 +2382,15 @@
 "lang": "ko",
 "date": "2026-12-10T20:00:39+09:00",
 "found": "2026-12-14T20:02:27+09:00"
+},
+{
+"title": "Lion City Sailors vs Persib Live di TV Mana? Ini Link Streamingnya",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOczNiMEZPeU11anF4dHByUDBtZ1dKT1NSMng0MzlDalFzbVd5U2dlamlFY3dhSHpZc2F6WldtQWlXdi1kVEJ0aFNlei1iZG9FTS14WmI4SzhFeTJzLW9UOTVFa2pyZnB0Q2ViY1VVbW9vZUt0dHFoU0FWd3diUXFySEpaWWdyOXZ3bXVtd081LXc4YkpSS0hlQXgtLVA0aHdRSjM2RzY5N1EyQmxldFFObkZsWVBDOE1FSWVYUGVoVFBjYk3SAcgBQVVfeXFMT1U2MTNteVAxT3c3ZjV2bHI3NEc2UGVON0N0ZFRPVUNmOWZleG1DVW4tRi1tUm5SY0h4c2hyMzRDTXhabnR3aVFYeV9wRGhPMm8yN0wzMVp5ZGxaQUo4c0xTdjBmeWk1aDVEN1pGUGFwak1IRVR0VXBBQWh4ZURwQm1ISGthazFDM1Jlbnp6MVd1dEpXYWlfYnl0RzU5dFV3OEpYUmtidUxhWjNubzNIYXRtc3ZZODhTTU9HRFJKRTBuem9wQmxoRDE?oc=5",
+"source": "IDN Times",
+"type": "news",
+"lang": "id",
+"date": "2026-12-10T20:00:00+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "‘우리의 자리 지켜낸다’ 홈에서 K리그1 잔류 위한 마지막 결전···광주FC, 서울E 상대 ‘승강 PO 2차전’...",
@@ -3201,6 +3300,15 @@
 "lang": "de",
 "date": "2026-12-09T18:54:23+09:00",
 "found": "2026-12-12T04:35:27+09:00"
+},
+{
+"title": "Benny Díaz FC 27 Reytingi: 62, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uWk5CWU9UcDRiRnFKQ09ZYjFIQmpnZ040VE8tX1J2elZUczZ5OUdOOVdnWEZ0RkliSnAza2xFZk0zdUlhQ0NZRWhIRkRQYXY4NnJnUThVNXIxTkczX1FidmhTWF9HWGc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T18:54:16+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "Al Gharafa vs Al Nassr FC en vivo",
@@ -4407,6 +4515,15 @@
 "lang": "en",
 "date": "2026-12-08T13:40:00+09:00",
 "found": "2026-12-09T19:02:13+09:00"
+},
+{
+"title": "K League U18 Cup 2023 | All the info, stats, teams and players",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqUlYyQTdFNEpUbkY1WEpVREpROExxVHRVVWlvMTRhTE5kdlFwUkl5N2lrdloydFBQM3NlN1oyR0RGUERqNzFhcnY3SWVJZkxjUlZkVXVmNl9xU3JWcXhHdDJQYUZkSGR0VUsxRW5ST0VqMDVUb1E?oc=5",
+"source": "BeSoccer Livescore",
+"type": "news",
+"lang": "en",
+"date": "2026-12-08T13:36:55+09:00",
+"found": "2026-12-15T09:21:08+09:00"
 },
 {
 "title": "華城FC、チャ・ドゥリ監督と再契約…プロ参入2年でプレーオフ進出",
