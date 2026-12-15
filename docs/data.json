@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-15T13:47:19+09:00",
+"updated": "2026-12-15T15:48:54+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Seoul E-Land Parts Ways With Manager Kim Do-kyun After Three Years",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDIyd3FnejhGV09aMV9DbHZ0cGRreFlCaUgwVVEySHZqd0VoTnk3V18xVGVwb1U2NDlBVVFtd3VOVHhZeER5WVFqajJHcEh2ZEx4SW1jZE9ydFFMMFQ5LTdhWkpKTDVvckdoSm5iNjItSXpLandVSFlkYzVXZmdPWm9kM3B4UQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-15T15:19:26+09:00",
+"found": "2026-12-15T15:48:54+09:00"
+},
+{
+"title": "[프로축구 결산] 수원 삼성의 귀환, FC서울과 4년 만의 슈퍼매치 부활로 K리그1 흥행 예고",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ENUltTldBd2ExZzd2OFZtQ3BQSUNsRDQwYlBEMDc0UHRCdXFtNHNaX1M5NXBxdmw3RUt6TXZIWXRCSjhzNEZsYS1VSUJJZm5tY2VYZmdwZG0yTHFHMlgxZlNR?oc=5",
+"source": "경기신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-15T14:29:09+09:00",
+"found": "2026-12-15T15:48:54+09:00"
+},
 {
 "title": "Seo Hyun-sook เชียร์ลีดเดอร์สาวผมบลอนด์ขวัญใจแฟนกีฬา",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55RERaU1pTNjNfbkxITExwdU9jcDFWQmZhNUJETzlqajZFUGpCb3hYb2xPUGxyLXI1QmVHMkVNZzFMaXBFbDlTeS13UkZtQ21ualQwbm1aZ3BPTHhFZUxkblFB?oc=5",
@@ -681,6 +699,15 @@
 "lang": "ko",
 "date": "2026-12-13T08:00:10+09:00",
 "found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "[프로축구결산] ②이동경, 비우승팀 최초 2년 연속 MVP…2026년 빛낸 별들",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMzNmSzRNX2laMEI0cnFJaDVmOVFJb0JDU2I0cndNNm1pY1RsVUpjNW9fMnE5N1VlUkNVbHRaSjlMbU1LWmxrTFlveFZ6SlhJem9SQU5Cb0o5WE3SAWBBVV95cUxOLWZvTElkUTlNLXM2WE8wYS1qU2xkSVBVRFNpRTU0bXNEaGZrUWhEd2JpSE5QWHg2UjUtblZPc1o5bi1IMkpNTGFyV0ZwYTBqWE5LbVBjR21KbVhVRkxFakg?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-13T08:00:08+09:00",
+"found": "2026-12-15T15:48:54+09:00"
 },
 {
 "title": "[프로축구결산] ①서울, 10년 만의 대관식…수원 형제는 나란히 1부로",
