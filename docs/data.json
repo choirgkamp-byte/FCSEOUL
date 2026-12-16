@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T11:53:36+09:00",
+"updated": "2026-12-16T12:51:55+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -44,6 +44,15 @@
 "found": "2026-12-16T11:05:33+09:00"
 },
 {
+"title": "Foto : Dibantu Jorge Mendes, AC Milan Buru Alejandro Balde",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUE0WnE2TUtuZElRZ05vblBkVExxZFRaNl9sSzVTZUJfSVB1RUZCNVFQUHBUaHMwU0ptS0o0RzZsNEotN1MwX1FoTkNVcUE1Nmg3ampaMFo2Q04yd3hUcUE5QnZ3S0xyLWI3MHl1WXpGWWc2NU5NZ3VBX0RXS0l2d0VvcEZfdVBqalppYVFUREM3RG84SlhfX2ZnQ2RLdlV0X25fNllsVXBpRmc?oc=5",
+"source": "Kompas.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T08:34:01+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "Milan Bidik Alejandro Balde untuk Perkuat Bek Kiri",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yamVQUUxSSTQ2QTB5UnBaWmdGYVZiTjA2S1REc1JWcWxOR0l4WFpQZEw2TG8tNHhvSFg1d1lQWlZwNll2YmdFSXQyb0llY2FVMUtwYmlIemFoX2s?oc=5",
 "source": "cwibc.co.id",
@@ -69,6 +78,33 @@
 "lang": "id",
 "date": "2026-12-16T08:28:55+09:00",
 "found": "2026-12-16T09:22:17+09:00"
+},
+{
+"title": "Milan Bidik Alejandro Balde untuk Perkuat Bek Kiri",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTlF4LVhLSTN5SThtUFo3YVRCS1c3dGRQRFRKTnptQnNpOU9EckhPbm9MWGxMZGJzMWhwWHI2dzVzY1MweWR3Y0I5dEZaTHlVOFkxRjJvQ3BOYzlXeVg5c1Exa01sUHc?oc=5",
+"source": "BeritaJejaring.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T08:28:00+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
+"title": "Milan Bidik Alejandro Balde untuk Perkuat Posisi Bek Kiri",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXSkIyeVZpZ1JOSXFXM2JnTTRlZC0wM1RHbjRXeC1JZkRYQjlTMVh2U1dUSnJ1M0lOUjdxREdxeGNpdlVuVXN6SHMyUUVTbVhER3BCeUMxNjZWSE1UaUpGOHlB?oc=5",
+"source": "Demokratis.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T08:27:00+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
+"title": "Milan Bidik Alejandro Balde untuk Bursa Januari 2027",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80MU9PQlJHSjRsV2ZOM24xbGVscGN6Nl9rUDNOLThYcTdqbVk2SXpNNUdXc0hQMjhIX054cjQ0YU1mbEl5U0VNYWRFRTJERXA0eFVyMERtSTFaUUQx?oc=5",
+"source": "Peradaban.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T08:24:00+09:00",
+"found": "2026-12-16T12:51:55+09:00"
 },
 {
 "title": "Persib Bandung Menang 3-1 atas FC Seoul, Juara Grup E dan Lolos 16 Besar",
@@ -134,6 +170,15 @@
 "found": "2026-12-15T23:58:18+09:00"
 },
 {
+"title": "Jae-woo Bae: Statistiken zu Toren, Vorlagen und Einsätzen nach Saison | All Football",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96cjZHcWRXTXJiM0cyTnZFbld4RUdaa0wyVkxLR2NzSGZsamJRa1dENEZReWpIQzVtdi1UbWpDX042NkNDZy15MndMMG1wTi1pWWp5Xw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-15T19:11:34+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "韩媒：水原三星接近引进蔚山后卫沈相敏，补齐边路短板",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtaS1NX01QWDZRTGFrR2hYOVoxeW1vdmQySW1ZdERlQlJmSlVUYVlIZ0l2MHh5X0dSNTJWeVJCU0ttMTdnQ3N0SjB0WDRNZU95N1NrX1JYWQ?oc=5",
 "source": "懂球帝",
@@ -197,6 +242,15 @@
 "found": "2026-12-15T21:41:55+09:00"
 },
 {
+"title": "Jadwal Persib Hari Ini 2026/2027: Super League, 16 Besar ACL Two & Shopee Cup",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YeW5pMnA1V3ptdnE0MWZPNThKU0RrOHczZTlyNHpVQ3pGdnV0Q2FrWnh5QkhvVGJwVlZ5TkVRZHdodFBqNjJ1bWdlaW94RXc?oc=5",
+"source": "infobdg.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-15T14:39:07+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "[프로축구 결산] 수원 삼성의 귀환, FC서울과 4년 만의 슈퍼매치 부활로 K리그1 흥행 예고",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ENUltTldBd2ExZzd2OFZtQ3BQSUNsRDQwYlBEMDc0UHRCdXFtNHNaX1M5NXBxdmw3RUt6TXZIWXRCSjhzNEZsYS1VSUJJZm5tY2VYZmdwZG0yTHFHMlgxZlNR?oc=5",
 "source": "경기신문",
@@ -231,6 +285,15 @@
 "lang": "ko",
 "date": "2026-12-15T13:19:13+09:00",
 "found": "2026-12-15T13:47:19+09:00"
+},
+{
+"title": "【画像】Jリーグに続く「秋春制」移行に向けたテストか。韓国Kリーグが来季夏に異例の“3週間中断”を設ける背景 2/2",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SZ2dZUmtpX0RGODk2cUs0UG5pMXdTYlNrRW9OOUZOWXdrZ3RITDIxMUVFb0tPZThGay1TcENyb2Z4TDh5dVMwYUtQMkNvLW9PVHgzYm1RR0o0cjZZSlgzMWUwZG54MHVmcmxhZ1Q1dTkzeV9aem5pY1VSQ2c?oc=5",
+"source": "ライブドアニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-15T12:00:00+09:00",
+"found": "2026-12-16T12:51:55+09:00"
 },
 {
 "title": "편의점 GS25 “FC서울 우승 협업 상품 구입하세요”",
@@ -1907,6 +1970,15 @@
 "found": "2026-12-12T12:38:14+09:00"
 },
 {
+"title": "[현장핫피플] \"책을 좀 많이 봐두길\" 이정효 감독, \"고종현은 앞으로 인터뷰 할 일 많은 선수\"...김준홍, \"저는 3권 읽었어요\" 깨알 어필",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BXzhDcmN6UUNvaWV5SklBd3RhaGExWTlEUDMwbkVidC02TmZkbE5WU1NSM1liakVpNFVPMUFUT1RRUFNYQURQdU16VHpsZlRRbTl3Z3R3QlRoMkcwbnNqVWI0dUdVdEFVRHY0c2ViR29YcWhhekE?oc=5",
+"source": "Your Field",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T11:12:00+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "“신부의 걸음에 맞춰 평생 행복하게 걸어가겠다”… FC 서울 수비수 이상민, 시그니엘 부산서 12일 백년가약",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1anFNSDRSN085T05ELWhPQVBNclR3NTBrZDlXLVYxOVBnQ0RiVThvTUNsTkhseXBtTWNzV1cyd1NJMS1taGlkNTJnQzFiNU5YLS1GUlBjT2JYYVhrSGRQelJPejZXWXJ3UFE4LV9B?oc=5",
 "source": "베스트일레븐",
@@ -2832,6 +2904,15 @@
 "lang": "id",
 "date": "2026-12-10T21:40:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "Stabile deve deixar presidência do Corinthians, mas Breno Bidon toma decisão importante",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUpwVnEtcmV0ZEJaTGg1QTFaSllERE1yMnJ4VEVDT0t3V0kweDQ5dGx3Yks4RzUwa0w2Ulo5VG10RU1wQWhsYUxzS0tHLVI3YVFkaWw0VlNlLWFtNlBDbzlQSl84UWVlU2NVTDBzNWtTYjY1NF96MmduYkxlZm43V2RLZG9BbVU?oc=5",
+"source": "Bolavip Brasil",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-10T20:54:31+09:00",
+"found": "2026-12-16T12:51:55+09:00"
 },
 {
 "title": "獨立球隊FC里諾瓦成立 柳歐蒙出任首任主帥_足球新聞",
@@ -4220,6 +4301,15 @@
 "found": "2026-12-09T19:02:13+09:00"
 },
 {
+"title": "Dhirar Brik: statistiche, gol, assist e presenze per stagione (6 dic) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rUkxaS2EtTFV6Ty1ZUmZjVGNBa2N2dF9FQkdiNW1oT0gyOG14aW5ReWZEc050Mm1zQkZaNUppNFYwZ2dLZkFiSDYxUmlXRTJXeDQtXw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T17:13:52+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "Mondiali Under 20 2025 Finale: risultati",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUbWVaUHNvSjVWWHQ3M3VUTWNHRXkyVzVyczhXRnZIdHphZ19YYVFWaFVBU0VsalBtaFphc1JxcDRYcExTTnQ0X3JzRmZVSFc1bXc?oc=5",
 "source": "懂球帝",
@@ -4328,6 +4418,15 @@
 "found": "2026-12-15T05:32:36+09:00"
 },
 {
+"title": "Campionato egiziano 2020/21 31ª giornata: risultati",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJTTlUY1d3QUFzSEJwM1dReWxmTHB3LTltZV9iLVNMUjR0eHl3UHJaZ3dieldrQjktaGdfY083TndMczE5UEhqOXNQREZGLVNPVTU4?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T16:53:37+09:00",
+"found": "2026-12-16T12:51:55+09:00"
+},
+{
 "title": "Campionato moldavo 2025/26 Championship round, 1ª giornata: risultati",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00M0pXeXEtMGlOS2RkRW5FbGQtRHRINVZGbVNPMHNDOFZNN0dBX203dUVUWlUwd0k5OHJMYk5IRUZGMTdrNlRjR01MNzI3bUliSnNR?oc=5",
 "source": "懂球帝",
@@ -4389,6 +4488,15 @@
 "lang": "vi",
 "date": "2026-12-09T16:39:25+09:00",
 "found": "2026-12-09T20:50:44+09:00"
+},
+{
+"title": "Camillo Tavernelli FC 27: valutazione 68, statistiche e stili di gioco | All Football",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTWNjeVRQdExFRWFiUnJhNFNLdkhwX2JmQ3hrbk03RjZBc0d2aWtaQjRjM0JLZkI3RnpKLURLWGIxZW5sREVFZHl2SEZiRnJFTWduYUpLVmlnRUpHZGtLUUVpQ3RSNTg1LW5uRWU5UnZUdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-09T16:38:58+09:00",
+"found": "2026-12-16T12:51:55+09:00"
 },
 {
 "title": "AFC Champions League Two",
