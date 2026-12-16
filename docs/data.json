@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T23:59:44+09:00",
+"updated": "2026-12-17T00:50:27+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -60,6 +60,24 @@
 "lang": "tr",
 "date": "2026-12-16T21:24:39+09:00",
 "found": "2026-12-16T22:03:38+09:00"
+},
+{
+"title": "Foto Persib Gilas FC Seoul 3-1, Bobotoh Tetap Kritik Teja Paku Alam: Wajib Beli Kiper Baru",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWlXTWd6OUZxUVRhZEJncTN0WjhPRFFpaVVnS2FZNXRTOXg1a2ZiXzE3UVZKVV9jTzBhZHJHNlYtdFNIN1g3MHpLNm9rU0otZXdPNGFoaGRocHlqajlwQ0s2TWMtVEhnSGtkTkhEcUt2bHd1RDgtT256SmZvak1vVjhkeGh1enA2T2NXRm9pS25xbUNuMUM4T3NfS2hOcVRIQTlwdXV1V21NR1pXY0llc0JCWlZGb3VCeEFj?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T20:57:09+09:00",
+"found": "2026-12-17T00:50:27+09:00"
+},
+{
+"title": "Bukan Shopee Cup, Ini Alasan Persib Pilih Super League dan ACL Two Sebagai Prioritas - Halaman 2",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVFNBUzlGa2ZnZ3FydUh4N0dvejJMd0t5a1hHV0NoVEdnNHBDNmFFWG80dG0yU1ZVd1dFUTRKZ0VxZDZ2ZlEybDBNQ3hXRGtBY2I4YV8tVWhoQTlXejlSZGFrQldlRWh6ekFpV1lITUxrVWI1Wm1FX2NDWXBfcFNlQmw3OVBLb09ya2NxaGJPRllvWW5kZWkyNWlOUzRLT0N4UzJESURoOThhTkFKLWw4dk03WnpoWEpKUndwQk5yT3dTYThsSU1YTWhXaTZmUmdzTW5yRGZxZw?oc=5",
+"source": "Pikiran-Rakyat.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T20:13:48+09:00",
+"found": "2026-12-17T00:50:27+09:00"
 },
 {
 "title": "Bukan Shopee Cup, Ini Alasan Persib Pilih Super League dan ACL Two Sebagai Prioritas",
@@ -681,6 +699,15 @@
 "lang": "vi",
 "date": "2026-12-14T14:29:00+09:00",
 "found": "2026-12-16T09:22:17+09:00"
+},
+{
+"title": "Min-kyu Song recibe calificación de 7.8 en 70 minutos como titular en el triunfo 1-0 de Nacional sobre Casa Pia",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15TFYzTGZPWVZ6NUo2dTUzUGY0VkdaZ0taWG9GZDdab2VhQWlZSDBQenRGbHViVHppTGxrUE50LVQ5R1pXNk9VRDIzZlFOZW1SUDBPMmhIMA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-14T14:04:08+09:00",
+"found": "2026-12-17T00:50:27+09:00"
 },
 {
 "title": "FC Seoul and Suwon Samsung Revive Super Match for 2027",
@@ -1608,6 +1635,15 @@
 "lang": "ja",
 "date": "2026-12-12T21:19:00+09:00",
 "found": "2026-12-13T06:17:40+09:00"
+},
+{
+"title": "Fußball-Transfergerüchte heute: City-Star vor Blockbuster-Transfer? Real will sich Bayern-Krise zunutze machen",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHlSQ0dqdG5icWRZN2JxUXRjRWpveno3WFpZa090RExJb3hhS0Q3T0poWi1Td2RFbGZqNloxZlkwY3pnVkJjUmFMbHFZSWMtWkJNVmxBbnN2VWdEaFZ2MG12ZFh3OXRId0huTnRYY3laejFhMERiczF1NEsxQ1RnMEhhWkJ0bzZhMjM1bzhLbmYtR0o0LXdQbmg0Z042ZEpQR0E5MDFIcUlUMThGbGRyLTBvamVOT0d4a0pjZi02Zy1iWm45REV3bVRB?oc=5",
+"source": "90min.de",
+"type": "news",
+"lang": "de",
+"date": "2026-12-12T21:11:17+09:00",
+"found": "2026-12-17T00:50:27+09:00"
 },
 {
 "title": "FCソウル 対 仁川ユナイテッドFC ハイライト・ゴール・試合統計（3-1）| All Football",
