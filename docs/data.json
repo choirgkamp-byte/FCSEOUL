@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T05:52:33+09:00",
+"updated": "2026-12-17T06:48:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Persib Bandung vs Johor Darul Ta’zim: Duel Gengsi Indonesia-Malaysia, Maung Bandung Bidik Puncak Klasemen Shopee Cup",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTjg2NWtieVJHd2dicFQ4TzJaV1EzZk94NXNqR3YydEpvZzdnQkdCZnU2TXNjNXB0MnpfMUF4R3ZuUERlOGhEX3B2bkhIQkJhVU5hQ2JJamZoRUhoMlJQTF8wUE9ySXBjZV9DLU5mWWRlSVB1ci1IMXgwWmxhTEVQalRfZU0yMTNJUjZoeXgxejQ0YTR0YVV2STZLaEs0R0RHdjdZMGk0OGdBY3FKR2k3b2dMbVlKSkhMdUMxYXB5anFhZEs3UUJnaXB4YXdRSi14T3NfczNQUXlFdzd2UDVCMU42RzdDWFdDZ2I4WXlJUEF1RGJ3UTlV0gH3AUFVX3lxTFBhZU1iaTdyUVkyWkw1SFhWejBfSkFoeGgtbWlSek9MbWw4SHJBaDdQWlpyTC1UMVYwWU04S2gtUW91Y0xONEdmaGZEZUtCdGs4TG0yNUpWTnRCZ2gxdUs4UjJxVDdjYkxPajg3TzhKTFdJNTdwYjFWSHVSeHMxTk1LWEhFcjQ1c05UMkxiUWRuLURsdUphZjBFWXZfaDRyM3BfcTFxSFB4b1kwcjhKdWFzVnBOVENCNmhjb0pnLUxHUXJ2ZF9VMnlCV3N2bnNueGZrMzVrNmFScmxJalp6djJuUFRjLUdPbmVQY2lEZUZVcFY2alBfN0U?oc=5",
+"source": "kitakininews.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T22:45:00+09:00",
+"found": "2026-12-17T06:48:56+09:00"
+},
 {
 "title": "Alejandro Balde Fokus di Barcelona di Tengah Rumor Transfer Januari 2027",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnI3T3ZDU2xKWDd6YThrMHFzTDIwcDlhUDV2OFY2eXZJVm9xWkp6Smg4V3o1UmJBc2liRkxfRzJFUER6MWg1dnQ1NmduMjZpZ2REaHRKRlJQazA4ZjZSZTgzeUYzNElZOWpwYk1laEt4eFh0Y0FmSmFmVnJNSWNnTk1SQ1h4UkthTVRVdFJka3RhNWZhV2tMcm1vaUU?oc=5",
@@ -420,6 +429,15 @@
 "lang": "zh",
 "date": "2026-12-15T18:22:00+09:00",
 "found": "2026-12-15T19:54:40+09:00"
+},
+{
+"title": "Lịch thi đấu bóng đá hôm nay 4/11 và sáng 5/11: Lịch thi đấu cúp C1 châu Âu - RB Leipzig vs Man City; AFC Champions League - FC Seoul vs Viettel",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdTRkOE16VVhOMW9XaWxjaWpnSlZwZ1NId19RMXoyeGFJUVBFb2hfR2EwMllJNmJod25JUjFUTUxPY1dkTU51NmJQczhjOU1zSTBtaHVSXzljX3NyMDZyMmFsTk1kQlFFVWJXdjJmdkd0bHc0d1Nyb0FxUTJCT1BrSEl3MTlfcUlFVDlvOVNSaFJyV01aUVNLbkN0NVRPYmJYaHJfWHZR?oc=5",
+"source": "tin.skydoor.net",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-15T17:00:00+09:00",
+"found": "2026-12-17T06:48:56+09:00"
 },
 {
 "title": "تقييم Hwang Do Yun في FC 27: 64 – الإحصائيات وأساليب اللعب | All Football",
@@ -1716,6 +1734,15 @@
 "lang": "en",
 "date": "2026-12-12T20:08:33+09:00",
 "found": "2026-12-14T21:53:51+09:00"
+},
+{
+"title": "ลิเวอร์พูลพร้อมขาย Wataru Endo ในเดือนมกราคม หวังค่าตัวราว 3 ล้านปอนด์",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nSE5zanVlRHEweU5fVmY4a1F6bVVNVmhCdmV1M3BRT3ROeTdJeFNXRFl2cjA5OFRBRkdxTnRkU3RrU0M3czliSEtxa3dBbEk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-12T19:56:54+09:00",
+"found": "2026-12-17T06:48:56+09:00"
 },
 {
 "title": "AFC Umumkan Jadwal Drawing 16 Besar dan 3 Calon Lawan Persib Bandung",
