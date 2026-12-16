@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T12:51:55+09:00",
+"updated": "2026-12-16T13:52:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -4229,6 +4229,15 @@
 "found": "2026-12-13T06:17:40+09:00"
 },
 {
+"title": "Trực tiếp bóng đá Persnab Nabire vs Persiba Balikpapan",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Q2loLWNpU2k2REZUdVhKNENjRUlIVXFhclhkV29ZZ29aT1puS0tDMUl0X2trU1htbEdib1JGZ2w1SExtNmFJSGZ4Z29adkJ5?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-09T17:30:00+09:00",
+"found": "2026-12-16T13:52:43+09:00"
+},
+{
 "title": "Trực tiếp bóng đá Phnom Penh Crown FC đấu với Phnom Penh Crown",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yMmIwZFBnTVV3a2Z0VjR0bllpR053QlpaU1NJc3lQeW5VOUhIbWZ0bzZqWEtJeU1XUGhrTzlERDdubGd0ajZfNXhDVFpkcS0y?oc=5",
 "source": "懂球帝",
@@ -4497,6 +4506,15 @@
 "lang": "it",
 "date": "2026-12-09T16:38:58+09:00",
 "found": "2026-12-16T12:51:55+09:00"
+},
+{
+"title": "Viborg và FC Nordsjælland chiếm ưu thế trong đội hình tiêu biểu nửa mùa Superliga",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrZGhsOFBuMTFnbmtfRnlORWwtd24wN2R5bkFCMENVcmVUVi1YZzRLWWRxWS1aZzZrXy1FN3BrOTY4TmpyS3oxNUliMENkU3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-09T16:20:00+09:00",
+"found": "2026-12-16T13:52:43+09:00"
 },
 {
 "title": "AFC Champions League Two",
