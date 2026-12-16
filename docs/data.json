@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T22:03:38+09:00",
+"updated": "2026-12-16T23:04:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Alejandro Balde Fokus di Barcelona di Tengah Rumor Transfer Januari 2027",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnI3T3ZDU2xKWDd6YThrMHFzTDIwcDlhUDV2OFY2eXZJVm9xWkp6Smg4V3o1UmJBc2liRkxfRzJFUER6MWg1dnQ1NmduMjZpZ2REaHRKRlJQazA4ZjZSZTgzeUYzNElZOWpwYk1laEt4eFh0Y0FmSmFmVnJNSWNnTk1SQ1h4UkthTVRVdFJka3RhNWZhV2tMcm1vaUU?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T22:09:55+09:00",
+"found": "2026-12-16T23:04:00+09:00"
+},
 {
 "title": "Şenol Güneş'in hayatı belgesel oluyor! Bizim Şenol ne zaman yayınlanacak?",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkZKeE50Tnd3RU9mSjlBMU56TDRyYjZzeU9NZzIwaEx5TlphQU5iVkJWRVlxeUxycEhFTVZYd2FhUk9hRkhPM2tKa3EwNUJ2WHBWdmtSX3ljWEtpVDNHZnNDYnpsZ1VJZjhETVFjUTNjUWtJaFZVWVVwVE92dHpNQmNLY29zOGtfYllIdnVuVjVMTTF3V1VmUk0yQWVRczdKMlNYX3J3?oc=5",
@@ -582,6 +591,15 @@
 "lang": "id",
 "date": "2026-12-15T00:56:53+09:00",
 "found": "2026-12-15T18:11:48+09:00"
+},
+{
+"title": "Skuad FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jZDc5NnZhd2dXMmdVYWc5aEdjNC1aNWFGWXFmNjdBMEh6MUwwMkNxdGZoSzlCbVoycVhFd2Uta0VsLXR6YmU3ZXVxRXpYN2JpdHpJY3RqZHh5eVJDYUVydjBwdmF6Z0hsa1BMTG9wbTRXa0ZPU3dr?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-14T23:20:00+09:00",
+"found": "2026-12-16T23:04:00+09:00"
 },
 {
 "title": "Klasemen FC Seoul",
@@ -3183,6 +3201,15 @@
 "lang": "id",
 "date": "2026-12-10T21:40:00+09:00",
 "found": "2026-12-10T22:59:54+09:00"
+},
+{
+"title": "Ex-Cruzeiro, Paulo Bento assume o Jeonbuk após ano de frustração na liga",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdERfODFBRzgyTldBaVJJYlRjZTJIM3VJdVZEZUtqTlRyeTNlbHJYNFc1NS01bmRybDczSXJueEUyeE82X3VXaUFERTlDUjY1R1UxQ3ExZ2JLVHlId204OFZtZFJyOGJnVnVDVDJOOGhwZ3dwcktBNy1XczRLbjhaaUdQUHBwWTNMUTdKVERXckJjTmpYcnFMQ3VndEs0bDhMNFNCeQ?oc=5",
+"source": "brasileirao.com.br",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-10T21:21:14+09:00",
+"found": "2026-12-16T23:04:00+09:00"
 },
 {
 "title": "Stabile deve deixar presidência do Corinthians, mas Breno Bidon toma decisão importante",
