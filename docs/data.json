@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T14:50:36+09:00",
+"updated": "2026-12-16T16:06:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -116,6 +116,15 @@
 "found": "2026-12-16T12:51:55+09:00"
 },
 {
+"title": "Dibantu Jorge Mendes, AC Milan Buru Alejandro Balde",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlo2ajdUcnN3ZUpTaGVCelNiMHlhOXNQRE50aHowbkNTTFg1TWxkRk8tNnB1WXNCNWtpWTZna3BuZjRGZjhsNWRrUXNzbWpOa1ctdTlLZUVjTjNrNFVoUkZDbTF0UkZXd2dELTdkQ1RLLTQ3eHdVcVMxWm5XTlJKZzdQQ2VpZ1ZEZjNsTlFyOTB4bFJ4aUhobEtxQnZKOGg2?oc=5",
+"source": "Kompas.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T08:23:00+09:00",
+"found": "2026-12-16T16:06:00+09:00"
+},
+{
 "title": "Persib Bandung Menang 3-1 atas FC Seoul, Juara Grup E dan Lolos 16 Besar",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWZnQ2lsd3lpZVNJTGZVclhsd2JmRFVJcURyS3FNZEtsZEJUX2JlQ3NyUGV2cUJmZ2d1a3ZtMklqT21GWFlhSTdXS1NWMDRCWnJjNlR4M1FjX0gzQ1kwb296X3lGRnlBSEVMREpfWUs3QU9IaE5OVjdaN0JwbGFsNkhvOWU3X01RY0tCM0RnSWhkaGdSVVhlVTRydlhvcHBnQjdr?oc=5",
 "source": "Inforiau",
@@ -132,6 +141,24 @@
 "lang": "id",
 "date": "2026-12-16T07:45:11+09:00",
 "found": "2026-12-16T09:22:17+09:00"
+},
+{
+"title": "Zadok Yohanna FC 27 Reytingi: 67, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UXMyRFdJWGFYcTdlZW91dEF6dnNlUmhOaW1ySV96NE01bVhibjl1eGNxeW9iaXJESUJLQTFpSzlXMlFtbWI1N3JIdTljTUVQYnBPei1kSmFONnliRVBHVW04dnNEV2pob3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-16T05:08:35+09:00",
+"found": "2026-12-16T16:06:00+09:00"
+},
+{
+"title": "韩国职业足球选手协会第五届慈善赛举行_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12eFk5YTZJSXA1ZUZYQlZKUVF1cklCLXdENW1sUGJjQmpROXlONzVRSFNxaHZ6QWh0dnd0SHQ0R3UyQWpZa0xPQi16bWIxZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-16T03:03:00+09:00",
+"found": "2026-12-16T16:06:00+09:00"
 },
 {
 "title": "Foto Link Live Streaming Gratis Persib Bandung Vs FC Seoul di ACL 2, Kick-off Malam Ini",
@@ -672,6 +699,15 @@
 "lang": "id",
 "date": "2026-12-14T07:10:00+09:00",
 "found": "2026-12-16T07:26:22+09:00"
+},
+{
+"title": "K League Attendance Stays in 3 Million Range for Fourth Straight Year, 5 Million Target Still Far Off",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xamYweE1kZ3ZEN2o4YW9jQWVPSnBoSjFiUHlsR3ZxY3oxQnc4OG00b1MwNFRNeGJvV2c2NlVVWDd1cnM5MnVjSnpDUDU1M2dWVHpz?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-14T06:03:47+09:00",
+"found": "2026-12-16T16:06:00+09:00"
 },
 {
 "title": "「残念」「複雑な感情を抱かずにはいられない」サウジやJクラブから関心…“構想外”の33歳元日本代表MF、退団報道に地元メディアは寂しさ「もっとすっきりした終わりがふさわしかった」",
@@ -3156,6 +3192,15 @@
 "lang": "ko",
 "date": "2026-12-10T17:05:00+09:00",
 "found": "2026-12-15T01:49:23+09:00"
+},
+{
+"title": "Nhận định Lion City vs Persib: Đẳng cấp trước phép thử lớn, 18h30 ngày 10/12/2026",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWlHck5RUVRlUk9NRzBHS0hnb3Q0YzByeEdPeHZXVC0zNHM3NnpCTnRvVGFXemtlLUlEOUpubks3aTd4LU9ZZS02aXRrMy1WME9HVHNpd3pNWlBBVzZJUjZVOW51VHJNazN4ZVV3M1VnYm8zZ1hEY2NyTV9lS0hZTjRUMXA5amFPWThuSzBpVlQ0NmlhcXc0SXM5U055V1FLeF91SGdMVy1RYlIyRjE3R0JydUpucnROcG1LX1pORlY?oc=5",
+"source": "Thể Thao 247",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-10T17:00:00+09:00",
+"found": "2026-12-16T16:06:00+09:00"
 },
 {
 "title": "Johor DT - Shan Utd 5-0",
