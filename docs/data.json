@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-16T18:04:57+09:00",
+"updated": "2026-12-16T18:59:04+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Live Siang Hari, Ini Jadwal Drawing ACL 2 Babak 16 Besar, Persib Tunggu Calon Lawan",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWVBkbl94bTBEWC1lUVlrUlhMMTVKclo2YWZrRktOX0E0U1RSTFdfZHNsUFluOS11ektCemNuNkkzUkxTckRuNHo4cWVBZ0xKdzQ1dDExUGFkeUJLN3JDbmt5R1NrT1BfQkhOb1ZYZVNKQmtURjZObThnQ0xmR1RLUjRGUEtkZ3VYR3ZGT0hTeXpWcGRqZmd2VGZCRncydEk2ZGIzSHAwQVFLMmhBVmlOSDdrN1NYRVJITjRkcVZlQThlMjN2UzJQbThmOVRYemgxVFpBVNIB2gFBVV95cUxNcWo2dkhSMW5RM2I5dEgwa3pFMEVnTFljczhHU0RCQnZtTDZ2MzV3SHdXbVBrUVNscFhCbTFOX3pYX3ZDcWR0cFZJMkV1WFpSYjJQb0c0ZExYNU9INTloUEoybTNzZlVacnpXMTFuWTlyZThfVzVqOC1rLWE0dTN3eXB5SURnN3BCM2VVdlo3alRIeXRCWHl0eUgwUnU0eXUtUERCQy1DS3hxN0tENkFFNmNqSXRZRXpkeDNqMkQ4bFdVWjliMUtrXzItRVpzb3cyNHVIdlFfMmhQQQ?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T16:26:04+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
+"title": "Chính thức: Giulini bán Cagliari cho liên danh Fiori và Gupta",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FV1RIX181Z21uaUlsLUdWdEVoU21XZXFfNjhubElwazBjZzRpcmVIdktwZ29IVVdHWFV3OUJkMmxLbTRKcFByY1NvMmxQVkhWTVhBSG1NWQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-16T16:03:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
+"title": "Şenol Güneş'i anlatacaklar",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZVlhpLWlCV1RubkVSVlhIS3hqQ0dtVXZpb3NQTzNlaWRfak5ZY2otMi1feTVzcXd5UTc4UEhYRElPeGh2dXhwcTFWZ0E1Z2J6UE9wX2RFZGt1YVJt?oc=5",
+"source": "61SAAT",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-16T14:13:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
 {
 "title": "Viettel - Persib Bandung — AFC Şampiyonlar Ligi 2 — Spor",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ON2Q5RlFoRjc3VXktbVR3ZkVXVDY4ZFg3OXRDeTB6bzlFc0VORHdfR3JSQmFoZ1h5QUQ5djRWVm9zWUowQjJxSFAwbHRoQzdESEJzSkhqYUVURHpLY0VLQUtoTTdpd1lnR2JTNzVSZzN6LUowcWowYXhRZWM0Zw?oc=5",
@@ -2169,6 +2196,15 @@
 },
 {
 "title": "リバプール遠藤航が来年1月に退団か…移籍先に「Jリーグ浦和、町田、韓国FCソウル、サウジアラビアのアル・ナスル、マレーシアのクラブなどが関心を寄せる」と英専門メディア報道",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV1o3dmVqS3VIQWh0M3cyU21JVUxXZkUzMEROV2RBQU5RMThaeXB2WkJPR3JFWDVTeWxmdGdINkdVcjdwM3A1T29JS1lURk5DQ2RhaFRuMFpFWXZEMWZHTkRhLUZVTHBOd3ZnYWhzZUlobFFXdjZxU3NZa1JOWk1seUVGWQ?oc=5",
+"source": "UQライフ",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-12T06:14:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
+"title": "リバプール遠藤航が来年1月に退団か…移籍先に「Jリーグ浦和、町田、韓国FCソウル、サウジアラビアのアル・ナスル、マレーシアのクラブなどが関心を寄せる」と英専門メディア報道",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaYVJ2N1dxeHFXSGZkOVlpV3NUSHdFMjBSVlJLdW9VNkFxbW1FeWZyMnRHRHN1VnpfVThnd1REeVpYRjlBRDVzR1R5aXZUSHZqNUlKVnFmdjRxM3dN?oc=5",
 "source": "RONSPO",
 "type": "news",
@@ -2202,6 +2238,15 @@
 "lang": "pt",
 "date": "2026-12-12T04:54:26+09:00",
 "found": "2026-12-12T08:20:19+09:00"
+},
+{
+"title": "شاتورو نظرة عامة | السعودية Goal.com",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHk0Q0JoajNUNXBEMERTUXZkd05BaUFyU19kLS1lM3ZOblVxR25VNXAzclNYcnFTbEhsZWZKcml3MEllTTkxV3lyemQtMlR2elBtUnZ2MWdGd1V6UVRtaEc0STdjMkdfVEtLWXFNWEN1Y2wzSUZGb0stMV9DUDZ4UWxCZ0tHU05rOGt3dnNmbUYxRFFoanRvQS1pR19McE5WNWVyZml5U2kxMVBDSnQ0Q3RNOGw3WlRCVGF3R09FMFBvQ2p5dVhxVzNxRThNQ25ZbUN6aHRwbUNTYlNv?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-12T04:00:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
 },
 {
 "title": "Liverpool พร้อมปล่อย Endo ในราคาต่ำเดือนมกราคม Urawa Red Diamonds จ่อคัมแบ็ก",
@@ -2330,6 +2375,15 @@
 "found": "2026-12-14T06:10:23+09:00"
 },
 {
+"title": "Liverpool ready to sell Wataru Endo for nominal fee in January as five Asian clubs including Al-Nassr monitor midfield outcast",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvN1VUR2U0NFZTNzh6RHZMd2k0YUR1S28tWUNGSm9GSjNLYjFPSm95UzZkYzMwdHVCaFRTeVdRV3VmRDBhTk9yOG5veGVKMkk4UU5N?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-11T21:03:50+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
 "title": "Moon Seon-min Rekomendasikan Mariano Peralta Gabung K League 1",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVA4cWZRaHhjWlpVenhNQXZHbzhORUlMUTU3X2g0RWFGQjEyWTlvcXVHQkpLMVktbnlQSmg5LTZvVUJFMEk2dDEwTUtQalR0eTJXNG1QQWRxQW9ncWZSejZrWWtueGd1VFBPbTRtSE1MQjNPSkRtRnFTbnNZU3QtaW1BLTBNSXNhVVcyTl9tcVlSaU9HaFBhZWQ0Q1dfcUZVWXlOWUdLNA?oc=5",
 "source": "Sumbawanews",
@@ -2409,6 +2463,15 @@
 "lang": "id",
 "date": "2026-12-11T17:13:00+09:00",
 "found": "2026-12-13T09:16:04+09:00"
+},
+{
+"title": "Thể Công Viettel يستضيف Hà Nội FC في ديربي العاصمة بالدوري الفيتنامي",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RT0tFMmx2SlRkdHF6VXp0dGVtSlUxV1dndnRTMV9RZy16V05yV2FxWG9mMHFJNkxhMi1YV205aU54TjVnQzhqUFhsM2J1Ym8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-11T17:00:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
 },
 {
 "title": "Prediksi Susunan Pemain Persib vs FC Seoul di Matchday 1 ACL Two 2026/2027 - kumparan.com",
@@ -3239,6 +3302,15 @@
 "found": "2026-12-15T01:49:23+09:00"
 },
 {
+"title": "Wataru Endo يقترب من الرحيل عن Liverpool في يناير مع اهتمام خمسة أندية",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ucGU2X1NkYU1QN3lGdVdZc2F2YkhKS1lTODM1LXJPQ1RhWGdXc1dScFNJSXZaanY5ZTF3UW5qZlJqaTVVZWVfVEx0ZHdmYUU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-10T17:00:00+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
 "title": "Nhận định Lion City vs Persib: Đẳng cấp trước phép thử lớn, 18h30 ngày 10/12/2026",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWlHck5RUVRlUk9NRzBHS0hnb3Q0YzByeEdPeHZXVC0zNHM3NnpCTnRvVGFXemtlLUlEOUpubks3aTd4LU9ZZS02aXRrMy1WME9HVHNpd3pNWlBBVzZJUjZVOW51VHJNazN4ZVV3M1VnYm8zZ1hEY2NyTV9lS0hZTjRUMXA5amFPWThuSzBpVlQ0NmlhcXc0SXM5U055V1FLeF91SGdMVy1RYlIyRjE3R0JydUpucnROcG1LX1pORlY?oc=5",
 "source": "Thể Thao 247",
@@ -3543,6 +3615,15 @@
 "lang": "ja",
 "date": "2026-12-10T10:48:00+09:00",
 "found": "2026-12-11T00:55:37+09:00"
+},
+{
+"title": "Spielinfo | Song Lam Nghe An - Viettel FC : | 19. Spieltag | V.League 2026/27",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjNvekRwOWxsR0Uzb085ZllHalJvSVVTaFJHU1p5aERQMHVZbzNKeENaMjMzdWNNb0hqOUZmbXZUWlk3ZUsxVTVrWklNcmdxcHpjVXByajF5Nm1hMFFPa2ZzUUZsRlZXR3lpVW81RGV4d0Q3TkJJZXNKSktvUGlUQ2taaW1PZw?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-10T10:22:02+09:00",
+"found": "2026-12-16T18:59:04+09:00"
 },
 {
 "title": "Opening leg of K League promotion playoffs ends in draw",
@@ -3941,6 +4022,15 @@
 "found": "2026-12-12T20:17:16+09:00"
 },
 {
+"title": "Ansu Fati FC 27 Reytingi: 77, Özellikler ve Oyun Tarzları | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TNjZRcHhOVDdvemxfaUtwcmFXVFhFbTdOR1ZhcW5yT2RGZnR1RFFjMEpiaXdCS0FUeW43ZDY3c0NPOHdHY2NuOVQ0N3NGNktoSXNvREltNG9aM3BQbjRYT2luM200QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-09T19:28:12+09:00",
+"found": "2026-12-16T18:59:04+09:00"
+},
+{
 "title": "Liel Abada FC 27: valoración 70, estadísticas y estilos de juego | All Football",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TcHlSU3c4cE5ZaTZLT0t5V2RGUDFob0FyNnBMNTh0TEhVOGl3UGxWbWZOVjVwdm4xYS1JdWxZd2VpQkd5ZGs0eHRjTURkSG5saGk1ZnZ0LTBpMXRCSHdtUktCMXJQUFk?oc=5",
 "source": "懂球帝",
@@ -3966,6 +4056,15 @@
 "lang": "pt",
 "date": "2026-12-09T19:18:04+09:00",
 "found": "2026-12-13T08:08:38+09:00"
+},
+{
+"title": "Paksi FC Ecken- und Kartenstatistik 2018/19 (NB I (Ungarn)): Ecken pro Spiel, Gelbe Karten, Torschüsse | All Football",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YeTk5ZjQxcUFEelF1aWRyWEdxdloxNkt2VFZXNVJhU1lWQWY3ZEVsMUp2cGJhbHJFMzd3aW1JX0Jzcms4YVk3WEwtMXBIZXZkT3JsQUFJSVpEbnowRm8yZjNlZVZ2Zw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-09T19:15:36+09:00",
+"found": "2026-12-16T18:59:04+09:00"
 },
 {
 "title": "Bek Tangguh Persib Patricio Matricardi Catatkan Sapuan Terbanyak di Fase Grup ACL Two 2026/2027",
