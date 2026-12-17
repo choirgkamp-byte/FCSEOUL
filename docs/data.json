@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T05:48:58+09:00",
+"updated": "2026-12-18T06:47:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Coyle ritrova il Burnley da avversario: contestato dai tifosi, festeggia con il Bolton",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHR6cW1WT3J5REZiZHVLd1R1R1hKU3FUTTVSQ19zTjJBX0xiRHFXTkJaMWh0MWNWcWFLdDBtRjFCcFZuZWNGRDlzSl9SYVdvM1Q5aTRfcXhjUnZHMzJKeGxWTXpiWlplTEc1YjVUMEd6bmtRdzlHSUhDVjZZVWZtdE01NVZfb0dUb25sZFkxekx3ZUtVRk90OExYZ3FmRlRFSWwtT29odEpzUnFCTHpxQzRENmdhYnB00gG-AUFVX3lxTFBhN3ZJcnBTVjZ1YjZlYU91QnR1VUpDWTNfX1VaZm1SU2JTTFpyN2hwMmZXSzdOSXh2OWUxdGFTRW5HS2xYR1QwNnhxZ0RsR0NDU0M4aWJIbnlscVk1T0M5MWZVRGdyb1diRFo5a3FfcC11YnVmUURCbTBMSTNCdUU0cXV2RXBodEVWVVNjcmZzbmpnUTZDcGhXbWk5Vno1Q1NBSGVXVldxU3NOUU0zRDZHMzZsMktxMXRJQmhtNFE?oc=5",
+"source": "DerbyDerbyDerby",
+"type": "news",
+"lang": "it",
+"date": "2026-12-18T03:00:28+09:00",
+"found": "2026-12-18T06:47:24+09:00"
+},
 {
 "title": "Foto Tiket Persib Vs JDT Ludes, Marc Klok Ungkap Kekuatan Terbesar Maung Bandung",
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTVNTTBsY0ROaWdUdVJfTUI1SVR5am9PQzk5dUFRNmdEU2F1bDh0cnpObV9UeEYtcW5ZZ0NQYmhuV0xIdkoxMXZJcDZ4LVdpVXVnOWtLVWtTb1BpQWF4R2tjVi1nYndFVzJrdzZ4aWJrQ3Rwd09oMm5sNTl2dDA3NXIyRHpLLWN1cGFlWlA0SWxzaFZSOG1SdENVcEdVVFRQM2F4RVFyTDliU3dEMGlPUw?oc=5",
@@ -573,6 +582,15 @@
 "lang": "en",
 "date": "2026-12-17T17:28:59+09:00",
 "found": "2026-12-17T17:58:42+09:00"
+},
+{
+"title": "K리그1 서울-강원, ACL2 '8강행 티켓' 놓고 외나무다리 싸움",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TUIwRTh1QVJHU3VQcGtmbmZWVWgyXzlPblJnMm53eEhmaFgyV05NdnNfVldBdnlZel9nRlZSSlE2ZkNFbFQ5UlEzQ19WbFRvaUI0dXE5U1ZOcV8wRU1ZdHNiQlpnM2twNEhJ?oc=5",
+"source": "m.news.sbs.co.kr",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T17:27:38+09:00",
+"found": "2026-12-18T06:47:24+09:00"
 },
 {
 "title": "K리그1 서울-강원, ACL2 '8강행 티켓' 놓고 외나무다리 싸움",
