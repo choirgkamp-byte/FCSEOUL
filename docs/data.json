@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T06:47:24+09:00",
+"updated": "2026-12-18T07:43:08+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,51 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul, Gangwon FC Drawn Together in AFC Champions League 2",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WaUZXaXB4N2NNUm1pWFJXWm5UOHRQVUl2MVRheGprVDdJYlA0Nk0xMXJxczF4cnU4TGlvYUV5MW9BTkZXRWhsbjM3eHVORVAzWXZkeHltQmluTUxRM29EUHdsYmtjM3RlZVMxcy1tcjZJaG95QjFJV0lB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T07:37:30+09:00",
+"found": "2026-12-18T07:43:08+09:00"
+},
+{
+"title": "FCソウルと江原FCがACL2で韓国勢対決、8強懸け16強で激突",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93ZG51eHdtdGZVeXdtbVJ5cjU0WDRNM2J4RldwN3pZY21lTkZtVXYtbUFTUUdRTV9zbkZTZ09GdEVtSGIxSmNTTG1HVC1uOVFRNzdGN29RVU1LMkwxVnpPbHhHWlFDekM5V084dktOZUJwS0QxNzdic1dB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-18T07:32:46+09:00",
+"found": "2026-12-18T07:43:08+09:00"
+},
+{
+"title": "K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르 팀과 8강전",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNG11eERoVnpiT0M5MWdZQWhRRWlleXZWZk5zTkUzZjJvNGwwQjhKbGs0d0tUVWM0cjg2Y3c3TDNYZGgyMkdQWW5QMnFjbHZ6a1ZlZ3E2MF9mbmFFSWJuVlU2Y2ZvdkFXOVHSAW9BVV95cUxOd1RBdnBULTdvY0MzWS1ERzA4SkxHX1JmdjB0VjY1Mkt0RGpkZ0dYVXNiYlVWZkNjWFZ5M214eGdHQTFtNnpKSHFDM1gzLW9DR0J0dmhOT0RQdlYzUU8taHpnd1pnOEh4ejFzaVRFdWM?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T07:32:00+09:00",
+"found": "2026-12-18T07:43:08+09:00"
+},
+{
+"title": "K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르 팀과 8강전",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1NVhPQUIydkR0UV9GV1RHTFJLand3S04tcVJIbVJ3ZGhETzV4bzltRlVLV3BKa0F3dkc3Skgwb1NNYUJEVHl5U2xJRUdOOW1zWm5DTGs0RDVPQUV3TWVIczQxS21DbkV5dTNIckFwYmtPNHUyalE?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T07:32:00+09:00",
+"found": "2026-12-18T07:43:08+09:00"
+},
+{
+"title": "[2026년 스포츠 10대뉴스⑧]FC서울, 10년 만의 우승…이동경 2연속 MVP",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlN2RpeGVBdXM1VHhJM1BvaTNuUzJOVFhraHowOXNDNml0ZHByMGxWQXBVMmVYOUtTRXM2SDBSa0FHZ2RLU0NhbndiWGRwQ3NYNGZKcmQ0YVMtMEt2SElhQ9IBeEFVX3lxTE9IUzJBVlltTVJKLWZDcHlXNXR2dzUySURYSmUzNDByM2psVERUcjY5cUJSdDkxZ0RSMUFOQnhwek5NcGVwMHpRUms3d2dmN3pEbUNLVXZUdFNnMW1yVWEtdnVVM295WlVKQXVKemZaQVN6TFN3SVExMg?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T07:10:00+09:00",
+"found": "2026-12-18T07:43:08+09:00"
+},
 {
 "title": "Coyle ritrova il Burnley da avversario: contestato dai tifosi, festeggia con il Bolton",
 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHR6cW1WT3J5REZiZHVLd1R1R1hKU3FUTTVSQ19zTjJBX0xiRHFXTkJaMWh0MWNWcWFLdDBtRjFCcFZuZWNGRDlzSl9SYVdvM1Q5aTRfcXhjUnZHMzJKeGxWTXpiWlplTEc1YjVUMEd6bmtRdzlHSUhDVjZZVWZtdE01NVZfb0dUb25sZFkxekx3ZUtVRk90OExYZ3FmRlRFSWwtT29odEpzUnFCTHpxQzRENmdhYnB00gG-AUFVX3lxTFBhN3ZJcnBTVjZ1YjZlYU91QnR1VUpDWTNfX1VaZm1SU2JTTFpyN2hwMmZXSzdOSXh2OWUxdGFTRW5HS2xYR1QwNnhxZ0RsR0NDU0M4aWJIbnlscVk1T0M5MWZVRGdyb1diRFo5a3FfcC11YnVmUURCbTBMSTNCdUU0cXV2RXBodEVWVVNjcmZzbmpnUTZDcGhXbWk5Vno1Q1NBSGVXVldxU3NOUU0zRDZHMzZsMktxMXRJQmhtNFE?oc=5",
@@ -276,6 +321,15 @@
 "lang": "ko",
 "date": "2026-12-17T20:01:01+09:00",
 "found": "2026-12-18T05:48:58+09:00"
+},
+{
+"title": "[오피셜] '韓 맞대결' 성사됐다…'리그 우승' FC 서울과 '4위' 강원 FC, ACL2 16강서 격돌→ 내년 2월 홈 앤 어웨이 방식으로 승부",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zNU15Z3ZQVmJQYzhOcnRXcTBoVWlXUFVaOHJhTjJTZTBEb2pKdnY4OW05SFBoTTAtUl9FeXJ0eEpCV3VLYmh5QncyLXJ0aVVKQkFxajlPT0w0MjA3LTRtdHI1dnJoeEhSUHRmMnFMbUJqNkNjZHcwaw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:00:00+09:00",
+"found": "2026-12-18T07:43:08+09:00"
 },
 {
 "title": "[오피셜] ‘韓 맞대결’ 성사됐다… ‘리그 우승’ FC 서울과 ‘4위’ 강원 FC, ACL2 16강서 격돌→ 내년 2월 홈 앤 어웨이 방식으로 승부",
