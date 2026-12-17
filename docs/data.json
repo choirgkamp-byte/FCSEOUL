@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T10:06:37+09:00",
+"updated": "2026-12-17T10:58:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(404)"
+"note": "실패(429)"
 },
 {
 "name": "Bluesky",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul and Suwon Samsung Rise to Top of K League Operation Evaluation",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamZuRllzaWIxZW0wSWFEcmNoWEJMSHdvWHdxaUtjUTZPeXBnMmVqNm4tM3VNWXhCWmxCbTN1YklGQ0JkYmJQaFppbHBwYjFaSXF6QWtrVkpxRkZnQVd0UmZSck1XVVJvSmxraUJodVUxLUJFcWhKaXNxNDY1OG9tMW5weE9Ndw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T10:18:12+09:00",
+"found": "2026-12-17T10:58:24+09:00"
+},
+{
+"title": "تقييم Lars-Jørgen Salvesen في FC 27: 68 – الإحصائيات وأساليب اللعب | All Football",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rbThDREE0YmhXREc4NWFFdnB6dlRRYWVnODFNRWh6emJ0S0dTajJzelZ6czBHaEhBa2xLMTdaT2VLTkJTbU1oSTdhRWZjYm1HZTdYeGhlZTNpUzl0ZVVudGllOTdtMzN5bC14ZlRHU1ZaMlNj?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-17T05:52:25+09:00",
+"found": "2026-12-17T10:58:24+09:00"
+},
 {
 "title": "Ji-hwan Moon",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFhLQ2VaWnpkcXZaajh0NGhtdmRFOFo4b1oyUGpKN2Y4WWZWME8zcHFwemtWWmdicU1pQkZaTnFXZFV1Wnc2bGJqRnBCS3p3ck92RmxEeEF0NVdOQ0dBclJ3c190anBDbVI0VjM3VnFIZUtvZ3hRdENwVWFqd0lxeGtMZEw1X2V0aE15MHRNVDR2NzNxSnFr?oc=5",
