@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T10:58:24+09:00",
+"updated": "2026-12-17T11:53:35+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(429)"
+"note": "실패(404)"
 },
 {
 "name": "Bluesky",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Kim Han-na เชียร์ลีดเดอร์สาวเกาหลี เสน่ห์สะกดสนามกีฬา",
+"url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxOZXhHSGtjM0ZWTm05VVBCakQxNllVUnRfeVRzMFdUX09ZRnQ4OThtZGwyaE5SYjdHVzVRNkREMzh6YVpNVXg4WEJnbUpZb3JmWmJPVXNlWFZwX2QxRHp0OGU2WWNlTHNadGJsalhJUkUwM193bDhGZEJkWUJMWEpCY2tXejB6UGtjMmdZV3kzalc5bm9kU3lnT3NqbEppLXRXY2hVVS1uRFdaTGlWRHZSdl9CazZaaGNVcFpiUG9nZ3VBVVlIOWdKb0QwaFJfaUNDUmZDeU9DcDREWG9GWDJmTU1WOG9uTUN6bmtaeEZDX2RycjJfbnVmeGJicndzY2lQR2hKZEZFMUl3cHRGM1VoZ0xQODBENmNnekIzcXJwU3drTjdhTGlLbXRpUXFmX05MTDU3d2p5eElCNUt3Z05xSVliSVdUdm5SNnZPSVBwQUpfWUNxb1VBelROSFEwSWFfVzJ1Zm9vRHBiX0stY3VXWFBvN1dEYUZpeHdDRjNMVWVQYWhUcS1Sb0RSa3dyWk9hc2dmZzJPazBxd2p1N3R1SExBbzZ3SWE2di1HWW9XRGMySEhlS3gzS2EwdE90Vy1oaHQxUzloSTdGTDdac3d5cUM1b29xM09feU9jTWpkdDBsZEt6MTQ1czY3cFp0TmZpLUVVZjNVYjdGQllxQllsNDg3bkMycVg0VFB0MzRqbk5BTEZXbURYb1I0aEx2RkZBbi0xbElEYnpPRkZrZm96NHhQc0M5bWZQc0thWW9LRWpXMTRtVFJIbjVnWHdncEtBMW82bmlwRkNKWHpHWmEzckVyaw?oc=5",
+"source": "TrueID InTrend",
+"type": "news",
+"lang": "th",
+"date": "2026-12-17T11:35:51+09:00",
+"found": "2026-12-17T11:53:35+09:00"
+},
 {
 "title": "FC Seoul and Suwon Samsung Rise to Top of K League Operation Evaluation",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamZuRllzaWIxZW0wSWFEcmNoWEJMSHdvWHdxaUtjUTZPeXBnMmVqNm4tM3VNWXhCWmxCbTN1YklGQ0JkYmJQaFppbHBwYjFaSXF6QWtrVkpxRkZnQVd0UmZSck1XVVJvSmxraUJodVUxLUJFcWhKaXNxNDY1OG9tMW5weE9Ndw?oc=5",
