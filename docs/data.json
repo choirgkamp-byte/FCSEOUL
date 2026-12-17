@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T19:51:49+09:00",
+"updated": "2026-12-17T20:48:25+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(404)"
+"note": "실패(429)"
 },
 {
 "name": "Bluesky",
@@ -34,6 +34,96 @@
 }
 ],
 "items": [
+{
+"title": "Persib affrontera BG Pathum en huitièmes de finale de la Coupe AFC, sans aucune équipe vietnamienne participant à cette compétition.",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQU42d2ExQ1BDT0V4aWYyT016NXJvX2tERkltWXcySTRKUDVWSHlycnNzRUtNVXNkb3V5ZVRQUGplNGtlRFhtRVRWM1BkOEx0cFd2S2g2SEZqcUo1WTQyc245VkpGcHAwcU5nWmxKUXdIOEx0YXNfc1hWbTBSNk5DOXZzTXphNkZ2aktkS1BjWUZtY1BnamExSEpaU0R1Zw?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-17T20:45:33+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "Persib trifft im Achtelfinale des AFC Cups auf BG Pathum. An diesem Wettbewerb nimmt keine vietnamesische Fußballmannschaft teil.",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXJrblZJdFdIQkVKT0lVbzlUN3NHSVdrWldrV3YtaWZJN0c1QmhjdkItMWllSzJfVmdnX0dKczF4VXNGQ3h5YWNMNGRxa1VzaVhZQ2pKU3NYXzJFOXd5YU91TXZ5NnAzZ2xNNTZxRERMSF9PanVTQ0o0b25pc3JQTGUyWWJ3U09rVDZEeFU1R3Bhc0FIem1wXzloYmFsdw?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "de",
+"date": "2026-12-17T20:40:11+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "FC Seoul and Gangwon FC Face Off in ACL2 Round of 16",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWlhNzR5RHVpcXFvREhnLXFqYV85dlp0dnRmei1KeTg2XzkyczcwNlhIUHpaMTFOUTN4aVVaMFd3OFpyaFBOS2tKTERlajhQTlIwNWwyU2ZQOW5uM2hnM0EtcENDcDJnQTdkSmpTc2lXenFnMFhDUENFdGtWV1BRMTdNbXNJUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T20:38:25+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vZmNsN2M4b1llMWowUTdaS19hV05LdmE3QndicHpMYm5fUUR4bEpWdW5xNmxNaHBQbmFsRGpCYXczcmVua0ZoTThZbDA3cGZJQjVtdjRZZFNoOE03aGtzQ2ZVa3owSC1UNHfSAW9BVV95cUxPRlJ1VnpiS3dEN1RKWGQyb3ZNalJTbkZHdTFYUG1tXzF4RFhxdm9nb1BrNEliQnd0R0Y3YkpBaFdpVVN5R3hPTUFuU2pYYm1USXpHQndqOEZ5Y3dYbWhjSXRUTnQ3Tnh4U1NYcmI2TjQ?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:30:00+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "FC 서울·수원 삼성 ‘특별 전시’ 열린다… 연말 사진전 ‘2026 K리그 아카이브’, 26일부터 5일간 개최→ 손정범·김주찬도 참여",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TNDl4NlpXYmxTRmhmU1Z3eHBXcE9TWUN4TGFaNi11WHJDR1pWMlJ1a0tRRXBoRzE0MEtCTlhSNGRQTzhlbVZqNDF3bnVQel9SSi0yNkNieV9yTHNiSDVOemtfS1ZKMXlQWE8xVmtn?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:30:00+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ncWZZZFI2OGd0NlVPd0NXZTg5ZVdOcmJxbTY2a01ucFpRVDQyT2Q1UExpSVU4S1FEWXRUWHgtcnRUUndDU0NyZnN2SXFVY2N2YUJOSQ?oc=5",
+"source": "OSEN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:30:00+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "Persib Bandung Hadapi BG Pathum United di 16 Besar ACL 2 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmVJcW44SmFhNkRrWjVZQkFUZ0MyMjhKbFFqNG0wa2F6RUpKTE40Rm4yMTBsdUV6Ynh3UEpDOTlmNGVOUlJESzdQMEdMTGUyYWQ1bUlwSVZOeEtVNW55RHJFaE1TUENWSzJCVnlfbEVnZVRLeEQzaVk0OWRfZnI4YWExRUQxUDlEQmdWcHFWNjhIcUpI?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T20:27:09+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "[오피셜] ‘韓 맞대결’ 성사됐다… ‘리그 우승’ FC 서울과 ‘4위’ 강원 FC, ACL2 16강서 격돌→ 내년 2월 홈 앤 어웨이 방식으로 승부",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04UW5RWlRxeEEzVDdreWE1Uzh4Zk5FcEVxc1pMRnJ6NnV4ZlZqcFRGMFc4UnJVdU1fd29PeFVxd3NIUmtPVkNxNXdQN0RuZlllb2tOLUFINnoxNjhIVk5NcXRtYzdJUlhDWWlLSW13?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T19:59:08+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "Pengikut Instagram Mariano Peralta Capai 1 Juta, Performa Bersama Persib Kian Menanjak",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFiZXp4MXRub21LVGNMYkE3eHJXQzdiRmhmdGwtdEY4UW9HMzlHMm5XS21kTWg4ZjF6SV9ocUpLTkt6S0U4LUE3V0pfa3FBWkxDWENPckxjOUpyb0xpSllzVWkxN3psVk93MGdDN01XcjZHU0ZiS3lGWU1NWGhrUVQ1TElhT0dyamM1dVJRRzV6RXhpamkwUTY3bjlnWXBtZ295SnhGSExvQkRPTmpzYXdTOTJPOFhaX0FoNm5ZLUhyQVRwUnZlSXBWQWxiUVhaV0doM3JB0gHbAUFVX3lxTE5OLWtOVE0zcFlEZ3F1TjVNaVpoT0FmSFFvQjZhZDFEV1NFQUFPeGRtN3BocjhOSjMxdk1WaU9KWVNhRE5qakJ6ajVQR3ZyN0dqSmlDbFR1ZDB1UGpnSlIzQjg5UlBOZk01RHFfd2ZNRkN2QUVZdTktdkNBN0VDOHdNN0VWR1hwRGx1UDN4SUw4d0JJZGpuelIxRFRZcXVDQmdmSHpMNDAySml1MXZUWU5iUmNYTFV5TUdOUzdTQlZXcVhTUlRpQUdidDBUbEo3MGk3UVg3Z3MzQmt2WQ?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T19:48:35+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "‘단독 보도’ 등장→韓 축구 기쁜 소식! 새로운 해외파 선수 탄생 임박···미트윌란, FC서울의 정하원 영입 눈...",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00OGdvZUFwb0dkUE5ER1J6dDdiTEpxN0QwdjEyMS0zWmh0b0NTeWl1WkN2Zk5BX0xhSWd1Yi1LcGp0YzhHSkRPMV8xUHp2ZVBfSUwxU25OQ291RUtjSWfSAWNBVV95cUxOTkF6RWlwajJyLTNNRUJpWTdodm40d09BSy16djQ5S2c4VWhqRHU0U1RXVjRtbkt2NFRpOFN2RHcyd25lLTNLMFFwTGdFcEI5RkdvQlA5TXNNa0hiUXc2X0xYMjg?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T19:43:00+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
 {
 "title": "FC Seoul พบ Gangwon FC ในรอบ 16 ทีม ACL2 ฤดูกาล 2026-2027",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHRVMycDRJVU1pVjYzcDFqYk1yaW9YQ0pUUERKOGVjalFISVlVYzJVRUZfUXJfOW5fRWpZaEtJaHN5ZHN5bWRiQVNPWk1ZS0VLaF9N?oc=5",
@@ -51,6 +141,24 @@
 "lang": "ar",
 "date": "2026-12-17T19:29:11+09:00",
 "found": "2026-12-17T19:51:49+09:00"
+},
+{
+"title": "Hasil Undian 16 Besar ACL Two 2026/2027: Persib Bandung Tantang BG Pathum United",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRl85UV9aUzRwYVVyLWhsRk00Mnk2UFgzcWQtbllsSmxXeFk5bVpPRllEaFNoZU1Ba0VsMmdYRE1menJIcEYyb1dxMEw5QmFMMjRpVEs2YW1iSzZUVnkxd3lsRHZLcnFnaW1XUDVkQ2FkSmhRM1ZlRlJZVDAzVC1SYUR2dVVIMW56MEl4eFVtQXlrMGJOU2FjckdNdmd3OFE?oc=5",
+"source": "Intime.ID",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T19:22:23+09:00",
+"found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "Persib Bandung Tantang BG Pathum United, Intip Rekor Lawan Klub Thailand",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oLVVfVzhxZzhtSFh4OTBzZlJJc2VmOWhPVGJLdWJJUmtKS09wckt3dWFNdXpzREo5TWRRamw2VEk0LXBobVhIZjNwR0k4dHlPY2pz?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T19:18:31+09:00",
+"found": "2026-12-17T20:48:25+09:00"
 },
 {
 "title": "Persib Hadapi BG Pathum United di Babak 16 Besar ACL 2",
@@ -1905,6 +2013,15 @@
 "lang": "id",
 "date": "2026-12-13T08:15:00+09:00",
 "found": "2026-12-15T23:58:18+09:00"
+},
+{
+"title": "李東炅連續兩年當選K聯賽MVP；亞戈17球奪金靴",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LX3p4dTZ5XzVCZGFkNVd0dGRlcm9XZUMwREJ0dU14MnItVGJpelFvS2d4VDlWUzBiV3hGWG1KS2djRTJpaTN0bUdlYkk1LVpBNkdaVGpLM3psa0E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T08:14:00+09:00",
+"found": "2026-12-17T20:48:25+09:00"
 },
 {
 "title": "Dong-gyeong Lee Raih MVP K League Dua Kali Beruntun; Yago Cariello Rebut Sepatu Emas dengan 17 Gol",
@@ -3813,6 +3930,15 @@
 "lang": "ko",
 "date": "2026-12-10T23:15:00+09:00",
 "found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "Hasil Lion City Sailors vs Persib Bandung: 2 Kejanggalan yang Bikin Rekor Igor Tolic Pecah Seketika",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdnZubVh2VWJaSDB4Y29ldzIyaXNXMWhXOE1JSV9BMHRmWVFxdG5uS3lVMy1GekgyOElBVXljT0t2MzNOWEZiY2NfZW5IZUpVRm0wbG9Xd3ZwcTduZjlIYWdzY3h1VndiNGplNHk5TXlMRG1MeDgxUVIxSzJoZ2E1RVd5SkpYcGR0bkU1MnA0eVlSMUh6YmRkZmt5RkZ5OFQzRkRFZW9KTDdzbWxMSHE3M2NoX2dZcnRoZ2lEakU2eVdlNWhPdnViazFoS2RRTDRCVUFLU2FyVTFVZw?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-10T22:31:10+09:00",
+"found": "2026-12-17T20:48:25+09:00"
 },
 {
 "title": "\"가장 힘들었던 시기에 빛이 되어준 사람\" FC서울 수비수 이상민, 12일 백년가약 맺는다",
