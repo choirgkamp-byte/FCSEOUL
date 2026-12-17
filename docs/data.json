@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T23:55:36+09:00",
+"updated": "2026-12-18T00:49:52+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "아시아 무대서 만난 서울…K리그 자존심 건 맞대결",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01MFc2LXNhUGw0WThxV3RnR0o3TjlxZTdQZWFmVmhid254a1pHVE81WGlzc2pkUEVOQzF4Q0k4d2xDXzJTelpMajRpOEtTSS1sRnhsRGJvMzhqaF9SenJuN0JjdUg0R1U?oc=5",
+"source": "강원도민일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T00:02:01+09:00",
+"found": "2026-12-18T00:49:52+09:00"
+},
 {
 "title": "FC Seoul and Gangwon FC Clash in ACL2 Round of 16",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkJqRFo3VTZGQlp1aVl4bUQyNnNTSXc0SzV6NUd1XzBHMFdMQWYtMWJ5WWo4d3pFSzNXeWRWNThLNG9kQzRsYkVORFItSkd4aUxXQmswOUtaanEtczZ5cl85NTNBVWU5Q3lWOExFX20teTJKV2VHTzMyUWNueW5Ob0RmMDM2dw?oc=5",
@@ -342,6 +351,15 @@
 },
 {
 "title": "[오피셜] 하필이면 16강서 내전…'FC서울 vs 강원FC' ACL2 8강 티켓 놓고 빅뱅",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBINFFWSzNzMVJibXNOWXZnZ2lKQzQxQ05SU0JmTnYwR01oTjNWQ3pMTVJkS0FvOXo4Z0ppd1RfMnR6QTh2Y1V3TnRXUlBwZzRPbThDb2dR?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T19:01:00+09:00",
+"found": "2026-12-18T00:49:52+09:00"
+},
+{
+"title": "[오피셜] 하필이면 16강서 내전…'FC서울 vs 강원FC' ACL2 8강 티켓 놓고 빅뱅",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fOFFidEdHaTVNRDhIY0lvYnVxTTZDQmQzMnMyUXlTV3ZpUnRIS2ViVGlMMXNYeDVsd3RtUUhnX01SQkI3Qnhnd0UzNFNCWDdlY0VZTg?oc=5",
 "source": "www.xportsnews.com",
 "type": "news",
@@ -366,6 +384,15 @@
 "lang": "id",
 "date": "2026-12-17T18:31:39+09:00",
 "found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "서울-강원, ACL2 16강서 맞대결…승자는 8강서 중국·싱가포르 팀과 격돌",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00NVVnTFNGc0haYzlpMTc0dWh5SEhVa0hvanliN2h3dEZJekxjcVM0SUJmbk5SN1ByT2M0b2xKeTZKN21DMHhHRENuYw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:26:55+09:00",
+"found": "2026-12-18T00:49:52+09:00"
 },
 {
 "title": "서울-강원, AFC 챔피언스리그2 16강서 맞대결",
