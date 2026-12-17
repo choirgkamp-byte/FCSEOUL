@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T13:55:13+09:00",
+"updated": "2026-12-17T14:51:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -105,6 +105,15 @@
 "lang": "en",
 "date": "2026-12-17T03:04:39+09:00",
 "found": "2026-12-17T07:43:41+09:00"
+},
+{
+"title": "Persib Vs FC Seoul.",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONV9XaGtLY200ay1MSGMtZnJJUnRUMjNWNnNfRmUwTXotUUtMUnV3bWxTTGNiZ1ZfZmwwcF9ZQmpCRFViNDhIQWdHWHRfR3AzSS0xX2l1a0I5WUdyMlI3bUxhV2IwN3RQWGd1ejlJek0zdDdCUnZ1aVRicW1HRlBsWnBYQ3ZHOEZ5Ymx3SGZ6dmVEOGZha1BzS2R5eTJNYjJFbE1YRENHeVZWNUFCWTY1dlJFaFNnY3pXVm1GVTctQjFrajBRZUIxci1QWV9mTk4weGNxSy05WTAyZw?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-16T23:30:30+09:00",
+"found": "2026-12-17T14:51:32+09:00"
 },
 {
 "title": "Persib Bandung vs Johor Darul Ta’zim: Duel Gengsi Indonesia-Malaysia, Maung Bandung Bidik Puncak Klasemen Shopee Cup",
@@ -1959,6 +1968,15 @@
 "lang": "zh",
 "date": "2026-12-12T17:35:00+09:00",
 "found": "2026-12-13T01:24:02+09:00"
+},
+{
+"title": "광주 FC, 서울 이랜드와 연장 접전 끝 2-1 승리…합계 3-2로 잔류 확정",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhSXl6N0d3RENWM1gtT2dMcGt2ODBBZUNRN3cxNlRVbTd0VlZvbkRaT0FuaHQwZzBjci12UHJWTlRvbnZ2MVVCT2JUaWlyc1ZxenJCUmJEOA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-12T17:34:00+09:00",
+"found": "2026-12-17T14:51:32+09:00"
 },
 {
 "title": "FCソウル 対 サンフレッチェ広島 ハイライト・ゴール・試合統計（4-1）| All Football",
