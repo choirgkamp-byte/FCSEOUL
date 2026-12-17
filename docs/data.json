@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T23:04:44+09:00",
+"updated": "2026-12-17T23:55:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul and Gangwon FC Clash in ACL2 Round of 16",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkJqRFo3VTZGQlp1aVl4bUQyNnNTSXc0SzV6NUd1XzBHMFdMQWYtMWJ5WWo4d3pFSzNXeWRWNThLNG9kQzRsYkVORFItSkd4aUxXQmswOUtaanEtczZ5cl85NTNBVWU5Q3lWOExFX20teTJKV2VHTzMyUWNueW5Ob0RmMDM2dw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T23:04:24+09:00",
+"found": "2026-12-17T23:55:36+09:00"
+},
 {
 "title": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQmx1WUJDQzlHVE5naHlVM290QmdqdmY1OFYwM2t2bS15NXRpLXllRU9LOUdrWmFmR1hESVdIbEZIOGZkT0N2OUs0cXFtNjN4eUllS1B4MV9qVlJtczk4Wmk5MERMbzVLZHZfajVCWTBSb0JSdTZoQlExa0NWRC1DcV8zNA?oc=5",
@@ -168,6 +177,15 @@
 "lang": "en",
 "date": "2026-12-17T20:38:25+09:00",
 "found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVlXX2E3a05IQjJlNjBUb2lNSVFpVW0xc3ZpVm1xNXlpcGR1SGh0YlBtbXF5enlUbFZ4bGNQb3VuaFRfTWpLUlB1ZFN3WUhYWjM1NEVScDNaOWhzY2VGOVpLWGpkVlVNcmRpN3FjanJyNXYzeEF4S2VaNUllSC00a3lLVQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:31:00+09:00",
+"found": "2026-12-17T23:55:36+09:00"
 },
 {
 "title": "ACL2でKリーグ勢対決実現、FCソウル－江原FCが16強で激突",
@@ -600,6 +618,15 @@
 "lang": "id",
 "date": "2026-12-17T17:01:38+09:00",
 "found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "Hasil Undian 16 Besar ACL Two: Persib Tantang BG Pathum United",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGRGUGhvdWl6Y1BPRUZTTXZPN1hNSWhZQXdPRWxuYXhRVDFTYmw4WTNiYWR4MnlfeHJJOGJNUTJocHloZnFCMzFRSnVIcEJ1amVxSWdzYWpJcTdUdFVfSm5ESUx1bW0zTm9EODllWElLS2wtMXJKZWpLN0c2cm1iazJVbElac1VBUGFYZi1td3ktTmpIalM0?oc=5",
+"source": "Inilah.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T16:58:00+09:00",
+"found": "2026-12-17T23:55:36+09:00"
 },
 {
 "title": "2026 K리그 사진전, 26~30일 축구회관서 개최…FC서울·수원 삼성 특별 전시",
