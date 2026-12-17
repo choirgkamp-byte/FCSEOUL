@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T07:43:08+09:00",
+"updated": "2026-12-18T08:40:26+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "K-League các đội gặp nhau, Seoul và Gangwon đối đầu ở vòng 16 ACL2... Người chiến thắng sẽ gặp đội Trung Quốc và Singapore ở tứ kết",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3o0bTVUWHVOejloREozSnpCU1RIVFY2bVB4Z05ocUdnaVJXNlVKbmJPN2FuUlZSWlVQb0E0TDZ5NlVSNDJGSmRpV0NLYWRhVFBueTdMa2ZCSE4zMDdFZDh1cC1BeHY5SERTYXF6RFliZFFKSnRvWG1B?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-18T07:59:46+09:00",
+"found": "2026-12-18T08:40:26+09:00"
+},
+{
+"title": "K联赛球队狭路相逢，首尔·江原队将在亚冠二级联赛（ACL2）16强战中交锋……胜者将与中、新球队争夺8强席位",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdEt6Y2EzNmpuSWM2cTJXUHlVbGRSUWVqZTFZQUVZaGI4NlBEMUhmbllLQjlaRUJqX0pkcThmeDYwa3pWbG9IOXdBMU94cmN6VXVYYnB4LWpRYnNwdTYtcF8wMWR2WW9xTS1yN1FYYjBOMHlVUDdZT1Bn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T07:57:16+09:00",
+"found": "2026-12-18T08:40:26+09:00"
+},
+{
+"title": "FC서울 vs 강원FC, 2026-27 ACL2 16강 맞대결",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmlQdndUN3pTaERubU5lQUphSGdDUDVwWm1wVldtaFpaNzZWci1YSkpRUmFxNXE3NjBWbTY4VEE1cEV3SjdveGtTSmNIb1VDR0Y2OWxtY3hIcy1qSEI3a0pWWS1lVjVhUmNSLUtaQWhzR2FzR3Y5ek80YUwzN1JKbV92STE4cFJOemw0OWp4VzdYbE5pNWp3Q0cyQkh1SDRTUkc4?oc=5",
+"source": "데일리안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T07:52:00+09:00",
+"found": "2026-12-18T08:40:26+09:00"
+},
 {
 "title": "FC Seoul, Gangwon FC Drawn Together in AFC Champions League 2",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WaUZXaXB4N2NNUm1pWFJXWm5UOHRQVUl2MVRheGprVDdJYlA0Nk0xMXJxczF4cnU4TGlvYUV5MW9BTkZXRWhsbjM3eHVORVAzWXZkeHltQmluTUxRM29EUHdsYmtjM3RlZVMxcy1tcjZJaG95QjFJV0lB?oc=5",
@@ -159,6 +186,15 @@
 "lang": "ko",
 "date": "2026-12-17T21:35:53+09:00",
 "found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "【ACL2】決勝トーナメント決定。町田ゼルビアはプノンペン・クラウンと1回戦、決勝は5月15日",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oZElfb1lqUFQwY2gxMVRlcnpEczlfU3JJNzhGSlhQU0NsaUk4b1BBaElXV2d5aHc3UF9KNDZ2TzNWQ3loNHJ1VGhJTHFsZWU1QnZWU0JRNVNRSk92c3pMbF80MVBOZ1JpQllRam93?oc=5",
+"source": "au Webポータル",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-17T21:12:42+09:00",
+"found": "2026-12-18T08:40:26+09:00"
 },
 {
 "title": "[오피셜] ‘K리그 집안 싸움’ FC서울 VS 강원 FC, 아시아 챔피언스리그2 16강에서 맞대결",
