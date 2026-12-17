@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T17:58:42+09:00",
+"updated": "2026-12-17T18:55:45+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,78 @@
 }
 ],
 "items": [
+{
+"title": "[ALC] FC서울·강원FC, ACL2 16강서 'K리그 집안싸움'…8강행 놓고 격돌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52RmotZWJkTDBsTWpPZWxoOS1ob0twZmRpeGswWkc0dGJhWW5UZ2dPQzdDWDlmVHpnbXRIUlZRZFJYWFRVMFpkS2lVRHJ5dnpoVXVCNDl6UldnNXpp?oc=5",
+"source": "뉴스핌",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:32:00+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "Tiga Calon Lawan Berat Persib Bandung di 16 Besar ACL 2 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0FvMnM5dVZNU0lGVlBzQ2ZXTjRqMnJ5Mm9FZHVPT1Q3ZUE5YUpNU2drdnBQNGVHSVZBcm1XWU1XUjBadFppaHQ1SndXVXRvMWJITERwWHlJN1FnWGI2OTFCLTNHMzd1WUZMRFZqM3dnWkRrb1Q5WmlRNUFVWG44NUlPRXVTSUVGSmowVXF3c0lKVnh1TXJIRkM1UVhCekUxcTNxcURHTkVsbnk1WW1NZjlNdmhjMzJLUFgtLQ?oc=5",
+"source": "Media Kampung",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T18:31:39+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "서울-강원, AFC 챔피언스리그2 16강서 맞대결",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11QTgzLUFycURiMHRqcEVoQkpXZHpaR19oRzdLdENoZExBd01iZWwyWndQYmF4dms5Sk5sWDB2Qi1ZT0JIZ0ZjNWJZd0RiTlVK?oc=5",
+"source": "문화일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:22:02+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "[ACL2 16강 추첨] FC서울 vs 강원FC K리그 내전 성사!",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ISGxMNnpHU0hOVmVEcGpQNzdMdjhuRVBBTGJSUHB3akFCYXNOZzJ1bUJNbVBwZXQ1dlNSZnZTS3ktTjV2eS03a3MwOHRoMlVZSDdqUk01a244LVdvallfaW96eTNZTlV1cFgtSUdRVQ?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:16:10+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "JDT Turunkan Tim Pelapis Lawan Persib, Bobotoh Sentil Tragedi \"Pak Kepsek\" FC Seoul!",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJLOXF5cG5hSFk1X2x0ME9PSDBjZFpYU2xhcndDWGFsNFFtOUV5QmhUbUtJa3VrWkpqZUFoTmZndjZsUVBTYTVsTGowSElNeVhZaTN3RTlnc1UtMEJZbXVkY2UzcnhaRW9EQlRtcDRpZ0R2MTNjV1YwVW1qd1RuMERTQmhpenNXQVN1YUFVTElfNFdmMnRwWWN3dER6S2NycVdmOHhuLUJBMXBzTXJtZEFFVGw2TUZQYmhTY1Q0eURrSjJXRDVGYnF0MGJ5bmfSAdQBQVVfeXFMT2YwZ2w5X0NIN2JZTml1amEyV0g1OTg4RzFLUllGWVdWcUZoMkh4bXVOWTlIMzdYTGVWV0ZuWUtJaWJwZlp0UmpNck5FcUp5UmwwSTBoalo5S0dQdXJ6MTNya1BYNTBlb2VMdjdhQ2xEUWJiOU9ENFNLQ1ZvSGtSdkxKSzk1SF9HWDU1b3AwSFF0NEktYXVZMU8zbmJDOGR4NDI1QUt6cVdpbkRoUG9uYWd3eWl1bVlYbTNEZ1NRMjl3LVp4UHJxQXJzX1VoWmtPell5c0k?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T18:13:20+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "2026~2027시즌 ACL2 16강 대진 확정…서울-강원 맞대결 성사",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hR19VQVA5Z0JEdkZFVmZhVkFrODZIaWhVX0RFa182Q0t2SkdvWW5ZSHBVbU1idXlBaER0RlhUcE4waW5qWnJBaERIRDlOckhwcGpuOGZGREEzcXlyWklmRE1XRUVxQks5RWVPbVhpaks4Zw?oc=5",
+"source": "스포츠동아",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:09:51+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "서울-강원, ACL2 16강에서 맞대결…2월 홈 앤드 어웨이 진행",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTFBZMzhxbGRBZ0h3aXFYYmNDSnBDOVptTWt0SjV0U2xlQWlkUGg4cjVacC1HQlM5WU1DanIzMzhDYVdPTXJjN2t2QmVacU5sa1VzNA?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:04:09+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "K리그 연말 사진전 26~30일 개최…김주찬·손정범 팬들과 만남 예정",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV3dyRmVBc2xkM3RjWWltZ3Jrb2Jvc214dTNSOGE1YVdFdWNoVEdqRW1FVHFWckM3VVpsa0lWem1HRWtzeGxUOWlNai1zTlpVMmRIZFRmazZ2Q3VCSUlZONIBeEFVX3lxTE44RXdJYjRqNG1raGFJdmNQREhqV1dBQjlJWF8tRVB4b1U3X1lKU2pGektYVGZyakYwbzNTQ3pQNHJmZzdiclRKVG9wVWVCdGpuT2tsYXhEa2VOTmktT1BFREVmaHMwM25DN0NtS2dOOEhEa2RmRzRTMA?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T17:55:19+09:00",
+"found": "2026-12-17T18:55:45+09:00"
+},
 {
 "title": "K리그의 2026년을 사진으로, 연말 아카이브 전시 개최… 김주찬·손정범 토크콘서트",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaMGYwek9EYnhGS2d5T3VWWmdWQ3FadTNBZXNYRk90UDRlVkJtemhoSkhNODZ5VVNPcW1KeWxWZG0xVWdwNTFERC1valBzQnRSanlxR29pMGlNS0wyb2VQNTZR?oc=5",
@@ -285,6 +357,15 @@
 "lang": "de",
 "date": "2026-12-17T10:09:31+09:00",
 "found": "2026-12-17T16:07:49+09:00"
+},
+{
+"title": "ACL2 16강서 코리안 더비 성사…FC서울-강원FC 격돌",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b1a13bc147abab90bd412e5b9ddb&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2facl2-16%25EA%25B0%2595%25EC%2584%259C-%25EC%25BD%2594%25EB%25A6%25AC%25EC%2595%2588-%25EB%258D%2594%25EB%25B9%2584-%25EC%2584%25B1%25EC%2582%25AC-fc%25EC%2584%259C%25EC%259A%25B8-%25EA%25B0%2595%25EC%259B%2590fc-%25EA%25B2%25A9%25EB%258F%258C%2far-AA2jLC8v&c=431471090061647005&mkt=en-us",
+"source": "스포츠한국 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T09:55:23+09:00",
+"found": "2026-12-17T18:55:45+09:00"
 },
 {
 "title": "Ramiz Harakaté FC 27 Reytingi: 68, Özellikler ve Oyun Tarzları | All Football",
@@ -16223,6 +16304,15 @@
 "lang": "en",
 "date": "2024-11-23T17:05:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "FC Seoul move has smile back on the face, fire back in the belly of Jesse Lingard -- even if it took a while",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b1a178f24215916f589167eaf1f9&url=https%3a%2f%2fwww.espn.com%2fsoccer%2fstory%2f_%2fid%2f42182599%2ffc-seoul-move-smile-back-face-fire-back-belly-jesse-lingard&c=9315447759445467510&mkt=en-us",
+"source": "ESPN",
+"type": "news",
+"lang": "en",
+"date": "2024-11-04T06:45:00+09:00",
+"found": "2026-12-17T18:55:45+09:00"
 },
 {
 "title": "News: FC Seoul set new paid K League attendance record",
