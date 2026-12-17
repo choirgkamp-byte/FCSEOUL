@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-17T20:48:25+09:00",
+"updated": "2026-12-17T21:59:37+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(429)"
+"note": "실패(404)"
 },
 {
 "name": "Bluesky",
@@ -35,6 +35,60 @@
 ],
 "items": [
 {
+"title": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WamwzcnFwWVNVN1p1ZWx6cEFPSERpMkx4T0syV3I5MFR3ckRjcGhlV0lWb0ViY09SSzN0NERJYnpNV1Y5aWZRYm5yTkZxSnBrMTFUZGRWZWIxUTU0MlIycE92bjZIbXREdXI5bEU4OHFMaE96cDUzb0ZERUZnZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T21:48:21+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "\"분데스리가에서 뛰는 게 꿈\" 'K리그1 영플' 손정범, 스무 살에 그릴 다음 페이지",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kT2ZyYVY1MjJqdG1NRmZOR3NJMU8tVVVnS1h3SjJDeUF1Tk9kUjdGRzRfd2VmZlRyN2xXVDJvcHVxME9WTk5IZjU5MVEyVFFmUVJzZzAxR3ZEdVQyWGtzeXM2ZnEzNWpneWpVWnVldnZaQnhtTmhHM2lwSlNCZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T21:44:32+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "[오피셜]이럴 수가! K리그 한 팀 '무조건 탈락' 확정...ACL2 16강 토너먼트 대진 확정, FC서울-강원FC 8강 진출 두고 대격돌",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Cdm9XTk5WX0RPYUxib2JXc1dMWUNBU3ZXT1JuQUt5RFpxLTdWYTNNUEpJa2JyeDNDbHd2cHlKUXp4aXh1SDB0VlJxOWZkSlZHLUk5RGF2QkRsNjEwVjZtbHJRYXdfU0RhY280eFJjUnMteGNqV29DaXk3cDBOZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T21:35:53+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "[오피셜] ‘K리그 집안 싸움’ FC서울 VS 강원 FC, 아시아 챔피언스리그2 16강에서 맞대결",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95cWpDREh6REhieGNnNWJMeHVOamd6Z2htalBsTXZzY0MzNDNqSVJ2VEc3bXZTRElGOVlKWURJX3RBYjFQUlJwU2c3Y3R2WDlmUWZhRUNNNXFmdzJfc2lUWWV1SC1rRG5RWjhWMEZ3?oc=5",
+"source": "데일리25",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T21:12:21+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "'16강부터 K리그 더비' 서울-강원, AFC 챔피언스리그2서 격돌",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MT1E0eVo5cmNQT0tmdVRJRDlnbzVnaFJhdjkzMDVHY09qTUcxWXhiSDVGWk9kblVzQVV0ODFrNHc1MHJZTFV3dGNJamZyMzFndy14VE9abkVxVnI5cEcyUk9XcHVCYjZOTlRLMmp2Vi1Ib2FoZUVNT2t5Zw?oc=5",
+"source": "마니아타임즈",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:50:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "El Persib se enfrentará al BG Pathum en los octavos de final de la Copa AFC, competición en la que no participa ningún equipo de fútbol vietnamita.",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWlDRGhQVl9NWEZ2QURoXzBFYXNnRWpOWWdQVTI5a2w2bjlPUjlkVjN1Zm9KNGo4b2s4NlZhaWVaUG9fWVRFdkFhUm05clFFUXMtb05vLXhVMGF3SVBabDBMTThEUjk0N05HdWFsUl9GSzJCVlIyRmJkYXh4bGNxejE0QlBudEgta3ZnN2paeFFFMkNvZTl1Wm5QdTREQQ?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "es",
+"date": "2026-12-17T20:45:39+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
 "title": "Persib affrontera BG Pathum en huitièmes de finale de la Coupe AFC, sans aucune équipe vietnamienne participant à cette compétition.",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQU42d2ExQ1BDT0V4aWYyT016NXJvX2tERkltWXcySTRKUDVWSHlycnNzRUtNVXNkb3V5ZVRQUGplNGtlRFhtRVRWM1BkOEx0cFd2S2g2SEZqcUo1WTQyc245VkpGcHAwcU5nWmxKUXdIOEx0YXNfc1hWbTBSNk5DOXZzTXphNkZ2aktkS1BjWUZtY1BnamExSEpaU0R1Zw?oc=5",
 "source": "Vietnam.vn",
@@ -42,6 +96,15 @@
 "lang": "fr",
 "date": "2026-12-17T20:45:33+09:00",
 "found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "FC Seoul and Gangwon FC draw in ACL2 round of 16",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fc3ZHTkRxM1hSa1JMU3lMQW9fZ0hWS2JZNmR5Y19Ydkd2VU5CYS03VGhVU0NoWV9XenFwMEFqMjlueDN4NmJ6LUFSM2hRemJ4TTJmQ3hBVTRxMHgzbDBPTDdrT1ROVW80VFNMeEQ3cXp0X0tsOEV1TmJVa1NWbTDSAZMBQVVfeXFMT2QwTXRyQUNqSHZFT0hlb2pWRUQwS1ptSmVQcGVLQlFfbm4yZTJVd082SWlid3BqdWU1TWE5YmJual9aclFTWHh0ck5wQnZQdHlrNVBhSHNqMGpoTEdod0Q2Z1lOWnpsZ1kzaWlwQTB4bzlrdTI3M2xvbHVTbjBqNmlnV0piYkRSdEt1cjJGNTQ5QzlB?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T20:42:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "Persib trifft im Achtelfinale des AFC Cups auf BG Pathum. An diesem Wettbewerb nimmt keine vietnamesische Fußballmannschaft teil.",
@@ -60,6 +123,15 @@
 "lang": "en",
 "date": "2026-12-17T20:38:25+09:00",
 "found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "ACL2でKリーグ勢対決実現、FCソウル－江原FCが16強で激突",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hVFM5LWplYk5IUTluQnNSM2o5TmREZkZsMjQ1UUh1MGR4c0tGVHhHdHFkRng3SVA2bzFudXo2U1RxREkycUxnZTRVeURVMFM5c1VSalc3TXR6X0Q4VEVvTklTZE5YQkpfZ0dpbmhqcDBRRnl3NmZyVFZLcElUaDA?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-17T20:30:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
@@ -116,6 +188,15 @@
 "found": "2026-12-17T20:48:25+09:00"
 },
 {
+"title": "'단독 보도' 등장→韓 축구 기쁜 소식! 새로운 해외파 선수 탄생 임박···미트윌란, FC서울의 정하원 영입 눈앞",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oZDZONEtVSnhldHBEOVVUZVdfWWhfMm5Db2NZWUVUMXdKam4xZFZrR195Q004VW05bjVvVnJlb3FTaXR2bFdhYVhrbGdlZ1NJdE5VWDZR?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T19:44:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
 "title": "‘단독 보도’ 등장→韓 축구 기쁜 소식! 새로운 해외파 선수 탄생 임박···미트윌란, FC서울의 정하원 영입 눈...",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00OGdvZUFwb0dkUE5ER1J6dDdiTEpxN0QwdjEyMS0zWmh0b0NTeWl1WkN2Zk5BX0xhSWd1Yi1LcGp0YzhHSkRPMV8xUHp2ZVBfSUwxU25OQ291RUtjSWfSAWNBVV95cUxOTkF6RWlwajJyLTNNRUJpWTdodm40d09BSy16djQ5S2c4VWhqRHU0U1RXVjRtbkt2NFRpOFN2RHcyd25lLTNLMFFwTGdFcEI5RkdvQlA5TXNNa0hiUXc2X0xYMjg?oc=5",
 "source": "스포츠경향",
@@ -123,6 +204,24 @@
 "lang": "ko",
 "date": "2026-12-17T19:43:00+09:00",
 "found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "Persib Hadapi BG Pathum di Babak 16 Besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWpMbFN4UnpHRnlqb2JLQXhKRDJxTlFBelFUM1otSVkwcnNReXByQmdsTHdjTDJ6ZnlxSkktRG1QMFBlM1pvTVh5eGZ3X2owMGNFSmFobXNzSTZDeWpTbXM1R292YXVicmZ4QXNHV1piM0dMcm9PdmxpRXZUa2lFVHdfQVNDc3BLdkM2WjVMVU9GUQ?oc=5",
+"source": "borneonews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T19:40:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "تحذير وتوصيات عاجلة للمزارعين.. خبير مناخ يكشف تأثير موجة الأمطار والبرودة على المحاصيل الشتوية",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BOE1LWEw0bXhLV2xqS2ppdVkwVm1na2RYV3BZUlhKajdzNENKWE4xOEowdk4ydEdPb1N1LVpLN21tcGkzVmVBeWwxWFkxUXI0bl9j?oc=5",
+"source": "شبكة تواصل الإخبارية",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-17T19:29:20+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "FC Seoul พบ Gangwon FC ในรอบ 16 ทีม ACL2 ฤดูกาล 2026-2027",
@@ -168,6 +267,15 @@
 "lang": "id",
 "date": "2026-12-17T19:12:55+09:00",
 "found": "2026-12-17T19:51:49+09:00"
+},
+{
+"title": "Persib Bandung Tantang BG Pathum United, Intip Rekor Lawan Klub Thailand",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVBYdTRxVEJGY2pqamhlTFY3azZjRDRIQURrLU4xZW1ndF80ZHcybWNkSEJqQ0poemNaa0hpT19ISjQ0UmF0OU51aXc3MUoyZGNidUszNXljZktHUXl5cV93X05lczR0Ui0zTEcyaTQ2cWhVaFRkOHJiSG0xdHZwZEVDUlhIcG9sZ0lqaG5lUEVsRXg1cm03UG5LVUxXUFRTdHBwUHlUNGlaTXNaVU51a2ZMSXTSAawBQVVfeXFMTUNVNXVqaWFMMmRVSnk3aHhXMUZ1dVRSUmRhQUdqMXZVbWRLTUxXdEZDZzRqRlFybEZFU293YVpidXpBdkU4YXYwWHM3ZlU3cUhfNDZYRnBXaGcwRTNhR0lYRUNCRWdQc2Zab3o0YlJVek5SQmZmUXUzNkx2eWt2Skl1Z2VGOTRIcmlXdFVXTUpyd1BuTEVSeVNSWjh0Q05mZWp4UExVeEpwblFJUg?oc=5",
+"source": "Liputan6.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T19:12:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "[오피셜] 하필이면 16강서 내전…'FC서울 vs 강원FC' ACL2 8강 티켓 놓고 빅뱅",
@@ -431,6 +539,15 @@
 "found": "2026-12-17T17:07:32+09:00"
 },
 {
+"title": "Persib Bandung jumpa BG Pathum United pada babak 16 besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDl1anVFRUl4WjRUVWpQYXFsSWI4V3RucGRkYjB2elIwODlGTGRIREgzMWpYekNiRFRHMFl5aXpWUTNMS3N1bDRUT1FpdkxMdnIwZEJOVmp5X3ZDVDJmd2JxOUxUZUlZMkVaVW5kdFZoNjkzZHl3OHhkb3RBSmswYmFQZmZCNFltcEpSRGdZd1M4NHlTMzlibEw0WWtIQVlDZTNjNndwT0o1cTlnTXfSAbMBQVVfeXFMUFVyWDJYMGhOWGVkNV9CUFk2MFFJcl9HdDF5b3Z2T3lfNG54MEM3dkNEVHRSOHV3R2VwWEg3MHBPeTdHdlVfZUpNLUd6SWRjVHBkcDdVSnVMT01xM2hXQlJ4elNVZ2E2dDh6ZXk1V3VMS09yTXluNV9FV0p1ZF9XZmJXU0J2dFo1TXh4bm1Za2hkd3JTVVcyUGw2UWhNblg3cTJDSGduYUcyeW0xOUI4YXZCcUE?oc=5",
+"source": "ANTARA News",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T17:01:38+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
 "title": "2026 K리그 사진전, 26~30일 축구회관서 개최…FC서울·수원 삼성 특별 전시",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95bWlleTJSalMtcTAybzJPS2VTVnBSaTlTSGxMUzNVY3J3UEY2bzZ1M214dUFWYVgzcjd4WDJ5SHkyem1FWjAxcU9BeGhiZHl5ZTdLNXJlNENhUGtXVUREVXpCREFpQ29XNE5tbjBZbV9JUQ?oc=5",
 "source": "톱스타뉴스",
@@ -485,6 +602,15 @@
 "found": "2026-12-17T17:58:42+09:00"
 },
 {
+"title": "Hasil Drawing Babak 16 Besar ACL Two 2026-2027: Persib Bandung Lawan Tim Thailand",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT0RfazdfQ3JQMXhpR2VGbWpJbmZmcjN3UWVSU21QN2JOQVpFUnZZdUpUUzYyZ0xMX1BKOFBmbjNEakVfR0dmUWMzWmwwSHFEc1FSTmRHTGRtWG9oRG05RGxLWW5BeUtVNXdMakRpYWp6cjhpSmViUWVTMGJoS0loX1g0QTVvdTVqQ3dYMDdNaEJJUzdIbTFNV3FhUWczN0doWlBKU2tSclJpdEFDNTUyNHZNUm1UYlZRRHJtX3dtcjJFYjhNejhFLXpyMNIB0AFBVV95cUxQRDN1ejlDNTRzaVR3eUE2R3o3RW5LRUE1WW14UVlaaWNjV1NmLWtxaU4wQWtCWHBDbkZGY0d3eDRkMms0T3E2WDhlaDloWlVHZ2c0cmFkWFFseWEwM1UtbjI3N1d1SDI2RDJfWm5lV2ZwalNSaUR6SHFQbGZBOEQ4b25yVFJhNnZVcjFHZ21CUmtYVVRMa0JOazZpbGNmU3VPOUl6YVRJTkYtMlJ2ZE96Tk5NbFpJbVg3eHBENkljUVhQbHhRUS15dzFfQ3VFT3Vl?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T16:27:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
 "title": "Ini Lawan dan Jadwal Laga PERSIB di Babak 16 Besar ACL Two 2026/2",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODg3bmdJOHZaRzEyWWU4X3FQV1V1dERrVE0xd1QwaTljLVZ3MFAtaDRfOTg4ZUdUYUdBZmdtNm5jWkoyOHpJNHF2dktkb0NnM2U4UVlTX2JVYzU0Sk1GdGxIUDI4eDI2WFZlYk0weEExMzFsaUZmUDdZZG5qbExtdXFTcTJUUWxaOEwyMlpzRm9ZQ2lyZ2JqRzdoY0RjWlpoSTZQOQ?oc=5",
 "source": "Persib.co.id",
@@ -501,6 +627,15 @@
 "lang": "id",
 "date": "2026-12-17T16:26:38+09:00",
 "found": "2026-12-17T17:07:32+09:00"
+},
+{
+"title": "Aperçu Jeonnam U18 vs Seongnam U18, Championnat de Corée U18 1/8 de finale",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHRRMm9iaUlXRW5lY3hGY1hfdzR0QWx1NmRCcjAwVDdIYkZ2MkpBVjN1dVNnanRmR3JGemhnUU16clpiTXAzOVF2dnlkSENVVjFHX0FsWHFPMGdDeWVaLUpLei1GWkM2dm8taWJKTi1rTWFFSEZuOGljY0djdGxQVHI3enpBenI3V1NzcGdpU3NZWkg5el9Wd3RR?oc=5",
+"source": "BeSoccer Livescore",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-17T15:10:09+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "Persib Tunggu Hasil Drawing 16 Besar ACL 2",
@@ -3563,6 +3698,15 @@
 "found": "2026-12-15T23:58:18+09:00"
 },
 {
+"title": "光州FC艾德伊尔：尊重首尔衣恋但明年K1见不到他们_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsYW81Q2d5RFRkdzc4RThpYlo4WFQtVXlYclhPSGlwRWpIallfbGxxWFR5SGU0VlVGcEJqc1U3bWN1SmtJVEUxb29aRTEtdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-11T12:48:00+09:00",
+"found": "2026-12-17T21:59:37+09:00"
+},
+{
 "title": "Seoul E-LandとGwangjuが昇降格プレーオフ初戦で1-1、白智雄のオウンゴールで同点に",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3elJ1R2VrRy1DRHU2SDh4ZUtmcFNoQnYyT3R1cWd5M2d1VFZBdUpUZ25JclZwQnMyR3Y1U01QS2IxbnlFRnIyamFodUpTWFU?oc=5",
 "source": "懂球帝",
@@ -3723,6 +3867,15 @@
 "lang": "id",
 "date": "2026-12-11T08:57:00+09:00",
 "found": "2026-12-11T16:58:55+09:00"
+},
+{
+"title": "“부럽다 생각 한 번도 안 들었다” 이재용·젠슨 황 깐부 모임 보며 서울의 리더 김기동이 한 생각 [이근승의 믹스트존]",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54LTZmcXFsNkpwRnBucWJuNktQOVB1emNhWkJPSFRLT1d4Z29JckY3aGF3MXBtNk5fd3BzUjhhaEpsTGdaTzRtTUJuQWFPajlHMXEw?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-11T08:27:40+09:00",
+"found": "2026-12-17T21:59:37+09:00"
 },
 {
 "title": "「うらやましいと思ったことは一度もない」李在鎔・ジェンスン・フアンの「カンブの集まり」を見て、ソウルの指揮官キム・ギドンが思ったこと［イ・グンスンのミックストゾーン］",
