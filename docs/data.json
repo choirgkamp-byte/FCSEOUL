@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T14:50:49+09:00",
+"updated": "2026-12-18T16:09:04+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,105 @@
 ],
 "items": [
 {
+"title": "FC Seoul's Anderson Wins K League November Goal Award",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONURRbVZNeFZwSHNmTUQxRmtDSnAyOU5nWXg3MmlDSjQxU0RTNVczTXZBWlNoQTVjYTV3eVpkalAzazVxelhEdGVOOXBPRURwN0FYc1pubktONzdZdi05MkZFOVhKRW82d3FUOXZ6MnY3MjJwd3AyWVNDNmw4UmExNzdoSU1QZw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T16:07:02+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "FC Seoul's Anderson Wins K League Goal of the Month for November",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tOWs0SWNKM0pzYjlsZWstRWNOQnViNGQ4UmlQdVFlWWl1bjBHeVE4ZU0tWGN0V2xIZnplRW9KdFZKbEs1Y3pRbUoybU5zOENseWsySlZfYUlScUVyVVVlbDhYYmUzSWxEZXloamZ6bFZSNWh2dnFnelhn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T16:04:20+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "[공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정...'연속 선방쇼' 광주 김경민은 이달의 세이브 수상",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMV9xMzlacjBMT28tNndHaWZUUUJsVGJmSGREQTZmR3RkUG1YbS05OG1RSVlSSE9OX2JVSzV1Qnd2aEU0ZEUzaTJuQzZzejY1ekpyMm5WYnZKeGtxa1F4STVuYTNkWm00NkhLYVRaMExPYzJ6a21pakRMM2EtSTM3eW8zSQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:58:00+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "'전북전 환상 중거리포' 서울 안데르손, 11월 K리그 '이달의 골' 수상[오피셜]",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02SzYtZ2lCWHFQdlUwLTNLa3N4Z3FWdGhYY2VTaWtVeUo3b3dvV2hGaU9uV1Bzd0h4RFZzT085T1N3N01SR3lkcnhKWW5ydjRINmsxTXc4ajgtbWE0azY4UGhjakVJR3daMmlWcndNS0NkRWVtV0sxX2VkSmpoQQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:52:05+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "FCソウルFWアンデルソン、Kリーグ11月の月間ゴール賞を受賞",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FU216YkRVWE9IcTltZ0Ezam9XbnpzZ1RBNHZETlI5SzNBS2h0dk1FcGZQOXhMMHJsMzJSb2cyajdJemV6Q1pNUG1uWW5hZnNBdlhzel9jZm5JR1VWRDBrdWxoNDZIajdGZTlvV0ZjMDFac2RUYVNQMVN3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-18T15:49:50+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "프로축구 서울 안데르손, '11월 이달의 골' 수상",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EWlpUb0JkRVdYZG1ZZTU0TzBId01NS1NKSlFBTWtYeFl5emtGNnVRLWdxZDZwWWpuTTlaLWdrd2VJQjQtUHZmdUpER3NLVXViTnlYNDlwLU42VVk3b0pwYdIBeEFVX3lxTFBQeEpIM0lkQ1FqZnJveWZFZXhtazRfYlNKRktmNUI0bGJJb0xOV2RtRWprRHYyWi13alNvRVlwZzEyRFNUampOeC02Unh4aVZ1eWpKdEcxQWNYUVB1aFh0N0IyR2hnNVRBQi05aldBYUhzMmVROTBOUw?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:40:03+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "'무려 2534표' 안데르손, 이달의 골 수상... 강원 최병찬 제쳤다",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05V0pzZTlhZjdFMTlKc3AxRDdUdXotcWR1T015S0N2bzZDMnEzX1hXTWE3OXRCak8wX29oWkg4SEhyT3hKTkFRVldfTWQ0RllHT2w0M084bXB2OVpPREJtZjJhT0lXa1dqZ3fSAW9BVV95cUxPRFFabEZwQUhGdE5haEpjNnBESWtNVHA3aG1YQ0ZKYlFMWXJDUFJnUjhHVW4wUmtickFzNDVjQnM4bVlxUEJLblVoYzFEdklsWWNCSGEycjdWSDNLNW9wT3JQMjZaNWpMTVNoYVV0ZW8?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:29:06+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "【公式発表】チュ・ミンギュ、大田ハナシチズンと再契約 Kリーグ1連覇へ主将が残留",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85bThod0syQ1pka3FGaFN0aFFjaXl1ckhXaGVnWHNhaTl2OFFFd1UtY1dJWUVfamk5WFp3d2tmRXEzaHpBclVNYi14cEhDM3plZlhRdk5DenVGQ1R5d2Ewa0d0dUVtd1pBd0lfZGZzYXdPTFZxRGFyZUlR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-18T15:22:29+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "6 Calon Lawan Persib Hingga Semifinal ACL 2 dari Jepang dan Korea",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUkwUzlQZnpSVlFoN2wtNUhvYmVHYTZyaDRxNzJReHYxRkM2eHhPYmw3X0Y0MGhyWGhLWkh4b3gwMEJrRldKcWJLTXJBaVViU3l6WFEycnhiVzBMdkQtN1RhWUFkOWd6eDVGenNWRWxaLWFsdTJuY0JSallIVEhTUzVnLTlPZDA?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T15:12:56+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "12월 18일 하나원큐 축구 퀴즈, 슈퍼매치 상대는 ‘FC서울’",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41cmYtMm9NYjVhamRoeDY0NkVCMkhMSG9ldzZzV3pCUnRNNXlCQ2VockE3bHJPbU1FUUVVVlZnZGtEd0gzN3NDX3VtcVB1bTREYU5wVEdYbGZjSTQ3cXNQSkFLSC1Ldw?oc=5",
+"source": "비건뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:05:04+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "Persib Bandung Berpeluang Hadapi Enam Lawan Berbeda di ACL 2 2027",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVRZYklBeWM0cm1aTG1YQXBacjdWVlFLTTRwNVd6dm5zWDh6Rm5DdUhiQTVsQmIxSWdIbTluUXFqblBVXzA3ZzdXWmd4V00zX3ROXzhLV1ZBZW56X2U5Si1rVU1hanJQZVh3RTZIcEo4ZHByTVdqYWI5VDZxR0tFdFNqWVNoM1d2dk9VYjFzbHJha2dOeGxFcEloWElldU1UUmhCQ1U5ZVFEY28?oc=5",
+"source": "Sumbawanews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T15:01:09+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
 "title": "FC서울 안데르손, 전북전 중거리포로 K리그 11월 '이달의 골' 선정",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TblhJM2VzaHRFaGNhNkFwbjRXT21JSVNiNVA3bUpxVXBMaHhMdmZZU0d3dFpoRjJfMlZQNzgyOUlxbjl5VF93R1EzOWdCTzhzUHo5VXJ3M2t5RzRGY0c0S20xMHQybk9KYmp3amxzblRwUQ?oc=5",
 "source": "톱스타뉴스",
@@ -51,6 +150,15 @@
 "lang": "ko",
 "date": "2026-12-18T14:31:35+09:00",
 "found": "2026-12-18T14:50:49+09:00"
+},
+{
+"title": "Foto : Reaksi Manajemen Persib Usai Hasil Drawing 16 Besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa29LNElBNmFSSVNBbjNpOXd0UGtBZ0c0Rm5oQURyZjRpSENxS2VPUGN5U285SlhXd1o0NmVsYzNTMHJOcVZERm1pWTB2c0ZPc25JQkhvUURTcWZLYVByUGstdTF6NmRkcWYtSVJST25pa3dIRTF0MmdGY2JxRGZ0a0tKenF0YkVnU09zTkxIZ2R4U0wxS3dfVDVFV0RrYzlSY1YzeG5kRnk1RFVIM2k0Y2dmSFc?oc=5",
+"source": "Kompas.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T13:20:38+09:00",
+"found": "2026-12-18T16:09:04+09:00"
 },
 {
 "title": "Persib Hadapi BG Pathum United di Babak 16 Besar ACL 2",
@@ -215,6 +323,15 @@
 "found": "2026-12-18T07:43:08+09:00"
 },
 {
+"title": "FC서울 안데르손, 전북전 중거리포로 K리그 11월 이달의 골 선정",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24dc1013ab4803867e549b5e1f498a&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EC%2595%2588%25EB%258D%25B0%25EB%25A5%25B4%25EC%2586%2590-%25EC%25A0%2584%25EB%25B6%2581%25EC%25A0%2584-%25EC%25A4%2591%25EA%25B1%25B0%25EB%25A6%25AC%25ED%258F%25AC%25EB%25A1%259C-k%25EB%25A6%25AC%25EA%25B7%25B8-11%25EC%259B%2594-%25EC%259D%25B4%25EB%258B%25AC%25EC%259D%2598-%25EA%25B3%25A8-%25EC%2584%25A0%25EC%25A0%2595%2far-AA2jPkkv&c=13287616797289478762&mkt=en-us",
+"source": "톱스타뉴스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T06:43:13+09:00",
+"found": "2026-12-18T16:09:04+09:00"
+},
+{
 "title": "ENTREVISTA. Juan Antonio Ros, de no querer entrenar en el Barça a ser campeón en Corea del Sur",
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtaSTN3cHpaQWxkUTU4UkljTGk4MnBCYW9nTXhCcFcwV2VtSmlzbHI0NF84b0Z1aHpPRnlBVEcwcDNkeDc0MmhaVWhzN2dNcDE2V3l2cUVJOXNyWk1mSWc4TUNBdmpGNThEMGs4UUJGa05HQ2QtUXVXc2pNN3lDbXpFdmh3TE1yazlR?oc=5",
 "source": "Migrantes del Balón",
@@ -231,6 +348,15 @@
 "lang": "it",
 "date": "2026-12-18T03:00:28+09:00",
 "found": "2026-12-18T06:47:24+09:00"
+},
+{
+"title": "Spielinfo | Viettel FC - Hai Phong FC : | 18. Spieltag | V.League 2026/27",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNy02WjVaRTRoeHNwd010ZU52Y1NVQ2V2eWdabm9MYzlBTldwNUdObWI2cU1zcm9TVWNWdi1MRHl1SXlkSDRhYkU2R29UMTZ1MUNjQjJocmpCX3NhTDM0VmEyM3piQUhLWlE5TkFEcVY2ZnJTcnh3Q0cwN2ZWZDJyR3RSZVNyd28?oc=5",
+"source": "Kicker",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-18T02:22:12+09:00",
+"found": "2026-12-18T16:09:04+09:00"
 },
 {
 "title": "Foto Tiket Persib Vs JDT Ludes, Marc Klok Ungkap Kekuatan Terbesar Maung Bandung",
@@ -816,6 +942,15 @@
 "lang": "ko",
 "date": "2026-12-17T17:27:38+09:00",
 "found": "2026-12-17T17:58:42+09:00"
+},
+{
+"title": "ACL Two: Persib Bandung Tantang BG Pathum United di Babak 16 Besar",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDN5azAtZl9QZlFIMmZwUG8yOVdGUm9fQ3pDZkpEeEMzaHVtRlVXSWZzdVdmZFJlcjAwWkRIeGU1UURfaFVKcklDUE9HbDczY1I1UmFRenpyVjZlSFJVakVpVXFna0t1dlhqNHplNk5xeE8yZE41Vkxaa1VpYkxYWTUwMThWc2I3T1NRZzFZYkFZOUk5ZHRmZFd5RmMwbFpS?oc=5",
+"source": "Akurat.co",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T17:23:17+09:00",
+"found": "2026-12-18T16:09:04+09:00"
 },
 {
 "title": "K리그1 서울-강원, ACL2 '8강행 티켓' 놓고 외나무다리 싸움",
@@ -2058,6 +2193,15 @@
 "lang": "es",
 "date": "2026-12-14T10:54:41+09:00",
 "found": "2026-12-14T15:00:13+09:00"
+},
+{
+"title": "K聯賽11月最佳球員候選出爐 四人競逐_足球新聞",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRVRKbTNZT3R1QzhvbWFYTzFCSUpvWnhGUHAtUzQ4REdYT2NCRFFSZ003UmtXaFNERTRBdEMwMjZzYzBFNU5NTVdwUlJRS21uU1E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-14T10:47:00+09:00",
+"found": "2026-12-18T16:09:04+09:00"
 },
 {
 "title": "Persib vs PS Sleman Malam Ini, Igor Tolic Pastikan Maung Bandung Siap Tempur",
