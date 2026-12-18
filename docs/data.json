@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T10:05:41+09:00",
+"updated": "2026-12-18T10:58:57+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "BG Pathum United, Wakil Thailand yang Bisa Sulitkan Persib di 16 ACL Two 2026/2027",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTlyR3BxamJ6b09PQnRpR0k0bW1KSnczVDA2aEhwbmhYRWFkWnlucWx2WEJTUXlXNDF2M05tbnlmTGU0UmJldklGR2xoTHhBZE5jbkpRV3J0XzBUVG5nY2RMd1VHVWhSaVdTMVIzTXJkWkxUeFBXRmVCMUwxcUNjenJyNlFyMTZuWExyWDhEWk5rYWFYbkRzODRpVEJlNmREYWNIS1VnUmlhdF9UbmVWa1JYY1U4ZGwyc3l1Sk5nZTRJSmY2YUNuVmRKMNIB0AFBVV95cUxQNGE1MjNwX29OaEdwNGlyWmtmOXdlMzlrRXlPM1BmaTUwYjUyT3RTUWRFdVQyQlNmTHU0LXZmNU5MakpKZERjY2k2R2lHNV9NTlJsZGxUNnk1RXdUdW1haFRmVUcyMTVxMUVueG5mQmpiQXlRVTVCN294cEotdGY1ZXBQQTNQVFI2U0R1MVB3VHlubVhVVFhVODA0dlJ3RVp1QzNtdGphQ08ydVExVXRJOTQyQ2ltSmh4dndOd0N2czdDUkhCYmliVEpKYkxLY2pt?oc=5",
+"source": "Radar Pati",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T10:48:39+09:00",
+"found": "2026-12-18T10:58:57+09:00"
+},
+{
+"title": "'하필 너냐!'... FC서울-강원, 아시아 ACL2 무대서 '얄궂은 만남'",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNNlJ4ZkhTTzBrQ3BWTzFJak54c3dmM0QwYmx3VWNqSnpLczJpN0NiT25GNFhCODJfNENXRlB1S29Dc1VQdVM2OHEteDgwLXp0aHNhdkJsd2HSAVNBVV95cUxOczB4WUdWbzB5VGVzSk5HV2c0WkZWUk9VSElpMjdwRmdLTTBZMTdYbS05MHRkcnFPUUotc0FiNklwRGxscVhqRTN4YXNIX3dlRWx0UQ?oc=5",
+"source": "더팩트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T10:08:46+09:00",
+"found": "2026-12-18T10:58:57+09:00"
+},
 {
 "title": "K-League các đội gặp nhau, Seoul và Gangwon đối đầu ở vòng 16 ACL2... Người chiến thắng sẽ gặp đội Trung Quốc và Singapore ở tứ kết",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3o0bTVUWHVOejloREozSnpCU1RIVFY2bVB4Z05ocUdnaVJXNlVKbmJPN2FuUlZSWlVQb0E0TDZ5NlVSNDJGSmRpV0NLYWRhVFBueTdMa2ZCSE4zMDdFZDh1cC1BeHY5SERTYXF6RFliZFFKSnRvWG1B?oc=5",
@@ -141,6 +159,15 @@
 "lang": "ko",
 "date": "2026-12-18T00:02:01+09:00",
 "found": "2026-12-18T00:49:52+09:00"
+},
+{
+"title": "[2026년 스포츠 10대뉴스⑧] FC서울, 10년 만의 우승…이동경 2연속 MVP",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24936138e54315ae1a9f4c2dbab565&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f2026%25EB%2585%2584-%25EC%258A%25A4%25ED%258F%25AC%25EC%25B8%25A0-10%25EB%258C%2580%25EB%2589%25B4%25EC%258A%25A4-fc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584-%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EC%259D%25B4%25EB%258F%2599%25EA%25B2%25BD-2%25EC%2597%25B0%25EC%2586%258D-mvp%2far-AA2jOqgS&c=17470932436007970103&mkt=en-us",
+"source": "뉴시스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T23:10:00+09:00",
+"found": "2026-12-18T10:58:57+09:00"
 },
 {
 "title": "FC Seoul and Gangwon FC Clash in ACL2 Round of 16",
