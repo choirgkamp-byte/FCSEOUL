@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T00:46:11+09:00",
+"updated": "2026-12-19T01:45:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Viettel - Hoang Anh Gia Lai: Video Highlights e Risultato in Diretta",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfdGhadUREXy1hTVpYM1FmV196MDRka3E5ZVVWYmlUMEdEeDJiaEdtZjhyVV94WktOaU5yNVUxY2NJeWNtNkUtY2t3Zkk3bnlkazJVRzRQdUxlVkFlUFRtYjdoU3RIeFJGdGFsbXNvbS1jdlRJR3huTQ?oc=5",
+"source": "ScoreBat",
+"type": "news",
+"lang": "it",
+"date": "2026-12-19T01:17:11+09:00",
+"found": "2026-12-19T01:45:36+09:00"
+},
 {
 "title": "South Korea U-17 Captain Jeong Ha-won Nears Move to Midtjylland",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGVUYTU4NTAtVXhOeXBkbkhkS09kSXlSZmJ0OFVQc1dXVW1KUjdfX0sxODNZOFhqcE50UkFsWTNhTW1fQmJIN2lpcmNELTBwT244SmpOZmFzbjdWYTk4cDVvbG5NRWp1VUZJbDdsSXllM1Zoa29vZzZ4UndDbDZCbHFJSzhPQQ?oc=5",
@@ -492,6 +501,15 @@
 "lang": "id",
 "date": "2026-12-18T10:48:39+09:00",
 "found": "2026-12-18T10:58:57+09:00"
+},
+{
+"title": "Peluang Persib Lolos 16 Besar, Imbang di Melbourne Cukup?",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVE1JajVPdmxHa2M0TFphbjc0WVM5VG1ZVU83V1BmUGpPMmpock5DYXpuUGxlbkVTc1pTdHY4d2NPMlZ2NHZEYlFDcTJHX25ZWFl4TDluLUMzQm9lMEFsX1lQTmVCeGJLVktjYWNka0l6eUFma2RvRTdTV2JUWTliZDNVUWRXa1VBTjJPZA?oc=5",
+"source": "Lintas Priangan",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T10:17:44+09:00",
+"found": "2026-12-19T01:45:36+09:00"
 },
 {
 "title": "Prediksi Skor Persib Bandung vs FC Seoul, Membaca Fakta di Balik Delapan Gol Seoul",
