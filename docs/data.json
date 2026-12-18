@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T20:49:36+09:00",
+"updated": "2026-12-18T22:00:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -44,6 +44,15 @@
 "found": "2026-12-18T20:49:36+09:00"
 },
 {
+"title": "{awayShortName} x %{homeShortName} (10 de fev, 2027) - Vídeos",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjOENpUEM2V09xdlE0MF9McnlSVGo1c3BfcFMwTDYzOHV2MWZjWDc0TW44cm40TFhUNG5pQWJoNXpJVTNkUDJFdXhucm5GRWNPVEZXOGhfSG92d0JmbXlXODd2UGJxZw?oc=5",
+"source": "ESPN Brasil",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-18T19:55:29+09:00",
+"found": "2026-12-18T22:00:28+09:00"
+},
+{
 "title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVUtKU2diSGZuZzZmY0JhYkhqbXpEUVM3ZlVNQ2YycU5EdHkwWnBDSG5wSU9JaHVjUXFZNTQ4eHZGMHI1VlA0bUx5dk1VUEY3MkZrTGFheWZNcUF4Vk9Xd05MTEplb2p5UndXY0J3?oc=5",
 "source": "베스트일레븐",
@@ -60,6 +69,15 @@
 "lang": "ko",
 "date": "2026-12-18T19:33:35+09:00",
 "found": "2026-12-18T19:51:50+09:00"
+},
+{
+"title": "Al-Taawoun vs FK Arkadag: horario y canales de TV",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oaVIxTzFKaC1ROEtfTFhvajIwcXNJM0NWR3d6U3RheUJ5ckp3R0hpM3NoR1ZrS3U5Z0R3bEZWX05GOVdLZXRDd19WRmpjYTBJdGg3aS1ralJGVFBMX1dMdFBMQWpYV3BZVEZWaUFRZ0M5c1NOWlRMZQ?oc=5",
+"source": "YSscores",
+"type": "news",
+"lang": "es",
+"date": "2026-12-18T19:31:09+09:00",
+"found": "2026-12-18T22:00:28+09:00"
 },
 {
 "title": "ENTREVISTA. Juan Antonio Ros: «Me siento más futbolista en Asia que en Albacete»",
@@ -141,6 +159,15 @@
 "lang": "ko",
 "date": "2026-12-18T16:55:00+09:00",
 "found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Persib Bandung waspadai BG Pathum United di 16 besar ACL 2 2027",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNUdJU0xxaDluZlRsWTdOMlU3UGlHZ2o3VkNzVF91NENkWkRFZExEdHhOUkNLUzdtWWxSemNKS3Z6ejlldGtmVTM3MFRLU2t3ZzRPTnpnVjBBX19iaE1ab010T3hjODRXVDdNU2QzMDBtVGgwTVZEYmU0bU55NFczUmZtUElzNmVkQk5zTkdvTG1MWG9jV1M1WmdOemprdFFJdmhOM2cyaHFOQdIBrwFBVV95cUxOVHNyMmU5UExidWE3bldyX3pIUWRscUlHeDZJZHhsRDU0OER2WFZ5d0pqazczUXdIaHZKelN5SVNzRTJvWkp6QzZZdlpXd1JrZ3R5RnBzcnFvM2tJM1I3Qm8tTmhPSklTYTJEYWF3ZDllM1JQTmxISm80VWwtVURncjRCSGlPajhkR25KaWdNel9fTUZLMkQ2a2NJQ2RGMkJOQjNvY2RvbXkxSzJ1SVVF?oc=5",
+"source": "ANTARA News Jawa Barat",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T16:37:51+09:00",
+"found": "2026-12-18T22:00:28+09:00"
 },
 {
 "title": "Jumpa BG Pathum United di 16 besar ACL 2, Persib pantang jemawa",
