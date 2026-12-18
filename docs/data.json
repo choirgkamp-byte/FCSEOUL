@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T02:43:16+09:00",
+"updated": "2026-12-19T03:55:46+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -87,6 +87,15 @@
 "lang": "ko",
 "date": "2026-12-18T22:25:04+09:00",
 "found": "2026-12-18T23:54:31+09:00"
+},
+{
+"title": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tLS1EV0VlZlVwZkhUQ0xackRBRkxwTExHRk1ndzZqVEhsQURlX2pDQTd3RTFSV29mWHdFODFYSWpoMUdzRVF0UDJ3b3dZVi02bG1seDlSSTlQMzd2al9EV9IBeEFVX3lxTE9YZy1KeENlbWd4NXViNXhPUDE1Vm9DV1g5cjJBR3pfSUxETFJiRWZ1NXNtbU5hN2l2SDZHY185TkZ2U2lLNXhhcWZ2UGs4NkcweHB2bDd2UG1Hd0VHTXgxRGR0R09FT0ppYVpoX2ZObm1SZy1pOEdvbg?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T20:56:56+09:00",
+"found": "2026-12-19T03:55:46+09:00"
 },
 {
 "title": "벤치 설움 씻은 황인범…선발로 나서 멀티 도움",
@@ -3057,6 +3066,15 @@
 "lang": "fr",
 "date": "2026-12-13T08:21:43+09:00",
 "found": "2026-12-13T09:16:04+09:00"
+},
+{
+"title": "K聯賽連續4年觀眾破300萬，但1部場均跌破1萬人",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zNlhsV1NEX2hkMFJqMW1Yd3Y5cWtmTU1hN0RxbTFGcmV4TEh3cXZ2ZGxfekd0UThacVY2VmNWOG1Ta0ZkcG1zUjRXMEJ6enBuVlU2SDFCQWdOQ2c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T08:17:00+09:00",
+"found": "2026-12-19T03:55:46+09:00"
 },
 {
 "title": "K League Tembus 3 Juta Penonton untuk Keempat Kali Berturut-turut, tetapi Rata-rata Kasta Teratas Turun di Bawah 10.000",
