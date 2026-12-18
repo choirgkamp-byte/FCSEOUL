@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T23:54:31+09:00",
+"updated": "2026-12-19T00:46:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "South Korea U-17 Captain Jeong Ha-won Nears Move to Midtjylland",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGVUYTU4NTAtVXhOeXBkbkhkS09kSXlSZmJ0OFVQc1dXVW1KUjdfX0sxODNZOFhqcE50UkFsWTNhTW1fQmJIN2lpcmNELTBwT244SmpOZmFzbjdWYTk4cDVvbG5NRWp1VUZJbDdsSXllM1Zoa29vZzZ4UndDbDZCbHFJSzhPQQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-19T00:08:52+09:00",
+"found": "2026-12-19T00:46:11+09:00"
+},
+{
+"title": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTY3bERTOVdIN0JFMEN2SDBnN0hnT1ZfQ1V0Z3Q5dmw0eThIMDlWRXA1YTlvZnFCTTI4NWpRbnFYXzRtNlgwVks0NFoya2xYSDNheUgtbDZvdW5udHR2eTNtdi1ScGt3M3doYlhIc0dhU0JzX0tWTGtjRVJkNWRtSmdmMA?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T23:58:00+09:00",
+"found": "2026-12-19T00:46:11+09:00"
+},
 {
 "title": "El Alba también se siente más seguro atrás: Ros afirma en una entrevista sentirse «más futbolista en Asia que en Albacete",
 "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDIyRlNxSkdwZklIZWxobXhuRWMzZi1USndvaXQ1TWdrU3F6VXlfMHkyb2MzLWJ6RkEtUm8yXzhKN3JzdFViZWtKdVRlSnZfc1ZWTFgtQ05pZkp2dnYwWmpNMHVSb1JZNDVpdlB5OVdnN3V2ZlhobEVQT3N3VVVjRU5RZWg4bmtnZFhyUkp1X0VPOEhuYV8xX213eHBKY2dXVC1Rb2VnaDREU2lCUVRfV2VZWFhKM1VWcWxhalRJNHZkVmpoVG4xU3dCTFNTZGdnNjlVdE5zNE9aWGVzZFZ3aWN2RVlFS0htOGJLb00zM01XdzhqdEtYMC1fc1o4dWtkUW1kQjM2QnlKa0xYbk5NMXRtRU85QQ?oc=5",
@@ -672,6 +690,15 @@
 "lang": "ko",
 "date": "2026-12-17T22:58:00+09:00",
 "found": "2026-12-17T23:04:44+09:00"
+},
+{
+"title": "FC서울 안데르손, 팬 투표로 11월 K리그 '이달의 골' 영예",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UREdxczhQZVY5OEY1UTJQMHBsR0RBQ0Rrd0tvdGMwX1ZhNmM1eWtINzdfNl9Qd0VvSlh1VkkwcjJxWVNWbXZwYnJ3ZGlUMXBLQlhqUFhpWVp4amtHSmtYMVk4dlU5VlpVaEtr?oc=5",
+"source": "Dosya Haber",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T22:22:00+09:00",
+"found": "2026-12-19T00:46:11+09:00"
 },
 {
 "title": "Hasil Drawing 16 Besar ACL Two 2026/2027: Persib Bandung Bertemu BG Pathum United",
