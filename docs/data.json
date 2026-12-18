@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T16:09:04+09:00",
+"updated": "2026-12-18T17:13:10+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,96 @@
 ],
 "items": [
 {
+"title": "FC Seoul's Anderson Wins November K League Best Goal",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS29uMnVEYUxrTWhYTHZYRHBhTzBlc0hnYVVaUENLajMyWkNndk0zVGdCbl9nTUJPYm93V1g2endoWVY1VVNtVGxjeHgxNU5RWEFUN3Jod0JRNW9ZYUdld2pkdE1jeUtMWUpnOThKSHRlTDJqcVVfQkhHWU9aNVlScXRhV3lLdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T17:07:23+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "'전북전 환상 중거리포' 서울 안데르손, 11월 K리그 '이달의 골' 수상[오피셜]",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGZtWVdaQVI4QnZSQnJoYnVkbzVtM2dRUFZHcHZWWHpOc0Jwdlk0WWpGSTdGSkV3UktlVjBvUEc3R29YeTNKYll0bG1BVGd4NVJPdTBQMEd0QmZNZERyY0tyWXRGYVFZNGVOY2ZPZDVMZkxSYVE2Y0c4VHRsOU15ZmZIWQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T17:04:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "FC서울 안데르손, 11월 K리그 '안심을 마시다 동원샘물 이달의 골' 수상",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpVTJWOVlQaHJ1bEdlSDlzZUpoV0toaTFYX19BNHhCbklFMFBKeGJ1ckhNNXhCVjg1N19ONVVKYkE1OEdxbXZicWdReG9adU9kSXpqSWpvM3JxOWxWXzVVaE5JNldmTFExRWxWX3ptQQ?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T16:56:17+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "서울 안데르손, 11월 K리그 ‘이달의 골’ 수상…팬 투표 65% 득표",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkRE5LVF9EQlFBbmpSOXVBeFdXcWpfRFFwTGozYWt4Q1VKUnpGZ3hZc2V2Mldmal9ma05fU0hnRzBLUUU2RjdPMkpFRHhkVGphQjd1dV9MY0U1TjBvenF6Ml83VUctQ3ZvUWhzRERNUTMyQQ?oc=5",
+"source": "www.fourfourtwo.co.kr",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T16:55:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Gara-gara Persib, Andalan Juara Liga Korea Absen Babak 16 Besar ACL Two - galeri foto",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM0N3U0p4M0pQZE9rNkxLTFNGZlpRSmFzaXc2N1dxT09QQWFSSGNfZkRVU0FubkR0RVR1SmRMQVAyam01VzRHbG91WlVVUS1GRklFX3UxdXR6bTVMQ1J3WkJubUF1ejRWSnNHWEZuRVgtSEd5ZTFrWGZjU1piWVJ1X203Si1hQklZSjJIZFRWUEJreV8xNHNWWE10ZXhkQnhrYlBRQjVITzA0WXRYQnZOT0lKRlVSS2daVHNLVjM4OEhBNVo3WnZ1ay1VRG1GZzU4T1hOdHVVaw?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T16:29:32+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "“高达2534票”安德森荣获月度最佳进球……力压江原崔炳灿",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wWkxwcFFBeDY5cGFnVVRRVTRKTVEzcnNUTGFpYnVKTlh2T0RoZVMwV2gwOTVXV0hhMDlPNGxEd3ZhY01SdzllQ2pzenZObHdnSGRDWDN5M0xsTk9SNzM2cWJPMjRiLVdqdTZWVVdhQ2YxczQ2d1MzY21R?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T16:23:15+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Gara-gara Persib, Andalan Juara Liga Korea Absen Babak 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhmWm9QS0N5a0NZRW1zbFRQV3lXQVBXNzNiRjAtcnB2RDdmRENOTmxPNEhjNmhrTkhYYzAzTTdoSkx3azE2b3JDelB0SlYzY3BPVVFFWm1MZkc4b290RTNUWDhGSU8tbXByT1NNVmM5MnN5MHhHVHJ6eFJzZVlMU2l0ZHRaYlMyVUNzWXlzc0dDbm5JdDdxTEs1SHVmbWtDUWpVSHk0VUVHcmI1cnR3ZzJrR3FlLVNfOWlwaHUxc3lkbG4xdVHSAcsBQVVfeXFMTzk0alEwX0dyRlprQ2VlS201VzdtbGdLTkpUbEZDNFZlaDNSc09wR3N3TFQ1QmVTcTVLbWxzdU9TbXE1WlFIZ3FsZkRZV3BmX3ktdmFIWS03c2JGeFVmdXBxekJnQmxMU094U2dQd2VFUTF1ZVVEemZENzNnU081N3lxX0ktTVJXb0U0SkVyaTZwb043TjdGR1hOT3N1QjhiLVI0RkNWTll5R3V0Z3BQODBlY0dWdVZyT2Mtc0hSTm5XR2g2Q3V5SXZQYVk?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T16:23:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "'Tới 2534 phiếu' Andersen, giải Bàn thắng tháng này... vượt qua Choi Byung-chan của Gangwon",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYZXVlN3RmOHJ6Q01NVWNiUEt4NHRrV2Q5R2Npa1lXNWlzN01fbm4ybndUY0d4RUhFZTVTRlNNX3EwU3lyUGVWRmh1eENnUHVwd2xSOTlVS1Nsa1RqV3duTDk5UVJCUGhQUlY0NmplQzk5Q2pZRDl4alpB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-18T16:21:57+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "«Целых 2534 голоса»: Андерсон удостоен награды «Гол месяца»… Обогнал Чхве Пён Чхана из «Канвона»",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95S0JmcVBfZGxaVnZwcFJJMUpOU29pVi15a1dmaEZ1OFVzbDNfVU5jdFRJdU5mUWRGazVIOXJYUlJEZUxhakhwczVBRHo2UHpHWTFULXFoSlhLNTh5R2FJR0FQblg5M25PdU5SVXBRMFBKWmtXY2NFRXJR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-18T16:17:23+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Seoul’s Anderson and Gwangju’s Kim Kyung-min win November K League awards",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sSTVzN3czMDZsNXdzanlfZHdJdzhNemlNYjRfVmZpM2tGcVpIUC15VS1vaHh5dGE3d3hXVS1LdG9MYlBqSmVibGExbnJhUHl0elhWYV9XMkR2S2ZCT1laQmx5VWp1eS1MWlE0MHZhQkl4R3QzZWNMRTJ1aUNUNmPSAZMBQVVfeXFMTWRMd2xuS1UybmtPMWFSc2FIc0JmNVR3OGtRbGhKZ3lieEdPQ0tYd2hDVjYtT0ZQZFhwakl2OWRSeG9pVFdKTnd4UUEtbUc4YTJrUHpqbWN6N2NNUmcwRXlKOFQtTjdLUXNodGp6dmRENmdHTVVzZ3NjdUNpbjVENExSY0xYUUZ2NDNYZkVFSlNsQXdn?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T16:10:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
 "title": "FC Seoul's Anderson Wins K League November Goal Award",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONURRbVZNeFZwSHNmTUQxRmtDSnAyOU5nWXg3MmlDSjQxU0RTNVczTXZBWlNoQTVjYTV3eVpkalAzazVxelhEdGVOOXBPRURwN0FYc1pubktONzdZdi05MkZFOVhKRW82d3FUOXZ6MnY3MjJwd3AyWVNDNmw4UmExNzdoSU1QZw?oc=5",
 "source": "조선일보",
@@ -51,6 +141,24 @@
 "lang": "en",
 "date": "2026-12-18T16:04:20+09:00",
 "found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "[공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정...'연속 선방쇼' 광주 김경민은 이달의 세이브 수상",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pYUJ3alI2aVNkUkxQSkJxN0xENXd4eF9fb1hHczAySzlxdjZsNmFCS3puWXZjNEhwbzN2SDNqZS0taFZINi1QbFlsUmhEanh2c1NwUnk4VkZhM01WLTB1MkZvMXB3ZFBUSHfSAW9BVV95cUxOMkIxNXNlUzVSd0F0V3NBNndTRGN4S0Jfa1RzXzFPTXJKVEJJbW9xZEVxQzZwZW44Sk9PT3dmd0NkamFMb2MxWDFLUFZRY1h4WmJJSmhIUlR5UDE0X0JSQlVIUGhabUNrR0dTQ09zVEE?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:58:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "ソウルのアンデルソン、Kリーグ11月月間ゴール選出…光州キム・ギョンミンは月間セーブ",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPdVhueVkwYTJpQThaQlotVDZSdGEyOWE5YVhnQ0tvaHlycUtEcFZmLW9INTJZLWVoWldPOFRuR0RSb08za0RVaTFIVGhmU1ZQSXltUmNsaExoZzh1M2NXWW9MSjhrRm93R3c2S2F0SlZ0WS0xS2Rib0VFOWtGcDQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-18T15:58:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
 },
 {
 "title": "[공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정...'연속 선방쇼' 광주 김경민은 이달의 세이브 수상",
@@ -852,6 +960,15 @@
 "lang": "ko",
 "date": "2026-12-17T18:04:09+09:00",
 "found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "ACL2 16강서 '코리안 더비' 성사…FC서울-강원FC 격돌",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rMlFFUGktaE44N0I5b2ZCc1N0cGRSWkNUSUU0c1hlc253T055SW1yeXk5VDF0Y2pBeFR1dnZzS1pNWUxFMGMyTFRiZks4RDJXcy1uc3JNZzQwQjk5OC1RSTQ1LVRxNmFfSk9N0gFvQVVfeXFMTVBldFRYcGlIRHRoU2NrNjlFWnlYdzhtN0t4NjNoUVdYcDREMTJlR0VmZE5ja1ZxSlpRd2dSUV9wdW8xcG5UWXBrSC1oS1V5RHhKNFYxWmlFOWdxbDBpVGV2NjhWbXV4aGZPTjNXVEhr?oc=5",
+"source": "한국아이닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T18:00:03+09:00",
+"found": "2026-12-18T17:13:10+09:00"
 },
 {
 "title": "ACL2 16강서 '코리안 더비' 성사…FC서울-강원FC 격돌",
@@ -17144,6 +17261,15 @@
 "source": "Star News",
 "title": "奇诚庸、林加德离去后，真正的“一心同体”得以实现",
 "url": "https://www.starnewskorea.com/zh/sports/2026/10/25/2026102501295186399"
+},
+{
+"title": "FC서울, 10년 만의 K리그1 우승 축포…통산 7번째 우승별(종합)",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24eb16f9f8433b87b0048435533535&url=https%3a%2f%2fwww.newsis.com%2fview%2fNISX20261024_0003839608&c=18047678894275968031&mkt=en-us",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-10-24T19:16:00+09:00",
+"found": "2026-12-18T17:13:10+09:00"
 },
 {
 "title": "FC Seoul crowned K League 1 champions",
