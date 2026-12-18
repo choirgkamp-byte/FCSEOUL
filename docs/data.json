@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T22:58:58+09:00",
+"updated": "2026-12-18T23:54:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "El Alba también se siente más seguro atrás: Ros afirma en una entrevista sentirse «más futbolista en Asia que en Albacete",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDIyRlNxSkdwZklIZWxobXhuRWMzZi1USndvaXQ1TWdrU3F6VXlfMHkyb2MzLWJ6RkEtUm8yXzhKN3JzdFViZWtKdVRlSnZfc1ZWTFgtQ05pZkp2dnYwWmpNMHVSb1JZNDVpdlB5OVdnN3V2ZlhobEVQT3N3VVVjRU5RZWg4bmtnZFhyUkp1X0VPOEhuYV8xX213eHBKY2dXVC1Rb2VnaDREU2lCUVRfV2VZWFhKM1VWcWxhalRJNHZkVmpoVG4xU3dCTFNTZGdnNjlVdE5zNE9aWGVzZFZ3aWN2RVlFS0htOGJLb00zM01XdzhqdEtYMC1fc1o4dWtkUW1kQjM2QnlKa0xYbk5NMXRtRU85QQ?oc=5",
+"source": "5 más el descuento",
+"type": "news",
+"lang": "es",
+"date": "2026-12-18T23:33:23+09:00",
+"found": "2026-12-18T23:54:31+09:00"
+},
+{
 "title": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MRTNxZml0Zk5WMi15TGxRZ0RBOVNUei1Zb3FJRGVmUDJlUU1MZzV1Z0hKNHFfUTIwdlIxYzRReDl5azZfWmRmZWRJMmdGVTVGZkFpOVhuRHd1Nmh2VzUtUnhQMnVHcWhaWWk2cmVESGczeWlobWhuTURHamJGQQ?oc=5",
 "source": "스포츠조선",
@@ -42,6 +51,15 @@
 "lang": "ko",
 "date": "2026-12-18T22:47:00+09:00",
 "found": "2026-12-18T22:58:58+09:00"
+},
+{
+"title": "애드온타임 / 국내축구 국가대표 축구소식 on Instagram: \"2020년부터 수많은 K리그 팀을 거친 윙포워드 레안드로 선수가 브라질 2부리그 복수의 팀에게 관심을 받고 있습니다. 레안드로 또한 브라질 복귀를 선호하고 있으나 일본과 국내팀도 관심이 있어 아시아 무대에",
+"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WdTVvYXpoeWQ3UWthamdJQzRuVVA5eWIySFFCOHJLYUFWNzhDcG15a3JuMUZueHozRFUw?oc=5",
+"source": "Howl.link",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T22:25:04+09:00",
+"found": "2026-12-18T23:54:31+09:00"
 },
 {
 "title": "벤치 설움 씻은 황인범…선발로 나서 멀티 도움",
