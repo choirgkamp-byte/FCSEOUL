@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T05:45:43+09:00",
+"updated": "2026-12-19T06:43:46+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -141,6 +141,15 @@
 "lang": "pt",
 "date": "2026-12-18T19:51:00+09:00",
 "found": "2026-12-19T05:45:43+09:00"
+},
+{
+"title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 '안심을 마시다 동원샘물 이달의 골' 수상",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zTTR6ME9seXE3Vk5tNWJUd1o3NllKNnVMUXRINndxUmxHdU85RU9pYS1PSXF0UW9xS3FHMlFGMjdtQWxieTZmWkVkdDQybDJHX2xWcEdWMThBbTFqeV9KYzk0ZUJSOTgwRm10bFhwNDNSX2o0YVpDdw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T19:40:00+09:00",
+"found": "2026-12-19T06:43:46+09:00"
 },
 {
 "title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
@@ -566,6 +575,15 @@
 "found": "2026-12-18T13:55:50+09:00"
 },
 {
+"title": "강원FC와 FC서울, ACL2 16강서 격돌…2월 홈앤드어웨이",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYUxPdFZibldWMGd6NlFzdk1rZ2tQWVpUT1ZmZElTb04wMFZ0XzQzM1c0c3ozdFJEWThqSzBuRHRpcUNoVXdXaEVWZ0VnWmZUWm5oNmFoVlJxZE9QbUV6N0hUeDEtNWk2bFZGYzVYVVNiOUXSAXZBVV95cUxOelMzUC1pcHFmWHpNelIyU1J5WUFhV0tncUVJdUN1dXdMZTFpNXpWbVhsYWJOTi1Ed2ZuYnpkXzJ6X0JaR3Q3bE5MRHVCMXo1NVkwMThEbGdSeTNySy1USndqcHFNR1ZHTFVwQWVNTXJVcWlMUDR3?oc=5",
+"source": "발리볼코리아닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T11:58:09+09:00",
+"found": "2026-12-19T06:43:46+09:00"
+},
+{
 "title": "BG Pathum United, Wakil Thailand yang Bisa Sulitkan Persib di 16 ACL Two 2026/2027",
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTlyR3BxamJ6b09PQnRpR0k0bW1KSnczVDA2aEhwbmhYRWFkWnlucWx2WEJTUXlXNDF2M05tbnlmTGU0UmJldklGR2xoTHhBZE5jbkpRV3J0XzBUVG5nY2RMd1VHVWhSaVdTMVIzTXJkWkxUeFBXRmVCMUwxcUNjenJyNlFyMTZuWExyWDhEWk5rYWFYbkRzODRpVEJlNmREYWNIS1VnUmlhdF9UbmVWa1JYY1U4ZGwyc3l1Sk5nZTRJSmY2YUNuVmRKMNIB0AFBVV95cUxQNGE1MjNwX29OaEdwNGlyWmtmOXdlMzlrRXlPM1BmaTUwYjUyT3RTUWRFdVQyQlNmTHU0LXZmNU5MakpKZERjY2k2R2lHNV9NTlJsZGxUNnk1RXdUdW1haFRmVUcyMTVxMUVueG5mQmpiQXlRVTVCN294cEotdGY1ZXBQQTNQVFI2U0R1MVB3VHlubVhVVFhVODA0dlJ3RVp1QzNtdGphQ08ydVExVXRJOTQyQ2ltSmh4dndOd0N2czdDUkhCYmliVEpKYkxLY2pt?oc=5",
 "source": "Radar Pati",
@@ -825,6 +843,15 @@
 "lang": "ko",
 "date": "2026-12-17T21:35:53+09:00",
 "found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "【ACL2】決勝トーナメント決定。町田ゼルビアはプノンペン・クラウンと1回戦、決勝は5月15日",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YX01TYWJQTVZZbXBDTHFZREMwNFFqSnRncXpWNGlVUlRnUTBSZEp1ZmxVVmVRY2VSZVFaWlZWMmpmSmFZNlpfMA?oc=5",
+"source": "サカノワ",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-17T21:12:42+09:00",
+"found": "2026-12-19T06:43:46+09:00"
 },
 {
 "title": "【ACL2】決勝トーナメント決定。町田ゼルビアはプノンペン・クラウンと1回戦、決勝は5月15日",
