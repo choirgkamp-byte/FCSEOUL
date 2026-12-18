@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T07:45:04+09:00",
+"updated": "2026-12-19T08:39:49+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -42,6 +42,15 @@
 "lang": "tr",
 "date": "2026-12-19T05:35:55+09:00",
 "found": "2026-12-19T05:45:43+09:00"
+},
+{
+"title": "[오피셜] 강원 최병찬 제쳤다…서울 안데르손, 11월 이달의 골 주인공",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KaERUeWZ5MmFLNWgzUG9tM3QwRU5NdUxOVVFubkpHLXVOQ0JGdTRxTmVwalpFMERoNjRGSzNGWGUxb0pYU0FWeWttY2xBeTVrTnI5eXlPbHNKcU92UVhHN0NwTkNKVEdUemg3dGF0TDlmaXUzUkFUVg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-19T03:37:00+09:00",
+"found": "2026-12-19T08:39:49+09:00"
 },
 {
 "title": "Viettel - Hoang Anh Gia Lai: Video Highlights e Risultato in Diretta",
@@ -960,6 +969,15 @@
 "lang": "en",
 "date": "2026-12-17T20:38:25+09:00",
 "found": "2026-12-17T20:48:25+09:00"
+},
+{
+"title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazdaT2thZHJwNWlkczdtc3p0SVFVYjlGd2FHZ3E0bm9yYmh5V1VFX0JOVDkxbGRGRmxCdUt0YllVVlBqRTJ3Q0NlSS0zT2ljWXMwSmhPU21MamNLdVFsekY0Y2xLc2pVejZsTnVNNV9SSnE3elNaMEdLNGFodjQ3TGt1NNIBlwFBVV95cUxNdE5qaEZwQnpfdEppYWJ3cVByOVNzR2x0aC1zVzJqYnJCQnJGQmRoYWswMGwtdEg0ZVNTdGk4d3N1MzBFMW1YRnVmLTByeDR6LTNXSmVRN29GZjN1d2dOUWV4a3JpQ083SUJtUEs1MkFXb1pDeWxib0xPTVFVcFZXWnMwZFBqeC1takY0ZFZjemJQTlQ3R0JV?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:31:00+09:00",
+"found": "2026-12-19T08:39:49+09:00"
 },
 {
 "title": "'K리그 집안싸움 성사됐다!' FC서울-강원FC, ACL2 16강서 운명의 맞대결",
