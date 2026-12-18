@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T10:58:57+09:00",
+"updated": "2026-12-18T11:54:47+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -42,6 +42,15 @@
 "lang": "id",
 "date": "2026-12-18T10:48:39+09:00",
 "found": "2026-12-18T10:58:57+09:00"
+},
+{
+"title": "'하필 너냐!'…FC서울-강원, 아시아 ACL2 무대서 '얄궂은 만남'",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13bnp4UVdCSHVFb0FSSlotaV93YjVvaWlQQktWajlOaUNydUNnOEk3SUxhTnY0ZTZ6VzhDNlNMNmxfYVFLYUxYMkF5bHFKbkVuZVAwd3Z2ZlhlZ0RNWmVjZ19wcm1aOVA1d1ZTU0gtRG9xMHBSSkN0TQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T10:13:00+09:00",
+"found": "2026-12-18T11:54:47+09:00"
 },
 {
 "title": "'하필 너냐!'... FC서울-강원, 아시아 ACL2 무대서 '얄궂은 만남'",
@@ -3102,6 +3111,15 @@
 "lang": "zh",
 "date": "2026-12-12T16:05:00+09:00",
 "found": "2026-12-12T16:45:34+09:00"
+},
+{
+"title": "光州FC迎保级生死战 球迷紧张到吃不下饭_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9udXpORHRSWWZ0SjZGVDlvcHpxQmdRZXNPYVNGQWh2Z2tGVFh6Vkdsc2cySWZDOWRoQjJ5TndXeklZbGVicnN6N2tXUHNuQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-12T15:34:00+09:00",
+"found": "2026-12-18T11:54:47+09:00"
 },
 {
 "title": "林加德收韩国球队报价 首选重返欧洲_足球新闻",
