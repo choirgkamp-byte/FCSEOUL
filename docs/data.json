@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T22:00:28+09:00",
+"updated": "2026-12-18T22:58:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MRTNxZml0Zk5WMi15TGxRZ0RBOVNUei1Zb3FJRGVmUDJlUU1MZzV1Z0hKNHFfUTIwdlIxYzRReDl5azZfWmRmZWRJMmdGVTVGZkFpOVhuRHd1Nmh2VzUtUnhQMnVHcWhaWWk2cmVESGczeWlobWhuTURHamJGQQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T22:47:00+09:00",
+"found": "2026-12-18T22:58:58+09:00"
+},
 {
 "title": "벤치 설움 씻은 황인범…선발로 나서 멀티 도움",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1amtDZF85cS0zVVREaTQwTW9IQ2NINWpaNzkyX2x2RW96ZzJKZmRYNDFvekdsTWNCQjdHakxMVmtQellIX1JkSlUyLTZudGNLaGo5cnprcGw2YzI5SllfMFVFVGNKWlE?oc=5",
@@ -303,6 +312,15 @@
 "lang": "ko",
 "date": "2026-12-18T15:40:03+09:00",
 "found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "'무려 2534표' 안데르손, 이달의 골 수상... 강원 최병찬 제쳤다",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tcVUwUERxcUYtb3BUWTVoa1pyVnF6ZlZsNnZpSm1NTG5VOXIxU3d4S1FjRjBOMTBQWWM3MjRSV1hlMG52SXZSYi1xY1ktVTZsQU5NLU1UeE5mOS16MU1icHY4amowcm9sWUtMUGlWRUg2WUdKUmc?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T15:29:06+09:00",
+"found": "2026-12-18T22:58:58+09:00"
 },
 {
 "title": "'무려 2534표' 안데르손, 이달의 골 수상... 강원 최병찬 제쳤다",
