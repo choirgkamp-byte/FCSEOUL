@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T19:51:50+09:00",
+"updated": "2026-12-18T20:49:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "벤치 설움 씻은 황인범…선발로 나서 멀티 도움",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1amtDZF85cS0zVVREaTQwTW9IQ2NINWpaNzkyX2x2RW96ZzJKZmRYNDFvekdsTWNCQjdHakxMVmtQellIX1JkSlUyLTZudGNLaGo5cnprcGw2YzI5SllfMFVFVGNKWlE?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T20:19:00+09:00",
+"found": "2026-12-18T20:49:36+09:00"
+},
 {
 "title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVUtKU2diSGZuZzZmY0JhYkhqbXpEUVM3ZlVNQ2YycU5EdHkwWnBDSG5wSU9JaHVjUXFZNTQ4eHZGMHI1VlA0bUx5dk1VUEY3MkZrTGFheWZNcUF4Vk9Xd05MTEplb2p5UndXY0J3?oc=5",
@@ -69,6 +78,24 @@
 "lang": "ko",
 "date": "2026-12-18T18:26:33+09:00",
 "found": "2026-12-18T18:54:45+09:00"
+},
+{
+"title": "Mengintip Kekuatan BG Pathum United, Calon Lawan Persib Bandung yang Lolos ke 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc2tlVl92WFJYNEZ4V010NC0xbEdwQWFoV2xFXzI0Rm1yalQwY3RzOW9CcWpTWDlhTFg0bmJOWGpVT2xCOFNWcEwwYWxkRUhJQ2llTUg3YnJjSzVVZmlzeHNrYkJDNDdYOHZQNThaUHhKcGgxeDdjRDYzRE5yb1V4Q2xUM0JpYU1hLUJ2OXpmRTduZ3RFYnBnUC1LaUZvZzIwMTlZQUhBNVpQVGVOaWZKZEJzSmZsM3JFWmZEV0dibG9QVVRzdGpfWVZUQXExTGViTGlTSA?oc=5",
+"source": "Tribunjabar.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T17:57:04+09:00",
+"found": "2026-12-18T20:49:36+09:00"
+},
+{
+"title": "'전북전 원더골' 서울 안데르손, 11월 K리그 이달의 골 수상",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51cU8tSXVibG1td0JiRWI3NDA4VkI3UWFqdHJqSVY1aC02bS1WTDJZLVRNeVY5Y3RCMkdSV0ZOOThoVEVtQ2ZrdlRzeVVBbDNtczdjemJ1VERiLU1YelY3ZmhSMFNRR2NEVlNidWRyQkVPMXozeVR0RA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T17:47:00+09:00",
+"found": "2026-12-18T20:49:36+09:00"
 },
 {
 "title": "FC서울 안데르손, 11월 K리그 최고의 골로 선정",
