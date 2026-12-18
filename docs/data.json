@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T17:13:10+09:00",
+"updated": "2026-12-18T17:58:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "FC서울 안데르손, 11월 K리그 최고의 골로 선정",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QeG1DWTVNWDNtWlhNVnV3VGZsTzZzVjlnTjlIekI0SV9WTUt4NDEtUkVCR196RGk1Vjk0Nm5XZXlXMm1MeWdhelA2RksyVkpiU3hMUFhjTU1DVEJhRmfSAWNBVV95cUxQNGJWemdIcFZGTlZUZHV4MUhUUDlfN20yQW4zOE93Z3NIYTV6U29VbkRYM1VLcld0NEJ6SVBlUVgwTmhfOVhuWHhfNk1kWW9KVDV6U1RfZEllRmI2dHpjdE9TUDQ?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T17:35:00+09:00",
+"found": "2026-12-18T17:58:43+09:00"
+},
 {
 "title": "FC Seoul's Anderson Wins November K League Best Goal",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS29uMnVEYUxrTWhYTHZYRHBhTzBlc0hnYVVaUENLajMyWkNndk0zVGdCbl9nTUJPYm93V1g2endoWVY1VVNtVGxjeHgxNU5RWEFUN3Jod0JRNW9ZYUdld2pkdE1jeUtMWUpnOThKSHRlTDJqcVVfQkhHWU9aNVlScXRhV3lLdw?oc=5",
@@ -69,6 +78,15 @@
 "lang": "ko",
 "date": "2026-12-18T16:55:00+09:00",
 "found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Jumpa BG Pathum United di 16 besar ACL 2, Persib pantang jemawa",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHdXSndlTm1TeHRnaFkwSEc1dWxkVzU0UGVFNmNObzkxU0d6SGFhd181c01BMnVFLWZtcUxJWVVfNm44UkpVakVwRXRleFVQdGY3YUFxOTgtRi1zeXg0U0hxczN0QzhSNjJnWGJmUnNPVzV6SGNNeE8tdEFPV0N6YmxuR0VzMFUtalpRSlluV1czTk82UkFncmV4a3Q0dDN6b2VqZ28yRmHSAa4BQVVfeXFMTnh4RDNBbUNjSjRjcHJZRERDcTVKU3cyelE3cHlwcjlKalR5YWk1M3ktamRmU1VUc2NsdlZXY3ViaHBydVhmdmFOeUVpcG02YnFXVi1MblR3dm1TUnlZdzRfbnh4bDlESVRLNmotdjlhZDJMNElFWXlxaC0zNHFEZGNqbEMyQ1dtSlZsM1FYWWZlcERsTzUyenRvTnZpMV9WR214YkwtUEdPQ2cyRFhB?oc=5",
+"source": "ANTARA News Jawa Barat",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T16:37:51+09:00",
+"found": "2026-12-18T17:58:43+09:00"
 },
 {
 "title": "Gara-gara Persib, Andalan Juara Liga Korea Absen Babak 16 Besar ACL Two - galeri foto",
@@ -3030,6 +3048,15 @@
 "lang": "it",
 "date": "2026-12-13T03:52:00+09:00",
 "found": "2026-12-15T00:04:58+09:00"
+},
+{
+"title": "Kリーグ1残留の光州、アイデールが古巣ソウルイーランドFCに決勝弾【光州現場】",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tUEVJb0thUUVnRVNiMDc1dlpwU1dURWp3UXZjR3VISUlNd3kzbWU0VllqeGNueTltZ1FXUE9TU3paTlF2Wks1dkY0YWlRNDVWYzJKdnpERDJNbjB6NW8wd2Z3bkRXT1lJRzlvNkNwVVFGRUtKVUFVclp3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-13T02:21:50+09:00",
+"found": "2026-12-18T17:58:43+09:00"
 },
 {
 "title": "광주FC, 서울E랜드 2-1 제압...K리그1 잔류 확정",
@@ -17209,6 +17236,15 @@
 "lang": "en",
 "date": "2026-11-21T17:09:00+09:00",
 "found": "2026-12-09T14:47:13+09:00"
+},
+{
+"title": "FC Seoul Prioritizes ACL2 Round of 16 After League Title",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24f5c3359440338c458d5329147993&url=https%3a%2f%2fwww.chosun.com%2fenglish%2fsports-en%2f2026%2f11%2f21%2fBTMFCER6IFAV3AJG6SHFKE2CPQ%2f&c=14811973173129256599&mkt=en-us",
+"source": "The Chosun Ilbo",
+"type": "news",
+"lang": "en",
+"date": "2026-11-21T14:45:00+09:00",
+"found": "2026-12-18T17:58:43+09:00"
 },
 {
 "date": "2026-11-14",
