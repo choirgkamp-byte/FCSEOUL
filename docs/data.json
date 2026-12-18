@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T04:51:50+09:00",
+"updated": "2026-12-19T05:45:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Viettel - Hoang Anh Gia Lai: Video Özetleri ve Canlı Skor",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcUhLbmIxWXFfSXE1YVRKaUJlREd6NnlxZUpUQ2pGZ3BJSVNLX3p0cjItX1IwTTFFR053eEJxQXZreUFqUjg5MTN5T0RHa09JTTBYd3BCd25CSkx4VVM2QVdwUkpLdUJLSGQ2eE9nVFlrZEtvX3AyOQ?oc=5",
+"source": "ScoreBat",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-19T05:35:55+09:00",
+"found": "2026-12-19T05:45:43+09:00"
+},
 {
 "title": "Viettel - Hoang Anh Gia Lai: Video Highlights e Risultato in Diretta",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfdGhadUREXy1hTVpYM1FmV196MDRka3E5ZVVWYmlUMEdEeDJiaEdtZjhyVV94WktOaU5yNVUxY2NJeWNtNkUtY2t3Zkk3bnlkazJVRzRQdUxlVkFlUFRtYjdoU3RIeFJGdGFsbXNvbS1jdlRJR3huTQ?oc=5",
@@ -125,6 +134,15 @@
 "found": "2026-12-18T22:00:28+09:00"
 },
 {
+"title": "De saída do Corinthians, Jesse Lingard tem salário revelado por portal",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORWRvMUMyMy01NFI2dXJheUsyOWVzeHhieTByTXBwTW1CRlVrQ19DSnlRVEhqQlBGWGtVOVlYa0QzaVpoakpiaG5oVTg0WUtlRDIzM1NSU05yWkdHME8yRWM3OHJzcmc2bzlrTmwwMy13RVVzRTE5MVdUSTgtV3BoSk55d1ZTQlpVQ0J5WlFsTld4WWtGLUx1MGw2VkdPallER0o2OUxzblpxWVRKSXVjRU8zNnY3SF9rbXlwV1JYdlNHWm5SWW9GaVdTN3RwQnRjbWVqY0tFMDZCVVRMamNoR0tSY1lueF9tTzV1YVZPWmdaRmc?oc=5",
+"source": "Terra",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-18T19:51:00+09:00",
+"found": "2026-12-19T05:45:43+09:00"
+},
+{
 "title": "[오피셜] 전북전 강력한 중거리포 터트린 FC 서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVUtKU2diSGZuZzZmY0JhYkhqbXpEUVM3ZlVNQ2YycU5EdHkwWnBDSG5wSU9JaHVjUXFZNTQ4eHZGMHI1VlA0bUx5dk1VUEY3MkZrTGFheWZNcUF4Vk9Xd05MTEplb2p5UndXY0J3?oc=5",
 "source": "베스트일레븐",
@@ -168,6 +186,15 @@
 "lang": "es",
 "date": "2026-12-18T18:44:28+09:00",
 "found": "2026-12-18T18:54:45+09:00"
+},
+{
+"title": "서울 안데르손, 11월 K리그 이달의 골…광주 김경민 세이브상",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKUERVVGxOREgwUzh5NDZ6NDExdnJZeGxBWkhfc25rcWFqZFhQdXhjX184YmVMWExpSVV2SmRueU9HMmNzZ2ZqQi1EX2RTei1EWmdRd3BMNXM4RTZPZEhRUm40Szkzd25kMEEzbHBhQVZKRUU1b0VrOA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T18:27:00+09:00",
+"found": "2026-12-19T05:45:43+09:00"
 },
 {
 "title": "서울 안데르손, 11월 K리그 이달의 골…광주 김경민 세이브상",
