@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-18T17:58:43+09:00",
+"updated": "2026-12-18T18:54:45+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "ENTREVISTA. Juan Antonio Ros: «Me siento más futbolista en Asia que en Albacete»",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNl8zNDBiOGFzV3loMGtJam5lUmdHdHFjMXhLaHRTUDg5R1owdjFmV3R0ZmFnVFZqOEhXdVJKQy10VDVOQ0hWNUIwZG1sdzlpNHF5OVF0TTNHWXBpclczeUtZeUlRUHg0aDNfcTB4Tm5IS3JYSnNJanltLTIzQjQ3LWFPLVItQjUyZXFqVktHcFpQUQ?oc=5",
+"source": "Migrantes del Balón",
+"type": "news",
+"lang": "es",
+"date": "2026-12-18T18:44:28+09:00",
+"found": "2026-12-18T18:54:45+09:00"
+},
+{
+"title": "서울 안데르손, 11월 K리그 이달의 골…광주 김경민 세이브상",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sc0d6YXZ5VlowWk85WUwyYzVCM0lvMEhPZkd3QW9qZ1QwSHhYZVFONjgyd3J2NC1tc0tIX1lZSUFUek1xNTVUb0Jrd0h4ZjV4amQyUA?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T18:26:33+09:00",
+"found": "2026-12-18T18:54:45+09:00"
+},
 {
 "title": "FC서울 안데르손, 11월 K리그 최고의 골로 선정",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QeG1DWTVNWDNtWlhNVnV3VGZsTzZzVjlnTjlIekI0SV9WTUt4NDEtUkVCR196RGk1Vjk0Nm5XZXlXMm1MeWdhelA2RksyVkpiU3hMUFhjTU1DVEJhRmfSAWNBVV95cUxQNGJWemdIcFZGTlZUZHV4MUhUUDlfN20yQW4zOE93Z3NIYTV6U29VbkRYM1VLcld0NEJ6SVBlUVgwTmhfOVhuWHhfNk1kWW9KVDV6U1RfZEllRmI2dHpjdE9TUDQ?oc=5",
@@ -278,6 +296,15 @@
 "found": "2026-12-18T14:50:49+09:00"
 },
 {
+"title": "Persib Hadapi BG Pathum United di Babak 16 Besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX2NFV0RmQ2psOVVoSHBrRWowZXNCNTVhRWJWbEk1eV9fSXpteVJZQ3RhMzBRbDBKWEd4Q3l4aFFPRXc1UlJ2LTFuZ0JkYkJXalpfN0NabmYwZGNITF9tUDQ2TGFFZml1Q0N0LW5JeVFfZG1TSHU3ZUV3c0xpMThNMGxyM3oxdw?oc=5",
+"source": "Lensa Hukum",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T13:25:58+09:00",
+"found": "2026-12-18T18:54:45+09:00"
+},
+{
 "title": "Foto : Reaksi Manajemen Persib Usai Hasil Drawing 16 Besar ACL 2",
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa29LNElBNmFSSVNBbjNpOXd0UGtBZ0c0Rm5oQURyZjRpSENxS2VPUGN5U285SlhXd1o0NmVsYzNTMHJOcVZERm1pWTB2c0ZPc25JQkhvUURTcWZLYVByUGstdTF6NmRkcWYtSVJST25pa3dIRTF0MmdGY2JxRGZ0a0tKenF0YkVnU09zTkxIZ2R4U0wxS3dfVDVFV0RrYzlSY1YzeG5kRnk1RFVIM2k0Y2dmSFc?oc=5",
 "source": "Kompas.com",
@@ -303,6 +330,15 @@
 "lang": "id",
 "date": "2026-12-18T13:14:53+09:00",
 "found": "2026-12-18T13:55:50+09:00"
+},
+{
+"title": "Gagal Cetak Gol Saat Melawan Raksasa Liga Malaysia JDT Jadi Pelajaran Persib Bandung Sebelum Jumpa BG Pathum United di 16 Besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWnQzcC0yRDMybWdWaGZYSGwyQVZSZWlyVll1NFA3XzhKLWczTjVSdGI0akc4OTh6MDJFM3pIZFJOZ0Z0a0pHajZEZzY3TEJZQW9Vejgtd25QdVhJb3ZSSE9pdzVsczNOaWpNNnpaU0oxd2VCZVZYS1pxQV9YZnJBVFVtb0txSmwycnRha3liM1NuVWZ0VUc4WktWVmNvY0p0TlpkRXdVOTV2cEdfc3BvdGRIRkVabVA2U3gxZm9hM0E1Rnc3RXNBbWtzcXNUY2o0bC1nVFdxUVpXV0lZTjh6OGdicmx2NkJwLTIxWWRqOEgxX2RoQ3VWd2M4LThkMGNtX2c?oc=5",
+"source": "harian fajar",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T13:11:15+09:00",
+"found": "2026-12-18T18:54:45+09:00"
 },
 {
 "title": "Jung Hee-jung เชียร์ลีดเดอร์สาวเกาหลี เจ้าของฉายาวินเทอร์แห่",
@@ -2859,6 +2895,15 @@
 "lang": "id",
 "date": "2026-12-13T08:17:00+09:00",
 "found": "2026-12-13T22:35:38+09:00"
+},
+{
+"title": "K聯賽2027賽季擴軍至14隊，水原回歸超級打吡重啓",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9laUdPUnM5OWg4dW1FaFl1aldWNTVERHVWbDNmRzNMR0FsU3I1M0dITDhCb2hZSjZlYmFBVXZZb1QtbTgzY0JaSzU0UGdnb084V3V0SGFMd3hEczg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T08:15:00+09:00",
+"found": "2026-12-18T18:54:45+09:00"
 },
 {
 "title": "K联赛2027赛季扩军至14队，水原回归超级德比重启",
