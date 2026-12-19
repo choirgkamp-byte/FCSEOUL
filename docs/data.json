@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T03:49:05+09:00",
+"updated": "2026-12-20T04:42:47+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
