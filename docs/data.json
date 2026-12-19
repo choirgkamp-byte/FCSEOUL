@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T08:39:49+09:00",
+"updated": "2026-12-19T10:04:38+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "K리그1 2026시즌 마무리…2027년 14개 팀 체제로 확대",
+"url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1yUHRwR1l4ei1kdFNIY2M5QjctY3gxSGFXRWhLQmg1bWRLNjdmeGhpaUxaUmtxY1Z5TzNKNlUzRzlBVFU?oc=5",
+"source": "한국공공정책신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-19T09:47:18+09:00",
+"found": "2026-12-19T10:04:38+09:00"
+},
 {
 "title": "Viettel - Hoang Anh Gia Lai: Video Özetleri ve Canlı Skor",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcUhLbmIxWXFfSXE1YVRKaUJlREd6NnlxZUpUQ2pGZ3BJSVNLX3p0cjItX1IwTTFFR053eEJxQXZreUFqUjg5MTN5T0RHa09JTTBYd3BCd25CSkx4VVM2QVdwUkpLdUJLSGQ2eE9nVFlrZEtvX3AyOQ?oc=5",
@@ -87,6 +96,15 @@
 "lang": "id",
 "date": "2026-12-18T23:36:18+09:00",
 "found": "2026-12-19T04:51:50+09:00"
+},
+{
+"title": "2026 韓축구대표팀의 ‘명암’…“월드컵 탈락·정몽규 퇴진·손흥민 신기록”",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY0dVS1RTZVk0X2FzM3hxdFJ4WjVIRkpXc1huZjdXa3hVLUo0aUJkSElaLTViNVc5SnNUaUVSN2JfbExXQ3ZLRUNyOFlJZlM1M3N1WC1PQU11ZWdLMWxNUGs5R211Z1B3dnRLbjNud2XSAXRBVV95cUxPbmE3dGkzNWNsRktpLUVpRTZwd0xiMW5RamxkbzVaQ29WRDVWSk5USXQzbVc5ZUZQUmJ1c3l6N055RUoxZk5oM2JVQWZJZFIyRExwdjhPOXVoYU9UQ3Nla1ZWWXNDdm5wbmgtaUdxUllLX1BoRQ?oc=5",
+"source": "주간한국",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T23:34:54+09:00",
+"found": "2026-12-19T10:04:38+09:00"
 },
 {
 "title": "El Alba también se siente más seguro atrás: Ros afirma en una entrevista sentirse «más futbolista en Asia que en Albacete",
@@ -195,6 +213,15 @@
 "lang": "es",
 "date": "2026-12-18T19:31:09+09:00",
 "found": "2026-12-18T22:00:28+09:00"
+},
+{
+"title": "Spielinfo | Viettel FC - Ninh Binh FC : | 17. Spieltag | V.League 2026/27",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUU90dlVVXzhzUTZjZFFhQ2RhNXBnSVpOYmxUVXNWNW10Y1JCaDJyeW0zSVVoYW40akxKLVBGYWh1ZmR4SUNwaVpxc0h3cW1CNk0yUTdPdC1zM2k2WXFpbkY4ZnlIVlk2SFVxVjVzT3E2N0hrX1dpOXJ1dk1rMWY5YTQ2bVdMaDg?oc=5",
+"source": "Kicker",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-18T19:25:55+09:00",
+"found": "2026-12-19T10:04:38+09:00"
 },
 {
 "title": "ENTREVISTA. Juan Antonio Ros: «Me siento más futbolista en Asia que en Albacete»",
@@ -2195,6 +2222,15 @@
 "found": "2026-12-17T19:51:49+09:00"
 },
 {
+"title": "江原主帥鄭京浩：中衞補強最頭疼，國內球員身價太貴",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDUlVnWGREOFJZWmlGYXoxWjR0U0Myclo4SzNlTU41WTh0cjhFN1NDTHBpQ0pWdjR6LTJyNF95bjBiRnRfdXM3T0JFUW0tcl9iZW40eGZyVk9lNHM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-15T21:04:00+09:00",
+"found": "2026-12-19T10:04:38+09:00"
+},
+{
 "title": "Top five footballers born on December 15 ft. Lingard & Zinchenko",
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VdmxkeWhpa1JYZjFsTF9ackduYU9rS3NZNHFZSVg5V0N5cUpPdU5iZjFyaWdZR0YxYkE5VDBCbEpYMUtXZjBGSk9pMXhtTjZ4ajI1X3lIVFJ2NWp2X0dWaHVUMVI0eWpLYUZ6d1NnS0s5emlxQnJXeWsyZw?oc=5",
 "source": "Khel Now",
@@ -3392,6 +3428,15 @@
 "found": "2026-12-13T04:23:29+09:00"
 },
 {
+"title": "禁令解除后引进的四外援撑起光州保级_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZSHo2QWVpVEQyTDV3ZVZTUzJlT0xjR2FVUHpLOVIwMTBUbVdkX1Q0V1lrQUtBd0lMV3RSUFFZWm5sZGJwLUZlYjh6WF8yZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T03:52:00+09:00",
+"found": "2026-12-19T10:04:38+09:00"
+},
+{
 "title": "禁令解除後引進的四外援撐起光州保級_足球新聞",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XRl8tVXd2ZEM0OEs5Tmx3QlltNDNtX2MtLTN0Znc0VUFyQXB2eTRIajFzU3pzVkV0MENMUVh0ejgtSnFfWVB2NTZMSDd2NnFZSHc?oc=5",
 "source": "懂球帝",
@@ -4227,6 +4272,15 @@
 "lang": "ko",
 "date": "2026-12-12T10:32:47+09:00",
 "found": "2026-12-12T16:45:34+09:00"
+},
+{
+"title": "Liverpool vendería a Endo a bajo precio en enero; Urawa Red Diamonds lidera el interés",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRMkRpWDd2MXVrZm8yMDRNS1ExYVR3UjBqaE14a2NTWXE5UHpYcmlKWHRrUUpjY3Q0VC10Zkk3anlzLThhOUV2c2RrU1hET0U?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-12T10:24:07+09:00",
+"found": "2026-12-19T10:04:38+09:00"
 },
 {
 "title": "Gwangju y Seoul E-Land definen el último boleto a K League 1 en el partido de vuelta",
