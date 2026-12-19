@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T05:43:26+09:00",
+"updated": "2026-12-20T06:40:12+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Keun-jeong Hong",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazREWnFpMk5SS1ozQ01oSjlKVWJZcnZidjJEdC1sYmVlTnBENElmR1hxVmdXWU5xbUFYNVdKdnpTVEpSOXllR3ExWWEwbkhWemZOUnVkbWQxVnk0bnk5VWVUZFlIVktqTzhwVDNwNl8xcHpSQ1FjT05rcUxSUTFlZng4Szg5ZGY4SWRobUR5Vk9kNDNuNktPZjVB?oc=5",
+"source": "Transfermarkt",
+"type": "news",
+"lang": "en",
+"date": "2026-12-20T00:14:56+09:00",
+"found": "2026-12-20T06:40:12+09:00"
+},
 {
 "title": "서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aWE5QTjlSVkw0c0xyZ0xVbmpZcVo4SzBqMHRpbEkxQWNUc2ctTFN1a0RlV1RTS3B4bVg5Y18tMDFSZG9Nbk9tUHMwb3E4ZTc1aFgwTjA1czVDUmtY?oc=5",
@@ -8349,6 +8358,15 @@
 "lang": "ja",
 "date": "2026-12-08T10:03:00+09:00",
 "found": "2026-12-09T09:10:53+09:00"
+},
+{
+"title": "'FC서울 떠난 대가가 너무 크다' 린가드, 브라질 진출 1년도 안 돼 방출 위기... \"신체적 힘-경기 강도 부족, 재계약 계획 없다\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26f9bccfd74d0882909a5721b2e1e0&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EB%2596%25A0%25EB%2582%259C-%25EB%258C%2580%25EA%25B0%2580%25EA%25B0%2580-%25EB%2584%2588%25EB%25AC%25B4-%25ED%2581%25AC%25EB%258B%25A4-%25EB%25A6%25B0%25EA%25B0%2580%25EB%2593%259C-%25EB%25B8%258C%25EB%259D%25BC%25EC%25A7%2588-%25EC%25A7%2584%25EC%25B6%259C-1%25EB%2585%2584%25EB%258F%2584-%25EC%2595%2588-%25EB%258F%25BC-%25EB%25B0%25A9%25EC%25B6%259C-%25EC%259C%2584%25EA%25B8%25B0-%25EC%258B%25A0%25EC%25B2%25B4%25EC%25A0%2581-%25ED%259E%2598-%25EA%25B2%25BD%25EA%25B8%25B0-%25EA%25B0%2595%25EB%258F%2584-%25EB%25B6%2580%25EC%25A1%25B1-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EA%25B3%2584%25ED%259A%258D-%25EC%2597%2586%25EB%258B%25A4%2far-AA2j3HaH&c=8251349216069570798&mkt=en-us",
+"source": "OSEN on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-08T09:50:00+09:00",
+"found": "2026-12-20T06:40:12+09:00"
 },
 {
 "title": "Kim Gi-Dong、SeoulをKリーグ1優勝に導く 契約延長交渉中と明かす",
