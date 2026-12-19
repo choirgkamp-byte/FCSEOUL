@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T16:52:42+09:00",
+"updated": "2026-12-19T17:48:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Jeong Ha-won tới Midtjylland? Đội trưởng U17 Hàn Quốc còn một rào cản",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYktEZmMtMDAwSF9ic2xpRkV2QzhocDZaaFlyY25jQ3FWNzBGNS0wOE5KVUFwWHBOdUIxVXRaTDg5Yk9JLTVwVUM4eGVaMHRLWW9ZM0xQcGRYQ1JvNUpaMVZYc3lGN29CRmRYV0FKekdCMmxqYS12cFdtWDMtQTlXVUk2OFotUnNoR2RxTmtsU1NNbjVid20yTUZyMnkyYkwyUnN2N2tYX0Z0U3FpRzNwM1Bncmx6c010Vmc?oc=5",
+"source": "Thể Thao 247",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-19T17:34:00+09:00",
+"found": "2026-12-19T17:48:11+09:00"
+},
 {
 "title": "Hasil Undian ACL Two 2026/2027: Persib Bandung Tantang Wakil Thailand, Begini Jadwal Lengkapnya",
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGI3clBTREViRFRNc1FHLWxuNWhWaTBwNDBLZ2ZOYlc3TVVKUFpRakJRSVZLdHpUM0R0Zk1MeHZxUHowaFd2alVaOXBRMWxVaUF2aGdOSVFURUtEb1prQjUxbkY0TjY5NEhxXzBsaDQxYWYyNmk5MjZDS1VTWkYtVUpiNHNBcU03NGo0cDFiTjlNbHdFQWtINjR3ay1OUGhsX2FmZjFpX2pNV3QzZVBWdnZXeHltaHRScjI3NlhxenhGeFpGNVVtOE4tS0c3Qm92U0hwZnhjd0twb1FaRWlR0gHkAUFVX3lxTE1NbHJUa2JPS3p0RTlXRDM3eE13UURrQ1pDUld3eUMxYTY1SE1QZTJCNW9HV3NUOGM1VTVlZEgxVDFPc3RXdDJ5NUFVVmREcW5sVzBvVUZlZjk2NUY5ZE93RnBPdkZuUGRLYV9kRHN3VDBVLWNJTmNRbzRhMFBnRXBpWFhrdC1GdDZQYWtNa0dWSXpSQllyRmxBV0tFVGJZVVM5RkFzWUw0X004WF9haWJTb09hQzNFaEoxOXdIcl82MmlhZndxOUVFNm1Qb2otcjhIT1RaOHBWTWxUMmRFaF9OVGJzcg?oc=5",
@@ -71,6 +80,15 @@
 "found": "2026-12-19T12:49:20+09:00"
 },
 {
+"title": "Foto AFC Resmi Jatuhkan Sanksi Berat kepada Pemain FC Seoul usai Lakukan Tekel Keras ke Adam Alis",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS25samFFY1JCYk95MlJEZ2lhNGlja2ZNdkFqSUxDR1NaTUlsTk9KMXVnUi1KUWNFT21pWmNlSGFnTVV2b0dCMWFXeDdTZkU1SW9UaFRmT1hxd0NBNmlGa05CWk9Pay1vZ3g2NklieXpRMnAzUWlKX2xqa2hZbDMwaW5ndlZzOFRoYU5IdldsQmZWODUxMmMtUlNwQ1RjeWQzZVJGMExaVHhEXy10SXJNeV9FYlp3RE1BMVhCUUk5Q3U5RmpNZC1Z?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T11:23:28+09:00",
+"found": "2026-12-19T17:48:11+09:00"
+},
+{
 "title": "FC Seoul 3 - 7 FC Barcelona (31/07): rapport, stats, composition, classement",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjJhX19tdHc1S09kWTVzbk5SRDdLSUhIZmxWUmR6elJ5ZWZIZXNPeTUzSC1SSGRhdlZUaExfdHZySGk1MmNRcTVHOFdiV05tYW9DWWdTUjRteEpjcThpTk43d1lHeFJQS0tGSWVqakZ2QXI3NGJZNWdpOURCbXdsd1dfSjRzVFhtVDdHUFR1dUlKM3ZFOGJZaW9FRQ?oc=5",
 "source": "365Scores",
@@ -96,6 +114,15 @@
 "lang": "ko",
 "date": "2026-12-19T09:47:18+09:00",
 "found": "2026-12-19T10:04:38+09:00"
+},
+{
+"title": "CNN Sport Terkini : 5 Fakta usai Persib Permalukan FC Seoul di GBLA",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGZIZ3dwME0wTzB6SDZhTXAzNjhKU1RDdWEwLXVvWUFrdFJueUxDZEhFeEtvaGhJRDdQdWU3UVY4NWl1UWVMbDAtQU96ZUE2ZEptU2w2NTFJU2hTTC0wSWx6d2hEZWE2S29IVFNWbmN0TEZXRk5Hcl9zM0RZbzh3NVFVbHpGSk9rVThCSFJzcFI5ZGdCb1RScHFYQ1NnOExiU3Z1ag?oc=5",
+"source": "Trans TV",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T07:52:06+09:00",
+"found": "2026-12-19T17:48:11+09:00"
 },
 {
 "title": "Persib Tak Akan Remehkan Pathum United",
@@ -9276,6 +9303,15 @@
 "lang": "ko",
 "date": "2026-12-07T19:11:16+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "GS25, FC서울 우승 기념 한정판 굿즈 출시",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2644cafc9a41a4989b07aa1ad19826&url=https%3a%2f%2fwww.financialpost.co.kr%2fnews%2farticleView.html%3fidxno%3d305386&c=8048080865588275510&mkt=en-us",
+"source": "financialpost",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T19:10:00+09:00",
+"found": "2026-12-19T17:48:11+09:00"
 },
 {
 "title": "Lee Dong-gyeong makes K League history with second straight MVP award",
