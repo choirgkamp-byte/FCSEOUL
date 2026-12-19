@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T07:40:06+09:00",
+"updated": "2026-12-20T08:37:53+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Persib Bandung - BG Pathum United Altre partite: Live Calcio Aggiornamenti",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGhoRlI4b210NXh1eGpjZ1pHdWNwVVJQVEt2NWpTMDVjOWZMSk92M0dYNHF0RGhaUnNxLU52OVY3WjdldWRHSXFmazlzVE42djVKdlFyV0FnLVRuQ0t5NVczYlVtY3FfRWU4bnl2bEU0c1VoV3V0X204NDBhRjgyUmxTcFQ5cEIyZ1lDd21GYkJQQQ?oc=5",
+"source": "www.eurosport.it",
+"type": "news",
+"lang": "it",
+"date": "2026-12-20T00:39:32+09:00",
+"found": "2026-12-20T08:37:53+09:00"
+},
+{
 "title": "Keun-jeong Hong",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazREWnFpMk5SS1ozQ01oSjlKVWJZcnZidjJEdC1sYmVlTnBENElmR1hxVmdXWU5xbUFYNVdKdnpTVEpSOXllR3ExWWEwbkhWemZOUnVkbWQxVnk0bnk5VWVUZFlIVktqTzhwVDNwNl8xcHpSQ1FjT05rcUxSUTFlZng4Szg5ZGY4SWRobUR5Vk9kNDNuNktPZjVB?oc=5",
 "source": "Transfermarkt",
@@ -42,6 +51,15 @@
 "lang": "en",
 "date": "2026-12-20T00:14:56+09:00",
 "found": "2026-12-20T06:40:12+09:00"
+},
+{
+"title": "Estadísticas Copa Corea U18 2023",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43bTJIZENUM3BkNllhTzR0ckQzaldmNGNESXg4Qkh2NjhwU1ViOTdaM0NpemdSSXRPLWRnY0JDWkN3M3FZTXMxQ3o0alRGb1drZnNveGNEQm5MTzllemtXX3Z5bXBzX1g3dEtRVUFCTFNOR3VR?oc=5",
+"source": "BeSoccer ES",
+"type": "news",
+"lang": "es",
+"date": "2026-12-20T00:00:44+09:00",
+"found": "2026-12-20T08:37:53+09:00"
 },
 {
 "title": "서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
@@ -2409,6 +2427,15 @@
 "lang": "zh",
 "date": "2026-12-16T03:03:00+09:00",
 "found": "2026-12-16T16:06:00+09:00"
+},
+{
+"title": "Zagueiro anuncia adeus após oito temporadas no América: ‘Gratidão Coelhão para sempre’",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSzU2czYzS1ZpVjdLdHpfSFlOZ1F0OUlwSVdMaGFiZVh1RWFEWTk1OVZQQ1JmYWtFN0dwWTA0cGI2RkVodlhQZUpyOEpjbDhEMFR0XzIxSWJmRXNkMW9oM0k3Y0Ita293M2N3U290c24zRmhkYVotak9mMFAzOU1yVGppaUZfZmhOcV9rSXpXcG14S21RZGdqQVRWQko1dzFjUGFnUHpsUVk0OVd4NXNUbE9kemV6ZjZWdjEzSVg0cGV0S2RlbE5NOUtDV1B6VGE1Y3FhTEg5LU85cHB0blJKcTYxQ0hpQQ?oc=5",
+"source": "No Ataque",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-16T01:34:36+09:00",
+"found": "2026-12-20T08:37:53+09:00"
 },
 {
 "title": "Foto Link Live Streaming Gratis Persib Bandung Vs FC Seoul di ACL 2, Kick-off Malam Ini",
