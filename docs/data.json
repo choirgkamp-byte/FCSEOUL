@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T12:49:20+09:00",
+"updated": "2026-12-19T13:48:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -3939,6 +3939,15 @@
 "lang": "ja",
 "date": "2026-12-12T17:00:01+09:00",
 "found": "2026-12-15T07:20:39+09:00"
+},
+{
+"title": "Tin nóng Gwangju FC và Seoul E-Land FC ngày 12-12-2026",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOenlQaGFYdDhEc1FWLUtpZjN3aldRRElmRzBUVGlpYjlIY1pRVU5TQkZBV3JMV3QzaXM1ZmxfSmNXWmRpcVJUSHFCZF91dHBOVnotWk1LbUVPazdFbzZXRV9HaGlkT0pJeWM3eTRKOXBOSTgtb1RwcTllSEVJYUhwQ1NfZDdvR0lkMTh4Y0hGcVVYQU9zcGZqbXk4NA?oc=5",
+"source": "bongda.com.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-12T17:00:00+09:00",
+"found": "2026-12-19T13:48:43+09:00"
 },
 {
 "title": "Gangwon يحتل المركز الرابع في الدوري الكوري ويتأهل لثمن نهائي دوري أبطال آسيا 2",
