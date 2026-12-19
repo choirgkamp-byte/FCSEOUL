@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T11:51:23+09:00",
+"updated": "2026-12-19T12:49:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "BG Pathum United FC Sebut Persib Lawan Berat, Atmosfer Bobotoh Ikut Diperhitungkan",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1V1RzRQUVY2QXJhUWl1RjgtckJUcmcyUlM1VVpDUTE0NU95UjhDcjB0eHhJRHlJSkp0RmxUXy11aUxSalMzMzdFX25wTDdqTGNfYlFuLUV0Y3VBWTYyUktoVGx6VGZfdEhZaWFpNGpnS0ltSTBCZWVSbkIyQmtMdnVBSE04REsyTXZ2MnZXRFlsem1oZHhiSDJSM3NmUl82WmpnMmZlVFR1M3NxR211d1NpX3MzQjhEY2lhMg?oc=5",
+"source": "Harapan Rakyat",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T12:38:46+09:00",
+"found": "2026-12-19T12:49:20+09:00"
+},
+{
+"title": "정하원, 미트윌란 이적 임박설…훈련 시설도 방문",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pbHFGbXM2c0pGUllLaTZXSGZWV1JJVHozaC1PNFZ5SGJFaGtQV0RJLWNCdzlVSnBIUl9TYlpBSHM0eDlKVU1pWk1hOA?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-19T11:34:06+09:00",
+"found": "2026-12-19T12:49:20+09:00"
+},
+{
+"title": "FC Seoul 3 - 7 FC Barcelona (31/07): rapport, stats, composition, classement",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjJhX19tdHc1S09kWTVzbk5SRDdLSUhIZmxWUmR6elJ5ZWZIZXNPeTUzSC1SSGRhdlZUaExfdHZySGk1MmNRcTVHOFdiV05tYW9DWWdTUjRteEpjcThpTk43d1lHeFJQS0tGSWVqakZ2QXI3NGJZNWdpOURCbXdsd1dfSjRzVFhtVDdHUFR1dUlKM3ZFOGJZaW9FRQ?oc=5",
+"source": "365Scores",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-19T11:03:44+09:00",
+"found": "2026-12-19T12:49:20+09:00"
+},
 {
 "title": "AFC Resmi Jatuhkan Sanksi Berat kepada Pemain FC Seoul usai Lakukan Tekel Keras ke Adam Alis",
 "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSE1nbmN5TEFVN2hsTVFuNjJaZUdrSUR2aFpEODN3X0EzbWRzMWl2YlBqQUlCUGR6VnptaDJBdmpEVjA0T1ZSaDlyV1hfZUMyQm9KMmlIZU5STGdQV0xYaDZVdXI0ZXZOSGxrampiWmJfUm1rNkpTdTNHQmRVOUxIZElCSzNacEZ0em96end1bHZ0WUpjX0tqSG1HbGxDdUxnZlNKMXFLQzJsQmczQ1Q4dnNlUjFNc2syQnAwR0F0ZmM0X1ZpSldn0gHMAUFVX3lxTE82VWlVYjhfTmwwNnZFY1U3ZkhwYXE3eVlhUllKTFhjR2o1dE5vUk9HTVZlaW1Fb1RmbDFQbkFIN21vd3d5S3hkZEVrcElTLXRtbml4dlViTDJRNzE4M2FsUUNBcW9nQU1jdDBDQklnR1pwWlhzeF9YN0kyNlREOEdwVWJzcWRUcGJtc09ZWVJTUExKYkxUNmV3MzJuVDhvLTJzUU1ZUVlrXzNEZ3RseDVBTUZnMkZ2eF9XX3UzQTh0bXlSSThYZXoweFBYZQ?oc=5",
@@ -2526,6 +2553,15 @@
 "lang": "id",
 "date": "2026-12-15T00:56:53+09:00",
 "found": "2026-12-15T18:11:48+09:00"
+},
+{
+"title": "Persib Bandung derrotó a PSS Sleman",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFpCOEY1YTVZTS1qYmhZRUxoSVBTZjBYb1VMTUJsekRibEhPMGZlYXM1SXlpMmlLcU12alBPY2NNQTNzRmhJWWhoS3h5N3pqTWhfRWNzMW9Hd2RJQzBTQ0V2ZUYxMUhCWnJ5Szg1SUJLM1BKc1BmQnZhUUMyMjEtVGMzMNIBiAFBVV95cUxPMjUtN2sxSGNiYTZmbm12Z1pxaU9ZSWRHd1prd0k0anplR2NVUVdoRnVKWFVWMlJVT3JVaWZJMzlQMGZCSEo2OWs3NjY3WDhTOElUUW5ESlQ5ZjZiclFmeE9HSGE5eVZTZHFTNFhqMW11TmNyZGRJTE9vNEZOQnhid0FsdlVsZW1h?oc=5",
+"source": "ANTARA Foto",
+"type": "news",
+"lang": "es",
+"date": "2026-12-15T00:37:00+09:00",
+"found": "2026-12-19T12:49:20+09:00"
 },
 {
 "title": "Skuad FC Seoul",
