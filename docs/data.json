@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T13:48:43+09:00",
+"updated": "2026-12-19T14:44:35+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -78,6 +78,15 @@
 "lang": "ko",
 "date": "2026-12-19T09:47:18+09:00",
 "found": "2026-12-19T10:04:38+09:00"
+},
+{
+"title": "Persib Tak Akan Remehkan Pathum United",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObmQ4Y19lWDZkX29xeUFyb0cxQUU4dzVBU3M5cE85WFItS0NVRFpDbnBHZl9iTThZSmw4aVhxSnhUN08tNUxEenRfamxMcUNfUExfTVY3cWVrY1dKM3Znd3QyQnRGTmEzRWYtcTNpaDEyNk95TkNudmRocEZITTVLa2ZmZjhvbTk5Wi05bE9wY285aWpGTDBFeHhUVUXSAaIBQVVfeXFMTlQ1aG1fR1UyS1Q1U2hOVDQ3MWloU19xNnk4UzI5aEV2TGdKN0RtRldnTnpqRVFpSnB1MThEZnlDVUNCT0VDdUUtSXc1Z3FVaERGWFd6d3VUaDF5SWNkZ1VNa2hqSkhoczloNnJ1aTJjUUhSaTZTSzBWNEJ6R0hmWHlvWE5mbDN5OVhpTVM1VVp5TTlGY2NJb09wTGJ4dW8zcUl3?oc=5",
+"source": "Cepos Online",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T05:50:23+09:00",
+"found": "2026-12-19T14:44:35+09:00"
 },
 {
 "title": "Viettel - Hoang Anh Gia Lai: Video Özetleri ve Canlı Skor",
@@ -987,6 +996,15 @@
 "lang": "vi",
 "date": "2026-12-17T20:45:41+09:00",
 "found": "2026-12-17T23:04:44+09:00"
+},
+{
+"title": "Persib gặp BG Pathum ở vòng 1/8 Cúp C2 Châu Á, bóng đá Việt Nam vắng mặt",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjBUUUlSNzRGLS04XzBFNHUtMy1yTWZ5UG11bVJCT1phTXpYWE1sbDhHeG5BVFA0WDlqeS1KRXhCUXlNNElCY29teWNIWUV5VGNMTVE5MGF5UE5QUm5LMXFlREhqd1VIZUdkUElrRFRkdlluSlYybTdKblNzTHFNYlpIcjVrTFM1N094MFZsSmlMamtlTXRTcFFR?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-17T20:45:40+09:00",
+"found": "2026-12-19T14:44:35+09:00"
 },
 {
 "title": "El Persib se enfrentará al BG Pathum en los octavos de final de la Copa AFC, competición en la que no participa ningún equipo de fútbol vietnamita.",
