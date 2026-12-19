@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T14:44:35+09:00",
+"updated": "2026-12-19T15:57:03+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "AFC Hukum Pemain FC Seoul Usai Tekel Adam Alis di Persib",
+"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15OXcwNW0tb2ItX1Y3UmVJbVlkZERqLVhSUGN6Y0Y1dXRkeUpfblpMeDNqVi1UMl9ReXY4?oc=5",
+"source": "Howl.link",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T13:17:17+09:00",
+"found": "2026-12-19T15:57:03+09:00"
+},
 {
 "title": "BG Pathum United FC Sebut Persib Lawan Berat, Atmosfer Bobotoh Ikut Diperhitungkan",
 "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1V1RzRQUVY2QXJhUWl1RjgtckJUcmcyUlM1VVpDUTE0NU95UjhDcjB0eHhJRHlJSkp0RmxUXy11aUxSalMzMzdFX25wTDdqTGNfYlFuLUV0Y3VBWTYyUktoVGx6VGZfdEhZaWFpNGpnS0ltSTBCZWVSbkIyQmtMdnVBSE04REsyTXZ2MnZXRFlsem1oZHhiSDJSM3NmUl82WmpnMmZlVFR1M3NxR211d1NpX3MzQjhEY2lhMg?oc=5",
@@ -177,6 +186,15 @@
 "lang": "ko",
 "date": "2026-12-18T22:25:04+09:00",
 "found": "2026-12-18T23:54:31+09:00"
+},
+{
+"title": "K리그1 2026시즌 마무리…2027년 14개 팀 체제로 확대",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aSGJVR0h1ZWI4aGJGTHRNeUV3YWtQd0M5N2NUbF9ac3AwSGxZa0h0eGlNZ3dZVkhKalYxTFp0LUVHNHhock11cmxQSnVPNXVXV2tN?oc=5",
+"source": "유스연합",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T21:44:28+09:00",
+"found": "2026-12-19T15:57:03+09:00"
 },
 {
 "title": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
@@ -465,6 +483,15 @@
 "lang": "en",
 "date": "2026-12-18T16:04:20+09:00",
 "found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "[공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정…'연속 선방쇼' 광주 김경민은 이달의 세이브 수상",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zejBHMjFLY25PV3F6eXcxN0E1WVg0WEJGOGFTVmR1WHRMMm44Y2NIdUUtR2wtWUpBVjRlQnZjdmFaYURUZ0pzdlRJcXVzYVQxbERjWkQ1Y1dPYVZYNWMzZ1JiSENFd3pIZW9IVDhpVGRLdVpnMGVRaA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-18T16:00:00+09:00",
+"found": "2026-12-19T15:57:03+09:00"
 },
 {
 "title": "[공식발표] '중거리 원더골' 서울 안데르손, K리그 11월 이달의 골 선정...'연속 선방쇼' 광주 김경민은 이달의 세이브 수상",
