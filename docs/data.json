@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T21:54:29+09:00",
+"updated": "2026-12-19T22:46:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -1716,6 +1716,15 @@
 "lang": "id",
 "date": "2026-12-17T17:01:38+09:00",
 "found": "2026-12-17T21:59:37+09:00"
+},
+{
+"title": "Thể Công - Viettel không thể tạo nên bất ngờ trước FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oYW9OdUJPcUxlMjN3OHZIN2NSWTU4UjBOVEYzTmZyeVFSQWwxOU9ETXVlRmxCeFo1ZXllVzFEVW8?oc=5",
+"source": "VTVgo",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-17T17:00:00+09:00",
+"found": "2026-12-19T22:46:36+09:00"
 },
 {
 "title": "Hasil Undian 16 Besar ACL Two: Persib Tantang BG Pathum United",
