@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T10:58:48+09:00",
+"updated": "2026-12-19T11:51:23+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "AFC Resmi Jatuhkan Sanksi Berat kepada Pemain FC Seoul usai Lakukan Tekel Keras ke Adam Alis",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSE1nbmN5TEFVN2hsTVFuNjJaZUdrSUR2aFpEODN3X0EzbWRzMWl2YlBqQUlCUGR6VnptaDJBdmpEVjA0T1ZSaDlyV1hfZUMyQm9KMmlIZU5STGdQV0xYaDZVdXI0ZXZOSGxrampiWmJfUm1rNkpTdTNHQmRVOUxIZElCSzNacEZ0em96end1bHZ0WUpjX0tqSG1HbGxDdUxnZlNKMXFLQzJsQmczQ1Q4dnNlUjFNc2syQnAwR0F0ZmM0X1ZpSldn0gHMAUFVX3lxTE82VWlVYjhfTmwwNnZFY1U3ZkhwYXE3eVlhUllKTFhjR2o1dE5vUk9HTVZlaW1Fb1RmbDFQbkFIN21vd3d5S3hkZEVrcElTLXRtbml4dlViTDJRNzE4M2FsUUNBcW9nQU1jdDBDQklnR1pwWlhzeF9YN0kyNlREOEdwVWJzcWRUcGJtc09ZWVJTUExKYkxUNmV3MzJuVDhvLTJzUU1ZUVlrXzNEZ3RseDVBTUZnMkZ2eF9XX3UzQTh0bXlSSThYZXoweFBYZQ?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T11:02:41+09:00",
+"found": "2026-12-19T11:51:23+09:00"
+},
 {
 "title": "K리그1 2026시즌 마무리…2027년 14개 팀 체제로 확대",
 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1yUHRwR1l4ei1kdFNIY2M5QjctY3gxSGFXRWhLQmg1bWRLNjdmeGhpaUxaUmtxY1Z5TzNKNlUzRzlBVFU?oc=5",
@@ -402,6 +411,15 @@
 "lang": "en",
 "date": "2026-12-18T16:07:02+09:00",
 "found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "Gwangju FC's Kim Kyeong-min Wins K League Save of Month for November",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MQjNzajNRR2E5RmV4T2RpRTYxbExhVGlYdnJ2bTlXVFlaa2hGN1hkamo1M1VxUlFHQzlKUzNIRHJsNXByT01VTzVMTWlqaWYtZmRlR1VXLWpiQm12RDZaa3Y3MXF4QXctYzlZVk5yeEVhTS15TUFxVC1B?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T16:04:33+09:00",
+"found": "2026-12-19T11:51:23+09:00"
 },
 {
 "title": "FC Seoul's Anderson Wins K League Goal of the Month for November",
