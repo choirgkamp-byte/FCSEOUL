@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T20:40:55+09:00",
+"updated": "2026-12-19T21:54:29+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -96,6 +96,15 @@
 "lang": "id",
 "date": "2026-12-19T11:23:28+09:00",
 "found": "2026-12-19T17:48:11+09:00"
+},
+{
+"title": "FC Seoul 3 - 7 FC Barcelona (31/07): Resumo da partida",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2FwdXpoV2RzRGpkUE1WY0kwcnk3czgwQmJuR2didjFEQXU4V0lzNVJPUGNRcTJUMmUxR3UtWTFZMFBXdjlKclJBd2VpOXk2U2ZoX3J2NXpYVXcxVm93VnppUWtmZjBsWTlkSTZoZHppLWVUVVJVREZZZlYtMjBJVnFmNG9OSXRBX3dDMlgxUWFkTGtuaU9XUGp3aw?oc=5",
+"source": "365Scores",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-19T11:05:47+09:00",
+"found": "2026-12-19T21:54:29+09:00"
 },
 {
 "title": "FC Seoul 3 - 7 FC Barcelona (31/07): rapport, stats, composition, classement",
@@ -3165,6 +3174,15 @@
 "lang": "tr",
 "date": "2026-12-13T21:22:58+09:00",
 "found": "2026-12-16T09:22:17+09:00"
+},
+{
+"title": "朴泰俊退役即驰援 光州加时2-1胜首尔衣恋保级_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmWDZpbmxTM1U0TU5RM0Jwdk5BUjlOVGl3RzBJQnNGMjNKVERSeFV0a0JjVVk1bnBBSXA4dFFZcFpsWU5rWmZ1WUpYWFItQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-13T20:36:00+09:00",
+"found": "2026-12-19T21:54:29+09:00"
 },
 {
 "title": "樸泰俊退役即馳援 光州加時2-1勝首爾衣戀保級_足球新聞",
