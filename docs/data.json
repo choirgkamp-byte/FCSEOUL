@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T22:46:36+09:00",
+"updated": "2026-12-19T23:42:08+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -240,6 +240,15 @@
 "lang": "ko",
 "date": "2026-12-18T22:25:04+09:00",
 "found": "2026-12-18T23:54:31+09:00"
+},
+{
+"title": "Corinthians define futuro de Lingard após meta não atingida",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFloUHFocmFxQVVPQ2NBSEZyMDRGS0VZQ2lBMzVlbWdCaENkUFd5ZXIwV2Rhc0RDQVVuY0k5UWQwejc2WnNBcTBpY2pfM0RqbXNkMThsRzRtaGEyNjdnWVlpWlQtWWxmS0x2S1JRZ252ellleFY3WHBkZEZvSjAzMzVMbWV6eVVFeS1kWE1B?oc=5",
+"source": "Sou Timão",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-18T21:58:58+09:00",
+"found": "2026-12-19T23:42:08+09:00"
 },
 {
 "title": "K리그1 2026시즌 마무리…2027년 14개 팀 체제로 확대",
