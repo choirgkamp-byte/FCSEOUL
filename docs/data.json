@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-19T23:42:08+09:00",
+"updated": "2026-12-20T00:41:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aWE5QTjlSVkw0c0xyZ0xVbmpZcVo4SzBqMHRpbEkxQWNUc2ctTFN1a0RlV1RTS3B4bVg5Y18tMDFSZG9Nbk9tUHMwb3E4ZTc1aFgwTjA1czVDUmtY?oc=5",
+"source": "아시아뉴스통신",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-20T00:00:00+09:00",
+"found": "2026-12-20T00:41:28+09:00"
+},
 {
 "title": "Jeong Ha-won tới Midtjylland? Đội trưởng U17 Hàn Quốc còn một rào cản",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYktEZmMtMDAwSF9ic2xpRkV2QzhocDZaaFlyY25jQ3FWNzBGNS0wOE5KVUFwWHBOdUIxVXRaTDg5Yk9JLTVwVUM4eGVaMHRLWW9ZM0xQcGRYQ1JvNUpaMVZYc3lGN29CRmRYV0FKekdCMmxqYS12cFdtWDMtQTlXVUk2OFotUnNoR2RxTmtsU1NNbjVid20yTUZyMnkyYkwyUnN2N2tYX0Z0U3FpRzNwM1Bncmx6c010Vmc?oc=5",
@@ -2841,6 +2850,15 @@
 "lang": "zh",
 "date": "2026-12-14T12:48:00+09:00",
 "found": "2026-12-15T21:41:55+09:00"
+},
+{
+"title": "釜山2026赛季再冲K1失败 主帅赵成焕去留受关注_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nOTdMS1dvSkVMTjVvekM2XzRQeTNZSzljdnFuZzZTYlA5V0czRHdGRGl6NE9lckZfWDhZdzR1azBEV3F5Y1dHQlMzQ0I3QQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-14T12:47:00+09:00",
+"found": "2026-12-20T00:41:28+09:00"
 },
 {
 "title": "Super Match · Lịch thi đấu",
