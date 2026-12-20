@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T10:52:31+09:00",
+"updated": "2026-12-20T11:50:04+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Gangwon FC Completes Coaching Staff for 2027 Season",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSldCUXpXbTJlWGNPbzY2TURkTnZiWFdQQmlJQ1RTNkE4Yzd1ZE0wRGdWU245S2xGZkRBVFNtMThMZjNSc01mbE5LbkswLXF2SzkwWDhDeHJtUExQNW81d0tON0lkVGJ4NEFpbU1zNUVUQ2RpWE5IMW5WUGtKWWlOS1FGcmV2QQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-20T11:26:48+09:00",
+"found": "2026-12-20T11:50:04+09:00"
+},
 {
 "title": "Viettel Sports & pelajaran tentang menjelajah ke dunia yang lebih luas.",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wV2JkOTNwTTVuUW16VnBWRzBzekV2b0NNS250a3l5TExDX181SlBTbG1lSjRuMG1HOF8zUTIwMW9Ta0FWVTVGWHlYV2RfRXl2Q1BLQl9uaXlRRmt1b2I2dW1pdzlfU2tuTllFNENReUItNjlaMXc?oc=5",
