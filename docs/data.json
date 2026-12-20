@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T00:45:44+09:00",
+"updated": "2026-12-21T02:01:57+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(404)"
+"note": "실패(429)"
 },
 {
 "name": "Bluesky",
@@ -276,6 +276,15 @@
 "lang": "de",
 "date": "2026-12-20T09:06:05+09:00",
 "found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Thể Công Viettel & bài học vươn ra biển lớn",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1OGd4cWt3WGNrRVFYNlM3Rlk2aDYzTTRMVFlPM1BIQ0VScjZWVnQxbmRjc1k3SmtWVmxNTDEwZjdsb3hMVkxCa196eXdQNmkwUTQ3bldBR3ZlcDZUUHdLZEhaaTVtMEtINF9jSnBrbHBOZw?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-20T09:04:09+09:00",
+"found": "2026-12-21T02:01:57+09:00"
 },
 {
 "title": "월드컵 탈락·정몽규 퇴진·손흥민 신기록…2026 한국 축구의 명암[스한 위클리]",
@@ -1383,6 +1392,15 @@
 "lang": "id",
 "date": "2026-12-17T22:17:24+09:00",
 "found": "2026-12-17T23:04:44+09:00"
+},
+{
+"title": "Link Live Streaming Persib Bandung Vs Johor Darul Ta'zim, Siaran Langsung TV Tonton Sekarang",
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzlZaWUzZWU1U3EwZUJhdmlBakY5TU1IZ3cwbURPR0VuWEFnWFp4SGVIbFpOZ2Y4WnJHN2F0YzZUUkVpQ3BtOVVyWWp4RzA1RmY4S3ZxdXp5Qm9ETU1DMzZNQVZyd0pzZE9hMmVlbm96dWx6TVl5VUd1aWd4ODY5MVpXODA4M3Q5blVpLXhtekpEdGtCTXpUc0VVYVkxYm5rN3Z0VTZfRWoyQTQ2dFhBNTVWRWJDN0MtajZNZEdOSFE3MGdlXzVVNDBXY3lYdXlWOXFPVThOX0HSAd4BQVVfeXFMTXNzQ3c3N3dQSXpwWnU4Z3E1dVpNaERtVzNOQzVwVmM2N3ZyTTFSTHA5UGl3dGViMmdqT0Jray1MT2FuaWhTTWdza0UtYV9HNHdIWnJZMjZrdDRaVFQxYk94T05XYktxSkVEQzFEOHlmM3MtQW1hNVR6YW9Lal80Y0V6XzVwZmlqRlc3RzNyUWgzTld4c0hBSVdSSll5eUYtNXV0bkwxOG1DUHZyNC0xVWZYenRhdXp6U1ZmTzdFb1I2eXNvZlVZTDRYY0s2a1hyUWt5N2Q2QmpWR2pjMWNn?oc=5",
+"source": "Radar Pati",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T22:08:28+09:00",
+"found": "2026-12-21T02:01:57+09:00"
 },
 {
 "title": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
