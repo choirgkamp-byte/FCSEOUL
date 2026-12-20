@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T08:37:53+09:00",
+"updated": "2026-12-20T10:03:22+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,78 @@
 }
 ],
 "items": [
+{
+"title": "Viettel Sports & pelajaran tentang menjelajah ke dunia yang lebih luas.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wV2JkOTNwTTVuUW16VnBWRzBzekV2b0NNS250a3l5TExDX181SlBTbG1lSjRuMG1HOF8zUTIwMW9Ta0FWVTVGWHlYV2RfRXl2Q1BLQl9uaXlRRmt1b2I2dW1pdzlfU2tuTllFNENReUItNjlaMXc?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T09:42:49+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "비엣텔 스포츠와 더 넓은 세상으로 나아가는 여정에서 얻은 교훈.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUFNaNDZIazlnMHZvNEx5NmxiQzN5a05qWUJRZzE5SXdBTU83aXJDb0E4NlRPUHNyUllIdWdUdXRpMXNQQmpUd2t0dGQ2TktXQlZHYTF5ekljWEFBNlo4S1dxSE5SR0ExVFlMQmUyR1puN2dUUVE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-20T09:40:57+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports ve dünyaya açılmanın dersi.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFXQTA5X1VEUU9OV0dlcHp6ejUwQ3hlbjE2bXNzSTV4S0NiakxBODQ1RnI3cUdWcGdmc1k2LTRjRzhCa004QkJmWFhiMFNLWm1JSTY0Mm9vU29pcndKZjZkVDlBaTZSZWZna3RYYU1yc3ZOSVE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-20T09:19:03+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "ヴィエッテル・スポーツと、より広い世界へ踏み出すことの教訓。",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqT0lrNDdla2dqZHFoWkh3R1pTb2lQdG5kX2JJcFlwZDVFdHlrQmJQYlJUVmVGM05PWVNuSTdrSWUzcTNIaE5CaWZHb0l2UTI2WXc1eDd0S01pNEtLQUNvdVM2MWV4eDllVVFZbjNsZXVGMXhRTnc?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-20T09:16:03+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports & the lesson of venturing out into the wider world.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZUkwYUVMXzZwc3BnYktqcW1aQVJpLWwyRDJIQWJOVGp4SG1adndTeEdlRGZ6VmstUmFTbGo2VmllcUVDNnowYmlBOW5GMUZYQ3hUeXhsY1Fmc2gyUmZZYVF3aTd4UXVMZUUzclZmVVp6V3FMdkE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-20T09:14:56+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports et la leçon de s'aventurer dans le monde.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82bmZfblRzbTVOeVdWSHBGYWRFZlF0dkpweGhVYzhKZzdCdGhkU3dsRkJrQl9ONW92YXZSUkJLRUNBZDlHaDRMN1BfclpjaHpCcXNRSTFXZEpxOTZzYkJTTHFhM0xsWnUyc2k1d0FNdHFSMzRTVUE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-20T09:06:10+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports und die Lektion, sich in die weite Welt hinauszuwagen.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wdUluVUYzZHhfUFY3Y213eDFkbE5qSHFvN2J5dXlzLTZoQ2VrR0pKeGNwY1VieVV1RVY3WDBkWUR4M3RodjltYklpeVUxOTlsMnJNam93eEVEZnFpbTlPR0ZkeDU0Z0drdW5YZ09GUEd4bUNOc3c?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "de",
+"date": "2026-12-20T09:06:05+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports y la lección de aventurarse en el mundo exterior.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rQUtZUnhHZnhmMjZJZUhVdnBRRExxOUZqbUl4Q0ZndDBhekp3d0hXTGxPUWk2aDNoaURmbDlZY3VyaWQtWXNEVGxCd1FJR21GUnhRR09JSDdXWHlNVURMY2ptd2hJRl9mYnJyczRPODlpS19MSFE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "es",
+"date": "2026-12-20T09:02:52+09:00",
+"found": "2026-12-20T10:03:22+09:00"
+},
 {
 "title": "Persib Bandung - BG Pathum United Altre partite: Live Calcio Aggiornamenti",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGhoRlI4b210NXh1eGpjZ1pHdWNwVVJQVEt2NWpTMDVjOWZMSk92M0dYNHF0RGhaUnNxLU52OVY3WjdldWRHSXFmazlzVE42djVKdlFyV0FnLVRuQ0t5NVczYlVtY3FfRWU4bnl2bEU0c1VoV3V0X204NDBhRjgyUmxTcFQ5cEIyZ1lDd21GYkJQQQ?oc=5",
