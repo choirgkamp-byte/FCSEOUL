@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T14:44:17+09:00",
+"updated": "2026-12-20T15:59:02+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Ascenso de Choi Hyo-jin a entrenador principal, regreso de Oh Beom-seok, 'seleccionado para el Mundial', y también de Kim Gyeong-joong... Completa la composición del cuerpo técnico del tercer año del equipo de Jeong Gyeong-ho en el Gangwon FC",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zbnl3TjZjSld4cWYwZUpGX1lDNjRKTDBvRU1YeEI2WmJlV1lPdjdNMWtUNUxCZmQxbG1LWldFdG1xanQzcE1VeWl6X2JfQnNORU5idEUxZ1JrajR1d1lVaDdwTzgxSWcxa3hjdEJSSlRLaGxjZnM1M2pB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "es",
+"date": "2026-12-20T15:52:47+09:00",
+"found": "2026-12-20T15:59:02+09:00"
+},
+{
+"title": "K리그1 강원, 새 시즌 코치진 구성 완료…최효진 수석코치 승격",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ci1pdFNrcWFXMnJvZlhTczhEMWRTNjAwVmtrbEs2ZnFKZkh0TVNyR0dhWFNCWGN2MWxlWWdSeS1yR2VhX0NtNGV2VE1oalR6SEJlYVB0QVE0T1VxZm1HedIBeEFVX3lxTE8yRUhUaUFPN3ZGX2NoVG9ITk1TYjl6cnZwcnlRU1FQajY0bjhnZ0R1MTlJdkNlWWZzaEpTamhXOGo5Rm53M3kyTXV5dHdTb0Z4RGtTNHFiMFFaV0xKU2EyeDhoQWszTUkySHdCaUtEamgxQkI5a0lnMQ?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-20T15:13:29+09:00",
+"found": "2026-12-20T15:59:02+09:00"
+},
 {
 "title": "K League 1's Gangwon FC Completes Coaching Staff for 2027 Season, Appointing Choi Hyo-jin as Senior Coach",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9McjhiYmVuZXJ3el8zdG95MkJPcmVaRXJKbEYtRmkxS21Ud09USXJHZ21UZ3lJZ3FjUlVieENXRm1oNmZ1WTdGckh5bHlJZk5aVEtYb3ZEQm81WC1QSGRvck41aF9YOFBGVXVHSmRn?oc=5",
@@ -116,6 +134,15 @@
 "found": "2026-12-20T10:03:22+09:00"
 },
 {
+"title": "Viettel Sports e la lezione di avventurarsi nel mondo.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OUU5hWTg2cl9XOURNRnlhaEFYZGF1NUJXZ3lfZ0NfODcyVUpONXVwUGEtRWRLOF85aHRSSVN2UmFlcGhwaDlTUFRlOTJpZ3h1NExqcnFTaTBILTRWSXZURGVrcHJaVTVLRzhaSkJLT1B3OWRBc3c?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "it",
+"date": "2026-12-20T09:20:53+09:00",
+"found": "2026-12-20T15:59:02+09:00"
+},
+{
 "title": "Viettel Sports ve dünyaya açılmanın dersi.",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFXQTA5X1VEUU9OV0dlcHp6ejUwQ3hlbjE2bXNzSTV4S0NiakxBODQ1RnI3cUdWcGdmc1k2LTRjRzhCa004QkJmWFhiMFNLWm1JSTY0Mm9vU29pcndKZjZkVDlBaTZSZWZna3RYYU1yc3ZOSVE?oc=5",
 "source": "Vietnam.vn",
@@ -177,6 +204,24 @@
 "lang": "es",
 "date": "2026-12-20T09:02:52+09:00",
 "found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Viettel Sports и урок о том, как важно выходить за пределы привычного мира.",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VjFxR0piSjdDVFlybnpZa1E0NjlkUDd4VEg2MVQwdkd2TDdpbFZEUktmbXExU2V6MlVNVEZLR3MxcHptRGRyZEN4N0VDZnV0NVNGYTVOSmc1RnZyZTNmZTBaWGFJMHVXck4zam9iTEdfMi0xTkE?oc=5",
+"source": "Vietnam.vn",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-20T09:02:45+09:00",
+"found": "2026-12-20T15:59:02+09:00"
+},
+{
+"title": "Tersedia 4 Ribu Tiket untuk Bobotoh di Laga Arema FC vs Persib, Begini Kata Ketua Panpel",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUl9nbHhZTWxRQk9zU2JnaVlDeGk5V2p5U3E2MHNxaGVtSmJRMUhocU5wdnBoSkhLYXJtNi1Oc3VfZFRJc09sUjZPYnFDRFpYRHBUa2JZeFRkaVp1Y0JWb1VvNW5rUEszMVNxZ0xYWlV6LTFiaEFObUxtOFlCdVc2Z29UVXU2Wk81ekhOQ19zMHlrWXNrbHhRVXVZTlEyTlhZbkJ3RDhFeFZHb1pNMjF2cnQyYzJtUlhZVW1nUXpXYkNQaEk5N0JGbFpibjNaNGtZQ3k2RkxlM2UtemxKQnfSAeMBQVVfeXFMUGRUTGd3VTVBYkFxVXk0Z1FCVHA2REwzdFh3dFhPNHZJVnoyOU5VVHVDSlZTX1NqV1ozdktNd1pDazRWTHpkSTdlR2hSeFFOS2czRHp1TUktejdjV1dGS2NDSXNXT21wLVVQNDhubGNRRGFOQkUzYnJDSngwcGVITHcxQUd0WHIzeVI3Ni1Xa2NkWWJ4clN6eUd0TjB2RGE3bVg5UHk1Q0FHTFVCVndNRkRUeUZjd1NHZjFNdU85TW5scFNEY0NYc01CSUNLTU42R1BUYVFDbFlnMG5IS1ljaEYzQW8?oc=5",
+"source": "Cepos Online",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T06:45:59+09:00",
+"found": "2026-12-20T15:59:02+09:00"
 },
 {
 "title": "Al Wahda - Al Hussein Altre partite: Live Calcio Aggiornamenti",
@@ -375,6 +420,15 @@
 "lang": "it",
 "date": "2026-12-19T01:17:11+09:00",
 "found": "2026-12-19T01:45:36+09:00"
+},
+{
+"title": "Kapan Persib vs BG Pathum United Digelar? Simak Jadwal Leg 1 dan Leg 2 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbVdpdTNXRjU3U2pneTVQdlNGNkFuZnI0LWtLXzdtQXV5ZFRPaDMxZWlpaGllSGZxZmpoaWZBYTBIbEdBQklOdTk1MEtZVlBiTGp4VkJiMHpWOU15cWNlSndveGpZNnY5ZWRXQV9oNlZzQllLRlAxQkVjZ0lXUG1BTWFiVDU0a1RmcFpNUjlHVWg1VU44N3VfNF9RNjUyanhDbThmWUVrMlVzcFpRWmk0WmIwZ1k1TmJjZVJmWDBCcmhaQ21kTURMREZWUmZmN3JWay1KdTl5MNIB3AFBVV95cUxOZ1c4NGxzd2ptYkZ2ZGlMeHBzYzhnS3ZxOWNKbnRiRnU2dGJZUG1YUGdvb2E4SXNSMFNOckhwMlpJcElBcnpCQkZ5Z1dJYllCRV9YRWduc0lGQkdUQURaRzMtZU9jMU5RY3ItWGRFcXl3aFVqWk9VSzJ2Y2hqVmluTzRYc1RiUE1wNTRQVHM1X3NPWEFfbmxRSXYxc2ZMVFFRSE1ZOVlNLW8yQ1Q3N3F1Z3VTRTMwNUJDMnV3VnFIU2kzUVE1eGl3a2lXT05MckQ4Ri1FcHRoNDdlbzJZ?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-19T00:34:19+09:00",
+"found": "2026-12-20T15:59:02+09:00"
 },
 {
 "title": "South Korea U-17 Captain Jeong Ha-won Nears Move to Midtjylland",
