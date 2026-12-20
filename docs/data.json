@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T11:50:04+09:00",
+"updated": "2026-12-20T12:49:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Gangwon FC finalizes 2027 coaching staff with Choi Hyo-jin as assistant coach",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nTG15MDBJdUIyQm9UQ0lJWEd1QUVrZFhNZnp1cVhkaUs0VWhRaU9mUm9sVWdnQ3d2eTZqT2FKN3lrTVpRZExmYzdCQm9UeTczZmNxVldBTWphaEJoTjhkNUdKaFpjTUpna0xxMG1pR2lwRXF2Z01ZdzB1RXJCUUnSAZMBQVVfeXFMTVNyRlVuVWdLWjhLVVJ4b0U0NFJZLXlCVnBjWlZEdGZlaW5nV3NqMjMxQWdvdXhNR2tINVg1ZGlRZUM1cFBIbW54dHFBaFFFVDg4Z1IwUElVTnZub1NtZDBmQ1BjSUYtU015aDFydWxSTWQyQTJxaldGN3l0ZlhmMnFDMUNid0UtYlA2N3RjSndrbkZ3?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-20T11:30:00+09:00",
+"found": "2026-12-20T12:49:36+09:00"
+},
+{
 "title": "Gangwon FC Completes Coaching Staff for 2027 Season",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSldCUXpXbTJlWGNPbzY2TURkTnZiWFdQQmlJQ1RTNkE4Yzd1ZE0wRGdWU245S2xGZkRBVFNtMThMZjNSc01mbE5LbkswLXF2SzkwWDhDeHJtUExQNW81d0tON0lkVGJ4NEFpbU1zNUVUQ2RpWE5IMW5WUGtKWWlOS1FGcmV2QQ?oc=5",
 "source": "조선일보",
@@ -42,6 +51,24 @@
 "lang": "en",
 "date": "2026-12-20T11:26:48+09:00",
 "found": "2026-12-20T11:50:04+09:00"
+},
+{
+"title": "江原FC、コーチ陣決定…チェ・ヒョジン首席コーチに昇格、オ・ボムソクら復帰",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BVHZWZG1ObnIyX1FvLVFqckJ4UWhVSmZVTmIxOUhWZnl3RlpEV2tQY2VScWpLTmdjS2Z5NHg4b2RDTHMweVh1UTFYMGlwbV94OVhwNGs4OHR3X3lfSlpSY3A4Q29Ca0drM2EzUzBvNFB1Mkl2YmJXOFRDTks1VlU?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-20T11:24:00+09:00",
+"found": "2026-12-20T12:49:36+09:00"
+},
+{
+"title": "Berita Moon Seon-min Terkini dan Terbaru Hari Ini",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5bFJ3QmNFUTNCNTd2VHhNNHJtOTFFaDlGQUdCTklpTTlnS2NkdXY2YUpIQ2lhdlZLcFlidGh5eGE4Si1hYm5zQlBBRWhVamlNcnc?oc=5",
+"source": "Inilah.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T10:44:23+09:00",
+"found": "2026-12-20T12:49:36+09:00"
 },
 {
 "title": "Viettel Sports & pelajaran tentang menjelajah ke dunia yang lebih luas.",
@@ -123,6 +150,15 @@
 "lang": "es",
 "date": "2026-12-20T09:02:52+09:00",
 "found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "Al Wahda - Al Hussein Altre partite: Live Calcio Aggiornamenti",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1dmZmlPa0lvNmdLc1BCU1hmQ2I4N0hoeHVnQVQxY1FuR216N2RWZ1I3MmFtSmtCMDFZU2hRQ29jZDM4bWNVdUtZNGdDdmZBLUY5WGFKZHNJb3UyQXh0VlVxNDkyc2hzamljc3FnMFFnY2ZSLWppRkNrR3FMWXVjM0lDQ3BsT21GX1lyb3V0Szhndw?oc=5",
+"source": "www.eurosport.it",
+"type": "news",
+"lang": "it",
+"date": "2026-12-20T06:15:33+09:00",
+"found": "2026-12-20T12:49:36+09:00"
 },
 {
 "title": "Persib Bandung - BG Pathum United Altre partite: Live Calcio Aggiornamenti",
