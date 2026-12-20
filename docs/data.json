@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-20T10:03:22+09:00",
+"updated": "2026-12-20T10:52:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -96,6 +96,15 @@
 "lang": "de",
 "date": "2026-12-20T09:06:05+09:00",
 "found": "2026-12-20T10:03:22+09:00"
+},
+{
+"title": "월드컵 탈락·정몽규 퇴진·손흥민 신기록…2026 한국 축구의 명암[스한 위클리]",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16R3I1Wm0zMjhvcXhBaXZtM3NSMFo5Tmd6V19DcUNkb1N6UHJDcnBfM1IybWZQbE4tbHA5ajRuQ2d6OU5kMWNOUDBWVEp3UGw3ZWFpcHFBN0tPWTJfWU4tX016bU1KRzM1bUJueWpQd9IBb0FVX3lxTE16R3I1Wm0zMjhvcXhBaXZtM3NSMFo5Tmd6V19DcUNkb1N6UHJDcnBfM1IybWZQbE4tbHA5ajRuQ2d6OU5kMWNOUDBWVEp3UGw3ZWFpcHFBN0tPWTJfWU4tX016bU1KRzM1bUJueWpQdw?oc=5",
+"source": "한국아이닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-20T09:03:00+09:00",
+"found": "2026-12-20T10:52:31+09:00"
 },
 {
 "title": "Viettel Sports y la lección de aventurarse en el mundo exterior.",
@@ -3192,6 +3201,15 @@
 "lang": "ja",
 "date": "2026-12-14T05:59:33+09:00",
 "found": "2026-12-15T13:47:19+09:00"
+},
+{
+"title": "宋敏圭先發70分鐘獲評7.8分，國民1-0卡薩皮亞",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lRGI3cVJPVmFtaHllTEkzTmtQdHUtTzZSU2MwNTU0MWNDb1k3SG5fZ1RfTXItQVBYa3ZfdGlyVVVFcVdzcGdFUEVwcDJDTF82MksySldBNUlRamM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-14T05:04:00+09:00",
+"found": "2026-12-20T10:52:31+09:00"
 },
 {
 "title": "Min-kyu Song erhält 7,8-Bewertung bei 70-Minuten-Start – Nacional schlägt Casa Pia 1:0",
