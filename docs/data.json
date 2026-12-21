@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T00:56:12+09:00",
+"updated": "2026-12-22T01:55:40+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul Agrees Transfer of U-17 Captain Jeong Ha-won to Midtjylland",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbXpfbExfM3ZkYmFQZGNQNmlqZ1ROcXRucVZuMnN0eEp2Q3FvMkFZbU9yRHFJTzFwTUdEaHZLVEZfSHRFclBLdXFCZzNkaWY2TWQza1NQdHZ0VjUzWVRUN2tMSnFiaTZIcHdXUGRkaFRhNHNmYm5PMHFQMlRDTXZjTjI5RlNxdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T01:03:39+09:00",
+"found": "2026-12-22T01:55:40+09:00"
+},
 {
 "title": "'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표팀 캡틴 정하원 미트윌란 이적 합의",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFNOdzdTWVZTYVJrdndvQTN6Mk5GNlh3RzFHdEw0c2I2eDZ4X2NxNlhvQ1dWLU1Nc1ZhYVhHNjRiTlNvQ0x2WjBLdkxPRnpWRFZQa0tIZHdUN3dzOXl3Q0tfS3ZDRUd2U2t0UHdpMS1FbHQweGx1LVpOZlRsak5tRG4yYw?oc=5",
@@ -261,6 +270,15 @@
 },
 {
 "title": "FC서울 정하원, 조규성과 한솥밥…내년 4월 미트윌란 합류",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83WFBqVTJaMWJyYmhDUkl1TEZkOERVa2l4a1RBUUtVZWpQWGxXaW1yUURrSEJySndndFhIclR2OEtpaF95R3ZWOXBVRkxDS3pCalNvZG5mMkZBV1pyWVBmSHZIVFpGc3NoUldTMDItakt6TGNQbVN1aA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T17:37:00+09:00",
+"found": "2026-12-22T01:55:40+09:00"
+},
+{
+"title": "FC서울 정하원, 조규성과 한솥밥…내년 4월 미트윌란 합류",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44cjdGMkZFb2Jobk1CQWhGTm54VURTTUprZ0lXdDVlUXlSM0JvNHlfTGd2REdqWktPS0pFUHgwYXRGRWs1aDcxMG1Ta18wcWtWbXp0ajJaQzBiVEJqbnI4UFdiZDI2MU0?oc=5",
 "source": "연합뉴스TV",
 "type": "news",
@@ -357,6 +375,15 @@
 "lang": "ko",
 "date": "2026-12-21T17:17:00+09:00",
 "found": "2026-12-21T18:09:46+09:00"
+},
+{
+"title": "[공식발표] 서울 '고교생 준프로' 정하원, 덴마크 미트윌란 이적 합의…내년 4월 정식 합류",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92OFpyMzcxSHFTbWZLVzY1V2JVeVVBS2pydUYzS1lMbE1tWkZ5Mmw1SlEyY2VJM2VIdGNyOEVZY3FFd0NrYkVHdmZ2UHpTRzRxY05zU1J1SkVEUmdFWmtIb2pGMXBtSkR2Y29vQzI1d3dxR0REZXc4OA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T17:12:00+09:00",
+"found": "2026-12-22T01:55:40+09:00"
 },
 {
 "title": "[공식발표] 서울 ‘고교생 준프로’ 정하원, 덴마크 미트윌란 이적 합의…내년 4월 정식 합류",
@@ -699,6 +726,15 @@
 "lang": "ko",
 "date": "2026-12-20T15:13:29+09:00",
 "found": "2026-12-20T15:59:02+09:00"
+},
+{
+"title": "Nacional",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yei1ucXNGbTZZajBrX2NZZm9uZ2Zka3lWTVRmT284MnJpcm1tVEFkazVJXzlFR2dETEloeDc1cGJJbXZIdFJydlhNLXA4bXNtSWVBbTV6cGFpa2loZmo2Rndod2NFdW1SY2RZ?oc=5",
+"source": "zerozero.pt",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-20T15:05:59+09:00",
+"found": "2026-12-22T01:55:40+09:00"
 },
 {
 "title": "K League 1's Gangwon FC Completes Coaching Staff for 2027 Season, Appointing Choi Hyo-jin as Senior Coach",
