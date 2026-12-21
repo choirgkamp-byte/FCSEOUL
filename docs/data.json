@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T11:59:01+09:00",
+"updated": "2026-12-21T13:00:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -80,6 +80,15 @@
 "found": "2026-12-21T04:45:45+09:00"
 },
 {
+"title": "Gangwon FC - FC Seoul en direct - Coupe de l'AFC : Football Scores & Résultats - 16/02/2027",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkxMQ3NxMEltMkxSVUlDdk9wQTlJaHd1NV82Q0ZnOEhMZUJHZGRYNzdWeEJRT3YxQ3lhNEFSaHV5VGl6QWIyTHJLWTdnV2FvdU1tT091bVBZbHNMWUdCZVc5d2VBcW5abV9IbzJqYTBsVWhKYWRVWDVBZ1RQblFWWHZkRnVyc1BuQnZ0ZFlpT2dDMlk?oc=5",
+"source": "Eurosport",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-21T00:11:34+09:00",
+"found": "2026-12-21T13:00:31+09:00"
+},
+{
 "title": "김기동 감독, FC서울과 2년 재계약 막바지 조율…왕조 구축 & 아시아 정상 도전, 5년 장기 프로젝트 완성하나",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfMmxNaDI4LThpOXpabnpHUzVTRnFDMGRPaHJUYUJ4LTVvMDVfOGdwaXA3MUVacnVuQWtYNEE0SWVlRXFpdzVrQlQ5SnBfZzEzc1ZUUDRSVnNMS0tuZmduWklXT21PRzZkeElWWHpPYVBDQQ?oc=5",
 "source": "스포츠동아",
@@ -150,6 +159,15 @@
 "lang": "ko",
 "date": "2026-12-20T16:36:14+09:00",
 "found": "2026-12-21T03:55:06+09:00"
+},
+{
+"title": "崔孝镇晋升为首席教练，\"世界杯国脚\"吴范锡与金京重悉数回归……江原FC郑庆浩执教第三年的教练组组建完毕",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVDhLSlQyMmhWQ2xOMWh5OUtyNDZGa1QzQ1JXWmVRa3dBSExOa3gwZmpfMEFUd0xxc2NjUFFLRzh0Z05ESHlibHc5LWNseHNBNmVXQnd0WkJCc3B5MHA5bDBPdFVYdzJwQ3JJZ2dlVmdrQXFUX1ZhODZB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-20T15:54:21+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "Ascenso de Choi Hyo-jin a entrenador principal, regreso de Oh Beom-seok, 'seleccionado para el Mundial', y también de Kim Gyeong-joong... Completa la composición del cuerpo técnico del tercer año del equipo de Jeong Gyeong-ho en el Gangwon FC",
@@ -1313,6 +1331,15 @@
 "found": "2026-12-18T10:58:57+09:00"
 },
 {
+"title": "亚冠二级抽签落幕：申花遇狮城水手，晋级将对抗韩国劲旅！",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUFVQ2oxdm1UbWxGS3FjVFVYTm1lVm1qTHI2WXQ4MzJaWWhuNDRUWTZhb0FtTGFDVXhMN2V6RExwM0tXMWR4WlE4b05HajBuclpqTUNFX2VtWW5BOHNXRWE3TjR6emhsOF9jNjktRkp3VnBmQXpnOGVaYUV6cWc3cDY1Yk5GSE1EZ3J5NQ?oc=5",
+"source": "Sohu",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T09:05:41+09:00",
+"found": "2026-12-21T13:00:31+09:00"
+},
+{
 "title": "K-League các đội gặp nhau, Seoul và Gangwon đối đầu ở vòng 16 ACL2... Người chiến thắng sẽ gặp đội Trung Quốc và Singapore ở tứ kết",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3o0bTVUWHVOejloREozSnpCU1RIVFY2bVB4Z05ocUdnaVJXNlVKbmJPN2FuUlZSWlVQb0E0TDZ5NlVSNDJGSmRpV0NLYWRhVFBueTdMa2ZCSE4zMDdFZDh1cC1BeHY5SERTYXF6RFliZFFKSnRvWG1B?oc=5",
 "source": "스타뉴스",
@@ -1329,6 +1356,15 @@
 "lang": "zh",
 "date": "2026-12-18T07:57:16+09:00",
 "found": "2026-12-18T08:40:26+09:00"
+},
+{
+"title": "亚冠二级阶段抽签结果：申花遭狮城水手，晋级后将对阵韩国球队!",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JIOThfeTluaEtmUE9mV2FsNXVFZFkxWUhqMVlvLXhSYUxSTVQzYkN5cmpyU1hqd2VTdzU2OUY1ZlNEWGgtemFsNU93TWxUWVZERm9wc2hOdi1NV0hMTkNrYzdVblBHanFYUXdlSV9uUC1pNVRxQWtJNzVPa19RNjl6dTRoWlpaVzJVdA?oc=5",
+"source": "Sohu",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T07:52:10+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "FC서울 vs 강원FC, 2026-27 ACL2 16강 맞대결",
@@ -1365,6 +1401,15 @@
 "lang": "ja",
 "date": "2026-12-18T07:32:46+09:00",
 "found": "2026-12-18T07:43:08+09:00"
+},
+{
+"title": "亚冠二级抽签：申花对阵狮城水手，若成功晋级将战韩国球队！",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTldzNE92UjFtQkluQ2ZwVWJqaVMwdVNqWVBCLTBNYWhjQnoyMXg4cVA2cWYyN0NPRHlFazItSzVySXcwWDg2NWtZTnVCemFNdDFlZDlWT29zcTQwckQzOVBFY3czWnRvUGtLbENhZnpRYkFILVB4dkZ3eEdkeTB0VnFkZDRfVWZFam1TMA?oc=5",
+"source": "Sohu",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T07:32:25+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "K리그 팀끼리 만났다, 서울·강원 ACL2 16강 격돌... 승자는 中·싱가포르 팀과 8강전",
@@ -1752,6 +1797,15 @@
 "lang": "ko",
 "date": "2026-12-17T20:26:09+09:00",
 "found": "2026-12-18T01:52:03+09:00"
+},
+{
+"title": "귀네슈 감독, \"희망을 보이며 비긴 것이 좋다\"",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nT1JrZ2JQUzVtcDdRWFJjRFBHTG5MSlFWbzBKd25DV0FHTENVUXZCcmZtRXRwYTY4cDJlbFpkOTliR09KOS1SQ1RZTk5RaGg4V0g3V0Njdw?oc=5",
+"source": "조이뉴스24",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-17T20:19:00+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "K리그1 서울-강원, ACL2 16강서 격돌…내년 2월 운명의 2연전",
@@ -3264,6 +3318,15 @@
 "lang": "ko",
 "date": "2026-12-15T04:38:19+09:00",
 "found": "2026-12-16T01:48:01+09:00"
+},
+{
+"title": "Kyu-hyun Park 시즌별 기록: 골·도움·출전 (12월 1일) | All Football",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZTU5TMXMxRFBUeTlCZU1IUFFnREZqSGRSaFA4c0NfN05aLXdFSlNwZFJpblZwdTdEU2hxRXIxYVN2YlBUdk8weGhURFJVOHFYbWFNMA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-15T02:43:19+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "Fernando Martínez FC 27 Reytingi: 63, Özellikler ve Oyun Tarzları | All Football",
@@ -18621,6 +18684,15 @@
 "lang": "ko",
 "date": "2026-11-03T15:19:00+09:00",
 "found": "2026-12-12T22:29:37+09:00"
+},
+{
+"title": "'2년 전엔 스타상 받은 소년' 손정범 폭풍 성장, 亞 유망주 톱10→FC서울 우승→19세 첫 태극마크 [천안 현장]",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28a45edf5647c1908428f71f53fa06&url=https%3a%2f%2fwww.mt.co.kr%2fsports%2f2026%2f10%2f30%2f2026103008074233622&c=15668762829736501849&mkt=en-us",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-10-30T11:09:00+09:00",
+"found": "2026-12-21T13:00:31+09:00"
 },
 {
 "title": "\"FC서울 알바레즈를 꿈꾸며\" 정현우, 미래스타상 수상 \"반짝 빛나기보단 꾸준한 선수 되겠다\" [2026 퓨처스 스타대상]",
