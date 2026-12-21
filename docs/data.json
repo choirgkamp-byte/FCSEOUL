@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T04:52:15+09:00",
+"updated": "2026-12-22T05:51:14+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -2697,6 +2697,15 @@
 "lang": "zh",
 "date": "2026-12-17T18:31:00+09:00",
 "found": "2026-12-18T03:53:28+09:00"
+},
+{
+"title": "FC Seoul and Gangwon FC to Face Off in ACL2 Round of 16",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b299142c9a84bb9a8d1a645ddcac38e&url=https%3a%2f%2fnews.sbs.co.kr%2fenglish%2farticle.do%3fnews_id%3dN1008898357&c=13064857300893370857&mkt=en-us",
+"source": "SBS News",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T18:28:00+09:00",
+"found": "2026-12-22T05:51:14+09:00"
 },
 {
 "title": "서울-강원, ACL2 16강서 맞대결…승자는 8강서 중국·싱가포르 팀과 격돌",
@@ -19326,6 +19335,15 @@
 "lang": "en",
 "date": "2026-11-28T16:50:00+09:00",
 "found": "2026-12-10T00:51:56+09:00"
+},
+{
+"title": "FC Seoul Lifts Trophy Amid Injury Concerns",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b299142c9a84bb9a8d1a645ddcac38e&url=https%3a%2f%2fwww.chosun.com%2fenglish%2fsports-en%2f2026%2f11%2f28%2fM3OIMERA2FAF5LG7BVP6F3J2UM%2f&c=11203452797995115521&mkt=en-us",
+"source": "The Chosun Ilbo",
+"type": "news",
+"lang": "en",
+"date": "2026-11-28T14:47:00+09:00",
+"found": "2026-12-22T05:51:14+09:00"
 },
 {
 "date": "2026-11-28",
