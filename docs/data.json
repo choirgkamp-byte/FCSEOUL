@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T22:10:44+09:00",
+"updated": "2026-12-21T23:12:22+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "[오피셜] 한국 축구 미래가 밝다! FC서울 정하원, 덴마크 명문 미트윌란 이적 합의…“서울에서 성장한 선수라는 자부심을 새기겠다”",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iY21JTVZxMzRBaUZ6ek5xeUJKMEZhbVUtbl93V1NUOXU5c3pSSm1VcnlaNTB3UkZMV1JZM014SDgySnFZZkZtZElmWW0yX2xTUU5HZnR1eHczV2hfOTE5RzR0WkRCSmtoUFRLT25WX255MTRf?oc=5",
+"source": "인터풋볼",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T22:13:51+09:00",
+"found": "2026-12-21T23:12:22+09:00"
+},
 {
 "title": "2009년생 미드필더 정하원, 덴마크 명문 FC미트윌란 이적 합의",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mWU02bTZwM0tqMUdtekFtQ2N0cE5fS1J0Z1U2WnlLSGY0S3NXM0dobnpBZ0d6WDRQM2NuTFFsM2k3ak1HdEw4X2FBTWVTLWVXcFBSelJQWXYyZHZpbFd5LVp1cUt2OS04d2pyejlyTQ?oc=5",
@@ -312,6 +321,15 @@
 "lang": "ko",
 "date": "2026-12-21T14:43:30+09:00",
 "found": "2026-12-21T15:05:43+09:00"
+},
+{
+"title": "FC서울 정하원, 대형사고 쳤다…덴마크 명문 미트윌란 이적, 조규성과 한솥밥",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2933c5deb645d29e053832be83f42a&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EB%258C%2580%25ED%2598%2595%25EC%2582%25AC%25EA%25B3%25A0-%25EC%25B3%25A4%25EB%258B%25A4-%25EB%258D%25B4%25EB%25A7%2588%25ED%2581%25AC-%25EB%25AA%2585%25EB%25AC%25B8-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580-%25EC%259D%25B4%25EC%25A0%2581-%25EC%25A1%25B0%25EA%25B7%259C%25EC%2584%25B1%25EA%25B3%25BC-%25ED%2595%259C%25EC%2586%25A5%25EB%25B0%25A5%2far-AA2k2FEf&c=5706024567703512380&mkt=en-us",
+"source": "세계일보 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T14:42:21+09:00",
+"found": "2026-12-21T23:12:22+09:00"
 },
 {
 "title": "HS효성더클래스 임직원, 해성보육원서 '산타' 됐다",
