@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T07:48:53+09:00",
+"updated": "2026-12-22T08:43:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,51 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul Midfielder Jeong Ha-won to Join Midtjylland Next April",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDBKVmtEcVhpTzJjcWlkMTFwZjg3LXZ6S0J1eG5jVlBLbFRsSG5GS19nNjdTWXNYTDlrUEZ2aDJFeHFILWs0SjFTQzh4LXFvc2h3aDlBUFhmV2xMbURLNlpCOW1kNldSaHRYS2hUZWNOWFU5blR1NUdiTTZwM2xlRWNEd0lqUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T08:27:42+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "FC서울 2009년생 미드필더 정하원, 조규성·홍현석의 미트윌란으로 이적 확정…내년 4월 합류",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS3BRVzhyZUNPNTRYN1oyM1E2clNVOC02cVY5R0c4QW1UT1dzV1JpdDM4Vk11UWtPb3FXLXN2cnZnQWg3dUVLQjFhNVltUzNmSV8tXzQ5YmdwWUNVcDhRb3RvVUFIV2pQMGp5TGxtcXdSQzZ4djRIZWF0V21zMkJac1NEdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T08:23:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "\"조규성·홍현석과 한솥밥\" U-17 주장 정하원, 덴마크 1위 미트윌란 전격 이적… 내년 4월 유럽 입성",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSndUQVJPZk5OcG1TYTdJbl9wMEgzNHRHNktrNzdMd0ZGek91ZzJLS0FPNDhYWkhuSE05NXVmRnFsM2NmRlRSNXVERmVHTlV1cE9zbGNZNGpKQQ?oc=5",
+"source": "파이낸셜뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T08:17:44+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "“Sharing a Club With Cho Gue-sung and Hong Hyun-seok”: U-17 Captain Jeong Ha-won Makes Shock Move to Denmark’s League-Leading FC Midtjylland ... Heads to Europe Next April",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVmFOVXBtaVdDQjBMcm95SmswcFI2YkhkZnA3MTFEWmFTY3k4dUJieG9ZeGhLRC1UMmg4T19WMHRNVnFUZVRhUExoOE9lWGxJbzdxa1pQSTE?oc=5",
+"source": "파이낸셜뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T08:17:44+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "서울의 고교생 유망주 정하원, 덴마크 미트윌란 이적",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmcmVvQ0FYeWpYMG1QY0YwVUVoelQ2UGRyRzJKcGpCLTNsaE9rdWpWYnhXTUk4aU85RG1pMVdrV3NTc3B4ZlIyUjNyQ2VhRHFOTWJaSzBKRmRycWp0cEJBSEU3Q25WV0w0S1Q4bVRsRjVmR1E0M1kxNA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T07:47:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
 {
 "title": "町田澤維亞解約涉嫌猥褻遭逮教練 檢方不起訴仍遭球團開除",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGZrQlZnSVpibjROeENOeFJQVnpFWkVYVDFUQ3dXWGVxMnQxUkZIZ1VPWXZJdDBHVnZISzFGZnUyWGFvVnljNndFeTRiaDloWTZqV1VRTGVWRDc0TkZxQktFdUlrOEJqT25ldG9XZXVEREZJY0VPb1NwZ0hEMEZtYg?oc=5",
@@ -197,6 +242,15 @@
 "found": "2026-12-22T00:56:12+09:00"
 },
 {
+"title": "FC Seoul midfielder Jeong Ha-won to join Midtjylland next April",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a3416a475b99b1a66375f6fad6&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fnews%2fother%2ffc-seoul-midfielder-jeong-ha-won-to-join-midtjylland-next-april%2far-AA2k4Qng&c=8984530079429838346&mkt=en-ca",
+"source": "The Chosun Ilbo on MSN",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T00:23:57+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
 "title": "[오피셜] 韓 축구 또 유럽파 배출! '2009년생 미드필더' 정하원, FC서울 떠나 덴마크 명문 미트윌란 입단 확정...조규성·홍현석과 한솥밥",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VMHJuUW1Ca2N1TzJHRDJfY2xpckxWY1VEam5Sdm02WHhxSk84TjlkdmR1RHNxZk4xTFpvTnV4OHFqU0ZDa0kxQlF3Mi10bWJ0SVhBMFlDQVVLcUtEeUVvMjliSQ?oc=5",
 "source": "MHN스포츠",
@@ -204,6 +258,15 @@
 "lang": "ko",
 "date": "2026-12-22T00:23:40+09:00",
 "found": "2026-12-22T00:56:12+09:00"
+},
+{
+"title": "FC서울 2009년생 미드필더 정하원, 조규성·홍현석의 미트윌란으로 이적 확정…내년 4월 합류",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a21557473f9a055b18f18a0633&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-2009%25EB%2585%2584%25EC%2583%259D-%25EB%25AF%25B8%25EB%2593%259C%25ED%2595%2584%25EB%258D%2594-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EC%25A1%25B0%25EA%25B7%259C%25EC%2584%25B1-%25ED%2599%258D%25ED%2598%2584%25EC%2584%259D%25EC%259D%2598-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580%25EC%259C%25BC%25EB%25A1%259C-%25EC%259D%25B4%25EC%25A0%2581-%25ED%2599%2595%25EC%25A0%2595-%25EB%2582%25B4%25EB%2585%2584-4%25EC%259B%2594-%25ED%2595%25A9%25EB%25A5%2598%2far-AA2k5moP&c=3264666883625422484&mkt=en-ca",
+"source": "MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T00:23:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
 },
 {
 "title": "FC Seoul's Jeong Ha-won Agrees to Transfer to Midtjylland",
@@ -267,6 +330,15 @@
 "lang": "ko",
 "date": "2026-12-21T23:59:34+09:00",
 "found": "2026-12-22T00:56:12+09:00"
+},
+{
+"title": "FC서울 정하원, 덴마크 명문 미트윌란 이적 합의",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a21557473f9a055b18f18a0633&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EB%258D%25B4%25EB%25A7%2588%25ED%2581%25AC-%25EB%25AA%2585%25EB%25AC%25B8-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580-%25EC%259D%25B4%25EC%25A0%2581-%25ED%2595%25A9%25EC%259D%2598%2far-AA2k57MQ&c=801043534487326118&mkt=en-ca",
+"source": "데일리안 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T23:53:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
 },
 {
 "title": "'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표팀 캡틴 정하원 미트윌란 이적 합의",
@@ -2184,6 +2256,15 @@
 "lang": "zh",
 "date": "2026-12-18T09:05:41+09:00",
 "found": "2026-12-21T13:00:31+09:00"
+},
+{
+"title": "FC Seoul to Face Gangwon FC in AFC Champions League Two Round of 16",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a3416a475b99b1a66375f6fad6&url=https%3a%2f%2fwww.starnewskorea.com%2fen%2fsports%2f2026%2f12%2f18%2f2026121807043465339&c=3398354309109154082&mkt=en-ca",
+"source": "Star News Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T09:03:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
 },
 {
 "title": "FC首爾、江原FC亞足聯冠軍聯賽二級賽16強交鋒韓職確定一隊晉級| STARNEWS",
@@ -19717,6 +19798,15 @@
 "url": "https://www.starnewskorea.com/ja/sports/2026/10/24/2026102414121530857"
 },
 {
+"title": "“차마 입에 담기 어려운 모욕”···FC서울 팬 ‘인천 비하’ 현수막에 박찬대 시장·인천 정치권 강력 반발",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a21557473f9a055b18f18a0633&url=https%3a%2f%2fwww.khan.co.kr%2farticle%2f202609081341011&c=4750079423787351940&mkt=en-ca",
+"source": "경향신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-09-08T19:56:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
+},
+{
 "title": "‘구단 최초!’ FC서울, 미래를 향한 새로운 도전···유스 선수 ‘5명 동시’ 준프로계약 체결",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fa9e867714152806aaee70645a5f7&url=https%3a%2f%2fsports.khan.co.kr%2farticle%2f202608072150003&c=1985606106726314710&mkt=es-cl",
 "source": "SportsKyunghyang",
@@ -19724,6 +19814,15 @@
 "lang": "ko",
 "date": "2026-08-07T23:50:00+09:00",
 "found": "2026-12-14T17:33:45+09:00"
+},
+{
+"title": "오산고 황금세대의 도전! '구단 최초' FC서울, 유스 5명과 동시 준프로계약...ACL2 앞두고 스쿼드 보강",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9a21557473f9a055b18f18a0633&url=https%3a%2f%2fwww.chosun.com%2fsports%2ffootball%2f2026%2f08%2f07%2fHAZDEMLGMUZTQYLBGJQTIZJTGI%2f&c=9521129021608306493&mkt=en-ca",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-08-07T13:21:00+09:00",
+"found": "2026-12-22T08:43:31+09:00"
 },
 {
 "title": "“기다림의 시간이 만들 기대감” FC서울, 윙포워드 정현우 영입",
