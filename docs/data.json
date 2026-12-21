@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T23:12:22+09:00",
+"updated": "2026-12-21T23:59:42+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표팀 캡틴 정하원 미트윌란 이적 합의",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kLS1DcmxyYlA3SWRrakYyYUFHel9tVUhCTkdmbWt0cEtYaUl0Q1pzR0NaR2dvTkNQUVhIZnhtSWJkREJ0dFlmVjVNWk9PV0EtZkUtT2ZRbmRqQzBWdXVrR21kUHlCMDdTSXBqNWlJeDA1WXRRMnVCSU13eEUtZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T23:27:00+09:00",
+"found": "2026-12-21T23:59:42+09:00"
+},
+{
+"title": "FC서울 정하원, ‘대형사고’ 쳤다…덴마크 명문 미트윌란 이적, 조규성과 한솥밥",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TUjI2Y2NTR3E1dVh4RWY1aTNQZWk1NVd6RzhWQ3JpQ2ZRb1pHRm1OcVUteWVtWjRBRm83Q2xBdl8zYWhDMzJ5Qkl3MjYwSVVuVDF4YXI3OWQ0dG93S2YxZThadUR4bkxDeXpj?oc=5",
+"source": "세계일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T22:42:21+09:00",
+"found": "2026-12-21T23:59:42+09:00"
+},
 {
 "title": "[오피셜] 한국 축구 미래가 밝다! FC서울 정하원, 덴마크 명문 미트윌란 이적 합의…“서울에서 성장한 선수라는 자부심을 새기겠다”",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iY21JTVZxMzRBaUZ6ek5xeUJKMEZhbVUtbl93V1NUOXU5c3pSSm1VcnlaNTB3UkZMV1JZM014SDgySnFZZkZtZElmWW0yX2xTUU5HZnR1eHczV2hfOTE5RzR0WkRCSmtoUFRLT25WX255MTRf?oc=5",
@@ -312,6 +330,15 @@
 "lang": "de",
 "date": "2026-12-21T15:52:59+09:00",
 "found": "2026-12-21T19:59:49+09:00"
+},
+{
+"title": "'K리그 챔피언' FC서울, '유스 농사'도 '대박'났다…2009년생 韓 U-17 대표팀 캡틴 정하원 미트윌란 이적 합의",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b293eddb51e4909832b60fc9c097232&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2fk%25EB%25A6%25AC%25EA%25B7%25B8-%25EC%25B1%2594%25ED%2594%25BC%25EC%2596%25B8-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%259C%25A0%25EC%258A%25A4-%25EB%2586%258D%25EC%2582%25AC-%25EB%258F%2584-%25EB%258C%2580%25EB%25B0%2595-%25EB%2582%25AC%25EB%258B%25A4-2009%25EB%2585%2584%25EC%2583%259D-%25E9%259F%2593-u-17-%25EB%258C%2580%25ED%2591%259C%25ED%258C%2580-%25EC%25BA%25A1%25ED%258B%25B4-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580-%25EC%259D%25B4%25EC%25A0%2581-%25ED%2595%25A9%25EC%259D%2598%2far-AA2k332B&c=11952379016199106634&mkt=en-us",
+"source": "스포츠조선 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T15:27:00+09:00",
+"found": "2026-12-21T23:59:42+09:00"
 },
 {
 "title": "인천 서재민, K리그 이달의 도움상…영플레이어상 이어 '11월 2관왕'",
