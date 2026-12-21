@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T14:06:36+09:00",
+"updated": "2026-12-21T15:05:43+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "인천 서재민, K리그 이달의 도움상…영플레이어상 이어 '11월 2관왕'",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SNzBVZEFHMlVRQV92eThhNTFCTFA2bHhrV1dfS1kwYkhGdlg3cGY4Y1lqVlhQOUswYXp4SjVFRFNhcWljcVVYSVpBMDlTc3lLbV9EM0h6dnVrX2dVNFREetIBeEFVX3lxTE1wVEdiYU96ZDRSN3F4bFA3WGlhUHdSbG9jQ1BFTFJTRlNjWFQ0UFc3S0oxVmtTU01zZFdxSGxkemRDdkYzSFBzQWRJcngxNndGYlV3Vzg1c25IcTFZVzd0UUktdk5EN3ZUOHhIV1VjSXZjd3BKZkU1SA?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T14:43:30+09:00",
+"found": "2026-12-21T15:05:43+09:00"
+},
+{
+"title": "HS효성더클래스 임직원, 해성보육원서 '산타' 됐다",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nOXVncW5aRjZmTEhtaFJzakdvaWhlNFZibzRJWTFqWlJyMkY1N25wSzdjd0ZfSE1GY3Y4QkpidFRCd09FUW9HY2tvRnhRWFU1LTBIZms5M2l3N1FWT0l5OHRwOVZRajZ6V1NV?oc=5",
+"source": "서울타임즈뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T14:06:52+09:00",
+"found": "2026-12-21T15:05:43+09:00"
+},
+{
 "title": "ACL2 16강서 K리그 맞대결 성사… 서울·강원, 내년 2월 두 차례 격돌",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TNUNYUU5RME5Oa3plUy1kck5qYnlDWFhKaUhHaWtGNmxhSGVEUzhvbWowX2VMVURYV2FYOTJXQWJlcDZ4SEZZY3dpOUlPX0pLaENQaEZpNGd5NzNYM1JRVlR3VFdENXhMYzNIVzJ3?oc=5",
 "source": "맥스포츠뉴스",
@@ -44,6 +62,15 @@
 "found": "2026-12-21T11:59:01+09:00"
 },
 {
+"title": "도시락 사러 갔다가 포토카드에 빠졌다..편의점의 大변신",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qWWduNHhfS09kM1drX2tGRGxhMURZQld6QjdaNzFLVkdtMEtpVFJKWEc5MDVMWVI0dHUyR2FFZTY3SWJSZ2ZCb01aalFUT2NfVXc?oc=5",
+"source": "한국정경신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T10:38:16+09:00",
+"found": "2026-12-21T15:05:43+09:00"
+},
+{
 "title": "'고교축구 판도 흔든 거침없는 성장세' 서울JHLU18, 신입생 환영회·졸업생 송별회 갖고 새 꿈 향해 힘찬 출발",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SamNHNWFQLWZSY0JvWEktUUlVY285MkhiQ1h3clhHaHVtcDBEQkYtU19Pd1k1Zk41RmJYM1NCWTRyWF9oNDlWMGVENk9xbU1SZTlHR3F3RkZjdnZydUNkSVJrdEQwRTd5NnNFVTV3?oc=5",
 "source": "국제뉴스",
@@ -51,6 +78,15 @@
 "lang": "ko",
 "date": "2026-12-21T08:44:58+09:00",
 "found": "2026-12-21T10:36:28+09:00"
+},
+{
+"title": "G大阪・町田・FC東京・川崎が関心！外国人DFの契約内容が判明。争奪戦の行方決める要素とは？",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIbEhabE1FWlhrejVneVh1R1paZUFHZ2RHQW1BcTFsZ2E4MFdWakRTUUtXUzRqUS1rNWotVi1faDBHZlZMUldvODVWS0t6ekItNVoxMERaLUgtSmJrMlRZ?oc=5",
+"source": "千葉テレビ放送株式会社",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-21T08:03:28+09:00",
+"found": "2026-12-21T15:05:43+09:00"
 },
 {
 "title": "G大阪・町田・FC東京・川崎が関心！外国人DFの契約内容が判明。争奪戦の行方決める要素とは？",
@@ -141,6 +177,15 @@
 "lang": "id",
 "date": "2026-12-20T21:04:40+09:00",
 "found": "2026-12-20T21:57:08+09:00"
+},
+{
+"title": "Estadísticas AFC Champions League Two 2027",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVpLTFlfdkFOa1NrRl9abFdnZ0poWkFXLTRkVTdFeXpCdUc2OUM2R2xsY29HVFh6WGljLTlEbzlmeldPOFpxc1FMb1hnWGNJVkVmNHZLRHFGTnBJT2ZUV1lIMEJ0dDR2SDUtOFowT1N0S0Rqa2lySHhCS1I3Qkp0QVB6MmdSRXNwOU13bA?oc=5",
+"source": "BeSoccer ES",
+"type": "news",
+"lang": "es",
+"date": "2026-12-20T18:50:19+09:00",
+"found": "2026-12-21T15:05:43+09:00"
 },
 {
 "title": "‘해피 엔딩’ 차두리 은퇴…‘폭풍질주’ 역사 속으로",
