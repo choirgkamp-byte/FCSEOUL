@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T19:59:49+09:00",
+"updated": "2026-12-21T20:53:42+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "2009년생 미드필더 정하원, 덴마크 명문 FC미트윌란 이적 합의",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mWU02bTZwM0tqMUdtekFtQ2N0cE5fS1J0Z1U2WnlLSGY0S3NXM0dobnpBZ0d6WDRQM2NuTFFsM2k3ak1HdEw4X2FBTWVTLWVXcFBSelJQWXYyZHZpbFd5LVp1cUt2OS04d2pyejlyTQ?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T20:04:59+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "서울 MF 정하원, 덴마크 미트윌란 진출…내년 4월 정식 이적",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UOE56MWo4SkZRd05vbk16dkNMV2hrd0x2RXJobEd0OGhEdDV5S3RMb1A0WUFtUXdmVDZjMXRHc2U0dFRXcHplS3pOcVpQcnh2WVl5Ng?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T20:03:57+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
 "title": "FC Seoul Captain Jeong Ha-won to Join Midtjylland",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2xyS043RTAtS0lXcTh4ZE8yUHI3emlFM0lPd3lPOXBzOE5kbTFXdUdfSFBfMmVGUy1keDY5cWZkQXV5NVdLTjlmRXVQaGFNbENCYkdCdVdtd0twZzNmRkdldHY1VjBMMXR1TzVjRHotbGxFX2RySmtDWWtGQmR1WjFxN3BVdw?oc=5",
 "source": "조선일보",
@@ -51,6 +69,24 @@
 "lang": "ko",
 "date": "2026-12-21T19:17:00+09:00",
 "found": "2026-12-21T19:59:49+09:00"
+},
+{
+"title": "K리그1 서울 ‘수비 유망주’ 정하원, 덴마크 미트윌란 이적 합의",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VTklkb3M0b1JqcVN6YjdmQkVNbDc1VF9FNUFiVVdJLWZONUg1SVdOc2hEY21ad3pnbHctNUkxbld5N0NDeUl3NjJ5SzhYSmRIcm5ubWRtM2F4YUNkY3VwTERtbVZOdw?oc=5",
+"source": "KBS 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T18:58:00+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "'FC서울 17세 유망주' 정하원, 미트윌란 이적 합의…U-17 대표팀 주장 유럽 무대로",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRk1vbWZPWExNSnoxU01xbkhHc2dQOVNQYlhpdnRzTXdrUm80MDdnRkVEY3d6MFJVMFhuYUdNdkhqYUFGaFZFQVRRUHdsejVIMFNzRNIBWEFVX3lxTE43TWprUVVweGlZeDk1aE00WFJEZHlUVXBQSkxQR2x5MXNJbVd1VHJubGNkdEV2SE9lNTctNUVQZ1ZGYnJFUUVoYm1OdW44NE5udzl1YV9MZ3M?oc=5",
+"source": "미디어펜",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T18:52:39+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "[오피셜] 韓 축구 희망 떴다! FC서울이 키운 2009년생 멀티 플레이어 정하원, 유럽 무대 밟는다...미트윌란 이적 전격 합의 공식발표",
@@ -278,6 +314,15 @@
 "found": "2026-12-21T15:05:43+09:00"
 },
 {
+"title": "South Korea U-18 Loses 0-1 to Shizuoka Selection in SBS Cup Final",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjBYTWMxamdteGRGOWplcWYxdG83UnNjSnRuY0ZwZjhIWmNoVVhhMlp2cUEtcVNaam1UNy1taTMxeXlHR2VrQXBPMjJfSDNYZ2F4MnlOOF9TWWV3VkZhbWlndnVsNGttbnFSOUR5Z1JzSGE4clAtUlFfTGFjazdtTXhNTVJjZw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-21T12:49:18+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
 "title": "ACL2 16강서 K리그 맞대결 성사… 서울·강원, 내년 2월 두 차례 격돌",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TNUNYUU5RME5Oa3plUy1kck5qYnlDWFhKaUhHaWtGNmxhSGVEUzhvbWowX2VMVURYV2FYOTJXQWJlcDZ4SEZZY3dpOUlPX0pLaENQaEZpNGd5NzNYM1JRVlR3VFdENXhMYzNIVzJ3?oc=5",
 "source": "맥스포츠뉴스",
@@ -438,6 +483,15 @@
 "lang": "id",
 "date": "2026-12-20T21:04:40+09:00",
 "found": "2026-12-20T21:57:08+09:00"
+},
+{
+"title": "Dramatis! Persib Comeback Spektakuler, Bantai Arema FC 6-3 di Kanjuruhan - Poros Jakarta",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0FjeHBtOGhWUFdqeWVGMnlTY1pZNW11ZmJ2WGRfVjlGMVpVWmR0QnFsbWlYbjZhNTlocUdBdmEtYzkwME1oLTVfNklPZ3VkV1pGOHVEV25CbUdPeERZTzY5djVkTTg3QlR2OWNEOWFLN1otQkZRdG1EZ19NUlA4MDlPQnF0bnZ0N3EzOTlxODdpZ2R0cm1PY2hXVUtqa1NiamlKSlF0NGxSY2VMOHdIVVRCRDU0QdIBuwFBVV95cUxNOFJFZWpheS1hV3Yzbmd4MzktY1YxNkcxMDNZTEZqcXZFcE1NTTE4dHJBTmJPRXRwZVZuTjhRUHhVTUlIYTVHZFVEbFBYXzJjNEdDeS11bEIzZmxkeDd5aUwxclp1d09tbkhfZDNJemY4RE5Halg5aVNUVC1VQXBfR2syNHV3ZjJJODcxVVotVjVWY0F2Vi1zbFYtTXNGYlU1ekFpaUZtel9uWFIxV3pBUXlGeXRhTDRTWHVr?oc=5",
+"source": "Poros Jakarta",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T20:57:03+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "Estadísticas AFC Champions League Two 2027",
@@ -773,6 +827,24 @@
 "found": "2026-12-20T14:44:17+09:00"
 },
 {
+"title": "Manchester United weighs South Korea preseason visit amid relegation battle",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcTZvN3dad1FreGM0eDN6bkIwRzhITWtaMzdvd1JVQm5jd1pka2RZQ2FuS3hiM0xKVFBpS1dwdzBoZXJLT0tzeDBESXpwbTJ5XzdtWXRaZDFMTDcyanlDOGhGLUtzdEx1T25rQldISkRnOF9xT1hjSHl5TDBQeFnSAZMBQVVfeXFMTmFudjdaR1doVGxDcGRiV1JyQldVTHZRbnlFMDVoTkEtWm4tQWFRUTExRU9vY25iT25UX2ZNdEM3RDRSdnpFRVJ0TlRYb3IyN1dSalpzN0Nrck5VUmIwSjZCaXlkeVdBSW1JZFNoLVZwdjRiQjE3dUIxdjFpMG5pNFNqbGxZUmRDVlhsRUxzWldTREhn?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-20T01:20:00+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "Manchester United Discusses Friendly Match in Korea During Preseason Asia Tour",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSG81LWJoczFzZnBra2NCY1FIS2dLSmtlNVMtTWJsZzBZRTdhSnJjb1N0UEdIcU14Q212OU5jTGRRNkFoTHp0VUdNTHV3c3AyMkxjQXFEQ241eE1pWUdvTkhjYlpCemxPbnJ3aF9FZXpHc3M5cUVQZUJxbERTR3BrOWFobkNnUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-20T01:17:03+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
 "title": "Persib Bandung - BG Pathum United Altre partite: Live Calcio Aggiornamenti",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGhoRlI4b210NXh1eGpjZ1pHdWNwVVJQVEt2NWpTMDVjOWZMSk92M0dYNHF0RGhaUnNxLU52OVY3WjdldWRHSXFmazlzVE42djVKdlFyV0FnLVRuQ0t5NVczYlVtY3FfRWU4bnl2bEU0c1VoV3V0X204NDBhRjgyUmxTcFQ5cEIyZ1lDd21GYkJQQQ?oc=5",
 "source": "www.eurosport.it",
@@ -809,6 +881,15 @@
 "found": "2026-12-20T00:41:28+09:00"
 },
 {
+"title": "South Korea U-18 Beats Costa Rica in Penalty Shootout After Red Card",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNekt3V3lzMGpaS1AxVVBkc1p2VWNlUDhnM3hXRkRkVXFzUVpPZHp4OWJFZEdtOU9pekFqRDNEbGRQNFVFTVNtOGxkejBlS3RKZjA0MGgxakVSZEFDTndqY0FzdDlTcDRRNlpBVFdnV2NxN0hWQURuVEZEcVlmOEdGVkFpZDVHUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-19T18:56:50+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
 "title": "Jeong Ha-won tới Midtjylland? Đội trưởng U17 Hàn Quốc còn một rào cản",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYktEZmMtMDAwSF9ic2xpRkV2QzhocDZaaFlyY25jQ3FWNzBGNS0wOE5KVUFwWHBOdUIxVXRaTDg5Yk9JLTVwVUM4eGVaMHRLWW9ZM0xQcGRYQ1JvNUpaMVZYc3lGN29CRmRYV0FKekdCMmxqYS12cFdtWDMtQTlXVUk2OFotUnNoR2RxTmtsU1NNbjVid20yTUZyMnkyYkwyUnN2N2tYX0Z0U3FpRzNwM1Bncmx6c010Vmc?oc=5",
 "source": "Thể Thao 247",
@@ -825,6 +906,15 @@
 "lang": "id",
 "date": "2026-12-19T14:26:22+09:00",
 "found": "2026-12-19T16:52:42+09:00"
+},
+{
+"title": "Club Brugge Defender Lee Han-beom Faces Crisis After Fatal Napoli Mistake",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1lvVFlLU2RwRkVES0ViOTJjTFBRcTNHTElRT3NSY2hqZmFLdEtVdV9LVEMyeEF2dFlHYy1vSGlueFNGdEFqYUNoT3M4X3pmSXVOYUl1QU8zNGoxSzk4b3VFbEdsZl9lRWFOSEl2OVBYUEEzcjB2X1JkTGRBMHFKd0dZeVFzUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-19T14:00:10+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "CLB Thể Công Viettel 17 trận liên tiếp không thắng trên mọi đấu truờng",
@@ -1853,6 +1943,15 @@
 "found": "2026-12-18T01:52:03+09:00"
 },
 {
+"title": "South Korea U-18 Defeats Japan 3-1 in SBS Cup Opener",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXMyb2toQndseGNOZ2JiY2pvQ3doaks2NW1lX0xSVmlMaUVYdm1peHdlbzVWLTJzZVlkMmVqVkdteEdKSzMwOWJYR21FQ0lHdEdTcGhPUlN5UVY2UmtONl9jSk5RWUZIOS1NcnQ2d1VldGo1MVUybFIwSDBrcUxKTU9VSFJxUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T01:10:53+09:00",
+"found": "2026-12-21T20:53:42+09:00"
+},
+{
 "title": "아시아 무대서 만난 서울…K리그 자존심 건 맞대결",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01MFc2LXNhUGw0WThxV3RnR0o3TjlxZTdQZWFmVmhid254a1pHVE81WGlzc2pkUEVOQzF4Q0k4d2xDXzJTelpMajRpOEtTSS1sRnhsRGJvMzhqaF9SenJuN0JjdUg0R1U?oc=5",
 "source": "강원도민일보",
@@ -1887,6 +1986,15 @@
 "lang": "en",
 "date": "2026-12-17T23:04:24+09:00",
 "found": "2026-12-17T23:55:36+09:00"
+},
+{
+"title": "South Korea U-18s beat Japan 3-1 in SBS Cup opener",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhRUxMUkhDNUNwS0VteDl3ZlRSUGZDTGwzb0NrQjVyalpXZ2JHQ0Y5M0dCTDVZTGZYZ2RYMk5JdlYxVXVyZnl2a0lvTmZqU0NHVHQzT1Z6VzRfdkhCVlN1VFluUG0tTHpDSjBuMmdBMHB0SEQxakxDeTIweTZoLUnSAZMBQVVfeXFMTkhfQjBFYU8tbFk4c0ZWX3RBblhCWVRZc2dxa0FmWTJqSWJ0c0JKSU02UFk0bWxVU0JmVURwY193ZlYyRG50Mk1YUThhcmhVWEx6XzZqb3RoeFFFS3ctaVBlSzlKSHp4a2psblNQTGozY0YtWmR1S1I5MGZmYTEzdnBIZ01QblNQbzZGTW85NjF3T2NR?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T23:00:00+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "[오피셜]K리그 최악 '공식발표' 나왔다…FC서울-강원FC ACL2 16강 '정면 충돌'→내년 2월 홈 앤드 어웨이 격돌",
@@ -2166,6 +2274,15 @@
 "lang": "ko",
 "date": "2026-12-17T20:19:00+09:00",
 "found": "2026-12-21T13:00:31+09:00"
+},
+{
+"title": "ACL Two: Sailors draw China’s Shanghai Shenhua in Round of 16",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1laQ0d1U2daMDFWWFpFQjZBQW9pS2JablpPVUk0RFdCU2lsVElpQkVJNEFhMjFwdHZBa0hwdVFlSjdFOUxTcjJ0Y0dtN3ExOUN4NHFELTlYMlBBYzZhbnVENU9URVIxQnFUNzdvS2dPUlFJcllJdTA4azNST19rWlg2TW9iY1JZTWIyWFBIX0swdHlaUDBEcA?oc=5",
+"source": "Lion City Sailors FC - Official Website",
+"type": "news",
+"lang": "en",
+"date": "2026-12-17T20:09:10+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "K리그1 서울-강원, ACL2 16강서 격돌…내년 2월 운명의 2연전",
@@ -3129,6 +3246,15 @@
 "lang": "id",
 "date": "2026-12-16T16:15:58+09:00",
 "found": "2026-12-16T19:57:24+09:00"
+},
+{
+"title": "Seoul Business Agency’s ‘SBA TV’ Reaches 100,000 Subscribers ... Receives Silver Creator Award",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Mc2s0OExocHk0QjNXS2lVQ0I4SWNfMC1hQ0EzZ3QteVF5Z3ExS2JGQnRXR0tHdFF4MHZ5cXNqU2VkSU92cy10Mzg4WElQYjh5bERR?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2026-12-16T16:10:03+09:00",
+"found": "2026-12-21T20:53:42+09:00"
 },
 {
 "title": "Chính thức: Giulini bán Cagliari cho liên danh Fiori và Gupta",
