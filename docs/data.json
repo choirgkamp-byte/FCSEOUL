@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T20:53:42+09:00",
+"updated": "2026-12-21T22:10:44+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -240,6 +240,15 @@
 "lang": "de",
 "date": "2026-12-21T17:23:00+09:00",
 "found": "2026-12-21T19:08:01+09:00"
+},
+{
+"title": "官方：中日德兰签下韩国U17队长郑河源",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90aWVtdzNMZWlCWElUX3NWLU9nNWFjblZCTTE3c0JqdlZXSzlJZXBJblR5cHI0dVJYZUhVWUZ4RFNCQ01jTkd6MDh4UGdjak5LZ1lhd2NYMXJ2QktNaGo3bw?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-21T17:21:01+09:00",
+"found": "2026-12-21T22:10:44+09:00"
 },
 {
 "title": "FC서울 정하원, 덴마크 미트윌란 이적…조규성·홍현석과 한솥밥",
@@ -1518,6 +1527,15 @@
 "lang": "ko",
 "date": "2026-12-18T15:58:00+09:00",
 "found": "2026-12-18T16:09:04+09:00"
+},
+{
+"title": "【官方公告】大田韓亞市民續約隊長Joo Min-kyu 連2年拚K聯賽1冠軍",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWtNdDNETndoWmZjdXFCVm9FdmFZcW5PbXJrT2pxYWNCaHUxaFB2N0pkS18tbXRqbHVBRGxIYV9oYXM4UW1obEhOeFBBbHJYLXcyUURpeUFvZW1rYmFJb09OdDZudEdZUFozWXRXcnRqRkFIeWs5Si0xV3huZ2ZYcw?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-18T15:54:34+09:00",
+"found": "2026-12-21T22:10:44+09:00"
 },
 {
 "title": "'전북전 환상 중거리포' 서울 안데르손, 11월 K리그 '이달의 골' 수상[오피셜]",
