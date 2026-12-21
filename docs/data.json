@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-21T19:08:01+09:00",
+"updated": "2026-12-21T19:59:49+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul Captain Jeong Ha-won to Join Midtjylland",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2xyS043RTAtS0lXcTh4ZE8yUHI3emlFM0lPd3lPOXBzOE5kbTFXdUdfSFBfMmVGUy1keDY5cWZkQXV5NVdLTjlmRXVQaGFNbENCYkdCdVdtd0twZzNmRkdldHY1VjBMMXR1TzVjRHotbGxFX2RySmtDWWtGQmR1WjFxN3BVdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-21T19:22:01+09:00",
+"found": "2026-12-21T19:59:49+09:00"
+},
+{
+"title": "[오피셜]초대박 '공식발표'! 대한민국 U-17 대표팀 캡틴 정하원…FC서울 떠나 미트윌란 이적 \"수호신 사랑에 보답할 수 있도록 노력\"",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTERrSm9uSXpnaEgtLWJjUDlwdlUtTFVuNHEtY05BMGJyZnQta01tWjJ0SFF2WnhVYmRLRGpjRlcyTFBGNHdIQnJsZ2JLYWZxUU82LWttcmV6OW9RM1NiRXhBb2d3d0dzNUs4dXBZSWJrd1Q3Q2ItQzZOVm03dzl5NVpDdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T19:17:00+09:00",
+"found": "2026-12-21T19:59:49+09:00"
+},
 {
 "title": "[오피셜] 韓 축구 희망 떴다! FC서울이 키운 2009년생 멀티 플레이어 정하원, 유럽 무대 밟는다...미트윌란 이적 전격 합의 공식발표",
 "url": "https://news.google.com/rss/articles/CBMijgxBVV95cUxOVVRITXZCTUJlUHJuR3lHTjRFMF9Ya1RQTEQwc2RYX05KaTZsVzZaa0tPemQzQklrNmx2dm5URjVWUnNQUnRxVHE1VFo3NHhwa0g4Q2NMSFk2N0hKQlpUNDhMU3lYZGJSTDlSUDdZYThkdjlrYkpneTg2VmpBYUVZM2VsWURYeHdpWksxa2h0aGRKY3Y5NU5JQnlSeE9iUTZsNUJDUGpaa2x5endmYzNPOXItWktLb3cwRHVQSFpaWFR6U18zb3UtZ3R6QVU5LXE3cTZHV1ViMGVLcWtZUW9rMm9wUUlmYmJuUzVObXpkZG93clJyZ05OUG42RjdBckd4cXZQbVozRFdDcjZja2lHY3NNYV9KZm5jRU9zdXBSU1RuYnpSaWZsQ0ZQUnVtZG5UVVlpUWhpQ2UxdzJJcGFnTDM4SWpzVEF2U3pMNDgxMGg1ZC1Zc2xQdkZWUndxX3doQzBFb1dZZGRXLWZLZnBWMFRBaTlVS0VlUExfLTdrNTllTmtiblc2OEE0SVljN21fbDlDZ1lxUHRLU0laZUh4cExFMEt4T3VkY2xvNTJNQ3M5b0tOU05mR21Lb2ZpZHZLNlJsMnIwVHd0T1diQnVQNGVlbnhBN04tUVN3MVV5VERubWtsOVdmUWhmZWNoLU1DZTR1NXBRZDdGRWNQNXdGNmhZTEoyMlRqTzdHd19VNWZVN2dRRHE1THZ4X0ZlZGJBSFFIS3ktaGFBdmNWR3VXVHc0UEJNNGRDNlNOS09ualduVjQ3ZTBqWE1DbGk5RGFLOHdqMVRRLVZ2Z09fanNaajZmOWhid0gxQlJPRkhkZ3JmTWFwMnNMeHBPclQ3WGl0MmVtbl9VN1R0VmdJY3RleUlsS1pBRjRYUDRqU0ZUQ1g4akhIM0JUUmNlOXNrZzQ5cFNBTVJ6c2VGcm5UOG85Q0doY2p6R01MRmt4ZWJSQXlmS3FIUms3WDNqVmRrYjBZVnBhaWN4THZTQzBVWGpTaHA1ZFBvdS1rWjlyOEprMGQ4UU5pbURBenpGVjFGUWFJQU85SzRGb2hLMHpLc2dkREJ4YWVDN2xMU0tRZVM5OXdqR0xxdy03QUFLQTR5VUY3SFVGX2tWa01taS05UjFPZkZ5NzhGbUFJUGN0QlY3dnlDWG9wVDc0VTFTTmhpVUhHaEE1bi0wLXg3QXc1Nk5FS0Q4ZENlNlJnSzk0MHNyN2V1TEY1QVFsYUswNXhIcVp4ZVVLWWdzbTFFRURrYVRUczFJOWEzSjJYckZucDdqQ3hiMHY2b3RJVlRuUUEzTXljV2tZZ18wRUZuU0tPRzh4NEJIT29hRk1TdDJUY3lfSVFVWEM4cHFpZTQ3SU5oeEtYWW9TWXBGV2labFZieTlhQnVhM1Zrc09SejVBNlA4S2ZXQUpEZ1pjVWtpMGt3ZnM2T0tZMU9ULVlwclM1U2t0UGhXTGgtUFJ2bWdTZ21fTi1zdFlPOGVnZnR1RGVVNzl3UkpsY3NobWFPeGpBYnNUeUN0aUJBUjVEclZlcFhsa2l5SVNsN1VYRnB3by1QWmg3NlBXQU1LVXRyeFJkUmFzSkFwbFNOUnIxUkhMdjFXT2dvUHN6dXVMdERwRU1CbFVnWmxPZHFjc091dkd2eUQ4YlgtaWpmR3ZyMHRvRVZhTmxCUy1EWmtvRDAxd083dG9yamtKMjZpMHl4ZFlTcWVabHBhZ1lXWEZXSGtoaV9vODRYWklqeWxFUjl2Y2FKSWJVbVkyOFhSbmZodE5UNlcwNDViUHhpZE9Idk0wbm1FLWI2al8tQ195THN1R09ZellMTzZhNkl2aGJmdmtfTVlXUUhWeElzcWlHRm9tTzJxWUJfVVlSS3FLVkFnVzhTclVqVG9MTEdSUlRUVW4wN3V0WV9nVVBJeXJmck04RU5OQkRnZEVQby1xOVlkb0pCMkxUekxRVTVncnlIZ2lVbDBTYlphdEg1aFRMMFlESm4wYU53djZ6d2tDOTdCVzNaeU9kcE1BZGE2aHQ5alpxUU5WbHoyZXpDSjNySkJjQ25ESlJFMkl3Z3FQTDkxVElEZw?oc=5",
@@ -233,6 +251,15 @@
 "found": "2026-12-21T18:09:46+09:00"
 },
 {
+"title": "AFC Cup: FC Seoul - Gangwon FC live im Ticker - Fußball Ergebnisse, Statistiken & Liveticker zum Spiel - 10/02/2027",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1BYcU1GclBuWGVwQlc2OERzZ1FJeWtkR3hkQmFIa04yLVVfc2ZlR0JtRmthREM5eFA5SWFNbWdQV053dXRCNk51NGh6a0doX0d4cWttUjJOSTJfQlhBS0w5SURTd1BES0I3aklaYkhNb0k3Y3dSN1lWaS14d095QmxWTUxvU3Z5dnc?oc=5",
+"source": "Eurosport",
+"type": "news",
+"lang": "de",
+"date": "2026-12-21T15:52:59+09:00",
+"found": "2026-12-21T19:59:49+09:00"
+},
+{
 "title": "인천 서재민, K리그 이달의 도움상…영플레이어상 이어 '11월 2관왕'",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SNzBVZEFHMlVRQV92eThhNTFCTFA2bHhrV1dfS1kwYkhGdlg3cGY4Y1lqVlhQOUswYXp4SjVFRFNhcWljcVVYSVpBMDlTc3lLbV9EM0h6dnVrX2dVNFREetIBeEFVX3lxTE1wVEdiYU96ZDRSN3F4bFA3WGlhUHdSbG9jQ1BFTFJTRlNjWFQ0UFc3S0oxVmtTU01zZFdxSGxkemRDdkYzSFBzQWRJcngxNndGYlV3Vzg1c25IcTFZVzd0UUktdk5EN3ZUOHhIV1VjSXZjd3BKZkU1SA?oc=5",
 "source": "뉴시스",
@@ -294,6 +321,15 @@
 "lang": "ko",
 "date": "2026-12-21T09:33:31+09:00",
 "found": "2026-12-21T18:09:46+09:00"
+},
+{
+"title": "[오피셜] FC서울 정하원, 덴마크 미트윌란 이적 확정",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2906a5dbf2471398f886ace748f73c&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fother%2f%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EB%258D%25B4%25EB%25A7%2588%25ED%2581%25AC-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580-%25EC%259D%25B4%25EC%25A0%2581-%25ED%2599%2595%25EC%25A0%2595%2far-AA2k1H10&c=5394570730667939661&mkt=en-us",
+"source": "스포츠경향 (Sports Kyunghyang) on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T09:00:00+09:00",
+"found": "2026-12-21T19:59:49+09:00"
 },
 {
 "title": "'고교축구 판도 흔든 거침없는 성장세' 서울JHLU18, 신입생 환영회·졸업생 송별회 갖고 새 꿈 향해 힘찬 출발",
