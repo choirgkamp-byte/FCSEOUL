@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T12:57:17+09:00",
+"updated": "2026-12-22T13:58:18+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "미트윌란이 찍은 FC서울 ‘17세 재능’ 정하원 “이한범 발자취 따르면 나도 성공할 것”",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUV9yNVJZSlNZXzE1X2JJVmdtMjRFTFRqYm4ySF9RMVVhcktjN2YwWjluUVBqTTFrYXhEbGFQOUo4RHJ4YVhzNzIwX29WY0NxdlFkWl94bFo?oc=5",
+"source": "스포츠서울",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T13:42:20+09:00",
+"found": "2026-12-22T13:58:18+09:00"
+},
+{
+"title": "FC서울 유망주 정하원, 덴마크 미트윌란행…18세 되는 내년 4월 유럽 진출",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMS11cWpyQmV3ZGhRNDhVa2lnd3hjVWRXR2RualBpR21aemg2RFAwUFZTUTJRYU9NX1JQTHRnTjYxb1ZCWTR5aEFoZF8tQU55TlBxT1ZxQ0FRbnFKODB0MUg2MnN2UTlKUFdQcg?oc=5",
+"source": "메디컬투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T13:08:15+09:00",
+"found": "2026-12-22T13:58:18+09:00"
+},
 {
 "title": "이한범에서 정하원까지, FC서울 육성의 결실 [K리그]",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yS0hmTHRjbTh6aE5uNFU4aGZSNzZZd1pBdGNHM1BSeWkzcHJPbHViNG44YjNXU1JYY2VfX09rcm9aZnlVajYwakRiUmU3YWZXMUF6dDIxdF9EOW0tTHFodUNRVDFucmVYX0E?oc=5",
@@ -3642,6 +3660,15 @@
 "lang": "th",
 "date": "2026-12-17T11:35:51+09:00",
 "found": "2026-12-17T11:53:35+09:00"
+},
+{
+"title": "Jung Su-bin獲MBN女性體育大獎人氣獎本季2度奪冠| STARNEWS",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM05ybktBV3Fwd3VYeWR6UEJVU2RIemFYOXJZcE8teXctRGoweUNONUNHWUtndjRjdVIySlJMTGdWT3k5YlUzVHR1VjZHam4zRzhXb3R5LUF0X2NkbGQ2TWg3MWZSZkdDMmc0cjhjYjdqZVMyUUlzcTBWVTlTRlEzcA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-17T11:35:33+09:00",
+"found": "2026-12-22T13:58:18+09:00"
 },
 {
 "title": "KBO捐贈T-ball器材助全國10所少年院學生接觸運動| STARNEWS",
