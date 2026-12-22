@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T00:55:55+09:00",
+"updated": "2026-12-23T01:58:05+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Lee Kang-in Wins KFA Player of the Year for Second Straight Year",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjQ5WGxaLWZhQWY4TGlHWVM5YmtzS3QyLVRGTHllclpoc1JhYTU2elh6cTZUc2FjUnAteDdydGxmTEtkc0poRzZwNl9UQVdBN1dJNm54UzlWTWM2WmQ0U01aR3ZHM2F5MkdBaTYzUE5IMHZQWGp5MG1sTVBIaTVrQUc5RW9UQQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T01:13:12+09:00",
+"found": "2026-12-23T01:58:05+09:00"
+},
+{
+"title": "김기동에겐, 붙잡고 싶은 2026년…FC서울이, 붙잡고 싶은 건 김기동",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZUQyTWpxYlhpMHZ0clRJNklLQzJ1S1VFZUJqOFRFWEZZdlpNdWlzanByQWowVjcxbVZFWEdfVXRvWjE2WTFrdGFCbGJRaWhTeEotS09KUmtSenphb0HSAWNBVV95cUxNRFg5dl9wNklxS2E0SjRPMWlRRU5tcGNRcjBTMzhfWXYtMm9CR3BkS0R4dlZwckVGdzVZaXZUZEpXYUpIakV0aHlkWmdGOU54Y2dtVDM4RHJMNFR3NlhIOFlFMDQ?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T01:00:00+09:00",
+"found": "2026-12-23T01:58:05+09:00"
+},
 {
 "title": "“재계약? 조만간 결말 나오지 않을까” FC서울 김기동 감독, 드디어 입 열었다!...“개인적인 욕심보다 팀이 잘되길 원한다” [SPO 현장]",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81QWJER0JHbFc0ZGxMYU0xSnRKdkY5NmU3QjFLOEVlMEdBV2FfajR4SEhCcUdfMnV1YnV5RlF1YWQwWUZpcUxXUmRzaVNFbXNJeUNOemRsUzZFRmNMOWlGdlVOREYtblZtTWxTZ3NrZVM?oc=5",
@@ -4443,6 +4461,15 @@
 "lang": "ko",
 "date": "2026-12-17T17:27:38+09:00",
 "found": "2026-12-17T17:58:42+09:00"
+},
+{
+"title": "Jadwal 16 Besar ACL 2: Kapan Persib Hadapi Chanathip Songkrasin Cs?",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEJwdVFmWDg5MVphLVFINEtoNWZJRXlXa2lkMm4zX19IOEsyOUVwaDNSWGEtWHgwZllmUnVvMzZMWjJ2QXhFQzBtWVBWSVQxeFFENVVRbm4zWUkxbmZ3cnVuUm5VTkd1MVlFU3RTT1lscGhKdjQxeDliRC1aSnQ0dklhYXpuNEU2ZU9hOHd2WDFqQQ?oc=5",
+"source": "Inilah.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T17:26:00+09:00",
+"found": "2026-12-23T01:58:05+09:00"
 },
 {
 "title": "ACL Two: Persib Bandung Tantang BG Pathum United di Babak 16 Besar",
