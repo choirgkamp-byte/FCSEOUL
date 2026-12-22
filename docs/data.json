@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T14:56:31+09:00",
+"updated": "2026-12-22T16:15:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,285 @@
 ],
 "items": [
 {
+"title": "[Ảnh] 'Nhận giải Huấn luyện viên của năm tại KFA Awards' Huấn luyện viên Kim Ki-dong của FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GTVRndFVZMWFIZ0FWZnhxOUtaVm1IUlNkYnVBY0lmV19GNEMxeVFwTHVRaEZ5eS12TUtLQzlJZjZDQlRqVUVTUm1xSGtRUGVEQjZVNkxzR2dfT1l0ek1iSUlxWjZ5LU9DYUEwQTFOUnlqUUMzMVlsVkhB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-22T16:12:36+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【フォト】FCソウルのソン・ジョンボム、2026 KFAアワーズで若手選手賞受賞",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnUEx2bm1wM09tYURiTEo0Wnk0cHd4UU10MUR4ejhSWjV5VkdsVlRWSGtmbzVjcEdOR2o5TmFXYmxhMkFHU3RhcWJ4eFFBWXFIeTFVVjl0dUxUOTlValJYTTVBYUNqVk1WUm8zUFFjTS15aG0yRjE2WHNB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T16:10:17+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【快速一览】第二篇！荣获“KFA年度最佳教练奖”的金基东FC首尔主教练",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05eVJoX2N5bGF3SmNBZmQ3ZjlUdkdZNnRfQVlTbkw1RGI3aVFmNDdSUlhvNVVVbkh6Tl9QZVptZnRVTW1hQVdFUUZnNS1pLWF0ZnBSTGhLOEJNMHhRbDJPX2doREtZT1dHMVF2cHlrMlNOMXdnMTVLMzdn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:10:06+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "Lee Kang-in Wins KFA Player of the Year for Second Consecutive Year",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PUFpNalg2VFZkMWw4Q084RTY5Y09wU05kWEhoUjJvV0NDT2lsVjJKUDc1dE9NcGRoVm00X19HRkdqTGpwaXRQN19oeDNzSWtGNmxqdDA2THFjc3huaDNOdHVHeElKaXpJUlZ1ZFlR?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T16:09:36+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【一気にスッ】FCソウルのソン・ジョンボム、KFAアワードで最優秀若手選手賞",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nbFNRbERkM0JhWWwweHQ4Q1d2SXUtTXc5QXVIbkFVbjR0ZEYtY0I1Y19SOGFGcVFiaVBuWkk4Z1FaaU5xTUprMmQ0Y1BhcGt1VUEzNnNUMVF2dEM3YVZESkR6OExGSm9JUWViU0FjdE03WkdzcEdDNE53?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T16:09:24+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[Một lần thôi!] Lần thứ hai rồi! Huấn luyện viên Kim Ki-dong của FC Seoul nhận giải 'Huấn luyện viên xuất sắc nhất năm' tại KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IdHQ1Z2RyWG1ZTndoRkJQUGtQejZlQmdVeG1VR2FXR0IyTFpZMkY4TDVpY2NWN0g3b0hfOGJmMDVnZDlTZklCU0V3U1dpRmdkTmRjbEE2dFpCdGtLOGZQQ1lXbm1XaGNUVVF4ZjBiVm5PTDBrYmViNUVR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-22T16:08:19+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[오피셜] FC서울 정하원, 덴마크 명문 미트윌란 이적…“수호신의 사랑에 보답하겠다”",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtYm5PNDJQOEVLLV8zZG1HeVhULTlkZUx6NldIVHhzcURnaDdPQkxtRGFGQ1BjXzF5S0ZKbkFpdW96SVlkdElBLWwyNFF3a1lMbVNOaGZ5bVZ2Sm12OWh2bE1TMA?oc=5",
+"source": "MHN스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T16:08:03+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "FC首爾總教練Kim Gi-dong獲年度最佳教練獎 亮相2026 KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDRkdENWOTk0YTBmMmVMdEwtV2l4OVpWdzJjZFh6ZHFzWlVNaGFoTlRCLUtwY3BRSGJKLVREd0RfMmVjUWF6TUVMcThxV0tFLVQzeVRvUzVBUmJYNHFkeDEwcm8tUEFxc0l1Z3VQN2FDUHY0N09lbDhXblB3N3R6cQ?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:07:11+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[Быстрый обзор] Вторая часть! Главный тренер «ФК Сеул» Ким Ки Дон, удостоенный награды «Лучший тренер года» на церемонии KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BcU9kSHpqVW12QS1GdlVvMjF6THVkbkZIUWxLTnpxTTk0ODZVZlp1OGZvX3M4ZU9FeHdKazQ4eTMwZmY5WkxqUVdLV1RScjV4MUo0Z3hRUEh2WlEyanVpUkI2WlBkcHFJM2JCTDBfZFpDeUJTM3BPX2FB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-22T16:07:02+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "이강인, 엄지성·손흥민 제치고 2년 연속 KFA '올해의 선수'",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xRVZuM3ZMcTU5QjRmZXFKZy1EOEJPdFdiLVNweEFGbHpHblU0UDRET05nVFR2TTdkRmlicU9RU2REWjREMm5NYUJxXy1aeGlOZEttTFQxV2NxR1ZTZ254MHVVMF9zQTBHX3lXVEZnc0toalN6SnVGZw?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:53:28+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[IS 현장] 서울 우승 합작한 ‘신인’ 손정범, 올해의 영플레이어 수상 “더 성장하고 발전하겠다”",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WVNzcE0tQ1J3QkE2ZE1yZk1NdjE4ZDI1bDNYY0ZZeUU3ejFneVk2MDA5SUMtMDg3MWk4YW45MjdROUxyS3g3R3BNUG9OaWJiVndXM05lSWtMUWM?oc=5",
+"source": "일간스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:51:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "李刚仁，力压孙兴慜蝉联“两连冠”韩国足协年度最佳球员……36岁（虚岁）的金惠利成为“史上最年长”首位获奖者（综合报道）",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10T3ZSV2FmZEZjYUtnZVBzeHNPR1Y3SzlkM2tsWVZRT19WY1hWOE04MWRBMy1TTTZwRTJQVlc0akxOd2xCVUtOcmFSUjIxeFNmZzluYmpfRzZVWWlXWFloRkdxanJCR090OVRDSHRIN3d0T3lzNTFuZ1RB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T15:49:25+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[한번에쓱] 모레노 축하받는 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ejh5RTFOX3RRVmhXYzVxSEM3M1ZLTHdzNU1oYTBwbGZ3RmNEQ3Z3Njd4bERkSDJral8wR1FvbXhIUVlBRmtvaHh5TTNyMXZZd2ZoUjBQZ2ttNnEzdElxMzZwMnF3RXoyT3fSAW9BVV95cUxNUlJLZDhFWXhFbFkxMUZHd2FadG81bzhQOWQ0RFBKSnRpV2o0T1lqX1dVYXpxMG5TZkpqdnFNMDJzWDBJYmRWQUM3bGdoZDBfell6VU1EamxQd1VYanZCU0ZEUFhETC1LZEJ4SGxDcWc?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:49:03+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "'서울 10년 만의 우승' 김기동 감독, KFA 올해의 지도자 선정... 감독상 2관왕[오!쎈현장]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZnQ4SUdWUVRKSlRVZnhZS0hHYldVV2VMUzNvaXRLMzFuVkFpUFg5ejRLaVJIRENObnVLc2dVeTFjckNpWmo3Rmk1YnpVUTZrcjBoOFQ2aFg2RXV3Vm1idWRvZXFWa2Z5RnfSAW9BVV95cUxNV042bjZrVk9RNGJWMEZYMG5kSUFsdVI2NXg1dFZ2NEZLODZXQ002Wjl3UUt6Z25zbXMtRFRGOW12X2I0aGE5U2FWNl9SVFgtdHZVa21tdjBVSkNIVWpZallHcEFMSV9CWUFfRy1qbEE?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:49:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Vc3JyaUFfOVozRUhIOUJ4TU53XzQ4S24yT3E0bXhjZFlhcEF6b0lMU3Uzcmx1bGZONi0xY2ZqVXhHcDlvWjJiWEVNcm90OE45cUZkVkhlNnlXWjdMTXptcms3bXIzcGhVUkHSAW9BVV95cUxQb3JzcXd3WDNCdHdOVTlJN2F6d05KUFFWRHl6MlJoTXBic3RPSEFSRTYzTDZ2QTlDc2daMWEwY1prYTBJY3BoQmJlZkxJbk1YNUFxejZCNVFublczNlZnenNUTkZlYW1CZTlicmE1VDA?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:48:56+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[At a Glance] FC Seoul's Kim Gi-dong Wins Coach of the Year at KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtQlNlb09ZWjVDZjRrNEgyVVlXLTBrekRXVGFSSmltNEFNeEpQVFY0dnJPQVNpWC0zT1hzUTFtX213NkRBbEZOXzRxanFXRDJ6OEpvMkc3RHhWMVJTWFVnMUt4d091WVQxbUdaS3VRUTVrMnZ2RHFXWHJ3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T15:47:11+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "孙正范、南承恩当选2026年韩国足协最佳年轻球员",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GQWJ1QmRjVFhicTRCSGcwQnJmeDBMRUtMbUlRczZHOE1hNlZvOGRMeWFJekhQb21UUTVRS1hma2h5RXpDZmtFOHVXVzFvUGtGSjZ2Z1NJUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T15:47:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "김기동 FC서울 감독, 올해의 지도자상 수상",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UcGw0Zk9MZldfTDNuMzd2QmJzVEtEZXF6NFBvZU1QMzA1MzA1MTIzc0FBMHBnOE8tLVp0M3daZlVfNVdfdTVVVzRqbmRYcWtaeFFRRkRvaVo0TkR1WGNNZzRTdWhqZw?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:32:40+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "Manajemen Persib Cerita Soal Hadiah Juara Liga yang Sempat Ditunggak, Ungkap Alasan Tak Bawa ke Ranah Hukum",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbHd3anpyLUtXOFNfNmppQ1ZmZi1IX3lTVmFhczUtWEZxeXNKV1RpZklEa19xeENxLVBXeTAtQzhCS2xVY29sVGx4RndySV9ZZU5BMWhBRXFqdnpKc1VEc1o0amg3REhkdDBDVDBPQlRQUDg2cEJlT0tzanV6SGZpYTl5cnpWMkRkYzl0VW5yS1VURFZSNTZ5ZXB6UzJMaUlLcV9LWFVpdHhNZmxNb19kSmZ2T0NFbTZYbjJIX3ZHUFN6Ni1wR21ZWVZvY3pHU25Ja2hSeWhPMk5qXzZFemt3eWpFVHhQUm9LUTZaSw?oc=5",
+"source": "Pikiran-Rakyat.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-22T15:30:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[SPO 현장] 韓 축구 2007년생 괴물 등장! 고교 졸업하자마자 K리그1 우승→A대표팀 승선까지…손정범, FC서울 최초 KFA 영플레이어상 영예! 여자부 남승은도 새 역사",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RUDlTVzAxWklTQURDbFlQWFhPX1ZGTEFrQkwwNHNxVlFaX3hLMFFLa19zT1EtQzRVRTJ2ejlPeHY0XzczVVUyM2gzT3pZSkVrcjlVNnl4WEItVjRxLXI4R19seExDTzIzaDhwM01lRlM?oc=5",
+"source": "SPOTV NEWS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:28:18+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[B11 현장] 2026년 韓 축구 혜성은 손정범, K리그 영플레이어상 이어 KFA 어워즈에서도 올해의 영플레이어…\"더 성장하고, 발전하겠다\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04bHoxNVRrRlB2SEhha25YaEFYMXVfcHFIRGhoWGZ3bVNpUWx0cGwxcFdHMS1maFpXMS1aQnR5YTlycTNLbHlrWU9NQzhLanJoOF9YcW5n?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:28:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[오피셜]상복 터진 FC 서울 'KFA 어워즈'마저 휩쓸었다…김기동 '올해의 지도자'·손정범 '영플레이어' 기염",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aQUFPRkpqZkpTaFk3bFRWSkNDZ25VMVVWbGN5S1hCYll0eEpFejVlNVNzVTBuZktmMWJpVWROYmtpS1ptRnBvdjY2cjhQMlBmMVM5YXlKdHZucmRJZ09ock5sRkMzMzJiZUNBYzZQYnlqMjI5NkZPLU4xNTJlZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:25:07+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "金基东：2026年是我最棒的一年，继续为韩国足球发展努力",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WWEg5WjUtVFktWXhqSDZzc0preGRnRUVMY3dPbmtOQ2ROakpMQzZpM2NhRHZ6eDh4bFFmbmREMUwzVkZOU1ZvTUI5R3BQWjZDaDhoSlc3SQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T15:24:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[B11 현장] “韓 축구 발전에 보탬 되겠다”… 대업 이룬 김기동 감독, ‘역대 최초’ KFA 어워즈 올해의 지도자상 ‘2회 수상’",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kcFBuYm5LdkpBZ0FPQVFneHRuMEpxWVVaa2t3SXdkbk83R0JJb1dzWHJjWllHM0pvRVp2bzdwUkIydkVoa1F2LUkwRWp4bVotcGx6MEVtWk5HNzVQX2hSeDhsWlk2T201RkpnQXhB?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:17:13+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[한번에쓱]두번째입니다! 'KFA어워즈 올해의 지도자상 수상한' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSGp0NkgwUGVSLW82WmFaQUFkYW1xNUlXOERXRmJoRkpfWDBGSE1ncWNaOXNrYXdhMnRiU2Fodm45LVZZVFRqVnBXT3gzNzVXZm13cUw2UHp5S3pZQU9OSzRSemt0bW9ITUHSAW9BVV95cUxNN0tlU0R3Z0ZNZzNSVy1UMGtHclF5RkJjeC1QRUgzQ1doWXFRRjIya25rLUxhdW9FSjB1MWI5a2s0cTk2d2gzUF91S1NUUGJCamhvV3ZxSkYtckVMN3BUY0FCZEh4ak5oRXVhMDRJVUk?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:16:22+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[한번에쓱]두번째입니다! 'KFA어워즈 올해의 지도자상 수상한' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhZUFvMGlLSzF3VGZ5TWF4alVZQlBmU29hcm5RRWE1SGlHQlJkYmdDbHN5emFnU0h6WTZDSHFlelhOT3kydUJBNE55VlJSQUZwMWlwS1BBaXFscEVKRzE0NVBxU05vdzVpT3NKbVJQY2VYdklrOHc?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:16:22+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] 'KFA어워즈 올해의 지도자상 수상한' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQmVGR3hMV2hHdlZBY0R4bHNFUlZ1MWZ4WlNNYmpkYXZEVGQ3VV92QmVaMVpoRXpKaE9HckM5MVN2OTJJTXZPOVY2anN1X0lpX2ZjT0p2UWplTkhIUUk3QXg0dUJpUkl6dXfSAW9BVV95cUxOQVJiNXowTFRtcmwwcWJ2UHJXLU9FUWhEMjhjbGlFeUt4RzhibU9TQ0VMY2Vka1pzTVd3RkJleGJnQWpsMk5ZLVp0amJpVTBXOGVtRk9Kc00xblNRRHVyRXE2MjRJUXUzUE5FY2syWnM?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:16:12+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] 'KFA어워즈 올해의 지도자상 수상한' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RbGJZS2xwQURFdlllUnN5OEJVSm9RS2I5WFg3Nm1wTGtWZWFuaFltX0U1QUc0Z3NMbWdGcUFVNzFRNTdTX0duQzlybGZ0cXBBeE9mbnlVRk9YTUFJU1hJS3lpbFZUZzFRSlJLRUJaVlE2STlnMVE?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:16:12+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[Фото] Главный тренер «ФК Сеул» Ким Ки Дон приветствует ветеранов футбола",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXbHNTSjRNSHRqc0k4SS1uN3VLX1l4M2R4UTFUN1BuT1F0RXI5OU5kNFlzQXlkSlFZYXJpdlNZM3pLbHpXaUFBSml6aVphSERrMTlka2FrMmdlLUdKWDRtRG52bEd2SzRreW02X0EtR2g4OGF0dGwtVTRR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-22T14:55:38+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【图片】向足球界前辈致意的FC首尔主教练金基东",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EM0RhLTJBSU9aS1dXc3ZrSV8xeDkzd2hGRHQxV3NMRlc0dFZFS2RFcTdHTGdsSnZLaTc0RWJ3YTFlS0FyYnlOUl8yc0Q4U3hCNVM0Nlc1S2NpMFNmbm5YdFJVdUc1RGdGcDlmTGpqVXlUMVhUc0M4eWN3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T14:55:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[Фото] «Разве он не кандидат на звание тренера года?» [Тренер сборной по футболу Морено]",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92ak1aOElIWFo2c0xwY3pGZUZnNV9sLWtqb0dZYkN5anJDbkRyYW9CdGpHdkFzbkhJOUExS1VNa1VPR0R4eTVNYjdPT0ZTZFhrbktrS2libk1CRXRaQjJLVW9DRVZ6Q3p4d1pGSk9DWEl2OFpFOEFqNEpR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-22T14:54:18+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
 "title": "Ảnh] 'Có phải ứng viên Huấn luyện viên của năm không?' Moreno, Huấn luyện viên Đội tuyển Bóng đá",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RaExrSUpDdUhWcWVUUXdEM1J2N1lnYXNSY29DTXNjbHZPXzB5aG1KOG9MbWtlX2NiR2pnZlR1VXN4NmVsOFZpN2R3SmRFcXBqZ1BodUgyM1c3dU1PWTc5dFZJUzh4ZjdmU2NQVU1CVlJGUXNUM1B2ZEtR?oc=5",
 "source": "스타뉴스",
@@ -42,6 +321,24 @@
 "lang": "vi",
 "date": "2026-12-22T14:52:28+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "【图片】“难道不是年度最佳教练候选人吗？”莫雷诺足球国家队主教练",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11Ylo3OC1sRWJHNVBQa241Yy1abEJtYmZjblZWQzI2LXZZTzVoenNuVXdGeUoxWTM5SUtCVW13SUtwSTFWZUcwQThnVXcxZzVrRDB3MTNuLWZnN3NwN29WNkhxVS1YUkR3ZWg1VmhBLWRRX1A0QzVwdnBB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T14:51:09+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【組圖】Moreno與FC首爾總教練Kim Ki-dong握手 出席2026 KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWGxCd0l4THUtTE9hekotcGh6SG1RRE53RTlJU19hdWhnX09paFBVMWkyU2V3WTVKckdvSUpsSHp5c2VrbXNTSE9sX3NHcnRKOGdaLWhxV0dKU25OenJvSWsxRE0xM3NLelo1WDV3V015NXRKb1NyOGtMRTNjNmwyWQ?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T14:50:47+09:00",
+"found": "2026-12-22T16:15:58+09:00"
 },
 {
 "title": "【組圖】Moreno與FC首爾總教練Kim Gi-dong於KFA Awards握手致意",
@@ -98,6 +395,15 @@
 "found": "2026-12-22T14:56:31+09:00"
 },
 {
+"title": "[Photo] Korea Coach Moreno Greets FC Seoul's Kim Gi-dong at KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EdTlaOEhzUm53TmxGM2JKWEUzV0N4cThmaXg1a3gtUk1qY0kzZ0xmTkVWbHpOa2JDdXVRcnNiOGgzMHprb01HTXdkRmpYRmVGbkdkWXRwQWxrdDlJdEJ5Ry0tb3dydFpETFlnNGk5SENhN0JibS1oWnJR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T14:33:37+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
 "title": "[Photo] South Korea Coach Moreno Greets FC Seoul's Kim at 2026 KFA Awards",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BLXl2cGhITUhjYWNyQzhCemNMQlBHS0t4Z3AtejcwaGZ6amh1U3h3SkhscGFrWnBtYnJkbnh5Y0VmTmR3R1dSSXY5clRmVTdqdmljTUNPWlkwY2ZJbW8zeGpHLU96V0RXUk9mQjZSa0lmZTcyMmZpRVFB?oc=5",
 "source": "스타뉴스",
@@ -116,6 +422,15 @@
 "found": "2026-12-22T14:56:31+09:00"
 },
 {
+"title": "김기동 감독, '어깨가 무거운 모레노 감독님'",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pNUNpUHVJSnRDQThnc21adXBtSU9neVRnYnVoSjZMd1BNTmpfSzFoZmYxeFJ3ZVVoNEQxanVfM2Q4RlUyeDNoVUtCNE5IVXNDOUxvSXpvc0txYnhwbTZ5YWpfaVhYMElaTXhES294ZDQ4dWhQYWdHUtIBeEFVX3lxTE1pNUNpUHVJSnRDQThnc21adXBtSU9neVRnYnVoSjZMd1BNTmpfSzFoZmYxeFJ3ZVVoNEQxanVfM2Q4RlUyeDNoVUtCNE5IVXNDOUxvSXpvc0txYnhwbTZ5YWpfaVhYMElaTXhES294ZDQ4dWhQYWdHUg?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T14:09:37+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
 "title": "[포토] 대화하는 김기동 감독과 모레노 감독",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DR0NwQnVlYWdEZHhnZzkwSDlrWXA1YXFURU5WVEcxWFlSSmxsYVhKbEJDUi1RRkZuUlIzZnpxS0dVMUkwV0JTOWR3SnAyWW5pWFZFR0VtQ0F0NEhxYzFzZENTQkZXZjFOUzN3TTN6M2owZw?oc=5",
 "source": "풋볼리스트",
@@ -126,12 +441,30 @@
 },
 {
 "title": "[포토] '축구원로들에게 인사하는' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oNEhtUmVjc1dHMXRrMHYwRG9wWlJoNzJCbEd1VkNoZDlpTldGUnlpeHhIZ3pWQzY1bmdLV01PNUJWY2xwLWpZOTFVQ1JvRXp5THJuWk92OFdqcWoxQnJaYVFsSEstVE5uUWs4d2VRSnZwOU42Znc?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T13:58:25+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] '축구원로들에게 인사하는' 김기동 FC서울 감독",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UUERWcDROdjlXTlNxQzc1aHp3YkJIVkFoWFlMRjZSMjJ4Szd0NUE4SEFTZ0tyeTliWDR5blJSa0s1a0VNb2dLeTdGaDZtOGhTWU5NSkNicVJud0ZoUTVEUEp5cEtwbnFEbEHSAW9BVV95cUxNSGtvZURNa1ZSalVSZDFscjJyTEh6bkdYTllkbGJhd0taNUFLUDVTZEVqdjR2RFJucHgtY2Flcl9zcjkwRVpYcnBLUVUwRTh2cWV2SHFyQTQ3WWMyR1kwdFpaMUEwNzNHbU05RjNpUnc?oc=5",
 "source": "머니투데이",
 "type": "news",
 "lang": "ko",
 "date": "2026-12-22T13:58:25+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "[포토] '모레노 감독님, 어깨가 많이 무거우실듯요' 김기동 FC서울 감독",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ZWxYRjBJbHhQZjdSckI1NmpBd0lFQ3hzeGFVem5qWEFDUWU2RVZack9rcHQ4eGZtOGRIa0tJcG1QejAweUlzUnlRcXZsYXVZaFlsZm9sZTdwcEtmMU1VeE5PVnUxdXk2T2JVelZvN0o5WkpId2c?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T13:56:57+09:00",
+"found": "2026-12-22T16:15:58+09:00"
 },
 {
 "title": "미트윌란이 찍은 FC서울 ‘17세 재능’ 정하원 “이한범 발자취 따르면 나도 성공할 것”",
@@ -242,6 +575,24 @@
 "found": "2026-12-22T08:43:31+09:00"
 },
 {
+"title": "[한번에쓱] 모레노 축하받는 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a23ad48534a068c1f8d73023eba43&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%25ED%2595%259C%25EB%25B2%2588%25EC%2597%2590%25EC%2593%25B1-%25EB%25AA%25A8%25EB%25A0%2588%25EB%2585%25B8-%25EC%25B6%2595%25ED%2595%2598%25EB%25B0%259B%25EB%258A%2594-kfa%25EC%2596%25B4%25EC%259B%258C%25EC%25A6%2588-%25EC%2598%25AC%25ED%2595%25B4%25EC%259D%2598-%25EC%2598%2581%25ED%2594%258C%25EB%25A0%2588%25EC%259D%25B4%25EC%2596%25B4%25EC%2583%2581-%25EC%2588%2598%25EC%2583%2581%25ED%2595%259C-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%2586%2590%25EC%25A0%2595%25EB%25B2%2594%2far-AA2k5THT&c=13062431205230771142&mkt=en-us",
+"source": "스타뉴스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T07:49:03+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a23ad48534a068c1f8d73023eba43&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%25ED%258F%25AC%25ED%2586%25A0-kfa%25EC%2596%25B4%25EC%259B%258C%25EC%25A6%2588-%25EC%2598%25AC%25ED%2595%25B4%25EC%259D%2598-%25EC%2598%2581%25ED%2594%258C%25EB%25A0%2588%25EC%259D%25B4%25EC%2596%25B4%25EC%2583%2581-%25EC%2588%2598%25EC%2583%2581%25ED%2595%259C-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%2586%2590%25EC%25A0%2595%25EB%25B2%2594%2far-AA2k6Fdc&c=10215019434055604461&mkt=en-us",
+"source": "머니투데이 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T07:48:56+09:00",
+"found": "2026-12-22T16:15:58+09:00"
+},
+{
 "title": "서울의 고교생 유망주 정하원, 덴마크 미트윌란 이적",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmcmVvQ0FYeWpYMG1QY0YwVUVoelQ2UGRyRzJKcGpCLTNsaE9rdWpWYnhXTUk4aU85RG1pMVdrV3NTc3B4ZlIyUjNyQ2VhRHFOTWJaSzBKRmRycWp0cEJBSEU3Q25WV0w0S1Q4bVRsRjVmR1E0M1kxNA?oc=5",
 "source": "네이트",
@@ -249,6 +600,15 @@
 "lang": "ko",
 "date": "2026-12-22T07:47:00+09:00",
 "found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "[오피셜]상복 터진 FC 서울 'KFA 어워즈'마저 휩쓸었다…김기동 '올해의 지도자'·손정범 '영플레이어' 기염",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a23ad48534a068c1f8d73023eba43&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C-%25EC%2583%2581%25EB%25B3%25B5-%25ED%2584%25B0%25EC%25A7%2584-fc-%25EC%2584%259C%25EC%259A%25B8-kfa-%25EC%2596%25B4%25EC%259B%258C%25EC%25A6%2588%25EB%25A7%2588%25EC%25A0%2580-%25ED%259C%25A9%25EC%2593%25B8%25EC%2597%2588%25EB%258B%25A4-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EC%2598%25AC%25ED%2595%25B4%25EC%259D%2598-%25EC%25A7%2580%25EB%258F%2584%25EC%259E%2590-%25EC%2586%2590%25EC%25A0%2595%25EB%25B2%2594-%25EC%2598%2581%25ED%2594%258C%25EB%25A0%2588%25EC%259D%25B4%25EC%2596%25B4-%25EA%25B8%25B0%25EC%2597%25BC%2fss-AA2k66jG&c=4418205574684657048&mkt=en-us",
+"source": "스포츠조선 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T07:25:07+09:00",
+"found": "2026-12-22T16:15:58+09:00"
 },
 {
 "title": "町田澤維亞解約涉嫌猥褻遭逮教練 檢方不起訴仍遭球團開除",
@@ -11598,6 +11958,15 @@
 "lang": "zh",
 "date": "2026-12-07T18:18:00+09:00",
 "found": "2026-12-08T16:20:08+09:00"
+},
+{
+"title": "프로 첫해 우승, 태극마크에 영플레이어상까지…FC서울 ‘18세’ 신예 손정범 “김기동 감독님 덕분입니다”",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a23ad48534a068c1f8d73023eba43&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fother%2f%ed%94%84%eb%a1%9c-%ec%b2%ab%ed%95%b4-%ec%9a%b0%ec%8a%b9-%ed%83%9c%ea%b7%b9%eb%a7%88%ed%81%ac%ec%97%90-%ec%98%81%ed%94%8c%eb%a0%88%ec%9d%b4%ec%96%b4%ec%83%81%ea%b9%8c%ec%a7%80-fc%ec%84%9c%ec%9a%b8-18%ec%84%b8-%ec%8b%a0%ec%98%88-%ec%86%90%ec%a0%95%eb%b2%94-%ea%b9%80%ea%b8%b0%eb%8f%99-%ea%b0%90%eb%8f%85%eb%8b%98-%eb%8d%95%eb%b6%84%ec%9e%85%eb%8b%88%eb%8b%a4%2far-AA2j00RK&c=3039340831236946362&mkt=en-us",
+"source": "스포츠경향 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-07T18:15:00+09:00",
+"found": "2026-12-22T16:15:58+09:00"
 },
 {
 "title": "GS25, FC서울 우승 기념 프로모션",
