@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T06:46:22+09:00",
+"updated": "2026-12-23T07:46:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -1149,6 +1149,15 @@
 "lang": "ko",
 "date": "2026-12-22T13:56:57+09:00",
 "found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "미트윌란이 찍은 FC서울 '17세 재능' 정하원 \"이한범 발자취 따르면 나도 성공할 것\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QdUdlN3kyRVpGalNsd0ZoSjFrZ3k4bkZGNEFKWXV4bFZkZ05RXzU3N0I4bHhaWVFXZWxwTmd0aWs0dTNuWlhnVXNpLTl3YmtEOEFSQTJrMDg3SkVFRUxYNzlSeDRwZldDeDFEZHdSYklBeDZVNDdvOA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T13:43:00+09:00",
+"found": "2026-12-23T07:46:58+09:00"
 },
 {
 "title": "미트윌란이 찍은 FC서울 ‘17세 재능’ 정하원 “이한범 발자취 따르면 나도 성공할 것”",
@@ -21587,6 +21596,15 @@
 "lang": "en",
 "date": "2024-11-04T06:45:00+09:00",
 "found": "2026-12-17T18:55:45+09:00"
+},
+{
+"title": "성적·투혼보다 기본기...‘행복 축구’ 즐기는 FC서울 유스",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2afde1e8a548ad98b8806e18822f4d&url=https%3a%2f%2fwww.asiatoday.co.kr%2fkn%2fview.php%3fkey%3d20240502010000758&c=448798123719376700&mkt=en-us",
+"source": "아시아투데이",
+"type": "news",
+"lang": "ko",
+"date": "2024-05-02T20:12:00+09:00",
+"found": "2026-12-23T07:46:58+09:00"
 },
 {
 "title": "News: FC Seoul set new paid K League attendance record",
