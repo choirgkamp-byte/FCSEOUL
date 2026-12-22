@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T20:52:10+09:00",
+"updated": "2026-12-22T22:06:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "이제는 ‘이강인 시대’…2년 연속 한국축구 최고 선수 선정",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zWTBCTEtaTlIyWlRxR1hPX280VUJVb09oRk5Xb2lRb0txdnlvNDBlSkJiQWlrMVduSmdLWG54dUJpelVMOFNnUXVnSXIyVGQ5QklnM1JnVHRkMFQtQkhz0gFfQVVfeXFMTnNZMEJMS1pOUjJaVHFHWE9fbzRVQlVvT2hGTldvaVFvS3F2eW80MGVKQmJBaWsxV25KZ0tYbnh1Qml6VUw4U2dRdWdJcjJUZDlCSWczUmdUdGQwVC1CSHM?oc=5",
+"source": "경향신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T20:04:00+09:00",
+"found": "2026-12-22T22:06:20+09:00"
+},
 {
 "title": "Lee Kang-in zum zweiten Mal in Folge KFA-Spieler des Jahres… Bestes Tor von Son Heung-min",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MzZyZ2dVd0VoamFjakJoYnRNTkJEMkRTNVZBUW1RMGNKQlQxWXkyako0QnE1M05Mc0RlOFlQNDNJRmtJY3lwODVuZVZsczYxaTR5NFpYdWo5OFd5bU1HVg?oc=5",
@@ -683,6 +692,15 @@
 "found": "2026-12-22T16:15:58+09:00"
 },
 {
+"title": "소감 말하는 김기동 감독",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ydHdkaXJ0d2Y4UFlYZkxWdjRkaGRaSHpPMWp4Q2VjVlMxZUd6V09hUjJaeDhZcEw4ZkhpLWFYbXVhVFlTLUR1akNiSVdEbzdUZUotY0w4bjdBdGPSAWBBVV95cUxQenBMSTFRbnN0TDd2MWtJWHdSdlpOS1JxTlNramk0NThTLUN1T1AtQmdxbHJ3RXFHYXFQNkhUbkozZ3ZHbVRlU0tRc1FJdFh1Qm81elFoOWk3VkNVbjhwUVc?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:21:17+09:00",
+"found": "2026-12-22T22:06:20+09:00"
+},
+{
 "title": "[한번에쓱]두번째입니다! 'KFA어워즈 올해의 지도자상 수상한' 김기동 FC서울 감독",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WOS15LU9BajBtZXFISDRzYkFFd1lKNllVVUhjYUNYaHU1SURkUVI0Sy1Va3luN0hNUkNtclFGcklIbFBVZkNqbFY0R1dEcVNDYkZpam1ZVy1ibjF6?oc=5",
 "source": "서플 뉴스",
@@ -980,6 +998,15 @@
 "found": "2026-12-22T10:11:02+09:00"
 },
 {
+"title": "K리그1 FC서울 수비 유망주 정하원, 덴마크 미트윌란 이적 합의",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EMTctbFRHRHUxTnpGeHNNNWU1aUJaUVBMYmpRc2FHRWJNdlNwUFR3cGdVMkNQT3dYQnBkRTZXV3F2eW5oY2FQeA?oc=5",
+"source": "씬짜오베트남",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T09:05:11+09:00",
+"found": "2026-12-22T22:06:20+09:00"
+},
+{
 "title": "[오피셜] 韓 축구 또 대형 유럽파 탄생! 조규성→이한범→홍현석 이어 벌써 4번째 한국인 영입…미트윌란, 2009년생 '포스트 기성용'까지 품었다 “동년배 최고 유망주”",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15LVcwT3diS25RSEtNYVZjMjY1VTRVZkJCUTltc0duU1gyeGYwUEUzMGIwb3ByczVHMmIydlMwc19zNzllSmRlUXNjNUhNdmxkMGpmbndPSzc0SHlHQ2Z2cU9mYl9CeFZjdGswX2E3dHc?oc=5",
 "source": "SPOTV NEWS",
@@ -1059,6 +1086,15 @@
 "lang": "en",
 "date": "2026-12-22T08:17:44+09:00",
 "found": "2026-12-22T08:43:31+09:00"
+},
+{
+"title": "The 'Lee Kang-in Era' Begins... Named Player of the Year for 2nd Consecutive Year",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a75cb452044ad89352855c34d3c0c&url=https%3a%2f%2fnews.sbs.co.kr%2fenglish%2farticle.do%3fnews_id%3dN1008905460&c=9106064344151330455&mkt=en-us",
+"source": "SBS News",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T08:06:00+09:00",
+"found": "2026-12-22T22:06:20+09:00"
 },
 {
 "title": "[한번에쓱] 모레노 축하받는 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
