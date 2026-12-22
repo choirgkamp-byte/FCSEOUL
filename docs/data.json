@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T03:59:23+09:00",
+"updated": "2026-12-23T04:56:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul's Kim Gi-dong Becomes First 2-Time KFA Coach of the Year [At Sangam]",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53enN5RG4yUzAyelBpM1dHblFFeGFnUlExQkJMTDQ5ODM0RnRnWDdqSlNSdU4zWmNndnBSbm1WV1BuOWlVUHJ1bnY3SXdIVlM5c2R1emw2Sm5UVll2ZFpTMFQ2Z2daYzdxZDM5ZS1VeEFTNTFNeTZUNHpR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T04:33:01+09:00",
+"found": "2026-12-23T04:56:00+09:00"
+},
+{
+"title": "FCソウルのキム・ギドン監督、KFA年間最優秀監督賞で男子初の2度目受賞【サンアム現場】",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIeEpGbzJJMlRuYm9nY0ozRmYyY0JKZU80cTh3ZUNKWnNELWlybS0wakZaYzhyNlZTeEpsMVg5RjVpZ19KTk9CMmd5bnNCMEJ0bmFnZm9hS3AtQkFHdnBxN1IzUVg0M29naFBtdTBsVVh4emJtVVJ4bzhB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T04:22:16+09:00",
+"found": "2026-12-23T04:56:00+09:00"
+},
+{
+"title": "'올해의 감독' 김기동이 모레노에 건넨 진심 \"어깨 무거우실 것... 주위 신경 쓰지 말고 원하는 축구 했으면\" [상암 현장]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WnNKcEM3VERINE4zaHlwU0JGZjhMY1FlWWtHR0V1MmhYLV83djZDay05V0NhQjNYU09NSElYMnJ3RFhrN18wTGFJY0ozcE1Yal9jemZRa3NtTXlIX1VBRVdZcTRxVWo1MFHSAW9BVV95cUxOcmhKV2RjSkdXNVZod045cDFDTWpVS0FHdURwY3B6N2h6ZzJLbEs5TUF4RlZzWlVsYlZCMnc5dFdjUDhaa1ZLdlV5bFdUYThwWm9qczhncG5MNzBaU3VlOVhRbEp5TmV6ZnpfRWtGM00?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T04:01:00+09:00",
+"found": "2026-12-23T04:56:00+09:00"
+},
+{
+"title": "'올해의 감독' 김기동이 모레노에 건넨 진심 \"어깨 무거우실 것... 주위 신경 쓰지 말고 원하는 축구 했으면\" [상암 현장]",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10alZodVZZUXlTTzNlbXJmTldyZ21IMXdzQkVZQ3dQVFVMUk11ZUZoX3lmSzY3eVlfNmVsSGFiejFyVXNTbFBwNDFjcnktcW9xdXQ0SHoxTDRONExQcUVxTkljUDZSbWxQQ1lMdTVzQ3RqOXloV2c?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T04:01:00+09:00",
+"found": "2026-12-23T04:56:00+09:00"
+},
 {
 "title": "'FC서울과 재계약' 김기동 감독이 던진 힌트…\"계속 좁혀가는 중, 곧 어떤 결말이 나올 것\" [현장인터뷰]",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pYXJxU1VOS2g1bzJGR1FBdVZUa19zclVQUWdrVlhJaFp2UUt5X2xKVF82clJuY2VkdjZQM01MWjdYWWF3WFlCZXBLcTFrYUc1dDByMg?oc=5",
