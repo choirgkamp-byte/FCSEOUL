@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T04:56:00+09:00",
+"updated": "2026-12-23T05:53:07+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,69 @@
 }
 ],
 "items": [
+{
+"title": "キム・ヘリ、韓国女子サッカー年間最優秀選手に史上最年長で選出【サンアム現場】",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Iclh1ODhYTzRTTFp0T1Zmd2g4Mkd1ak83Q2M2TWxPdURZU1JLSlJNSTA1SFFtU2N6NkJGb2J6RWNVdDV1dXFVaThmTkxVN2I3cEp2NUEwN002MW42Z04weFc5NExvOHV6ZzlqU0xUYlM3MDFEMDViLUFn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T05:24:35+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "Kim Ki-dong, Who Won the Title Despite Criticism, Advises Moreno: 'Play the Soccer You Want'",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iTXdTUy1WbWhZa3U1WE01b3l6NlNnMUw3NWJ4SWl5R0pCYnRLOXJFdFpYV19sTktLRHFmU3o5NElFZzhJU0xwZko3UmdjV0laUTVJ?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T05:08:46+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "비판 딛고 우승한 김기동 감독의 조언…\"모레노, 원하는 축구 하길\"",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54dklyVDdkdVhwMUJ0X0Rfajg2aGxwQ2V6eU4wMFYwWkFyLWtsaE1qSWZCdDBzTDdfNXVvR1NxcjVlRndTc0FJUWR3OUhMUjNIbVJ0cw?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T05:01:00+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "FC首爾Kim Ki-dong二度獲年度最佳教練創男足首例【上岩現場】",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWFBVlVkakNYSU8xdm9FOHZaUU5oN19XUlZRU3Fwdk5KcDlwMzRvRlpKUFNJZnVTNWhyanBOUFFLQjJ4aFRYWXdZZGlXSWtjTFhmRmNwYWFGcF9IY0xsV2hHaDVuazliWWxEajBvcU1ESGluWXNwTnR5SGFRcXNlSg?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T04:54:04+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "'Huấn luyện viên của năm' Kim Ki-dong gửi lời chân thành tới Moreno \"Anh sẽ cảm thấy nặng nề... đừng để ý đến xung quanh, tôi mong anh chơi bóng đá như ý muốn\" [Hiện trường Sangam]",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVzg1Z09xS3pBR21semFuaHFmT1A0U1F5a1pMNEFlV2I2V3JGaGIwa2d0WVBzaUR3alRKMUs3eGVMcGNiajRuUTZpVEdOMFJ0X1I5amlQb1J5TGxlMDRFM2ZrREhLamNuQnIxTEpJVmJTNmJTa19Ldlln?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-23T04:53:18+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "«Тренер года» Ким Ки Дон передал Роберто Морено искренние слова: «На вас, вероятно, лежит тяжёлая ноша… Не обращайте внимания на мнение окружающих и играйте в тот футбол, который хотите» [Сцена из Сом]",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FYUhXTzFSTDB5ZmMzZldQZ09mQjN1Mm1tM1ZpVTNYUldlbGJOb1JtdUFGNmlqUm1wbUZNMlcwT2hQTFNVYWlDSlpWbllhZGVva1BZVGs1aGRFN3ExRjJhb2ZHSWsxaEFCQU9ieHpoU0w3TmhlcEpaeWFR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ru",
+"date": "2026-12-23T04:53:12+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
+{
+"title": "“年度最佳教练”金基东向莫雷诺传递的肺腑之言：“您的肩头想必沉重……请不要在意外界的目光，希望您能踢出自己想踢的足球”【上岩现场】",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5UmhDdUN3SE80TFJRVy0wbFYyZVI4Yy10NHFvU0ZQbmo3UmxxQ0dVNzgxS2MtMDZnbldWV002RmJ1dFRaSE9kRmQtRFZYd2dTVERiWi1WNHptVV9BWGVoLTc3cFdHNV80YjVLNkxFeUh1RnRxVzE0bHRn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T04:53:04+09:00",
+"found": "2026-12-23T05:53:07+09:00"
+},
 {
 "title": "FC Seoul's Kim Gi-dong Becomes First 2-Time KFA Coach of the Year [At Sangam]",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53enN5RG4yUzAyelBpM1dHblFFeGFnUlExQkJMTDQ5ODM0RnRnWDdqSlNSdU4zWmNndnBSbm1WV1BuOWlVUHJ1bnY3SXdIVlM5c2R1emw2Sm5UVll2ZFpTMFQ2Z2daYzdxZDM5ZS1VeEFTNTFNeTZUNHpR?oc=5",
@@ -21088,6 +21151,15 @@
 "lang": "ko",
 "date": "2026-11-27T11:29:00+09:00",
 "found": "2026-12-08T21:14:36+09:00"
+},
+{
+"title": "롯데칠성음료, FC서울 우승 기념 '칠성사이다 RICH' 이벤트 진행",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ae3329c9144cca8c01b1379afb7da&url=https%3a%2f%2fwww.newsis.com%2fview%2fNISX20261127_0003885735&c=5910953032327643697&mkt=en-us",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-27T10:46:00+09:00",
+"found": "2026-12-23T05:53:07+09:00"
 },
 {
 "title": "Persib Beats FC Seoul 3-1 as Beckham Seals Asian Campaign Win",
