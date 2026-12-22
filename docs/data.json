@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T11:58:50+09:00",
+"updated": "2026-12-22T12:57:17+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "이한범에서 정하원까지, FC서울 육성의 결실 [K리그]",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yS0hmTHRjbTh6aE5uNFU4aGZSNzZZd1pBdGNHM1BSeWkzcHJPbHViNG44YjNXU1JYY2VfX09rcm9aZnlVajYwakRiUmU3YWZXMUF6dDIxdF9EOW0tTHFodUNRVDFucmVYX0E?oc=5",
+"source": "www.newsq.co.kr",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T12:47:10+09:00",
+"found": "2026-12-22T12:57:17+09:00"
+},
 {
 "title": "‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91RFFaQTZ0QkdDV3h0X2xfV1V0cEN3aU1WcnNmeFV2ekxVSi1JcTFrbGpPbzBUb3RRUXotSWxfZ0pDdDMyNUhRWVFBRkJNQnZ1bWpqemxvUW8wV0E?oc=5",
@@ -447,6 +456,15 @@
 "lang": "ko",
 "date": "2026-12-21T22:13:51+09:00",
 "found": "2026-12-21T23:12:22+09:00"
+},
+{
+"title": "FC Seoul 3 - 7 FC Barcelona (31/7): Resumen del juego",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFdOdUVuTEc2bXRNWHUwMEg2VG5XR2ttSW43b3JVcEVhMzEwMmxjMnhZQ3hPbW81Wm9lV0dwNFdYUTRYWExRZE95czlXWmg5NG5OenJnVHJyRmlaNUtyNDBGT1hYZXdUTV8tdVdXdjNzcGxTV1pmemJCUjI0Ry1jOU5YYU1mem10clo2WV9QTVVmOWVwUElVdE9JSlMyMU0?oc=5",
+"source": "365Scores",
+"type": "news",
+"lang": "es",
+"date": "2026-12-21T21:13:31+09:00",
+"found": "2026-12-22T12:57:17+09:00"
 },
 {
 "title": "2009년생 미드필더 정하원, 덴마크 명문 FC미트윌란 이적 합의",
