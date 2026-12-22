@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T11:10:02+09:00",
+"updated": "2026-12-22T11:58:50+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91RFFaQTZ0QkdDV3h0X2xfV1V0cEN3aU1WcnNmeFV2ekxVSi1JcTFrbGpPbzBUb3RRUXotSWxfZ0pDdDMyNUhRWVFBRkJNQnZ1bWpqemxvUW8wV0E?oc=5",
+"source": "경기일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T11:11:58+09:00",
+"found": "2026-12-22T11:58:50+09:00"
+},
 {
 "title": "FC Seoul defensive prospect Jung Ha-won set to join Denmark's Midtjylland",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1bWVQQkpYbWZaLVhtUUgwVUUtMS01dWFUN29sVnNoYWdpQjRueUxibUpPMkRoYUdLQnByTWZOU0VDM3l2VmV1TS1fU2JlV1JVVFBaaWJ4aw?oc=5",
