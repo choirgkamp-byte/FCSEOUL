@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T05:53:07+09:00",
+"updated": "2026-12-23T06:46:22+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "[B11 현장] ‘KFA 어워즈’ 올해의 지도자상 김기동 감독, FC 서울과 재계약 이슈는? “계속적으로 좁혀가고 있다”",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YR015dzA0MG0xQk5GbVM2RDdxeFA5aDhfS2kwN2JfbnYwRFJ6bFdaNlNiclgtcFQxU18tNmRBS2RZd2Vvd2YtOTJaVHFIQTBqSnU2Wi1KTE5laTF4eFZCdDFmd2JCUktSXzdpXzh3?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T06:30:00+09:00",
+"found": "2026-12-23T06:46:22+09:00"
+},
 {
 "title": "キム・ヘリ、韓国女子サッカー年間最優秀選手に史上最年長で選出【サンアム現場】",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Iclh1ODhYTzRTTFp0T1Zmd2g4Mkd1ak83Q2M2TWxPdURZU1JLSlJNSTA1SFFtU2N6NkJGb2J6RWNVdDV1dXFVaThmTkxVN2I3cEp2NUEwN002MW42Z04weFc5NExvOHV6ZzlqU0xUYlM3MDFEMDViLUFn?oc=5",
@@ -717,6 +726,15 @@
 "lang": "ko",
 "date": "2026-12-22T15:49:03+09:00",
 "found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[포토] 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLY1d6Z2RFV0tZdUtkT0UtTzZmWlprbHhNQ1IxeUJCemJzYmpla1JiQ1VLTEpZRy1DM08yR2Y2ODcxcmRpcUlUY3ZLbC1faUFyTkNHd0VYWVRJZjhiQnNjWUFYam5QTDZnSlZ0RFdnZk9HT1RVOE5oZQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:49:00+09:00",
+"found": "2026-12-23T06:46:22+09:00"
 },
 {
 "title": "'서울 10년 만의 우승' 김기동 감독, KFA 올해의 지도자 선정... 감독상 2관왕[오!쎈현장]",
@@ -2553,6 +2571,15 @@
 "lang": "id",
 "date": "2026-12-20T10:44:23+09:00",
 "found": "2026-12-20T12:49:36+09:00"
+},
+{
+"title": "FC서울 경기 일정 및 결과",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2aefad5c344dabad3d3e8af903be62&url=https%3a%2f%2fwww.goal.com%2fkr%2f%25ED%258C%2580%2ffc%25E1%2584%2589%25E1%2585%25A5%25E1%2584%258B%25E1%2585%25AE%25E1%2586%25AF%2f%25EC%259D%25BC%25EC%25A0%2595-%25EA%25B2%25B0%25EA%25B3%25BC%2f4dhojk80ifrs6ax05725bala2&c=14317348464516771459&mkt=en-us",
+"source": "Goal",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-20T10:00:00+09:00",
+"found": "2026-12-23T06:46:22+09:00"
 },
 {
 "title": "Viettel Sports & pelajaran tentang menjelajah ke dunia yang lebih luas.",
