@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T18:56:37+09:00",
+"updated": "2026-12-22T19:54:27+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,51 @@
 ],
 "items": [
 {
+"title": "Lee Kang-in zum zweiten Mal in Folge KFA-Spieler des Jahres… Bestes Tor von Son Heung-min",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MzZyZ2dVd0VoamFjakJoYnRNTkJEMkRTNVZBUW1RMGNKQlQxWXkyako0QnE1M05Mc0RlOFlQNDNJRmtJY3lwODVuZVZsczYxaTR5NFpYdWo5OFd5bU1HVg?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-22T19:40:17+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "Lee Kang-in, Jugador del Año de la KFA por segundo año consecutivo; el mejor gol es de Son Heung-min",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PbGxXQzBpV194ckFkd2p4am02a2ZrdXA4U25lVkY4M3Y0cnVPX0JOZ19DdU1qa2JFU2ktWkFLNS1yeGw5SEQ3QmJIVVpSdGhJRjlETG92M3l2ODBpS2Y0ZEhB?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "es",
+"date": "2026-12-22T19:40:10+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "イ・ガンインが2年連続でKFA年間最優秀選手に選出、ベストゴールはソン・フンミン",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhLW5ZQUdQdmhhMUgzQThmUjJQakdfaGRXNXNOc3NBNk1LOVA0Y0hzWkh0MnN2TXZQaklxRGgzNWdsSlVRUVdFeXRDZVV4aTNTcUNFbmV1N2l2eE5raEFidFlHQQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T19:40:06+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "Lee Kang-in named KFA Player of the Year for second consecutive year; Son Heung-min wins Best Goal",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ROWFQTmF0eWRTVHpwTW1OZ2thN0NEb2J6aW96TjdyODk3R1RIdzZaVmZoUUZBcXBnaFpqNVpVZDFHeUNTVlpSOEV1ckJiMmNnWUhFaVdqYU5BbzdjSlB2amdR?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T19:40:04+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "Lee Kang-in wins KFA Player of the Year for 2nd straight year",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJLXl4Z3pxV2JzUXFzQ2hSX0kwSnV4ZzJkUnR3VlRWTlRNSEEteV9zSVdmN3Y2SEdYMzE0aF9pZzJSMzJQSzNMdHZ3MjF3RkJ1UERZZzI0TjZzakJpZkV2Z3FQd1A3cHlPT05GLWo2TU1QMENaUHdUbHJOdU9DQWs?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T19:10:00+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
 "title": "Lee Kang-in claims best Korean men’s footballer for second year running in KFA awards",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWlBQ2JvcENxUlZvbW9fS1FfZ0ZvWnZuYXVLMVY5MFlwZl9TeXZMRjhraERtOXl4cERhYnFBdTA0eXdmXzk3RURqSkpaOVA1WHFzV29CTXg4Z0RNaTIweVgtVG1QZExNXzZWT0pfOGtBNW8yTExqakF0b09UWlZPS2VzM3pKRmE3UDY4ZUdCcFBHLVZTZ3FWbENHMVh4S1F2Y3d5U2V1OFFuWjhhZnc1QThxVEF3RERCV2NHcmpnbW1CcFhRX3dNdWo3ZkN5WGM?oc=5",
 "source": "Korea JoongAng Daily",
@@ -51,6 +96,24 @@
 "lang": "ko",
 "date": "2026-12-22T18:21:50+09:00",
 "found": "2026-12-22T18:56:37+09:00"
+},
+{
+"title": "イ・ガンイン、2年連続で大韓サッカー協会の年間最優秀選手賞を受賞",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0QW8zNU5PY3lDXzREUlhVcC1HWWxyOFV1blpsOXpKMURlbEZlTnJDR2RuZ1g5WGpOMWh5d0pDcGVNQkZWaWJvbnZFMkZ1by1G?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T18:17:05+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "'감독상 2관왕' 김기동 FC서울 감독 \"재계약, 조만간 결론날 것\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56OUQ4MF9jZG82V3A1blc0b1p4RVJvY0V3TWxINnEyQTlBTFVNalJReEpRYlNIVHprRHk1R3dEZllOdVJlQmNCOUs3aUNoQWZ2Q013bVV3?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T18:16:00+09:00",
+"found": "2026-12-22T19:54:27+09:00"
 },
 {
 "title": "'감독상 2관왕' 김기동 FC서울 감독 \"재계약, 조만간 결론날 것\"",
@@ -395,6 +458,15 @@
 "found": "2026-12-22T16:15:58+09:00"
 },
 {
+"title": "2026 KFA 어워즈 수상자들",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40Ti04NTZrcjN2OWlqeUprZ0dEQXhlMTMzT1lCRUU1ZW4yRGI4VTBqd29GZFhFSWNVbmdaMVozS2J3b3ZnbXFJd0otUkl5YjB2Q1VOVjR1RmtWNWJtV1hWeEY4UjFhWlpxX0FDZjB3Sy1QYVdxMm9kddIBeEFVX3lxTE40Ti04NTZrcjN2OWlqeUprZ0dEQXhlMTMzT1lCRUU1ZW4yRGI4VTBqd29GZFhFSWNVbmdaMVozS2J3b3ZnbXFJd0otUkl5YjB2Q1VOVjR1RmtWNWJtV1hWeEY4UjFhWlpxX0FDZjB3Sy1QYVdxMm9kdQ?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T16:00:28+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
 "title": "Kim Gi-dong wins KFA Coach of the Year after leading Seoul to title",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0bm9ydjZzWThGZmtaZXFwZTByOU83SVc5bmFrM0hkd3RaSnl2cmFUclowQnNITHhJUXVkalpWaXVYc1lzcVgweW9QckFiczd3enUwZ1JfbmdMcEo4MTIxdkpxUnFMb0Q0SUwySXIwQkVWNTVZb3p5WmN1dUIzNWvSAZMBQVVfeXFMTkVNQjNvdDBXeHROZnJzT0RHZWFmcndiU2Z5WFdhSGg4MFdxY3pvc1YtZ0JBakhaZFVMNUNJcUVrRXQyRWJKcWpuQUI3TFlOZUIycDItUTRKMDZjbjlYVjFQZHJleDNkN3kwd1h2U2Z5QXpLNUlCdzE5MzhpblhrWGFVVEszNWdoak9yX1ZUNnJSU3hR?oc=5",
 "source": "Chosunbiz",
@@ -501,6 +573,15 @@
 "lang": "zh",
 "date": "2026-12-22T15:47:00+09:00",
 "found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "손정범, KFA 어워즈 올해의 영플레이어 수상",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JX3hTWmczNDFENTQ5WFNEZFVMeDNFMzlqV0k4ZjF1bGMyMUNsbVV3RFcwQ0Fwc0tJN3pYMm1oREE1LU5yX3gxSU16UXJEQzNQNzc4TzdQXzAtbzjSAWBBVV95cUxPNUFJVzZVNGtOUWpvSEluZEFFS2tZSDJ3OWdIWW9pc3lxU256QUNVWTQ4THZYVGM2MFJnMm5NdFFQVFZGQUZ6N2lCY0d6WVVDNFBLNmJCdTNNaUVONWlkOWI?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:46:28+09:00",
+"found": "2026-12-22T19:54:27+09:00"
 },
 {
 "title": "Ли Ганин обошёл Сон Хынмина и стал «двукратным» игроком года KFA... Ким Хэри в возрасте 36 лет стала самой возрастной лауреаткой в истории (обзор)",
@@ -1124,6 +1205,15 @@
 "found": "2026-12-22T06:50:13+09:00"
 },
 {
+"title": "'First Asian to Win Back-to-Back UCL Titles' Lee Kang-in Named KFA Player of Year for Second Straight Year",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a56e3a5e242798c88302e31c7d470&url=https%3a%2f%2fwww.news1.kr%2fen%2fsports%2f1000023364&c=10523830893721466759&mkt=en-us",
+"source": "News1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T05:30:00+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
 "title": "'감독상 2관왕' 김기동 FC서울 감독 \"재계약, 조만간 결론날 것\"",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a4955f30b4746a65afeb0546ba920&url=https%3a%2f%2fwww.fnnews.com%2fnews%2f202612221816306768&c=10765572640956089074&mkt=en-us",
 "source": "파이낸셜뉴스",
@@ -1149,6 +1239,15 @@
 "lang": "ko",
 "date": "2026-12-22T04:46:02+09:00",
 "found": "2026-12-22T06:50:13+09:00"
+},
+{
+"title": "Kim Gi-dong, Winner of KFA Coach of the Year, Declares: \"2026 Is My Year\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a56e3a5e242798c88302e31c7d470&url=https%3a%2f%2fnews.sbs.co.kr%2fenglish%2farticle.do%3fnews_id%3dN1008905239&c=4881629729052595568&mkt=en-us",
+"source": "SBS News",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T04:06:00+09:00",
+"found": "2026-12-22T19:54:27+09:00"
 },
 {
 "title": "'올해의 지도자상'까지 휩쓴 김기동 감독 \"2026년은 나의 해\"",
@@ -1970,6 +2069,15 @@
 "found": "2026-12-20T22:58:49+09:00"
 },
 {
+"title": "Hujan 9 Gol! Persib Bandung Libas Arema FC 6-3 di Kanjuruhan",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlZaMGlFbUFrSHBhaXNxUWxTblZmR01JeDg5QzhIWS1fWDVFZXByb0dCUjE2OEd1MkdsWDFoV3RFaGVaZU5YVzJaektyOG1fTENtRUZMNW9yd2tsMWhabktyWFdKM2ZtWjd0emxJRGMtcUhYVnNjalU3NnpaRXh0X1NFQzBPZjBtMlpXWWEwTURJUTV6eXlBU3kyWHpKeS1F0gGfAUFVX3lxTE92U3pPUl9CSDFoME1SNGVVWHhfUDZIZVd3MmhLQy1OTE4yemgxYlpwc0pxVkpFWkh2dmd3OGJRTTFYWHBvWjN3Wm9KT1p5OEVHM25HUmJ4djVTX3BKaGh5ZnRMOS03a0ZmeGl4aW8tYjdkN013YnJrU0NZZVg0WTFySWFCdUFmSUFtVGRJWDRhbFNkLW13bW9Ranh4QzFIcw?oc=5",
+"source": "iNews.ID",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T21:07:38+09:00",
+"found": "2026-12-22T19:54:27+09:00"
+},
+{
 "title": "Drama 9 Gol di Kanjuruhan: Persib Bandung Hajar Arema FC 6-3 Usai Tiga Kali Tertinggal",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMUEyZTdTeFJudWt3WmwwcDdOb0NMcVlRckxKZVZFR3g2V0o1cVZiYVdGTkxLTjZxN19wSXpRcHRrMElaOTNCTGcweS1XV2RLa3o5a254MHF6bkVCNk1GbUprcXRYT2JnZ1B5TnFWeG1nV0xYZkdLV2htNDhqbEo0SHhGb3lxdkh1Mk9kLW9PYlFZN2RxbkdsUlhkMjlHV0JrLVBiNnJZWm05aWFkMnpsX085YzFNYUd0aVQ0OEdaakhnbnk5WnN5WmYwSWpmUUFZb3BpQjl3YzJBUnc?oc=5",
 "source": "Trust Banten",
@@ -1986,6 +2094,15 @@
 "lang": "id",
 "date": "2026-12-20T20:57:03+09:00",
 "found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "Ikhtisar FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mc3M1bUVmSGh3TnR4aTI5dGNKUG5LTjE4RHZwNDg1UmRJMHVEbU1NbTgwOC0zR1F5Y1NiVUcxR0JYSlQtdFJ5dXVyOFRFakRwUHJJa3ZNQ29mbFRfcE9nLWlTV0RvZ3NZRDYtNW1sbw?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T20:30:00+09:00",
+"found": "2026-12-22T19:54:27+09:00"
 },
 {
 "title": "Estadísticas AFC Champions League Two 2027",
