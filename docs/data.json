@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-22T10:11:02+09:00",
+"updated": "2026-12-22T11:10:02+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -260,6 +260,15 @@
 "found": "2026-12-22T02:50:39+09:00"
 },
 {
+"title": "‘제2의 이한범 꿈꾼다!’ FC서울 정하원, 미트윌란 전격 이적 “유럽 무대 도전 기쁘다!”",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dbfa04ef42b2a534e56bae52e77a&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%25EC%25A0%259C2%25EC%259D%2598-%25EC%259D%25B4%25ED%2595%259C%25EB%25B2%2594-%25EA%25BF%2588%25EA%25BE%25BC%25EB%258B%25A4-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%25A0%2595%25ED%2595%2598%25EC%259B%2590-%25EB%25AF%25B8%25ED%258A%25B8%25EC%259C%258C%25EB%259E%2580-%25EC%25A0%2584%25EA%25B2%25A9-%25EC%259D%25B4%25EC%25A0%2581-%25EC%259C%25A0%25EB%259F%25BD-%25EB%25AC%25B4%25EB%258C%2580-%25EB%258F%2584%25EC%25A0%2584-%25EA%25B8%25B0%25EC%2581%2598%25EB%258B%25A4%2far-AA2k3xL5&c=15650059832581357044&mkt=en-us",
+"source": "OSEN on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T01:07:00+09:00",
+"found": "2026-12-22T11:10:02+09:00"
+},
+{
 "title": "FC Seoul Agrees Transfer of U-17 Captain Jeong Ha-won to Midtjylland",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbXpfbExfM3ZkYmFQZGNQNmlqZ1ROcXRucVZuMnN0eEp2Q3FvMkFZbU9yRHFJTzFwTUdEaHZLVEZfSHRFclBLdXFCZzNkaWY2TWQza1NQdHZ0VjUzWVRUN2tMSnFiaTZIcHdXUGRkaFRhNHNmYm5PMHFQMlRDTXZjTjI5RlNxdw?oc=5",
 "source": "조선일보",
@@ -438,6 +447,15 @@
 "lang": "ko",
 "date": "2026-12-21T20:04:59+09:00",
 "found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "서울 MF 정하원, 덴마크 미트윌란 진출…내년 4월 정식 이적",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDcVBpcl9YU3FlRGpjSkh5MFliNkZ4ZFExdUI3d0pVNV9DLTRtS3BRbWhvVlI2Y1ZrbWtSekxCVnFSSDNZQUNocTlFeDBzWVZWME92a1kyY3lOTVJKdFM1Tnc2XzZnaTJaeTVodkpCS2FIdmd3cTRQRA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T20:04:00+09:00",
+"found": "2026-12-22T11:10:02+09:00"
 },
 {
 "title": "서울 MF 정하원, 덴마크 미트윌란 진출…내년 4월 정식 이적",
@@ -3597,6 +3615,15 @@
 "lang": "th",
 "date": "2026-12-17T11:35:51+09:00",
 "found": "2026-12-17T11:53:35+09:00"
+},
+{
+"title": "KBO捐贈T-ball器材助全國10所少年院學生接觸運動| STARNEWS",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3lCSF9SZHBHcVh6ZnByMzREMTJsbVhoVzJ6X1RfVi1rZGd5ZFp6bjYyY0hVUnlnaTl0Tm00R05UYTdUaWpuQ0pUSVp6YzE3UXU3bVdLSTc1RHBaS2hrOXZmVUpUZ3BDRDQyaGFzckFsbEFBdlR0UndWSkhUTEN2WA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-17T11:24:34+09:00",
+"found": "2026-12-22T11:10:02+09:00"
 },
 {
 "title": "丹麦媒：中日德兰敲定韩国17岁后腰郑河源，明年3月正式加盟",
