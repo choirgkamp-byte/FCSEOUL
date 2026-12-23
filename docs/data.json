@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T11:56:58+09:00",
+"updated": "2026-12-23T12:58:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul's Ku Sung-yoon Vows Two to Three Times More Effort for Two-Peat",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXN3UXdrSUo4RFB3TjYzNEN5aE9pTzJCd0hiZFhIRU1ha1d1T0dkMTlIOWxCRld6ajNYOWxpcnJ2c21rMWVSTVl1V1czcFA1aURtNUlXV2ZRWEN1TEJmdUdqcEZzWTB3SW1vQUZCSktiUzl4WmZKYjA5SXFQY19nQ01kOWY4Zw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T12:29:12+09:00",
+"found": "2026-12-23T12:58:11+09:00"
+},
+{
+"title": "أولي: برنامج AZZ يهاجم تحكيم ديربي بوكا جونيورز وريفر بلايت الأخير",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11UklJWHI3R0ZUNEJadGFxOUJlYTIwbklGLU5oTVJHME04Nlp5bmZiU3JPa3BJVUV4UXoxNnNUT1lZRFVvN3JZbG1UbFhNajZxclRZb1Vhbw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-23T12:04:39+09:00",
+"found": "2026-12-23T12:58:11+09:00"
+},
 {
 "title": "الدوري الإيطالي: لاتسيو يهزم إنتر ميلان 2-1 ويتوج بالسوبر الإيطالي لأول مرة منذ 7 سنوات",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZSEZvbnAtUzA1MmZpS2hIOVV3VExOeElsT0ViUHp3Vy1kQWZqUl9TWnpXYTdDdHhXYnkyWjFDaWtHSjBjWXN1U1ZxVzBpQ2EzQmQ5eDZoTQ?oc=5",
@@ -186,6 +204,15 @@
 "lang": "ja",
 "date": "2026-12-23T04:22:16+09:00",
 "found": "2026-12-23T04:56:00+09:00"
+},
+{
+"title": "【写真】（3／7）日本はストライカーが育たない？ 崔龍洙が即答「あ、いるね。ウエダ・アヤセが」元韓国代表エースが語る日本サッカーの進歩と韓国代表の内紛（金明昱）",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQRUFhS1lSbm5hOWZGeU9BcDA4VzlIc2hMQWN5RkxmeC14RElSWW5Xc0pBVWFWdW9nRmlIS2t1ZmxydFdXR2VRbElVT3VYeXhjU2NxV3NweHhOMEdaSXBqY0N3?oc=5",
+"source": "Number Web",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T04:02:58+09:00",
+"found": "2026-12-23T12:58:11+09:00"
 },
 {
 "title": "'올해의 감독' 김기동이 모레노에 건넨 진심 \"어깨 무거우실 것... 주위 신경 쓰지 말고 원하는 축구 했으면\" [상암 현장]",
@@ -2184,6 +2211,15 @@
 "lang": "ko",
 "date": "2026-12-21T17:01:00+09:00",
 "found": "2026-12-21T19:08:01+09:00"
+},
+{
+"title": "الدوري المصري الممتاز: تعديل ملاعب ثلاث مباريات للأهلي والزمالك بسبب صيانة استاد القاهرة",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YX3Y0ZEpZMDhFUkVyRklFT3hQS3hJNzNPZ2VjOVRlNGU4OEdQZHpxSURzb0I5dzhwQ3RqYXRrLWxGZHlsWWRERF9fd3M5QVdaNTRQMGgySQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-21T17:00:00+09:00",
+"found": "2026-12-23T12:58:11+09:00"
 },
 {
 "title": "[오피셜] FC서울 정하원, 덴마크 미트윌란 이적 확정",
