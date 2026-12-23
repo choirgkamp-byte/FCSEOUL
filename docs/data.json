@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T01:57:29+09:00",
+"updated": "2026-12-24T02:53:44+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -402,6 +402,15 @@
 "lang": "ko",
 "date": "2026-12-23T17:24:54+09:00",
 "found": "2026-12-23T18:57:03+09:00"
+},
+{
+"title": "다시 한 번 우승…김기동 감독과 동행 선택한 FC서울",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wb3hEeUU1TkNEV2hHSFlVQzFFOXlsaXczbDBUeEtQUkJxVFE4OVNvcS1KMzJhWTNua2dPRzVrMmxMeUlaVXNzT3Z3N1NoMlFXQVdaTjR3aF91Rlp1UUdCUUJ0cmh4UkxwUE5uTDhkcFpsWTQ4Q0Ntaw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:22:00+09:00",
+"found": "2026-12-24T02:53:44+09:00"
 },
 {
 "title": "다시 한 번 우승…김기동 감독과 동행 선택한 FC서울",
@@ -897,6 +906,15 @@
 "lang": "ko",
 "date": "2026-12-23T11:09:16+09:00",
 "found": "2026-12-23T11:56:58+09:00"
+},
+{
+"title": "FC서울 팬들이 커다란 'X-마스 선물' 받았다…'10년 만의 우승' 김기동 감독, 2년 재계약 [오피셜]",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c0aa70b5b430abb909d2d98ad4b85&url=https%3a%2f%2fwww.xportsnews.com%2farticle%2f2231656&c=10466803734697537588&mkt=en-us",
+"source": "엑스포츠뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T10:55:00+09:00",
+"found": "2026-12-24T02:53:44+09:00"
 },
 {
 "title": "「今年の選手」2連覇のイ・ガンイン「良いサッカー選手・人間に」",
@@ -5739,6 +5757,15 @@
 "lang": "id",
 "date": "2026-12-17T18:06:31+09:00",
 "found": "2026-12-17T19:51:49+09:00"
+},
+{
+"title": "Persib Hadapi BG Pathum United demi Tiket Perempat Final ACL 2",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85Mk8wSGJfTUl6VTY3c3RTLVIzcUNMU3RZLXZzNkVMZThDN2RwaGF3U3k5NUtGRS1QOGpwaUhadWpQZUo0SnpKR3pKZVdfNjEzT2ZHc2ZtRFdXZW1WdHNv?oc=5",
+"source": "cwibc.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T18:05:02+09:00",
+"found": "2026-12-24T02:53:44+09:00"
 },
 {
 "title": "Persib Hadapi BG Pathum United di Perempat Final ACL 2",
