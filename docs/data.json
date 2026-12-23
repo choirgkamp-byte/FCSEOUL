@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T10:13:28+09:00",
+"updated": "2026-12-23T11:10:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "李刚仁连续两年获得韩国足球协会年度最佳球员奖",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hQVJ4bFI4QmEyU2Z2LTg3QWJHRmpuU0ZMTHpaNjRQQ1VobmUtNGhOTXhua042ZGtSdXBEQlFqblc3d0RrZEMzRS1YRENIdEpxeGFwX2llb0hjUE1KQU5ZWkYyX25YOGlpWDc1R1hWLXRldXdE?oc=5",
+"source": "아시아뉴스통신",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T10:13:03+09:00",
+"found": "2026-12-23T11:10:32+09:00"
+},
 {
 "title": "[B11 현장] ‘KFA 어워즈’ 올해의 지도자상 김기동 감독, FC 서울과 재계약 이슈는? “계속적으로 좁혀가고 있다”",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YR015dzA0MG0xQk5GbVM2RDdxeFA5aDhfS2kwN2JfbnYwRFJ6bFdaNlNiclgtcFQxU18tNmRBS2RZd2Vvd2YtOTJaVHFIQTBqSnU2Wi1KTE5laTF4eFZCdDFmd2JCUktSXzdpXzh3?oc=5",
