@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T11:10:32+09:00",
+"updated": "2026-12-23T11:56:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,51 @@
 ],
 "items": [
 {
+"title": "الدوري الإيطالي: لاتسيو يهزم إنتر ميلان 2-1 ويتوج بالسوبر الإيطالي لأول مرة منذ 7 سنوات",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZSEZvbnAtUzA1MmZpS2hIOVV3VExOeElsT0ViUHp3Vy1kQWZqUl9TWnpXYTdDdHhXYnkyWjFDaWtHSjBjWXN1U1ZxVzBpQ2EzQmQ5eDZoTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-23T11:51:33+09:00",
+"found": "2026-12-23T11:56:58+09:00"
+},
+{
+"title": "2027 K League season already looking more interesting",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORWFRRkdFQnJpZzFzbTZJRmhwQklJUEtqLXNLYnREeE5hX1pSN1dfdTZHTVVJdDRtcmcyVWIzRDM4d25pLVBSMjBtQTZJV290NU5MNVNNODN1OFJSQlhoX0s2VU1ySGJPMUV1WkVvSVlXSmhUUXpoWWJrWHZ0MllxSEdtUE5COF85OExkMS05OUx0TEQzN0U4bUlhTVZkSFHSAaQBQVVfeXFMUDllUEdnRXBfcUxxaEVwZkJkaWI4YzJZRE9xWXcxZTZZc2cyYk5fbWdPMThmekhHLVh6elN5TEMtX0ZxeW8tTXk2aWIwdVlKNUJIWGtqT2s4TXBNSTRQcTBGWDBFazZZWVlFbnl2anlDZ2VlSHBXdkR3SzV5b21MT1NlMFUwV3pJakpjWVoxV2ZaOHlROUNKNTNNUl9VMDhsay01VDg?oc=5",
+"source": "The Korea Times",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T11:48:03+09:00",
+"found": "2026-12-23T11:56:58+09:00"
+},
+{
+"title": "Medien: Jeonbuk Motors zieht Ausstiegsklausel für Incheon-Mittelfeldspieler Jae-min Seo",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lSWpYVENGN0hPZGJRbVZYY2U1ZTl1bml4cGwxQ1RfQ2NKX2pfWFpMbEI3dDBNWnFUR0pjRXZsVmQ3QjdPS01XRlNteTBFRG9fUVNYYkdpTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-23T11:28:00+09:00",
+"found": "2026-12-23T11:56:58+09:00"
+},
+{
+"title": "'드림클럽' 입성→맨시티 격돌→A대표팀 합류, 최고의 시즌 보낸 구성윤 \"잊을 수 없는 해…FC서울의 '2연패' 위해 2~3배 더 노력하겠다\"",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHSjFhOUcxaXE5TDk5bnpQVlhNdjlQUG55ZXloUGlQS0pkLWx0bi1CUmZfSFhTdGNOY1Ryc1U4OXZSOThENERhX2VRMUpxRGlWOVlEWEdyaVA5b2JwOHJlQVduX2t5eWV3NEJsRUJ1dVBrMk5wSk9TMFZwNl9Odw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T11:09:16+09:00",
+"found": "2026-12-23T11:56:58+09:00"
+},
+{
+"title": "「今年の選手」2連覇のイ・ガンイン「良いサッカー選手・人間に」",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGazhWbHB1azJjMWxLZklYSHVPMUozZmtnS19OdGZRSDRiZEVXYWRENmVPSG9vUXpqb2NNTGtnd3VUaS1JeTQ4R2pSdF9pNE9jaTJ6dWFCVGE0a011TlJYRFZjc3F3R3RMRTk3OERzYXJvSHY5VE4ySEtuamd6SEk?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T10:42:00+09:00",
+"found": "2026-12-23T11:56:58+09:00"
+},
+{
 "title": "李刚仁连续两年获得韩国足球协会年度最佳球员奖",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hQVJ4bFI4QmEyU2Z2LTg3QWJHRmpuU0ZMTHpaNjRQQ1VobmUtNGhOTXhua042ZGtSdXBEQlFqblc3d0RrZEMzRS1YRENIdEpxeGFwX2llb0hjUE1KQU5ZWkYyX25YOGlpWDc1R1hWLXRldXdE?oc=5",
 "source": "아시아뉴스통신",
@@ -42,6 +87,15 @@
 "lang": "zh",
 "date": "2026-12-23T10:13:03+09:00",
 "found": "2026-12-23T11:10:32+09:00"
+},
+{
+"title": "'FC서울과 재계약' 김기동 감독이 던진 힌트…\"계속 좁혀가는 중, 곧 어떤 결말이 나올 것\" [현장인터뷰]",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4c0VqQWI5SVlpNWUwTjZsMi1icUF6SVR3ZHNYYUNEZEVERDBfSkZrWXBmZFJzeVhFekZ2TDBKTGVxSno2bE1CUGNOcFR4RUpxWVc1d09kQXFzTW5JVzhWTHkzSlVDcHVfMk1oQTZiZVQ0eGdXWk5DRg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T08:00:00+09:00",
+"found": "2026-12-23T11:56:58+09:00"
 },
 {
 "title": "[B11 현장] ‘KFA 어워즈’ 올해의 지도자상 김기동 감독, FC 서울과 재계약 이슈는? “계속적으로 좁혀가고 있다”",
@@ -195,6 +249,15 @@
 "lang": "ko",
 "date": "2026-12-23T00:10:00+09:00",
 "found": "2026-12-23T00:55:55+09:00"
+},
+{
+"title": "김기동, “3년 안에 우승” 약속 지키고 K리그1 감독상 이어 올해의 지도자상도 받았다",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b38798f384faab00c3dcc1f17dd13&url=https%3a%2f%2fwww.wikitree.co.kr%2farticles%2f1185699&c=4581375065521550856&mkt=en-us",
+"source": "위키트리",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T22:32:00+09:00",
+"found": "2026-12-23T11:56:58+09:00"
 },
 {
 "title": "韩足晚报（26.12.22）——李刚仁、金惠利荣膺2026年度最佳球员",
@@ -978,6 +1041,15 @@
 "lang": "ko",
 "date": "2026-12-22T15:16:12+09:00",
 "found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "[IS 현장] ‘서울의 봄’ 이끈 김기동 감독, 통산 2번째 올해의 지도자상",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAycHhCLXZLUXJRbVF3akZGc2lKcEQ4YzJsb0dLUkFjelAxQ0VyVEFfZmRKQmFldnVqT0hTSGJtQ3laa0VwckNCQzEwdUI1NjNSbTVTNkZRa1FwWGM?oc=5",
+"source": "일간스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T15:12:00+09:00",
+"found": "2026-12-23T11:56:58+09:00"
 },
 {
 "title": "[Фото] Главный тренер «ФК Сеул» Ким Ки Дон приветствует ветеранов футбола",
@@ -3354,6 +3426,15 @@
 "lang": "ko",
 "date": "2026-12-18T16:55:00+09:00",
 "found": "2026-12-18T17:13:10+09:00"
+},
+{
+"title": "Persib tidak akan remehkan Pathum United",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGRRVzdaTjNyYWl0OUM3SmlrdnZ1dXRrcmpZMVBUWW9zTDN0MlNUSGNKQzJvc1pVWVMwX2owRlFRdzdPNThsbmZTYUJhT0JpZ0N6cjVuc0J1RmF5XzhNMXhldEdhMm92RHlxeFJiekR2RE5abG9RRkxGc19TelA1M0JzeDNOS1Ewbm5YS1BjM0FaR2fSAZgBQVVfeXFMTmVYd3NhRWFFdFpKYnhiR29UZmJHSXVUWmhhMTV1M3BGRjVsVnRmR2hlV3VSdm5JODl1bmxyMlVtckVTbUNKYXVxZW44U1cwdFRGMDNQeWR3cmZDejRPUmlqeUJtUFhXb1MtZ3FxS2RGc0RaN0gxWnh5dlJZdW9hNnVOVHN4QllQMEdoUFRTNTdrYzdKTHR6RHE?oc=5",
+"source": "ANTARA News Megapolitan",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T16:48:48+09:00",
+"found": "2026-12-23T11:56:58+09:00"
 },
 {
 "title": "Persib Bandung waspadai BG Pathum United di 16 besar ACL 2 2027",
