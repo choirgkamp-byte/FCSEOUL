@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T19:54:50+09:00",
+"updated": "2026-12-23T20:51:21+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,42 @@
 ],
 "items": [
 {
+"title": "자기 칭찬은 쑥스럽고 선수 자랑은 신나는 김기동 감독…FC서울과 재계약 체결",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nWm1NczF0M2o4SWIyZHR6MEQzTlV5SGNGa1VnTkVCLVRGdzJUTnhYby0tY2RwRl9pcUJRUVJrekctOGtJbThKbkxYdlNidXpIUU1kWmM2eVVmcnQxVFdUN21qRQ?oc=5",
+"source": "MHN스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T20:42:47+09:00",
+"found": "2026-12-23T20:51:21+09:00"
+},
+{
+"title": "Profil Kiper Rp8,69 M Berlabel UCL Bidikan Persib Bandung: Pernah Cleansheet 14 Kali dari 29 Laga",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDAxcUozMHAtRWxjZllic3ZuZWVVR01nZUx0QW9TeFN1cWp5a1N4NmVJT0xwdkRBRHlLb2RzWWoxQy03c1I0YV93am1tZ19sc1hkaWZLc24zcTUzdUloRXJoQmJKZWFkZ09POGlhQlhNZ09FUzN6clZnU2g5WEZsc1hhRVJ0REZuTzl5dTBWWDhfRHBZcUI2OW9ncXVFMGI4UGFSYU51Nm1IN3BTTnlBX29TMXR0a1NxTExqeTJWcmhEdS15NFgtWVZ5R2lXZXFPRFVkbTdB?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-23T20:41:13+09:00",
+"found": "2026-12-23T20:51:21+09:00"
+},
+{
+"title": "‘우승 대업’ 이룬 FC서울, ‘김기동호’ 체제 더욱 확고히 한다",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeWNGSTVCTUFhb1lrOVNORGJNWXNkaU1Bc1NJZG9LUzdma1ZkTU9MdXZ6UVE5V3BLMjFlZ1pCR1k1ek5GbVBxNEFfQ3lmRERxWGwxMHdRSDl5Tk1Pd0lDQTN2by1qRnVYTXdCNF9Tcw?oc=5",
+"source": "www.stnsports.co.kr",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T20:31:59+09:00",
+"found": "2026-12-23T20:51:21+09:00"
+},
+{
+"title": "[오피셜] ‘10년 만의 우승’ FC 서울, 김기동 감독과 재계약, “새로운 왕조 건설 시작”",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YRmU1SlIyZ0dzc1FGMVhKa0lObVcwbUVybG41LTlTekxNNUVxT2FlT194Q21XdUx5Qk5SXzRsS0ZpaExWRVVQV29KRF8tZktnRGlfZEh0TVlQRkt6RnZMZ3VYWFFXN2F0OHBybk1R?oc=5",
+"source": "데일리25",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T20:09:27+09:00",
+"found": "2026-12-23T20:51:21+09:00"
+},
+{
 "title": "FC Seoul Re-signs Manager Kim Ki-dong After 10-Year Title",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlVlSmFmam1RbS1zRV9DV2JUZ3hfTENEU0NCLUo1ZlZxMUU1dXdtWjl2a2duSFhqMnJMdnpZMF8zd3JDa1hEc0NvU1pIVGsyMlFodWVINWc4TmsyaUxMNXhuU1VIZGtEb01RMnRuY2FCU2NVbklPNUU3VktMZWxWSEhFMlN3Zw?oc=5",
 "source": "조선일보",
@@ -51,6 +87,24 @@
 "lang": "en",
 "date": "2026-12-23T19:35:00+09:00",
 "found": "2026-12-23T19:54:50+09:00"
+},
+{
+"title": "\"FC서울 사랑하고 10년 있겠다고 했는데…\" 김기동이 직접 전한 크리스마스 선물, 서울의 봄은 계속된다",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6MWdGTTJSNzBybThtYng5Z0pxNzU3czdTU0JjV2FkOFh3cjhQclRYVVhOR1lUOWRqRjJqcmNVdElWWTJGNlhWcEZkU19OOEJjdjFWeUVn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T19:31:00+09:00",
+"found": "2026-12-23T20:51:21+09:00"
+},
+{
+"title": "FCソウル、10年ぶり優勝導いたキム・ギドン監督と再契約…春は続く",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53b3d2SVVvc2hqWVhiR2VGaHBUNG1nTTZ5T09UMDFQbmV4U3N0Tlo1Rk5hd1lkUlRUX1I0VHhCREZyWnhUVG96eTM4UzVraUdiVWJVOUhnakNPOUQ1eE54c0NnLWh3emR4WHl3c1VtcnVuNVhCWmR4N0NvOXdKaEU?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T19:30:00+09:00",
+"found": "2026-12-23T20:51:21+09:00"
 },
 {
 "title": "\"FC서울 사랑하고 10년 있겠다고 했는데...\" 김기동이 직접 전한 크리스마스 선물, 서울의 봄은 계속된다",
@@ -249,6 +303,15 @@
 "lang": "zh",
 "date": "2026-12-23T17:29:43+09:00",
 "found": "2026-12-23T19:54:50+09:00"
+},
+{
+"title": "【官方】FC首爾續約Kim Ki-dong 率隊睽違10年奪K聯賽1冠軍",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVFmSDJEaW5NMGtmcTJOZFhzOFpPRDlLQnVZQ2JyVzMtcGZiMk1RMXpfeUpKOUJfS0JOMWVYTFdsdTRPbU9jNlcxS3NMeXltZUMta2ljYTdUczdaMzdIVHlEWElLbWpHeXd0QVpZU3RiWGNleF9EZkg0dldmc3pjbw?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T17:28:52+09:00",
+"found": "2026-12-23T20:51:21+09:00"
 },
 {
 "title": "FC서울, 10년 만에 K리그1 우승 이끈 김기동 감독과 재계약 \"더 큰 책임감 갖고 도전\"",
@@ -717,6 +780,15 @@
 "lang": "zh",
 "date": "2026-12-23T10:13:03+09:00",
 "found": "2026-12-23T11:10:32+09:00"
+},
+{
+"title": "金基东成KFA奖男足首位两度最佳教练，寄语莫雷诺别在意周围目光",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fb01SbG9vZEU5Rno2NmduS3J1QkJRaDBHMjJvajE5RThmZGZoTXctRzFzZ1JLWGxMWTNUa0RZU2pqekZLUDJSNkhHazJuUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T09:47:00+09:00",
+"found": "2026-12-23T20:51:21+09:00"
 },
 {
 "title": "FC서울, 10년 만의 리그 우승 김기동 감독과 재계약",
@@ -5865,6 +5937,15 @@
 "lang": "id",
 "date": "2026-12-17T16:36:29+09:00",
 "found": "2026-12-17T17:07:32+09:00"
+},
+{
+"title": "Hasil Drawing 16 Besar ACL Two - Persib Bandung Bertemu BG Pathum United yang Diperkuat Chanathip Songkrasin",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2xZcU9Kb2c5aFdvdEN5T2VkNGppZVRnMEZtaGVHcUpERGdlTGI4THJrRVZzbHZMYVVWWWVrRl9WWFRxWjFpVy1SWXFPTU5JUjZISGhHM1p1ZmJod3ZNbEhQN2RaTDA1WEcwYUg3TDJkTDNDeGJzb193aWZkRHhLQ0lpZDdUbEVCSnJVVkJjOFFSaWxCUkMteGt5UGxKSXYwb18yc1ozbmswaDVLR0FCenVNdlRXcWpZNTZtYWJSOFhmNFhzbFNDdzQ0NmlBN1RlSTI4OE0zYTFvMkZGd1dvbdIB5gFBVV95cUxOT0VqUFFwa3EwdjEwdWpjM0xwNFRsN2hhNktibTBMUGkwQWQxMlhfNUw1UEUtUGVjbTVSNkZaZnB3SUxXSURDelZOMEdDTHJseWZTQ1d0LVA3YUdxbm11dmxsWDFpYVE1OVU3Qm16SFJjTVVpejAtRUFqM185b3FIcGNjOEpLOExZV01IUmc4RC1mbXlfcmQ0VDJnOWN4QmFrQkhrUnFBaXdBR29aY1NVc3dJMzJiXzlWc2tjSjhsYnQ3Rl8zRlRGaGl0cm9mbGFZX29ZUl9LcU1UMVRpWjloSDdObUlUQQ?oc=5",
+"source": "Bolasport.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-17T16:33:00+09:00",
+"found": "2026-12-23T20:51:21+09:00"
 },
 {
 "title": "Hasil Drawing ACL Two: Persib Bandung vs BG Pathum United, Lawan Thailand Lagi di 16 Besar",
