@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T20:51:21+09:00",
+"updated": "2026-12-23T22:06:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "10년 만에 정상 오른 FC서울, 김기동 감독과 재계약…왕조 건설 시동",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHlWSVR5WUkwN1ZndTNwQkhMckl2YmpJRmo0MUJacTF2RmVLQTNwNllXcjluYkNva1FSUE96ZGxlcFEwRUpoeWM4MnlIMjM1VG5JQ3lqVnlwa0w5SWZJM1dpcUVaZHRPT19tRWNfX0xqN1kwaE9PdWV6d3N6SzIzNjliQllGRzZUeGZ0bmt0d3pFU0V2ZXhKTGhMYmJlYnBUMXBCOW5FdkdQZmlmV1JpLVRuV2JScUNFWDNWNDVOWThlUXZRS0VQQ3YtZGhfbTZJRlRtRmxUZ29JVXpUaFNzdDFBOXA0Zi1IbmdLeVRB?oc=5",
+"source": "데일리안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T21:48:00+09:00",
+"found": "2026-12-23T22:06:56+09:00"
+},
+{
+"title": "Manager Kim Gi-dong, Who Led FC Seoul to Championship, Renews Contract",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4ZjItRU9pekdnVUhwcFJMdVphczNQRkh0enpvUFZ1RTlKNTZPZmlpMnd0UFk1ZDF6dGRHUlQzQkhiNlVkcEpOckxucmpKOXQ0bHJFNXgzUDY5TFEzVWF6alpvZW5oVXZ1TElOTnhn0gFmQVVfeXFMT0dMaXVQUmNpZW9zYnkwX2tmV3QxbnN1MGpreHVqSy1zQ25PNkVKcjFWUVAySFRTNnFVV0FNY3h5emJHbDVjZkRRWmtmWWlPSHRtLU4zaUprenlUMmxiVTFmOWU1SlZB?oc=5",
+"source": "SBS 뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T21:09:37+09:00",
+"found": "2026-12-23T22:06:56+09:00"
+},
 {
 "title": "자기 칭찬은 쑥스럽고 선수 자랑은 신나는 김기동 감독…FC서울과 재계약 체결",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nWm1NczF0M2o4SWIyZHR6MEQzTlV5SGNGa1VnTkVCLVRGdzJUTnhYby0tY2RwRl9pcUJRUVJrekctOGtJbThKbkxYdlNidXpIUU1kWmM2eVVmcnQxVFdUN21qRQ?oc=5",
@@ -168,6 +186,15 @@
 "lang": "ko",
 "date": "2026-12-23T18:21:11+09:00",
 "found": "2026-12-23T18:57:03+09:00"
+},
+{
+"title": "官方：FC首尔与主帅金基东续约，此前时隔10年问鼎K联赛",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hZ2dCLU9pSDlxbHdKUGV1WDVCbGVGbEQ2QVFFdm5vT1hvbUhjcFNpYnhDaGI5c0VLV3UyODBxQUF6Ul9aaVZOQkJrM3ZGT3hfeGM5Zmp3Q19SUEpQZzBmRA?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T18:20:09+09:00",
+"found": "2026-12-23T22:06:56+09:00"
 },
 {
 "title": "[공식발표] FC서울, 크리스마스 앞두고 김기동 감독과 재계약…`더 큰 꿈 함께한다`",
@@ -665,6 +692,15 @@
 "found": "2026-12-23T13:59:18+09:00"
 },
 {
+"title": "FC서울, '10년만의 우승' 김기동 감독과 재계약",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bc770a90343e58d7d43c7d260922b&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585%25EA%25B3%25BC-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD%2far-AA2kcCY1&c=14796824288874067787&mkt=en-us",
+"source": "세계일보 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T13:09:46+09:00",
+"found": "2026-12-23T22:06:56+09:00"
+},
+{
 "title": "FC Seoul Manager Kim Ki-dong Addresses Contract Talks",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1pvaTJQNk1LXzlUTERiUGtGX2ppaG1hZVZrM21SeGsyXzBtakVwVUZyOHRJTHZ4RUZXU0dudmh5Q0pOUjFrbXh1NDB0OUZEcHdZVUFBQ0tzT2h6OFJ6QndpQzYtc2xSV2tWWmpBU2hHeHFnRnNvMl9CRy1ENWU4LURoZlZJQQ?oc=5",
 "source": "조선일보",
@@ -834,6 +870,15 @@
 "lang": "id",
 "date": "2026-12-23T07:00:00+09:00",
 "found": "2026-12-23T19:54:50+09:00"
+},
+{
+"title": "Kim Ki-dong renews FC Seoul contract after ending club's title drought",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bc770a10a435cb1898a2921b724e7&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-sports%2f2026%2f12%2f23%2f6UTOWH7JEBARDPGGPG4F43WHVM%2f&c=6052179609070642771&mkt=en-us",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T06:35:00+09:00",
+"found": "2026-12-23T22:06:56+09:00"
 },
 {
 "title": "\"FC서울 사랑하고 10년 있겠다고 했는데...\" 김기동이 직접 전한 크리스마스 선물, 서울의 봄은 계속된다",
