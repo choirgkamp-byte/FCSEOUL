@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T16:16:19+09:00",
+"updated": "2026-12-23T17:22:25+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,240 @@
 }
 ],
 "items": [
+{
+"title": "AFC Şampiyonlar Ligi 2: Resmi: FC Seoul, şampiyon teknik direktör Kim Gi-Dong'un sözleşmesini uzattı",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vUE00OFRiMFhFeENlNXYzSC1rRkNQU2E4YnRBYjNxQzd0dnhCMWNHZlFkVVo5SVNQRDctdkhiTnZsUXhXNDNaeUk2UkJMVGlYMXY1ZXMzaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-23T17:19:06+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "K League 1 champions FC Seoul reward head coach Kim Gi-dong with new contract",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3YnpkbG1uWEpiMXFmODNZbkNnQzBGTkZLbDNSODdaSFFIZ0hFMjlyR2RrSWdoYWpQWXE3U2Z0VnRCRk1XV0xkUjR6U29DRGZBZUxHcDhnR21LQQ?oc=5",
+"source": "Yonhap News Agency",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T17:19:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "10년 만에 우승컵 안긴 김기동, FC서울과 재계약…단 첫 2연패 도전",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGZleDBKWm9teVdzaE52UUxQT1hmbm41Z3BhZHpiWnZRYWh1aFBMeWJ0Vk1DcndTdk91WlpWNW1jSHN1Q1BkT2N2aWVHSG01dTB3a0h2U3hzeGpwcFlaSlhhR3JTR09GSG9oUklHTVhDa1VybDduSEFEQTBOYzJWdA?oc=5",
+"source": "이데일리",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:18:50+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC Seoul Renews Contract With Manager Kim Gi-dong After 10-Year League Title Win",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMW5NaXZzT3NzS0dxM3lOcHNsVGJYaVB0dHk5QWFTQldmZFRyZFJjYm9RanJJdmlpUlhrNFk5THhVR2NqbE1pVzFvRlFXa00zWktfN0o1MDctXzF5bXhncFZyTFNNc19lblg2bmp3?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T17:15:13+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[Official] FC Seoul Re-Signs Coach Kim Gi-dong After First K League 1 Title in 10 Years",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cS1VazY1VG00U1BscjBJQWx5T19SRFBSZ2daYUFYaURRUWtjN3dqdjNNWmhiaDRjUE9qYUpQcm43clJ6NS1oNkFPcmdzb2ItOUVidUtnWXR0cjVES0ZOdm9nVlBDWmdXMjhyeFAtal84OHNuVlFhejBn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T17:12:58+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC서울, 10년 만의 리그 우승 지휘한 김기동 감독과 재계약",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWVVhU2gwNzJLSl83Y2paV2h5VFYybGhHT2t4WEdVWUI4WmxSZ2RGQTJwT0pXWFRCaTI2WUlZd0FkS21VQjBuZU83cG93UEZIRHYwQV83dUFQb0HSAWBBVV95cUxQRWc1UHl6eWdEWEVFdzVHTERRNjNrbU5XU0Z6dnZCeE4yWl9sa09oQkdncWU1a1hGNktEMklrZHQzYTNOemc5akxRZ0JTX2d2aW1mbEoxZ0VNeW9hamdCS0M?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:05:27+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "【公式発表】FCソウル、10年ぶりKリーグ1制覇のキム・ギドン監督と再契約",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00MEExcDYyMXRSbUZRMVZSRW03Zjl0cTc4VFd3TlR1UExDSmhsekpMNW5IRlBjdDVhQVFDZy12d1pGN1RSSXp4Ulhla0F4aF9Oek5ZcWxtYzhCVjZ0VE01RmlPTXZLbVZfQ3g4bGFJell1dV9mZTlGLWJB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T17:03:11+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "‘10년 만에 정상 탈환’ FC서울, 김기동 감독과 재계약…‘왕조 건설’ 시동",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WVGtCclJMVTVqWVVjS3gwbWN2bS0tZVlyX1d6TG5IeVFNUGwteS1jY1dfR1htREItQm1EY1I3YTJNNy1xQ1RFdzBuMGc3M3pGRGZ2UUln?oc=5",
+"source": "중앙일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:00:25+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC서울 우승 이끈 김기동 감독과 계약…포항은 네달란드 출신 멜빈 불 영입",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4S2hNWmRCaWh1emNSdDdsY1MxVVdtcGR4ZXlCejFFeFplOUJxRnFiTXh4NzZLRXZadzR2TkFXNUI1Qk9NMVBXaTVRODRRZ1ZjMjdrR2NRbXo1NUIzRE1yQnBfVXM?oc=5",
+"source": "한겨레",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:58:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "‘FC서울을 더욱 위대하게’…김기동 감독 서울과 재계약",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZ2tNbHZoRDgyeVhQQUotMGw1c05vb1FqYmtSeFNBYlo5WWJMenFVWUEyRThGMGhUNWdzWGNBSlRLUVJMaHVpVngtbTFPeTUyU2dXbWxVS25rQU5yZmJuWHRTU0ctNU5ZZ1NnRWY2YmU0WjF6WHc?oc=5",
+"source": "서울신문",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:55:26+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "'First Title in 10 Years' FC Seoul Re-Signs Coach Kim Ki-dong: 'Will Put Down Firm Roots'",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qV2VxSTlpd3pqWTkxRnZmTDZUN1pOX2dkT0NQb1phWDFremVnRDE3X0J4dVo0YzRaa0Z2anJMaHd2dEI3YlA3Y19lRmZJM2tTMEg0?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T16:52:45+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] “어렵게 피워낸 꽃이 한 계절에 그치지 않도록…” FC서울, ‘10년 만의 우승’ 김기동 감독과 재계약 체결! → 세부 조건은 상호 합의하에 비공개",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HVWxHVjJYd1lPSk44LVVLdm4xMWMzcklQZy1mZkN4cFhmdFlHRDZvcGhZUHhMSjg2SlBJbFYyTGVzN0xiZ096REYtbFBkZm10dDRSN2ttY041MGUwOVo3WmVnbjV0YndqUkg2T3pR?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:49:34+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC Seoul Extends Coach Kim Ki-dong's Contract to Build Seoul Dynasty",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3l4akp2NXhCUzJNa3lDMjU0UDBnd1dwWTB1Y0ZOaTFTeFdtaW5FaFdJRk8xU3RlRGFFVFBPWUxLdXJlY292N0pBbFZHdG5BNU9vOXE0SFlEZDRvdlpBOGRjdTBkSi1aRU90S2NxUEpBOEtDYXdCaFVtTHozY3Q5bUhnaVhyUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T16:47:46+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "‘10년 무관 깬 명장’ 김기동, FC서울 지휘봉 계속 잡는다…크리스마스 재계약 선물",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kRDBhQndKc2VrM1VQY05OQUtFVWVrdGZjNGhqQnlRQXVDZmJjdHdQMjNXQVg2MGw1cDhCMVZkOVhPdU5UZ25DZUJUdkEtM0dKOEV2NHVranJLclVnVDZoZ2xwaWJEWW1DbjBkY0E4aEfSAXRBVV95cUxNZDBnV3YxTWFKc19tZkxBazd2X2lyLVNCbHI2RXFNY0pvOFpCOWZadDk5M3ZmWGstYTVIM21XejByUGQ2dFprNlMtTFdRUzFCZkxYcjRjZFBTSjczNEhiRWZiREVtNWpUbEtjNjVjN180ODVOWA?oc=5",
+"source": "스포츠한국",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:47:06+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "'10년 만의 우승' FC서울, 김기동 감독과 재계약 \"단단한 뿌리 내릴 것\"",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zYmZHQ0RRMkVtSWVvbjAweVRxS1JkdE9FR09wMC12Y29hNmtIdFpIT0Y1aFdQc3VQd1doOHVFZUlCVlg3eTJmVjBIVHVmMWYzOWF3Zw?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:47:04+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "새로운 왕조 구축을 꿈꾸는 FC서울, 김기동 감독과 재계약…“어렵게 피어난 꽃을 더 단단한 나무로 성장시킬 때”",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93djhfSDlYNHVVSXBaczRaQi1IcGxYY1ljSXNmQmhuVU5VeXJQUlNRbWtpYjJ0UEhWZ2tGN0RNOENKV09UVTN6QlNocXVOdHpHX3dRMVZwNTViak41WDBmNVJ0QzdsUWFuUFdhek5lTE9rZw?oc=5",
+"source": "스포츠동아",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:46:53+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "首尔官方：与率队时隔10年夺冠的主帅金基东完成续约",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkSjc0MVVsLTZSRXJOaWx2RmlqYjhjYURFQWNYOHpMNC1aWWlWMFJFOV9sWkRQdXNrR3VoU3dHZ0gwZ3FYYlA1UjRxVmVKU29VQWh3OG0xYw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T16:46:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC Seoul renews Kim Gi-dong’s contract and targets a K League dynasty",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUURVSjVUd090cVdxQ2tPNDdYN0dmSDMwZG5yQlhLWFk3cVdxRXR5OXgxMXdLQWlTMENfRnVySUFSZ0E3dVpoQk5pTXRzc1JuT09zYUZGMnppdWtQNkR3T3M1S1h2cnhpd0VQczRhMnl0YUViNXh1aUJRcmxBbkHSAZMBQVVfeXFMUE5iN3dDRUQ5RXk2MnNkVFNUXzZVMDlTbUJmNzRfYldwRGxmM2ZxWjN1OWd3UXdIX0tObEFCSzRCdVBMMmlMUE9ORkJyQ3E2bXJqdXZmNTBpQlh3SGsydmwxYklTOE1kZC1RWDRseWhaWERYTkVfSjVMSkNrVkJUQzVILTE4YkQ3QlpSU3p1M0JMcVRn?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T16:42:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] FC서울, 10년 만애 우승 이끈 김기동 감독과 재계약",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MNUd5UVhKUng0UHdPZllrVmVjQS1KeVlRa3o1ZWVqT1NWSktiaGdsUUxoNVJ0SVp6OVVFYjJEWFF5cnVCc3FEMWYxOVV6VS1fS0ZWM19rU2dKSjloQnhOX3BzR1FWVTBBQm9rZnVmTQ?oc=5",
+"source": "스포르티보 미디어",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:39:15+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] FC서울, ‘10년 만의 우승’ 이끈 김기동 감독과 동행 계속 “더 단단한 뿌리 내려 큰 나무로”",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidnNmNldOaUdxY0VVSUdYa1A1NWJ5TjlSNkVhZ1l2TktaM2JkM1RYYTlpazR3d1dza3lWZlU1UklHemRNQW0yMjU2bkowc18wY2RZeUVFVUFUMzQ3cFHSAWNBVV95cUxPOXp1c3R2eVFvMkZvcGtrakZjdkVVSEhkTXJBSW9hWm5jVy1RMllLNEIxS0ZYRFk2NUpNcUZoZEh6MHpUOHJqdDFkMVNVVTh4OHA5d0Z1Si1BbTJDVU9iMHVlVU0?oc=5",
+"source": "스포츠경향",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:39:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC서울, 김기동 감독과 재계약…“단단한 뿌리 내리고 더 큰 나무로 성장시켜야 할 때”",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GTUgySWU1Z0pYMVZjMkUwWFgxVDBIYXNISlRGYzByT0ZOanZ3S0loU0I2T2FFZWVnYzR6NTE4VWJyLUJ1N3p2XzRoT01YNlQ1MGprTl9Odi0yMVhHTFVwTEJ3?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:34:49+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[공식발표] '10년 만의 우승은 시작일 뿐' FC서울, 김기동 감독 재계약 전격 발표! 이제는 '서울 왕조' 건설 나선다",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZVpjTm5USy1Vei1Zbm1xNEFITXN6ZDZLX21EaGJpSFZ6aExoZkFXTzRhVVRQTEg5akJWVC1DTXVIbGEtMThaNUMwM0t2cUJZd2oyRw?oc=5",
+"source": "OSEN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:33:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "10年ぶり優勝は始まり…FCソウル、キム・ギドン監督と再契約し「王朝」構築へ",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hRi1pMnlFdXVPWWthcTQzS0VPS2YyOFBuWlZGQnR5MGcxa0I4WW55OTRkQ3lpaWNuX3hTWDczTzI5M0lKUDZEalFRZUsyb3BUZDdEdHlTYTBTVHJqOWZObmhIN2FRZERpRTBBbkFBMEJxTDNrcnB3U0F3ZUtSQjg?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T16:33:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜]드디어 '공식발표' 떴다! 김기동 감독, FC서울과 재계약 \"더 큰 꿈 그려나갈 수 있다는 확신…자부심을 느낄 수 있도록 하겠다\"",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14ZGVVMTVVakI4MWh3cy02andvdFZiRWFsQ3VPNUF6bVBud3FpaEVhMlJwb0hpaGJvNWdtS0VDQVhncFhFWk9qdHdoaVNGOXJCa1FFMjNWRnlqV0NMblFQVmhIQU55NnVhZmVUX180V2xYaEhnLUtjSXJsc1FDZw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:32:34+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] 김기동 감독, FC서울과 재계약 완료...서울 왕조 이끈다",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zejJfTlNIRXAwOGZxTnNnWkp2RE5LSTB5a0pJZzN6V1FUVWVQZFk0OW9BMlotYlJYWGxiUW5WbzhMdDE5VXZteC00WHdBSmpqakhGUjQxUUMxTkhJbE9SYUZvdGhVbVBPcFhyWEpsYXlpOWhQ?oc=5",
+"source": "인터풋볼",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:31:55+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[속보]FC서울, 김기동 감독과 전격 연장 계약! 오늘(23일) 최종 합의+사인…“새 왕조 건설 더 큰 꿈 공유할 것”",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Zy1YcFh0Q2VEUE1vU0hST2lVSklEaUN4Z2pxUUNVb1JMN1BZd0lfX3lxNHpOV0NQRGpMZ3dfeHJoaHh0QjRiRVpBTjB2X0VtYTFGMWtSNEw?oc=5",
+"source": "스포츠서울",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:31:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
 {
 "title": "FC首爾Son Jeong-beom包辦雙料新人獎 成隊史首位KFA得主",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUJzcjJ5QlJfSUpxUzdaSHRXMUM4S0JHNW1ZU3ItQjRyRmFtMWg2a0s0NlJZYVhzak5nQkVoaTlSemkzOV9pV3o2OGdNWXhieU1JQzdMQl9GSE5jWVN4cjdGMVFxbTZxMGZ6T19TLTdVaU4xVGhHVExRYmlSNFY3Rg?oc=5",
@@ -206,6 +440,24 @@
 "found": "2026-12-23T11:10:32+09:00"
 },
 {
+"title": "‘10년 만에 정상 탈환’ FC서울, 김기동 감독과 재계약…‘왕조 건설’ 시동",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84c00bb14454a36b390c7a228efd&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f10%25EB%2585%2584-%25EB%25A7%258C%25EC%2597%2590-%25EC%25A0%2595%25EC%2583%2581-%25ED%2583%2588%25ED%2599%2598-fc%25EC%2584%259C%25EC%259A%25B8-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585%25EA%25B3%25BC-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EC%2599%2595%25EC%25A1%25B0-%25EA%25B1%25B4%25EC%2584%25A4-%25EC%258B%259C%25EB%258F%2599%2far-AA2kayNo&c=10101599393605908944&mkt=en-us",
+"source": "중앙일보 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T09:00:25+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[속보] FC서울, 김기동 감독과 전격 연장 계약! 오늘(23일) 최종 합의+사인… 새 왕조 건설 더 큰 꿈 공유할 것",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84c00bb14454a36b390c7a228efd&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f%25EC%2586%258D%25EB%25B3%25B4-fc%25EC%2584%259C%25EC%259A%25B8-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585%25EA%25B3%25BC-%25EC%25A0%2584%25EA%25B2%25A9-%25EC%2597%25B0%25EC%259E%25A5-%25EA%25B3%2584%25EC%2595%25BD-%25EC%2598%25A4%25EB%258A%259823%25EC%259D%25BC-%25EC%25B5%259C%25EC%25A2%2585-%25ED%2595%25A9%25EC%259D%2598-%25EC%2582%25AC%25EC%259D%25B8-%25EC%2583%2588-%25EC%2599%2595%25EC%25A1%25B0-%25EA%25B1%25B4%25EC%2584%25A4-%25EB%258D%2594-%25ED%2581%25B0-%25EA%25BF%2588-%25EA%25B3%25B5%25EC%259C%25A0%25ED%2595%25A0-%25EA%25B2%2583%2far-AA2kbkzJ&c=457973343823522827&mkt=en-us",
+"source": "스포츠서울 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T08:31:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
 "title": "'FC서울과 재계약' 김기동 감독이 던진 힌트…\"계속 좁혀가는 중, 곧 어떤 결말이 나올 것\" [현장인터뷰]",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4c0VqQWI5SVlpNWUwTjZsMi1icUF6SVR3ZHNYYUNEZEVERDBfSkZrWXBmZFJzeVhFekZ2TDBKTGVxSno2bE1CUGNOcFR4RUpxWVc1d09kQXFzTW5JVzhWTHkzSlVDcHVfMk1oQTZiZVQ0eGdXWk5DRg?oc=5",
 "source": "네이트",
@@ -339,6 +591,24 @@
 "lang": "ko",
 "date": "2026-12-23T04:01:00+09:00",
 "found": "2026-12-23T04:56:00+09:00"
+},
+{
+"title": "'10년 만의 우승' FC서울, 김기동 감독과 재계약 \"단단한 뿌리 내릴 것\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84c00bb14454a36b390c7a228efd&url=https%3a%2f%2fwww.fnnews.com%2fnews%2f202612231647253389&c=3274967780701103950&mkt=en-us",
+"source": "파이낸셜뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T03:47:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC Seoul re-signs Kim Gi-dong after ending 10-year title drought",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84c021214a5b8d8d0de51d2a4b56&url=https%3a%2f%2fbiz.chosun.com%2fen%2fen-sports%2f2026%2f12%2f23%2fBCUMSIOK7FCDDG4PREBNYRC66U%2f&c=5493933740966178387&mkt=en-us",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T03:42:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
 },
 {
 "title": "'FC서울과 재계약' 김기동 감독이 던진 힌트…\"계속 좁혀가는 중, 곧 어떤 결말이 나올 것\" [현장인터뷰]",
@@ -998,6 +1268,15 @@
 "found": "2026-12-22T16:15:58+09:00"
 },
 {
+"title": "孫正范、南承恩當選2026年韓國足協最佳年輕球員",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aG9uaU40cHVMUW5LemZINUdzRnNHLTRiU0p2Q0lwdFB6Wm8xR1IxQ0VIMlVCT19ObUxyUjZjMnNYc0YwU1F4MlBvcmpNOERaOWJ2QzNTaERBTlU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T15:47:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
 "title": "孙正范、南承恩当选2026年韩国足协最佳年轻球员",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GQWJ1QmRjVFhicTRCSGcwQnJmeDBMRUtMbUlRczZHOE1hNlZvOGRMeWFJekhQb21UUTVRS1hma2h5RXpDZmtFOHVXVzFvUGtGSjZ2Z1NJUQ?oc=5",
 "source": "懂球帝",
@@ -1439,6 +1718,15 @@
 "found": "2026-12-22T12:57:17+09:00"
 },
 {
+"title": "Jupiler Pro League: HLN: Brügge-Trainer wollte Sadibou Sané vor Verpflichtung von Han-beom Lee",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3aWRpcWhjSTQwU0VkVnExTkd0bUtHbTk5eXJwb1VWeTg1TWZLMFBsa2hHTXppbWRCdjN4SkhLUHhOUlhuYy1oYmZ1TWRYMXpwOV9nNUc1SQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-22T11:48:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
+},
+{
 "title": "‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91RFFaQTZ0QkdDV3h0X2xfV1V0cEN3aU1WcnNmeFV2ekxVSi1JcTFrbGpPbzBUb3RRUXotSWxfZ0pDdDMyNUhRWVFBRkJNQnZ1bWpqemxvUW8wV0E?oc=5",
 "source": "경기일보",
@@ -1554,6 +1842,15 @@
 "lang": "en",
 "date": "2026-12-22T08:06:00+09:00",
 "found": "2026-12-22T22:06:20+09:00"
+},
+{
+"title": "FC서울 정하원, 덴마크 명문 미트윌란 이적 합의",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeGZPRVpmTkg3VmUzZ2NGSV9BcnUyQjA1d0pqUkdqclNaY19zTnd4cGZMU3dOVzdObE5oZUo2bHJ5akJIbnBkWXY3b3JoTjR0UV90WFdlTlpqYWwxeUNQRjB5QWV5NzRFWlNDU0ZNcXJ3eFdIV2ZyTVUtNnVvVDkyTTdYNlM3bHZDY3BnUHNWOFMzVkU0YVRvWkhOazBqODNHVWNzWmVkUU51VDI2V1BoTHFyY0lScFVCdTByaTRkZHdldVpqRUV4VzJxYU5mdmNMN3JKV1N1cTlzWG5ScnUwdEg3WWhNTWNHckJvNHhQaWZlc3FSMGN3Smp1ZkstbUFtbkZQUDJHcEJlakhMWlE?oc=5",
+"source": "데일리안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T07:53:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
 },
 {
 "title": "[한번에쓱] 모레노 축하받는 'KFA어워즈 올해의 영플레이어상 수상한' FC서울 손정범",
@@ -3939,6 +4236,15 @@
 "lang": "th",
 "date": "2026-12-18T13:04:54+09:00",
 "found": "2026-12-18T13:55:50+09:00"
+},
+{
+"title": "Hasil Undian 16 Besar ACL 2: Persib Bandung Jumpa BG Pathum",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbS0ydDJvbWkySVpQMWJSaTVfcWpJaW9ueDZnQnlSYWFBLU5yR3dTQXFITl91OVpIdHZqNHIzQVo3bzVmaTdmS25EVE5DcGVLR2E2em1QTmNtUTZ3WFN5c2RUNVY0R09icUM3TlZzUkh3dGdaQ3JCd1lCRDdNemhvX081bnplN1d4LTdjMW94Rm1SOHdYTkxrSjVpMTfSAaIBQVVfeXFMTmQtV3Mwb3FicTNGVzlRbk5xZm5URlYwVVJGSlhicEh4aDRLbGJsYTRKa1Y1UjRDd3Zyak5KQktPSjI0SU5TY1JTUVJEbmpma2p4Qm9URndoZjBqNU1IQS1LZWJaTVBXa2cwSjAzNl9sSEtPQlpGVExVZHBIOVVqd2xsVUJRRUFVVjd1Y21TOUpBZV9lcG5SU2pXRUppdndXdDdR?oc=5",
+"source": "Kompas.tv",
+"type": "news",
+"lang": "id",
+"date": "2026-12-18T12:30:00+09:00",
+"found": "2026-12-23T17:22:25+09:00"
 },
 {
 "title": "Persib Jumpa BG Pathum di 16 Besar ACL 2, FC Seoul dan Lion City Sailors Menanti di Semifinal - disway.id",
