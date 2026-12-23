@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T13:59:18+09:00",
+"updated": "2026-12-23T14:56:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "FC首爾Son Jeong-beom包辦雙料新人獎 成隊史首位KFA得主",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUJzcjJ5QlJfSUpxUzdaSHRXMUM4S0JHNW1ZU3ItQjRyRmFtMWg2a0s0NlJZYVhzak5nQkVoaTlSemkzOV9pV3o2OGdNWXhieU1JQzdMQl9GSE5jWVN4cjdGMVFxbTZxMGZ6T19TLTdVaU4xVGhHVExRYmlSNFY3Rg?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T14:35:52+09:00",
+"found": "2026-12-23T14:56:13+09:00"
+},
+{
+"title": "“像民赫前辈那样……”曾梦想如此的17岁少年，两年后追随了杨民赫的脚步→独揽韩国足球“最亮新星”",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lX19KazZaS3U2N0RiemhiS2VCR3RrMEdFRXZET05iSWxNVGVIN1FQbU93NW1Yejk1M2s2U1V3Ty1ScHpSbmlpdmhWM3Nmb3liVTM2RjdkS2NHd2YxOThrSW9tNzZYU1pCUVV0a2xWUVBnNk5IanVkaEpn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T14:33:40+09:00",
+"found": "2026-12-23T14:56:13+09:00"
+},
+{
+"title": "FC Seoul's Son Jeong-beom Becomes Club's First KFA Young Player",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FZU9rcDQ0M01lT3I2Ul9nUi1Jbk1XQkNwa2c0aUJ0dllQMFJJNFE4ZFNRSTJfdVk1TU9OOE9zUGFrcWhoWDVXSGl5M0FDWnZUXzZkQms5Y2dWOFd5X19nTkYzR19qQ0NZdEtoSEd1c3RuUjRqb0pGYXVn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T14:15:14+09:00",
+"found": "2026-12-23T14:56:13+09:00"
+},
+{
+"title": "FCソウルのソン・ジョンボム、KFA新人賞を初受賞 Kリーグ1と2冠",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03RDcweE5QaENZWklBX3FocEZUbVJWdm00Ql9xUWdlU1lfWVZfTk8td1NlUkhCUXh3SWhGR3VPbFFPWWlta0lSZFFzb2c0Si1WUWxad2djdHh4WWctamlmQWJMQzREUGtIUDAwb2xYQ29WMmgtcTRxSFB3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T14:09:36+09:00",
+"found": "2026-12-23T14:56:13+09:00"
+},
 {
 "title": "大韓体育会、スポーツ公正委員会の実務書を配布 約120人が説明会に出席",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haGkzMFVQakVXRC0zb3VNTnR0d0dYd0o4UUVLdnRWZE5Gc1pvbTJOWFF0aDdQazNJSGdFelhQVHF3Z1FXLVp3S2Q0YzBpSWZiVXVSZFB0d2hhT0Zvd1EtZ09wTnprRDVIc3lwTEVaLVBXMERGc1l6Sk9R?oc=5",
