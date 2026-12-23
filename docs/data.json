@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-23T08:44:30+09:00",
+"updated": "2026-12-23T10:13:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -474,6 +474,15 @@
 "lang": "ko",
 "date": "2026-12-22T16:30:22+09:00",
 "found": "2026-12-22T17:20:24+09:00"
+},
+{
+"title": "Kim Ki-dong, Who Won the Title Despite Criticism, Advises Moreno: 'Play the Soccer You Want'",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b2038e07345bcba194ec5cbefb4f1&url=https%3a%2f%2fwww.news1.kr%2fen%2fsports%2f1000023446&c=8297300103448670189&mkt=en-us",
+"source": "News1",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T16:30:00+09:00",
+"found": "2026-12-23T10:13:28+09:00"
 },
 {
 "title": "“정말 2026년을 보내고 싶지 않다” 김기동이 붙잡고 싶은 건 2026년, 서울이 붙잡고 싶은 건 김기동",
@@ -1068,6 +1077,15 @@
 "lang": "ru",
 "date": "2026-12-22T14:46:52+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "【图片】“与金基东教练的亲切握手”莫雷诺足球代表队主教练",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xT3lLaXBaMGRJYkFJNjRNZGRSdXpNZ0l4LTV5MHo5YmdYblkzZmZOczhhYXhSS0dtQlJKbGJQZlVvZF9Kb1dkREoyajBudVJFOXVOVkc1VjRtRTQwM0JtS2UwenIxTEwxNlVCbkVvSUtkY0R0SGVHYlhR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T14:46:42+09:00",
+"found": "2026-12-23T10:13:28+09:00"
 },
 {
 "title": "【組圖】Moreno與FC首爾總教練Kim Ki-dong在KFA Awards親切握手",
@@ -1754,6 +1772,15 @@
 "found": "2026-12-21T23:12:22+09:00"
 },
 {
+"title": "BRI Super League: Marko Dugandzic Klaim Adaptasinya di Bali United Lancar, Sebut Kualitas Liga Makin Meningkat",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFBJdl9xS2h5dzNxTDRIOWY0ZVh0N1lNcUhOSWhVbnZpY25scWlQRlBIUjU0Q3NYa0kyNG5zeURiWmRQdlFiWkE3bGhZeC1kUGhrbG5kdGVTRDYwTHRVdGRhYjRwT2dCbndEQ1RkN2F1VnhuN3NYSHV5NUhINWI1Q0NoOFQtcGJqNlowbjcxeUhZcHpFNnBDdjJfRkVEVV96Tm5Eak1fMDRYU0RZTHdOZDRIRHJMbHAtMVBEQ3NsWHNNeVhOVGlCMXJQYkRKMWlEb0JhMnlUcWgyNllnbXdPbDdrRjZkbzjSAdgBQVVfeXFMTjM3OENPUlhoeTRMRFYydDBiOV9GaE9uek1ickVaT1VIdkZlcnl0YU0xRFJNZmhxd1pETzdWWmpWcHN4WnBNN0M3aGVlRWtRYjlRRWJiY2s3TTFhWjRYV0I4MmIzTFRSaFk0VXNtNG5yZmJNcW5TSHJWVGZ1czNjZVhlal9TUDhoc2lmdGx1ejNuczhYajJLS3pOT0ZTam0yRXR4TjJJeG9vYWJqNUp0NmY3M0tlV2tDYXlOaVVXV1llR3RSYno2N0M0ek9uMkpQS3JhWEZhQ01t?oc=5",
+"source": "Bola.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-21T21:30:24+09:00",
+"found": "2026-12-23T10:13:28+09:00"
+},
+{
 "title": "FC Seoul 3 - 7 FC Barcelona (31/7): Resumen del juego",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFdOdUVuTEc2bXRNWHUwMEg2VG5XR2ttSW43b3JVcEVhMzEwMmxjMnhZQ3hPbW81Wm9lV0dwNFdYUTRYWExRZE95czlXWmg5NG5OenJnVHJyRmlaNUtyNDBGT1hYZXdUTV8tdVdXdjNzcGxTV1pmemJCUjI0Ry1jOU5YYU1mem10clo2WV9QTVVmOWVwUElVdE9JSlMyMU0?oc=5",
 "source": "365Scores",
@@ -2400,6 +2427,15 @@
 "lang": "id",
 "date": "2026-12-20T20:30:00+09:00",
 "found": "2026-12-22T19:54:27+09:00"
+},
+{
+"title": "Fulltime! Persib Berhasil Comeback 3-6 di Kanjuruhan, Cek Hasil Pertandingan Lengkap",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObnBWRGMzTE9HTVZDOW9pOEEwVElUaHlOX1ZCSmczUmdrNnk1emk5LXFydzc4UGROU3JOV2UxUEdua2lON1JSdldkTXZJMV9Yak9UODVYdV80Y0ZhN2VqRThSSjNmSFlVa3VQdnZoTnpZSVhhZkNtRW5ETUlHZWpFcWp4b3l3SXZEdzFSME1HV3ZHeXJuLTBEMzBxNTlySWdIYWVxS3BUTVp4TmpwTy1PMURhZmNvRm1uc2ZxQVBNaS02UHJQVVVnMGZ1c3I2bHBZYXlJZGp3am1lV0pKWXc?oc=5",
+"source": "Radio PRFM",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T19:38:58+09:00",
+"found": "2026-12-23T10:13:28+09:00"
 },
 {
 "title": "Estadísticas AFC Champions League Two 2027",
@@ -21081,6 +21117,15 @@
 "lang": "en",
 "date": "2026-11-29T00:10:00+09:00",
 "found": "2026-12-12T02:43:25+09:00"
+},
+{
+"title": "\"아무리 이해하려 해도 안 되는 게 있더라\" MZ세대 후배들에게 다가가려 게임까지...FC서울 10년 만의 우승 뒤엔 김진수의 노력이 ...",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b20372c4c47c6ae7b1930333e98ea&url=https%3a%2f%2fwww.chosun.com%2fsports%2ffootball%2f2026%2f11%2f29%2fMZRDINRWGY2WIMBRGFSDSNLBMI%2f&c=9260271022458065921&mkt=en-us",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-28T21:54:00+09:00",
+"found": "2026-12-23T10:13:28+09:00"
 },
 {
 "title": "FC서울, 10년 만에 우승 대관식···마지막 홈 경기서 손정범 첫 멀티골, 4 대 1 대전 완파",
