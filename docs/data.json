@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T06:47:44+09:00",
+"updated": "2026-12-24T07:48:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "FC서울, 김기동 체제로 1월 4일 일본 전지훈련 출발…계약 기간 2년설 제기",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FQVFPTUZXaUVxM1RVWjR3OXNKWkhnMkxUaG9kS2luNkxwUU1pM0FyQ19lYnZoOHBGZXREMFpfS3VWRlFyY3JaOUI5VUxqRWQ1WDhneWZB?oc=5",
+"source": "위키트리",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T07:03:00+09:00",
+"found": "2026-12-24T07:48:24+09:00"
+},
 {
 "title": "FC Seoul Re-signs Coach Kim Ki-dong to Build Dynasty",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEtTenNSMHltaHVaODlCclZoX2oxV3BUTDdPT29zYkx1elZKV2dhckwtX3A4NWhuMHdRWjBNREdnalM4a0xGWkV2XzFLOHZMNjNmZE1GYUM3QXpobElzZDVfSU5GSl9aVmJiRXJMYk9PQnpCWnpIQ09YMkFXTVhBTVEtNzZ1QQ?oc=5",
@@ -267,6 +276,15 @@
 "lang": "ko",
 "date": "2026-12-23T18:17:00+09:00",
 "found": "2026-12-24T01:57:29+09:00"
+},
+{
+"title": "[オフィシャル]「メルク！」FCソウル、10年ぶりのリーグ優勝を導いたキム・ギドン監督と再契約締結…「より大きな夢を共に描いていけるという確信を得た」",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5URTUtVjFEWXZlS3hSQzdrS1lzekZ1Y0Rra0Q5RDQ3dWFRcC1HN3Rla1JQaHExVjNOWXluYUVzcHdFX29XMUsxM3FpR3ZXSzhQaWg2VERPcTNPUzlMYnl4VnA2ajFPcVRVUzJPVDJR?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-23T18:16:52+09:00",
+"found": "2026-12-24T07:48:24+09:00"
 },
 {
 "title": "FC Seoul Renews Contract With Manager Kim Gi-dong After 10-Year League Title Win",
