@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T12:57:56+09:00",
+"updated": "2026-12-24T14:00:04+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -978,6 +978,15 @@
 "lang": "ko",
 "date": "2026-12-23T14:03:00+09:00",
 "found": "2026-12-24T00:55:51+09:00"
+},
+{
+"title": "10년 만에 정상 오른 FC서울, 김기동 감독과 재계약…왕조 건설 시동",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ca6d36b9e4ed4888b89f6088e38c1&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2f10%25EB%2585%2584-%25EB%25A7%258C%25EC%2597%2590-%25EC%25A0%2595%25EC%2583%2581-%25EC%2598%25A4%25EB%25A5%25B8-fc%25EC%2584%259C%25EC%259A%25B8-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585%25EA%25B3%25BC-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EC%2599%2595%25EC%25A1%25B0-%25EA%25B1%25B4%25EC%2584%25A4-%25EC%258B%259C%25EB%258F%2599%2far-AA2kd7X1&c=8793041611357600215&mkt=en-us",
+"source": "데일리안 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T13:48:00+09:00",
+"found": "2026-12-24T14:00:04+09:00"
 },
 {
 "title": "大韓体育会、スポーツ公正委員会の実務書を配布 約120人が説明会に出席",
@@ -2393,6 +2402,15 @@
 "found": "2026-12-22T14:56:31+09:00"
 },
 {
+"title": "[Ảnh] 'Giám đốc Moreno, vai anh chắc hẳn rất nặng' Giám đốc Kim Ki-dong FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZaU1mVmxVR2RmQTJsNWdHWXpELWtjM2YwZjNiSlpWZDVwRjNMUWJ0SkN6T2pVaEtNNXQ5enZTQ2lacjVlMWd6X250WWhueXZKdG9mMzVwVmJIYXBwU01Zcm03MDVoLXJCMTY4TENncjJzRkF2QXlKRHJR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-22T14:50:09+09:00",
+"found": "2026-12-24T14:00:04+09:00"
+},
+{
 "title": "[Ảnh] 'Chào hỏi các tiền bối bóng đá' Huấn luyện viên Kim Ki-dong của FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XTko5YTBXWEhlSjRfVWlkVzh2QXluNC16U24xM09WQmtFOTdxcjRpME1ra0VIU2tTUUdzLVZDcVZHNjVhRjJmaVE5QlRDcGZCNWIzRU5KakVkal9vR1VrXzhHekFmWlMtaWEzUjE2SllGZ0JPS1plMlRB?oc=5",
 "source": "스타뉴스",
@@ -2436,6 +2454,15 @@
 "lang": "zh",
 "date": "2026-12-22T14:46:20+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "[Ảnh] \"Bắt tay thân mật với Giám đốc Kim Ki-dong\" Moreno Phó giám đốc bóng đá",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02ZGkwNTB2bHJ6MkRWMGJfYVFoU3ktdWwtMWlSbXBPSmlyN0VPTFMxMWluNGVYYjZLa3ZIaEM1U3hZNHMtb0lwNGJfalE3Q3d1dzBlYjZEbTZOYmJRT0lud2UyVkx5WmRQclZWOWV4RXVsczVHakR2M1N3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-22T14:45:51+09:00",
+"found": "2026-12-24T14:00:04+09:00"
 },
 {
 "title": "[Photo] FC Seoul Coach Kim Gi-dong Greets Soccer Elders at 2026 KFA Awards",
