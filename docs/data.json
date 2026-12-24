@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T19:58:11+09:00",
+"updated": "2026-12-24T20:53:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(404)"
+"note": "실패(429)"
 },
 {
 "name": "Bluesky",
@@ -753,6 +753,24 @@
 "lang": "ko",
 "date": "2026-12-23T17:10:27+09:00",
 "found": "2026-12-23T19:54:50+09:00"
+},
+{
+"title": "Prediksi Skor Persib vs Bhayangkara FC, Kick Off 19.00 WIB",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOU5ISC1seHdqRThIRTktTi1jSHh0WWFBaTZfakFFMVJXa3VRSkwwNld2b18xdXhxSzI3d296Z2pHRlNpVFNOY0Z4ODNhaFpBSUltN0hGUmYtYTJHZ0Y3OXhMR2oyYkVPdHQ3dHBLYmZwV082akFBQUppWTYwTUlHMXkyTEsyako0SUQ4OEhvdkhvd0EtTU5WOUhRdzNUUdIBnAFBVV95cUxQZG04QktVWXRHTDBISXhUOV9uUE1zTEJRYlF3ZERNVWx6dU94Nk14VEwyX2pxb0xuYW1PR0pPRWJIN2Y5UHJ6YU5keW55QnpFN1FiYnRkSTluR0M2NjRHaUtIU2pWQi05YVpjUzV6ZDJqR2xhUTdtb0d6azRESzVVS1dlX2cycEJQYy1TZmNSMXNlZkpBeEIzaS1HZXE?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-23T17:06:04+09:00",
+"found": "2026-12-24T20:53:36+09:00"
+},
+{
+"title": "FC서울, 10년 만의 리그 우승 지휘한 김기동 감독과 재계약",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xNU4xSVc2NWpiWlFMTHptZmExY1F6YllGTU9ibnhvSTU4c3hFcHpwZUlZSEcyWGtydnNSVFpPd3cwOUdFTlduWjRfTHBCVTctcHBvMFBGNW1idUxsSFVoVGlGcVJubkx5M1prODRaT3NfR3lzX0lIQw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:06:00+09:00",
+"found": "2026-12-24T20:53:36+09:00"
 },
 {
 "title": "FC서울, 10년 만의 리그 우승 지휘한 김기동 감독과 재계약",
@@ -1880,6 +1898,15 @@
 "found": "2026-12-22T17:20:24+09:00"
 },
 {
+"title": "韓国サッカー、KFAアワードで再出発へ 苦難の1年を演出で表現【KFAアワード現場】",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yb3JwQkxyeS1Nck8tRlVrNU1zdlZwNXFOdmdtenhiN1VrQTJYUXR2THlhZzN6cGtmaXdQQVduVzJ4blVNQTNsTkdIa1RXREx5ZE5zQ0VITHAzNE92TkVyRkU5ejFKeTAwSGZJR1pWb1MxeFk0ZzExLUl3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T16:34:21+09:00",
+"found": "2026-12-24T20:53:36+09:00"
+},
+{
 "title": "【图片】荣获“KFA年度最佳球员奖”的女子足球运动员金惠利",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52LXFkSzR1R0xsdm1xS2xveWRWNm05OW1SR01VYno2Sk4ycEJHam1KQmQzNTFBRnZFcTNQSDg5LVFXenBrWFl6b3JzV2Y0ckFLREoxZ1NrSG44OGhta2UtZ2ZuOWRxLU52dTNTMFRud3JWMm1hbG1HN0JR?oc=5",
 "source": "스타뉴스",
@@ -2598,6 +2625,15 @@
 "lang": "ja",
 "date": "2026-12-22T14:26:38+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "【フォト】モレノ韓国代表監督、KFAアワードでFCソウルのキム・ギドン監督と握手",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03NmI4dHB1V3RwcGtnN3dWSHpPLXZBNTB4ZVFKb1pCeHN4X2dTSlZCUm5rcHBFcnVqajd2cmpaNGtmU0x2eWhXVTJOVkZKRXVEaE9zeFVGMk1ZRHpJR3VNR2xvZFJId1Zkd3VySWRHUWZYSnpmTlg0YklR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-22T14:21:56+09:00",
+"found": "2026-12-24T20:53:36+09:00"
 },
 {
 "title": "김기동 감독, '어깨가 무거운 모레노 감독님'",
