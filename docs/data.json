@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T20:53:36+09:00",
+"updated": "2026-12-24T22:06:26+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(429)"
+"note": "실패(404)"
 },
 {
 "name": "Bluesky",
@@ -3210,6 +3210,15 @@
 "lang": "en",
 "date": "2026-12-22T00:10:00+09:00",
 "found": "2026-12-22T00:56:12+09:00"
+},
+{
+"title": "‘제2의 이한범 꿈꾼다!’ FC서울 정하원, 미트윌란 전격 이적 “유럽 무대 도전 기쁘다!”",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTjZwRkl2M1Y1a2ZaVm9wVTMwZGdkU2VHckQzTHZNd0ktUXNoVkNpY2x5SDVxbDlzZEhRekdRdVBnejFtaDRXLTVjUm9pek9ybENJNlpTdzNQbE9aRjdKZTRTdVpiUjRhaXZLZGR5QnlyRWFxU09IbzcxWlUzc1RUSWctTdIBlwFBVV95cUxPWXJCTVRINm1qbnRLR01lMllVMURZN3ZjNmJGRDV2YjMxMi1Xd0g2OUJKekNzZ2wyVkkyMExJdWFwUVZtd0tQMUJGZjZfbzJ4ellCMFNKTHpxMW0yUlgyTmE5ZEhhZGpOT3RydUdUeTlScWZiLUctbHcxS1BraG1FYnNiYWc3Vnp6Zk1Kc19fLURKRmk2WHVv?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-22T00:07:00+09:00",
+"found": "2026-12-24T22:06:26+09:00"
 },
 {
 "title": "'제2의 이한범 꿈꾼다!' FC서울 정하원, 미트윌란 전격 이적 \"유럽 무대 도전 기쁘다!\"",
