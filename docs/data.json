@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T11:11:22+09:00",
+"updated": "2026-12-24T11:58:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -123,6 +123,15 @@
 "lang": "es",
 "date": "2026-12-24T01:11:27+09:00",
 "found": "2026-12-24T11:11:22+09:00"
+},
+{
+"title": "FC서울 팬들이 커다란 'X-마스 선물' 받았다…'10년 만의 우승' 김기동 감독, 2년 재계약 [오피셜]",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c8a56d60f4c3797fc61190e6e9e6e&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25ED%258C%25AC%25EB%2593%25A4%25EC%259D%25B4-%25EC%25BB%25A4%25EB%258B%25A4%25EB%259E%2580-x-%25EB%25A7%2588%25EC%258A%25A4-%25EC%2584%25A0%25EB%25AC%25BC-%25EB%25B0%259B%25EC%2595%2598%25EB%258B%25A4-10%25EB%2585%2584-%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585-2%25EB%2585%2584-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C%2far-AA2kd8rv&c=16716248100845115019&mkt=en-us",
+"source": "엑스포츠뉴스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T00:55:00+09:00",
+"found": "2026-12-24T11:58:31+09:00"
 },
 {
 "title": "FC Seoul Re-signs Coach Kim Ki-dong to Build Dynasty",
@@ -591,6 +600,15 @@
 "lang": "en",
 "date": "2026-12-23T17:15:13+09:00",
 "found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "FC서울, '10년 만의 리그 우승' 김기동 감독과 재계약",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vUUJIR0hCS3NxNGo0YzZoUHRwMHpMb0o4ZXd0Nmc4Q0pURzY3OC1QWFZGeXN3eng3U3N1SXJNYUNJSFNMYlU5Wmsxc003TWNUZWZpQkRrQ0IyaDBTLWo4eXZxNzZSbVB4c1E?oc=5",
+"source": "SBS 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T17:13:52+09:00",
+"found": "2026-12-24T11:58:31+09:00"
 },
 {
 "title": "FC서울, '10년 만의 리그 우승' 김기동 감독과 재계약",
