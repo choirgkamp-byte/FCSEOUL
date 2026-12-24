@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T18:57:55+09:00",
+"updated": "2026-12-24T19:58:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -3302,6 +3302,15 @@
 "found": "2026-12-22T12:57:17+09:00"
 },
 {
+"title": "The Cong Viettel Terpuruk Usai Gagal di Kompetisi Asia",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HTTRSZml6bWxsZ19jazllNFEyR2hibnp4REgzcGs5dVp4bkdaMTBsanEtTDFrUFhTU0NwLVVjS3MxM3o2ZFZaZnBKWGtFbFRVdk1VU0RQNGFjTFJIeEFiR2thQ0RCOHhzQnc?oc=5",
+"source": "Peradaban.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-21T20:48:38+09:00",
+"found": "2026-12-24T19:58:11+09:00"
+},
+{
 "title": "The Cong Viettel Terpuruk Usai Gagal Bersaing di Asia",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50R1QySEZiZ1JaWXlleG4wTWNQT3lDUG1vcFVIWTh4a2J5MGIzU0V3UVFnOGF6NUlZSWZQeTVReWUybFVQUjFSUnlvcnM1NGZOeXpIcG1PZV9OX2lMRXFQUFZqY0d6emtxa2Q0MFZlMVJGektqU3hnTQ?oc=5",
 "source": "BeritaJejaring.co.id",
@@ -3462,6 +3471,15 @@
 "lang": "ko",
 "date": "2026-12-21T17:56:38+09:00",
 "found": "2026-12-21T18:09:46+09:00"
+},
+{
+"title": "Thom Haye Ngamuk hingga Tendang Botol Saat Diganti, Respons Igor Tolic Jadi Sorotan",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVm4xdERscXU1Y0xtd1RxREQxNHNXYndIZ2loUTlpbFdxTlllSmhuZ2o3OXdiSzhJTFFJZDZUeVl3TnloSllqVzFyeGljLVFnZFlTSmNFbFdsbXZhRUJXU3J6REdFQk5yeE1mRlcwOVJNUHNYTmdjaFVmcThGaUpWckM5NFpmc3poSjJwV3VCZGVoa1RvODVVaHVuMUktOHdiMkVnT1JtckZUcmxRQXlSUmdFQmJtQQ?oc=5",
+"source": "telisik.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-21T17:53:45+09:00",
+"found": "2026-12-24T19:58:11+09:00"
 },
 {
 "title": "FC서울 정하원, 덴마크 미트윌란으로 2027년 4월 이적",
@@ -22908,6 +22926,15 @@
 "lang": "ko",
 "date": "2026-11-28T20:46:00+09:00",
 "found": "2026-12-09T02:19:17+09:00"
+},
+{
+"title": "우승 트로피 든 FC서울 김진수의 MVP 욕심…\"꼭 내가 받길\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfac201a34e758a62fdd6fe754e3e&url=https%3a%2f%2fwww.yna.co.kr%2fview%2fAKR20261128048400007&c=8656519809047585621&mkt=en-us",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-11-28T19:58:00+09:00",
+"found": "2026-12-24T19:58:11+09:00"
 },
 {
 "title": "FC서울 '우승 파티'서 대전 4-1 제압…손정범 첫 멀티골(종합)",
