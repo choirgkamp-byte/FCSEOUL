@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T06:46:10+09:00",
+"updated": "2026-12-25T07:51:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "[인터뷰]'K-벨링엄' FC서울 손정범 \"영플레이어 넘어 국가대표 데뷔 꿈꿔\"",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnc3lYQ1BRZlNvdkladENZaVB0Vk9pR2lMbUVyampkZFhSdndaUGFNZng2U1J5NzAyamVzaUtVN2p2VnpKOFgwa2hCNzBoOFkxcU5ndVdHdGpxS2JXNGw3edIBeEFVX3lxTE5URFg5Z0lKeEpsUkZrdmVTVlA5Zkc2UkVxQUtLUDlCQmV0dTlZYmkySk1lRDBGTEJsbUZnalJmTFpjZ2cwNzJIby01X0Z6VERRNi1fWkpzaVlndUczUVRKLUc0VFRNd1IyS09qakxrTjhNbmdPQllmTw?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-25T06:00:00+09:00",
+"found": "2026-12-25T07:51:20+09:00"
+},
+{
+"title": "AFC Champions League - Gruppe F heute | Spielplan & Ergebnisse | Gruppenphase, 1. Spieltag | 2009",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RX2VycldzTTRRNzZadG9pTmhrQVdBVmJwV3hSSWp3RUFTRnJlRURkX2hFcEloblRRVzRXMWNJdmoyeVJsSVRwMGkwdmxBX0tNSkthOUdzX3p6S0lza184dzQ4aUwzeDFuekM0WHd6RVg?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-25T02:01:48+09:00",
+"found": "2026-12-25T07:51:20+09:00"
+},
 {
 "title": "تقييم Abdallah Khalaihal في FC 27: 68 – الإحصائيات وأساليب اللعب",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MZS05ZWZrMFpORFVXTzhTbFpveHBkR3l1TDM0MTM0TjFvN1JHTzhIc3VHQ1E4SHBGWTF3SFBxTTlKU3pmOUlPNEZrNVFfb2pUeF9OTXgwelB2LUt6eG42cWc1Q2s2UmRuX3dmXzJFZXE?oc=5",
@@ -1887,6 +1905,15 @@
 "lang": "vi",
 "date": "2026-12-22T16:46:23+09:00",
 "found": "2026-12-22T17:20:24+09:00"
+},
+{
+"title": "【快速一览】荣获“KFA年度最佳新秀奖”的FC首尔孙正范，受到莫雷诺祝贺",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44RXUzdXRWQUs3d1F1ZXVDWHVadWJYdkVnUjdFMlBaa1lUdmRjcmNuNGtzWVVjTWk1ckI1aURiNWN4ck1xaWpZcERsbGxTREVQblVNanpva2dhRVZ6SVBLeWZUdW9odWRCZ21vb01HREZvWUltVkRDS0p3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:46:19+09:00",
+"found": "2026-12-25T07:51:20+09:00"
 },
 {
 "title": "“超越车范根”的孙兴慜也未能阻挡！如今已确凿无疑地进入“李刚仁时代”……KFA年度球员蝉联后表示“要成为优秀的球员和好人”【上岩现场】",
