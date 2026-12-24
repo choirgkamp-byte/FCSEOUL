@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T14:00:04+09:00",
+"updated": "2026-12-24T14:57:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "Seoul E-Land anuncia la renovación de contrato del lateral de 22 años Son Hyeok-chan",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LbVdEaFcyUHlZb0MtNGhScHVWMHNfMkpqLVpLSUQya2lnOTlrMUV4Z2dQbjJ1aUVDLTBsSlZKVm9FZmppcEEwV3YwWG94N3YxV1JEV0ROZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-24T14:46:56+09:00",
+"found": "2026-12-24T14:57:13+09:00"
+},
+{
+"title": "Seoul E-Land verlängert Vertrag mit 22-jährigem Akademie-Außenverteidiger Son Hyeok-chan",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDY2xBTEJraGZXVDQzNk1NUGZjQWw5clRqR1F4YlNWRlI2aF9JOThhU2h4Q1E0LTYwa3FKSEFac3RfVFRjcXBueXUxR2dqd3kwdGU4emJ2cw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-24T14:13:00+09:00",
+"found": "2026-12-24T14:57:13+09:00"
+},
+{
 "title": "Daejeon, Pohang retain foreign club stalwarts",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0pXR0RlNjNXYnBTN01lbFI0UVFlcVEzOUpTcEJQV3I1RHFjVGxpVEplYVRQZEwzeF9KOHRLMFZIby1heVZkQ2pqYzkxekJDejZzdHFhT0lsbFpGQXJYbVlwM1B0MG5ubW1LUzhBMFFwaUp1VzEwWEs5MG9oZnZnVnc2YUtCU29HZnI0QmNWcm9TOXdpaXF6d0UtRQ?oc=5",
 "source": "Korea JoongAng Daily",
@@ -51,6 +69,15 @@
 "lang": "en",
 "date": "2026-12-24T12:45:41+09:00",
 "found": "2026-12-24T12:57:56+09:00"
+},
+{
+"title": "'우승 사령탑' 김기동 붙잡은 FC서울…다음은 선수단 리빌딩",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LY0g0S3lTNTl0cjBsMVBTbFI3UkhsNUlwR21wbFN1UlNKZndFTFEzV1Y4WjhxWDJrNDVhcURHcFg3Skkxc2tfM3p1ektwc1hOTjJ2c0RMMzVtckN0ektkaUp3aHM4TXFDOXl4eFVHdXUxa3kwU3dZcA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T12:11:00+09:00",
+"found": "2026-12-24T14:57:13+09:00"
 },
 {
 "title": "'우승 사령탑' 김기동 붙잡은 FC서울…다음은 선수단 리빌딩",
@@ -152,6 +179,15 @@
 "found": "2026-12-24T07:48:24+09:00"
 },
 {
+"title": "[오피셜] ‘10년만의 우승’ 김기동 감독, FC서울 계속 이끈다! 재계약 공식발표...“대한민국 대표하고 K리그 주도해야”",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cb438a1b241b384663a9039c8c96c&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C-10%25EB%2585%2584%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585-fc%25EC%2584%259C%25EC%259A%25B8-%25EA%25B3%2584%25EC%2586%258D-%25EC%259D%25B4%25EB%2581%2588%25EB%258B%25A4-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EA%25B3%25B5%25EC%258B%259D%25EB%25B0%259C%25ED%2591%259C-%25EB%258C%2580%25ED%2595%259C%25EB%25AF%25BC%25EA%25B5%25AD-%25EB%258C%2580%25ED%2591%259C%25ED%2595%2598%25EA%25B3%25A0-k%25EB%25A6%25AC%25EA%25B7%25B8-%25EC%25A3%25BC%25EB%258F%2584%25ED%2595%25B4%25EC%2595%25BC%2far-AA2ke7EA&c=13767299194823847197&mkt=en-us",
+"source": "GOAL on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T03:35:44+09:00",
+"found": "2026-12-24T14:57:13+09:00"
+},
+{
 "title": "Copa Corea FA",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MTzU5U1Z6WE1LcXMyVnJzRDgtWVMzUjg3MVc1ZWFyVldGcE5KVUtPSXM3aGwxRmJtcWdybnN5UzhfRWVPWHBOX0l0QjlpVm5WbE0wSnpMYjdxQlJNem96NjVYMjc?oc=5",
 "source": "BeSoccer ES",
@@ -186,6 +222,15 @@
 "lang": "ko",
 "date": "2026-12-23T23:58:00+09:00",
 "found": "2026-12-24T00:55:51+09:00"
+},
+{
+"title": "'우승 사령탑' 김기동 붙잡은 FC서울…다음은 선수단 리빌딩",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cb438a1b241b384663a9039c8c96c&url=https%3a%2f%2fwww.fnnews.com%2fnews%2f202612241211377897&c=2416427230965686625&mkt=en-us",
+"source": "파이낸셜뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T23:11:00+09:00",
+"found": "2026-12-24T14:57:13+09:00"
 },
 {
 "title": "FC서울, 김기동 체제로 1월 4일 일본 전지훈련 출발…계약 기간 2년설 제기",
