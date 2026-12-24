@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T07:51:20+09:00",
+"updated": "2026-12-25T08:46:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -51,6 +51,15 @@
 "lang": "de",
 "date": "2026-12-25T02:01:48+09:00",
 "found": "2026-12-25T07:51:20+09:00"
+},
+{
+"title": "[인터뷰] 'K-벨링엄' FC서울 손정범 \"영플레이어 넘어 국가대표 데뷔 꿈꿔\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2daed65aa846b6b31c774057ebc5f7&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%259D%25B8%25ED%2584%25B0%25EB%25B7%25B0-k-%25EB%25B2%25A8%25EB%25A7%2581%25EC%2597%2584-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%2586%2590%25EC%25A0%2595%25EB%25B2%2594-%25EC%2598%2581%25ED%2594%258C%25EB%25A0%2588%25EC%259D%25B4%25EC%2596%25B4-%25EB%2584%2598%25EC%2596%25B4-%25EA%25B5%25AD%25EA%25B0%2580%25EB%258C%2580%25ED%2591%259C-%25EB%258D%25B0%25EB%25B7%2594-%25EA%25BF%2588%25EA%25BF%2594%2far-AA2kifkI&c=7597128972656891446&mkt=en-us",
+"source": "뉴시스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T22:00:00+09:00",
+"found": "2026-12-25T08:46:31+09:00"
 },
 {
 "title": "تقييم Abdallah Khalaihal في FC 27: 68 – الإحصائيات وأساليب اللعب",
@@ -1113,6 +1122,15 @@
 "lang": "ko",
 "date": "2026-12-23T14:47:00+09:00",
 "found": "2026-12-23T23:08:05+09:00"
+},
+{
+"title": "\"Như anh Dân Hyuk...\" — Cậu bé 17 tuổi có ước mơ, sau 2 năm đã bước theo sau Yang Min-hyuk → Độc chiếm 'ngôi sao sáng nhất' bóng đá Hàn Quốc",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96TVdfZzlOdl9sM0RKWG13ajlSMXlJeHg2dURJd05wMjk1RVVVU2o2dlJtMG9rbHZtVW5vMjU1Z0ZUZ0ZCcHpfZVNGdFpxVjE4VC1MS3J3WFRNam5FeU8xaWtJdVFEUGROMTgwRXFGQjJOMGxFQUl4ampn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-23T14:36:36+09:00",
+"found": "2026-12-25T08:46:31+09:00"
 },
 {
 "title": "FC首爾Son Jeong-beom包辦雙料新人獎 成隊史首位KFA得主",
@@ -4281,6 +4299,15 @@
 "lang": "id",
 "date": "2026-12-20T17:07:01+09:00",
 "found": "2026-12-21T08:47:15+09:00"
+},
+{
+"title": "Preview, Siaran Langsung Gratis, Link Live Streaming Arema FC Vs Persib Sore Ini",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUJ6T0ZGaVJzb2RUWlZTbVdwNEd5SDR6cHRhZzNOOXh2NURLeFJ0RFNNTHZuWGtGLTI3MktLb0xYZm1rdVlmNGdzY2lpaXcxbk1CYTdtMU9Fd3FvQTRjY093NzY5WC1LQ2NScEdqRDJFbWVpbzVWTXdEZno3bUg5MFVRT01BRjZZekowZDVQVnlTd29QZUtuMVp2R2ZYZFHSAZ4BQVVfeXFMTzZ6S194bUxnVVI2d28wVm1HSkJXUFFXakNsYUNDcmV4Z3A0dm5VMTJYRU1oY21wU0FvSDRaT3FCN3ZKUElqRGdrMmx0OUVPclVuT0FYX01zTkFiZ3FmMV9LWVBDbjJIYTB1NVNxbjE5TmF3YkVIQVpvaGJ3ek5QTDhzbC1NYjUzUHhRbHAwa05uQlRNQ3JPSjJaajdEaUE?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T17:00:00+09:00",
+"found": "2026-12-25T08:46:31+09:00"
 },
 {
 "title": "Rekor Luka Menalo Persib dan Gaya Bermainnya: Cetak Gol ke-1.200",
