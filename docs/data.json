@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T17:23:17+09:00",
+"updated": "2026-12-24T18:57:55+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "韩媒：K联赛主帅年薪超越球员，贫富差距却愈发明显",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHYmE1VTVEeXc2T2NPeGlsQ0EtZ3dlRmhVYzJFVjFXdTh2OU9vd0tUZVQ2T0tORXh1dmhRVUxlem9EaXljM2dMTzIxQl9FSEhjTTJGSU9ZM0ZsVG8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-24T14:47:00+09:00",
+"found": "2026-12-24T18:57:55+09:00"
+},
 {
 "title": "Seoul E-Land anuncia la renovación de contrato del lateral de 22 años Son Hyeok-chan",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LbVdEaFcyUHlZb0MtNGhScHVWMHNfMkpqLVpLSUQya2lnOTlrMUV4Z2dQbjJ1aUVDLTBsSlZKVm9FZmppcEEwV3YwWG94N3YxV1JEV0ROZw?oc=5",
@@ -168,6 +177,15 @@
 "lang": "id",
 "date": "2026-12-24T09:07:41+09:00",
 "found": "2026-12-24T11:11:22+09:00"
+},
+{
+"title": "Kenapa Persib tak Bisa Kejar Persija dan Dipastikan Gagal Juara Paruh Musim?",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkY0WHQ5ZlZyUklpRXlSb0FUUjBpVzBWNm1sWjRiUl82eU5LbGtwZEZKTzAwc0s2djJ1SElReE1VclJCdG8yQnJNUW1DZ2ZOUlQ0aWtNYXBTLVg3R1VhX2JqcEJ5WElYeTBwYkt4Q0o0V2t5bDFtZ095b05mZ3h2bjRTZ0lkMnA5Y2prNzh4YmhPR3N4Z3U2YVdIUHFEbW8?oc=5",
+"source": "Inilah.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-24T08:00:00+09:00",
+"found": "2026-12-24T18:57:55+09:00"
 },
 {
 "title": "3년 안에 우승하겠다던 약속, 현실이 됐다…김기동 잡은 FC서울 ‘왕조의 꿈’",
@@ -2663,6 +2681,15 @@
 "found": "2026-12-22T12:57:17+09:00"
 },
 {
+"title": "Persib Bandung Hadapi 15 Laga Sebelum Jumpa BG Pathum United di 16 Besar ACL Two - Laman 3",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjAtRjhHZ3FuUUtkNTlRUGZJRTRjVE1Lb0kwLXhfYXRZMGs0YVpXYzRObWpnWm9MUURBTk9RaUJBM0pvMzBuRXlNTXYycFlEN29mM0c1YlVRSElNekxZWGV3YVBYczlsVGpaeEhZbU1zb3g5Y3B0VkQ3TGxNOU1pZnUycmRuQlgwa1N1cUE4NW05VTNQdWpfY1BFY0xEQjFlRFc4c09PSkhJM0pXYVN3bUU4cnNINmRLMU1pNzJn?oc=5",
+"source": "FAJAR",
+"type": "news",
+"lang": "id",
+"date": "2026-12-22T12:03:12+09:00",
+"found": "2026-12-24T18:57:55+09:00"
+},
+{
 "title": "Jupiler Pro League: HLN: Brügge-Trainer wollte Sadibou Sané vor Verpflichtung von Han-beom Lee",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3aWRpcWhjSTQwU0VkVnExTkd0bUtHbTk5eXJwb1VWeTg1TWZLMFBsa2hHTXppbWRCdjN4SkhLUHhOUlhuYy1oYmZ1TWRYMXpwOV9nNUc1SQ?oc=5",
 "source": "懂球帝",
@@ -2679,6 +2706,15 @@
 "lang": "ko",
 "date": "2026-12-22T11:11:58+09:00",
 "found": "2026-12-22T11:58:50+09:00"
+},
+{
+"title": "Penyerang Bali United Senang Hadapi Persaingan Ketat Super League",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUhtMVRhZ3hsWE9mbF9oRHhUOWZJUDkxOEZHbmF1N2Y4ZTR2OTJONnBOY2xmVU10T0xZMnRQN0Nxa0lkc3Z6Y2dmS1ZiMF9hMFI3Um0ySFF3aVJ0Y1JnaFNDeUJPM1hIX0hqZ0FVM1FzSjBWdE14OHhLdGkwYVJ1NHdFRnh3alZMU25YRzFlUmQ0dTFEbHUtWFVZQUxwa0hSVHNaMTNJN3pIUQ?oc=5",
+"source": "BeritaSatu.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-22T10:38:23+09:00",
+"found": "2026-12-24T18:57:55+09:00"
 },
 {
 "title": "FC Seoul defensive prospect Jung Ha-won set to join Denmark's Midtjylland",
@@ -3318,6 +3354,15 @@
 "lang": "ko",
 "date": "2026-12-21T20:03:57+09:00",
 "found": "2026-12-21T20:53:42+09:00"
+},
+{
+"title": "Tanggapi Trump, Korsel bantah bahas pengurangan pasukan AS",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWndYNzA0bVdrVzB5SzJrUUVrUDE5TXNqMG5sQkhVdlp2WU9IMXFBdWFsZ0NnNVZ6bmE4dHFaMzRrTS1lY2JKdjJsNFAtWW1ITjdHLTRwR2ZtTUVlWkd4cTBIaGFxbFItUjJLUEhra1VpMExYaWlSUWs2dWRPTjVlbmJxbDVOUDhCSFAxU3NJNXlKMzB3YmNRRTVHWWFsSERjSVE?oc=5",
+"source": "ANTARA News",
+"type": "news",
+"lang": "id",
+"date": "2026-12-21T19:24:54+09:00",
+"found": "2026-12-24T18:57:55+09:00"
 },
 {
 "title": "FC Seoul Captain Jeong Ha-won to Join Midtjylland",
@@ -4353,6 +4398,15 @@
 "lang": "it",
 "date": "2026-12-20T06:15:33+09:00",
 "found": "2026-12-20T12:49:36+09:00"
+},
+{
+"title": "Persib Bandung Tak Ingin Remehkan BG Pathum di 16 Besar ACL 2",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzljSmlfNG9PVy1TUjFmbjF2VHdHTDFSNWNCRE5GRFc0dklKaTBQN0RlUWpQdEc3UGl1c1F2Y3duZ21YMTRXc3lhNjNVMzg2U1BsV0drNFhCRUhlMkxoOGo0MjRldnNNdWVua3NCZlRRS3BFVmdRNW9naDNhLS1iVTBxOXc1RGt1bXJyVnN3TDlzek8yRzgyY19UdHJYQ2tjSkNJWVlR0gGmAUFVX3lxTE43OWNKaV80b09XLVNSMWZuMXZUd0dMMVI1Y0JETkZEVzR2SUppMFA3RGVRalB0RzdQaXVzUXZjd25nbVgxNFdzeWE2M1UzODZTUGxXR2s0WEJFSGUyTGg4ajQyNGV2c011ZW5rc0JmVFFLcEVWZ1E1b2doM2EtLWJVMHE5dzVEa3VtcnJWc3dMOXN6TzJHODJjX1R0clhDa2NKQ0lZWVE?oc=5",
+"source": "Kompas.tv",
+"type": "news",
+"lang": "id",
+"date": "2026-12-20T05:50:00+09:00",
+"found": "2026-12-24T18:57:55+09:00"
 },
 {
 "title": "FC Seoul - Gangwon FC autres matches : direct Football mises à jour",
