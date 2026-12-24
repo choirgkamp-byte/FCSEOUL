@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-24T11:58:31+09:00",
+"updated": "2026-12-24T12:57:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,33 @@
 ],
 "items": [
 {
+"title": "Daejeon, Pohang retain foreign club stalwarts",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0pXR0RlNjNXYnBTN01lbFI0UVFlcVEzOUpTcEJQV3I1RHFjVGxpVEplYVRQZEwzeF9KOHRLMFZIby1heVZkQ2pqYzkxekJDejZzdHFhT0lsbFpGQXJYbVlwM1B0MG5ubW1LUzhBMFFwaUp1VzEwWEs5MG9oZnZnVnc2YUtCU29HZnI0QmNWcm9TOXdpaXF6d0UtRQ?oc=5",
+"source": "Korea JoongAng Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-24T12:49:48+09:00",
+"found": "2026-12-24T12:57:56+09:00"
+},
+{
+"title": "Suwon FC keep Park Kun-ha after promotion to K League 1",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkVhenZidFY0RWpuMHVSblYtSkluclRyRksyRjUtbmc2c19GRTNHR3Q2cldQb19pYTk3OUJVc2xNbnlBcWlTLVpkaHRTLUh1WWJDbm1Md2N5TEd6ZmFjWVg2LXRuS3JaZVFkLXoyVlFWRVBzUW5OYlFmMUVIeUhEd01qdS1WQy11MTdvMV9pcXZiV29xUllocnVzcmNBMl93Q05TZ0tLUm0?oc=5",
+"source": "Korea JoongAng Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-24T12:45:41+09:00",
+"found": "2026-12-24T12:57:56+09:00"
+},
+{
+"title": "'우승 사령탑' 김기동 붙잡은 FC서울…다음은 선수단 리빌딩",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zZ1VuOVdZY0JOTkp5dGdocDR5Sm9jZ1lmOGVXNGZFWjFQQU1EZ0xPWGlCRU1va29PMkhtbU5kXzcwR082VzZ5QkRTYmcycGx5OXhVZkdkQ3NiRWdqWi1vQ9IBeEFVX3lxTE82ckdHT3hxOUljbEF5cHZjTENEMWtUc0ZpQjRhWG9GZDI5SzBLT2hEYUw2UGxTMnBKWjZiUFh1eW11cmE0YWFEOXVJWWo2dzNzSnFBQkw4RmJrbnZtU1VSRGd2VmU0eWNQRWNFT1cybkIyc1p2SUFaUA?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T12:10:19+09:00",
+"found": "2026-12-24T12:57:56+09:00"
+},
+{
 "title": "Pelatih Korban Keganasan Persib di ACL 2 Resmi Dapat Perpanjangan Kontrak usai Raih Juara Liga",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbndIakFLeHpTZG1vQjRud3lQcEhQbVRlZldwSW8xVFNSdklZU3RkQTk1bHRWb0JOYi1fV1dMNWp4VlJRcHQwQkRqQjVmZ3F1MWxyZDV5LTQ2UDZ1V2RZUWk2aVNiQWZ1S1V6TDBXVjgzXzQ1d2dVc3pqekxpMHFOc2xxUEc5MFh0V0hxRGRLYjB5dy1xdklz?oc=5",
 "source": "Head Topics",
@@ -51,6 +78,15 @@
 "lang": "id",
 "date": "2026-12-24T10:28:47+09:00",
 "found": "2026-12-24T11:11:22+09:00"
+},
+{
+"title": "Foto : Transfer Alejandro Balde, Man United Mesti Hadapi Liverpool",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWpLRUxnSmJOX05Qc29LUzNvaWpNNl9XcGFqeXBGNFZOeUpXRjh5MGpMNlU3MFczRmdKQl9wZGxVMG5OSDhGaHhlQk1TX25fMmxRa2t3MnNPZlM2UnZOak5pekx6dmRfWk51OThPZkcwSXhtNUNfWXNHVjVMdDljc3pJYWpadnNlTW1CNllwWERraGNnbTh0TGVjZWotTDBkenRuOHpDb0FqRlljU2xaaEk0OWo3UQ?oc=5",
+"source": "Kompas.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-24T10:28:26+09:00",
+"found": "2026-12-24T12:57:56+09:00"
 },
 {
 "title": "Man United Bidik Alejandro Balde untuk Perkuat Pertahanan",
@@ -2267,6 +2303,15 @@
 "found": "2026-12-23T11:56:58+09:00"
 },
 {
+"title": "【組圖】2026 KFA Awards 代理會長Lee Yong-soo親切迎接Moreno教練",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzVaczdIekpKNGs2dnY1SXkwNVZfSThxUlVSdVo3ZGRfNm5USTJvTGZvbk5VRFRQaTF1ZlVudUFZZ2VTRzZLeUFlcDdfUDBseFg0R3YyNlMxaldJN21KczZPQ2kwU2tvNkJqdWVEMTdjQ0Q1ekN2b1BST2pXVWk5cA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T14:58:25+09:00",
+"found": "2026-12-24T12:57:56+09:00"
+},
+{
 "title": "[Фото] Главный тренер «ФК Сеул» Ким Ки Дон приветствует ветеранов футбола",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXbHNTSjRNSHRqc0k4SS1uN3VLX1l4M2R4UTFUN1BuT1F0RXI5OU5kNFlzQXlkSlFZYXJpdlNZM3pLbHpXaUFBSml6aVphSERrMTlka2FrMmdlLUdKWDRtRG52bEd2SzRreW02X0EtR2g4OGF0dGwtVTRR?oc=5",
 "source": "스타뉴스",
@@ -3066,6 +3111,15 @@
 "lang": "ko",
 "date": "2026-12-21T22:42:21+09:00",
 "found": "2026-12-21T23:59:42+09:00"
+},
+{
+"title": "首尔FC新星郑河元转投中日德兰，成队史第二位直通该队球员",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sS2J3dkxMM0xObzJGZUp6bGNKZ3JfeVpyeU5LWUpILVpvWlVxckFQcUtXU0dYOEc1UkhTUjNYUFQ4SmxRa3c0QkxWUnlmUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-21T22:34:00+09:00",
+"found": "2026-12-24T12:57:56+09:00"
 },
 {
 "title": "[오피셜] 한국 축구 미래가 밝다! FC서울 정하원, 덴마크 명문 미트윌란 이적 합의…\"서울에서 성장한 선수라는 자부심을 새기겠다\"",
