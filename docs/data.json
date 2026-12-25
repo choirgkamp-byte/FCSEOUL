@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T14:02:44+09:00",
+"updated": "2026-12-25T14:59:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Kaleidoskop 2026: Unbeaten di Asia, Persib Bandung sang Penakluk!",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUJMdjdYQ1hvZXJGSHJQWHFZQWF1TmphUnRRZDYxZHZqWS1qOEYxM08teE5SS3RuclI0d2Z3ODE4T3hRcjR2LVBBNjlvWHh4M21JUHFtdXBwdDVsUUFzbmI4S3FTdzRUdGoyMEFZOW1KRFFjdEthRE1zZ29TNE0wRVROc0h2X1ptQkd3QWhVdTBnV2xtVnZja2UxWDdxRm5NU1hOaGszX1Nxa2VkMkFBZFpKU0VrQQ?oc=5",
+"source": "Okezone Bola",
+"type": "news",
+"lang": "id",
+"date": "2026-12-25T14:25:26+09:00",
+"found": "2026-12-25T14:59:13+09:00"
+},
+{
 "title": "Ju Ye-ji เชียร์ลีดเดอร์สาวเกาหลี ดาวรุ่งเสน่ห์เกินต้าน",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wVmhwaThjWXg5LWxQb1Z1SmpQZW5iMnA5Z3VmLTcxTkdlMGlweTZicDdCeGdBRHFKblRnYk0tcS1ZeF9aSXFHU1ZIRHJvamlaRS1UM2VvdVpxS3Q1OGFBWFlR?oc=5",
 "source": "TrueID",
@@ -42,6 +51,15 @@
 "lang": "th",
 "date": "2026-12-25T12:09:32+09:00",
 "found": "2026-12-25T12:59:03+09:00"
+},
+{
+"title": "Kim Gi-Dong et Park Kun-Ha prolongent, le Championnat de Corée du Sud s'offre ses derbies de la capitale",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tbUF5VTI5dnVuLW82eDZEb0U0aGtIOHJwUjMzT1dhY0pIUS13VVZWaFZmWmx5b2RXX29scmswUGpiNURGTzBpMGJCcERyOUM1b1dNbWFnZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-25T10:07:00+09:00",
+"found": "2026-12-25T14:59:13+09:00"
 },
 {
 "title": "Kim Gi-Dong and Park Kun-Ha extend contracts as K League 1 sets up capital area derby showdown",
@@ -438,6 +456,15 @@
 "lang": "en",
 "date": "2026-12-23T21:09:37+09:00",
 "found": "2026-12-23T22:06:56+09:00"
+},
+{
+"title": "Link Live Streaming Gratis Persib Bandung vs Bhayangkara FC Malam Ini",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1JIWTRiSmdkb0dXdWgyTi0wRXVBaWFlVllma3FVeXY1aFNYenBBN2ZNX3RuR0RZTlhiRnltYVZFNER3eTQ1b214LUIxS3pxVzMxNTZXb2ZWMHhoSVVTMFRMam5lM0xSUnY4TGlXcjlyWHd5cVRiWnRoQ010eHRON3J0YUI4dnZTYkstWkZUY1BzZS1WOFEwZ1JiS01oTWVIYUZsTjR1bjdsVjjSAaoBQVVfeXFMT3VhMEtFS1AyelBzb3pOLTZPNFJTNHNKdVhmeHZNdWNocUJZTHIxUHV6SVNOcTZEMTh3cjR5MzBqakhpNDhEQUtzamtWbjhWUTRmUVd5bkRGTjZxM1hSdnBNeFVaMFVhVFNRalZCeVRxT095MGFvZ1IwVHhSR2FIQ1V2UlU5VGxDbklTd19pMnFXcTN6YXQySUpEcjl3SXNlRWprLXdzZE9PMUE?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-23T20:45:00+09:00",
+"found": "2026-12-25T14:59:13+09:00"
 },
 {
 "title": "자기 칭찬은 쑥스럽고 선수 자랑은 신나는 김기동 감독…FC서울과 재계약 체결",
@@ -1518,6 +1545,15 @@
 "lang": "es",
 "date": "2026-12-23T07:56:00+09:00",
 "found": "2026-12-25T03:56:10+09:00"
+},
+{
+"title": "Ex-Suwon-Coach Byun Sung-hwan übernimmt Chungnam Asan: K League hinkt J1 in Intensität hinterher",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Zb3dzbWtYZEt6Rm14emYxTmRhTnV5dHBmM1pxWk5ZbTRXUWJyWjhHZHRFeHhzVEIwV3pOU1N4WF9pTDFYakRRS0RlWnFLRTZpR3pUci1qRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-23T07:17:00+09:00",
+"found": "2026-12-25T14:59:13+09:00"
 },
 {
 "title": "Persib Bandung Duel Lawan Bhayangkara FC Malam Nanti, Pangeran Biru Janji Jaga Dominasi - Melansir",
