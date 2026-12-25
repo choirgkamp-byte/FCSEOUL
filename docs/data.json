@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T14:59:13+09:00",
+"updated": "2026-12-25T16:15:58+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -42,6 +42,15 @@
 "lang": "id",
 "date": "2026-12-25T14:25:26+09:00",
 "found": "2026-12-25T14:59:13+09:00"
+},
+{
+"title": "Assistir KAA Gent x Royal Antwerp, no Campeonato Belga (27/12)",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0J0ak5mUXlCZU5aa01tQ1cxX2FWTF9rTWxNVElyVGdtU1dWa3I0QTlrNnJzUERiVVl0anJxRUxNaXZWWVA3QTZUVTdVT01QdFhiSGlpc2tHU2F5Nk9XTk9nSUphT2g4WEt4cVJ4U0gtY0xnY3JPMFdTNXZnSHhMWll3Tmg0M3hxdEZHbmNkaGIwa0VZV19hTGtJSm5ybENWXzdCVVhNQ0k?oc=5",
+"source": "APWin",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-25T13:41:10+09:00",
+"found": "2026-12-25T16:15:58+09:00"
 },
 {
 "title": "Ju Ye-ji เชียร์ลีดเดอร์สาวเกาหลี ดาวรุ่งเสน่ห์เกินต้าน",
@@ -96,6 +105,15 @@
 "lang": "de",
 "date": "2026-12-25T02:01:48+09:00",
 "found": "2026-12-25T07:51:20+09:00"
+},
+{
+"title": "Estadísticas de Rendimiento de Persib Bandung",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0Z0cjIwSkhyRmd6T1JHUXhLdHAtVTFIS01SemlrSlBRVkVRa3J1RVE2NnlJNFdqeHFQMjM3NG1NdGFsVkY5RVZ3ekxjM1FGSHVVSFJnWmdWTG1SdW82a1VIdUNVUUVsTmNuTTNCcWQ5UlFRX1UzeW9LMHctSmJzU1p0a1hQN2NvYmZpYU9OZGQ3NnRhbGVzajBnazVXQ2hTMEtZVTBKZmVpdw?oc=5",
+"source": "ESPN Ecuador",
+"type": "news",
+"lang": "es",
+"date": "2026-12-25T00:10:02+09:00",
+"found": "2026-12-25T16:15:58+09:00"
 },
 {
 "title": "FC서울, '리그 우승' 김기동 감독과 재계약",
@@ -303,6 +321,15 @@
 "lang": "id",
 "date": "2026-12-24T09:07:41+09:00",
 "found": "2026-12-24T11:11:22+09:00"
+},
+{
+"title": "김기동 감독 붙잡은 FC서울, 왕조 구축 위한 과제",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e182d58904e20a7ea37c34ded328f&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585-%25EB%25B6%2599%25EC%259E%25A1%25EC%259D%2580-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%2599%2595%25EC%25A1%25B0-%25EA%25B5%25AC%25EC%25B6%2595-%25EC%259C%2584%25ED%2595%259C-%25EA%25B3%25BC%25EC%25A0%259C%2far-AA2kfKOz&c=9367836539013169173&mkt=en-us",
+"source": "오마이스타 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T09:04:25+09:00",
+"found": "2026-12-25T16:15:58+09:00"
 },
 {
 "title": "Igor Tolic Ungkap Alasan Thom Haye Dicoret dari Skuad Persib Saat Hadapi Bhayangkara FC",
@@ -1896,6 +1923,15 @@
 "lang": "ko",
 "date": "2026-12-22T18:21:50+09:00",
 "found": "2026-12-22T18:56:37+09:00"
+},
+{
+"title": "Lee Kang-in Wins Korea Football Association Player of the Year for Second Straight Year",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tNlJwZ2tWbnNRWERteW50OXY0aXdPQTI3bDNENXRkaFVwWG5Kc3NHbG9NZkE4LUNlY19zekF0RVVIUU1EWk5oTElHQnA5aWRP?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T18:17:05+09:00",
+"found": "2026-12-25T16:15:58+09:00"
 },
 {
 "title": "イ・ガンイン、2年連続で大韓サッカー協会の年間最優秀選手賞を受賞",
