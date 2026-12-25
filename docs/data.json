@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T08:46:31+09:00",
+"updated": "2026-12-25T10:12:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "首尔19岁小将孙正范：想去德甲，明年目标10球5助",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vY0FhRTlhNTJXQUg4cGF3ZDlDSGNVaXNzcHhjeHlwci04VXpHUVRpSEtydmxRbGl0S1IwbEYxb1FNV2tjWGY5djg3dUNZRTRYd3JCVHNZUWF1dUE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-25T07:02:00+09:00",
+"found": "2026-12-25T10:12:32+09:00"
+},
 {
 "title": "[인터뷰]'K-벨링엄' FC서울 손정범 \"영플레이어 넘어 국가대표 데뷔 꿈꿔\"",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnc3lYQ1BRZlNvdkladENZaVB0Vk9pR2lMbUVyampkZFhSdndaUGFNZng2U1J5NzAyamVzaUtVN2p2VnpKOFgwa2hCNzBoOFkxcU5ndVdHdGpxS2JXNGw3edIBeEFVX3lxTE5URFg5Z0lKeEpsUkZrdmVTVlA5Zkc2UkVxQUtLUDlCQmV0dTlZYmkySk1lRDBGTEJsbUZnalJmTFpjZ2cwNzJIby01X0Z6VERRNi1fWkpzaVlndUczUVRKLUc0VFRNd1IyS09qakxrTjhNbmdPQllmTw?oc=5",
@@ -1878,6 +1887,15 @@
 "lang": "vi",
 "date": "2026-12-22T17:03:00+09:00",
 "found": "2026-12-22T17:20:24+09:00"
+},
+{
+"title": "Link Live Streaming FC Seoul vs Persib di ACL Two 2026/2027 - kumparan.com",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON3VyYWptbnNJTzUxQmF1Qk1idUFvUU02RHh2T0RkMGNuaTZlbkhhUmNWZzczb0lDSmFYTk5uN2tPS05xMUp0ZVFzdGlWYUlNaTRDOWlNUkdsNkZBZVlxNHhERmpCV0piSzYteUo2V2lGcThDdm53NlFTWVZEeGFxUjV0N0lDZVUxS3QxWVFjS3lOTjJiTlp0Q0pHcGNMTjFtaWYwblJFSi1ONTV40gG0AUFVX3lxTFA0UUpuSTR0S3hpNlVBRzRUV09BYXhnN3dzQVl5LXNCZXZNNjYyX0xzeGlxUUNKZWE3OFA5V0tYMlM5RmFtU0dPSk1YQjFfTGZLSFpqaFBhclhUVS1zNkhpejl6VE9IVFBMd0NTekNWcXRNMnZWZVluY0RQdm1mMGVQVnZWMjQ4TUVLWDVqSVFLQkI3bEs5T0xKNWJSc3RzbG5fYUNYdGNoTnRSNVdPeU1mclZqOA?oc=5",
+"source": "Kumparan.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-22T17:00:00+09:00",
+"found": "2026-12-25T10:12:32+09:00"
 },
 {
 "title": "[442.interview] ‘올해의 감독상 2관왕’ 김기동 감독, “FC서울과 재계약? 조만간 결말나올 것”",
@@ -3957,6 +3975,15 @@
 "lang": "ko",
 "date": "2026-12-21T14:42:15+09:00",
 "found": "2026-12-22T06:50:13+09:00"
+},
+{
+"title": "客串右路仍當選全場最佳，宋旼奎創造4次機會全場最多",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZzBkNEl0UmxZMmdGR2tveUcxRlZqeG9xejBrVjI4N1V2WUs5NnJ4eTk2YkhyNFdneGRVQ29xOFMxaEF1R0ZOQndNZHRyMnVhWmtodW1ZSnY2c00?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-21T14:17:00+09:00",
+"found": "2026-12-25T10:12:32+09:00"
 },
 {
 "title": "HS효성더클래스 임직원, 해성보육원서 '산타' 됐다",
