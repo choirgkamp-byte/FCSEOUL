@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T10:12:32+09:00",
+"updated": "2026-12-25T11:11:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Kim Gi-Dong and Park Kun-Ha extend contracts as K League 1 sets up capital area derby showdown",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyeVlBeVNiSWZZOHV2alV2Sm1xNHkxMU1BVWdKNlotenhQQ2hzZ1g5OG5ITTJ2VjBWck9oV3ppem9Qc3g1Rk9OamQ5T0xkdlBOOVBVb1NZNA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-25T10:07:00+09:00",
+"found": "2026-12-25T11:11:11+09:00"
+},
 {
 "title": "首尔19岁小将孙正范：想去德甲，明年目标10球5助",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vY0FhRTlhNTJXQUg4cGF3ZDlDSGNVaXNzcHhjeHlwci04VXpHUVRpSEtydmxRbGl0S1IwbEYxb1FNV2tjWGY5djg3dUNZRTRYd3JCVHNZUWF1dUE?oc=5",
