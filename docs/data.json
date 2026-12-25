@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-25T11:58:05+09:00",
+"updated": "2026-12-25T12:59:03+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Ju Ye-ji เชียร์ลีดเดอร์สาวเกาหลี ดาวรุ่งเสน่ห์เกินต้าน",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wVmhwaThjWXg5LWxQb1Z1SmpQZW5iMnA5Z3VmLTcxTkdlMGlweTZicDdCeGdBRHFKblRnYk0tcS1ZeF9aSXFHU1ZIRHJvamlaRS1UM2VvdVpxS3Q1OGFBWFlR?oc=5",
+"source": "TrueID",
+"type": "news",
+"lang": "th",
+"date": "2026-12-25T12:09:32+09:00",
+"found": "2026-12-25T12:59:03+09:00"
+},
 {
 "title": "Kim Gi-Dong and Park Kun-Ha extend contracts as K League 1 sets up capital area derby showdown",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyeVlBeVNiSWZZOHV2alV2Sm1xNHkxMU1BVWdKNlotenhQQ2hzZ1g5OG5ITTJ2VjBWck9oV3ppem9Qc3g1Rk9OamQ5T0xkdlBOOVBVb1NZNA?oc=5",
@@ -177,6 +186,15 @@
 "lang": "en",
 "date": "2026-12-24T12:00:24+09:00",
 "found": "2026-12-25T00:55:51+09:00"
+},
+{
+"title": "FC서울, 김기동 감독과 재계약…10년 만의 우승 이끌어",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuNWdldFFCQ21HWlRkSGZ4UXhQUTFBd05Lbl9EbkRFRF9TZWs0VTl6YTVtUGo3QmZOa0xLdE1YV1o1RHVBRG1hRXVIdGNEcGpBRDRuMVFlckFwcHdXaWhPeUZ5SzQ4NXUtdGtyMk5zRFh5d0XSAXZBVV95cUxPd1dHMzFUZ0k0b2dvRUlWV2xMdnN3bENsZFQ0N0o2N2s3VnQwcGhQc2pjMzBrT2FnbjBiV05faElWVkZ1amZCNDVwaS0zeEpUeFFDUXIzN0lGRU83RGxKc3h3V0pWWmJsZlRXVmtac3pfdWRpUG5B?oc=5",
+"source": "발리볼코리아닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T11:20:48+09:00",
+"found": "2026-12-25T12:59:03+09:00"
 },
 {
 "title": "Pelatih Korban Keganasan Persib di ACL 2 Resmi Dapat Perpanjangan Kontrak usai Raih Juara Liga",
@@ -3237,6 +3255,15 @@
 "lang": "ko",
 "date": "2026-12-22T05:08:15+09:00",
 "found": "2026-12-22T14:56:31+09:00"
+},
+{
+"title": "Liga de Bélgica: HLN: el DT del Brujas quería a Sadibou Sané antes de fichar a Han-beom Lee",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5V1ZrU19uUjRVS0tKeWpfMVVlWE10LXl0VmVMaFo5UTE2RHFhejUyTVkyNnNSMzZCUnVRaHFaWm5SZHVfWGZMM20wTkMxaXV6bEY0VjZHdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-22T04:48:00+09:00",
+"found": "2026-12-25T12:59:03+09:00"
 },
 {
 "title": "GS리테일이 운영하는 편의점 GS25는 FC서울 우승을 기념해 한정판 컬래버 상품을 출시하고 공식 굿즈 할인 행사와 온·오프라인 축하 이벤트를 진행한다고 7일 밝혔다.",
