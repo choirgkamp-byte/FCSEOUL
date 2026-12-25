@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-26T02:45:43+09:00",
+"updated": "2026-12-26T03:54:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -25,7 +25,7 @@
 {
 "name": "Reddit",
 "ok": false,
-"note": "실패(429)"
+"note": "실패(404)"
 },
 {
 "name": "Bluesky",
