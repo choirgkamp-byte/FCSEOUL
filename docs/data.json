@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-26T04:48:58+09:00",
+"updated": "2026-12-26T05:46:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -1107,6 +1107,15 @@
 },
 {
 "title": "‘FC서울을 더욱 위대하게’…김기동 감독 서울과 재계약",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zTjJEd1NKdktpRC1IR1kzOEd0TEMwS1JLQ0tXTm44NVJZVW9WcWpMdkl3b1k4QU5kc215MWtXZWs1VG9acElZZGlVUU9XYlpUUkVGc3J6TldEMUFnQV9iTkx5dGRrMkdPOWQwVTFn?oc=5",
+"source": "서울Pn",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:55:26+09:00",
+"found": "2026-12-26T05:46:00+09:00"
+},
+{
+"title": "‘FC서울을 더욱 위대하게’…김기동 감독 서울과 재계약",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZ2tNbHZoRDgyeVhQQUotMGw1c05vb1FqYmtSeFNBYlo5WWJMenFVWUEyRThGMGhUNWdzWGNBSlRLUVJMaHVpVngtbTFPeTUyU2dXbWxVS25rQU5yZmJuWHRTU0ctNU5ZZ1NnRWY2YmU0WjF6WHc?oc=5",
 "source": "서울신문",
 "type": "news",
@@ -1959,6 +1968,15 @@
 "lang": "zh",
 "date": "2026-12-22T22:16:13+09:00",
 "found": "2026-12-22T23:10:05+09:00"
+},
+{
+"title": "韩足晚报（26.12.22）——2026韩国足协年度颁奖！李刚仁、金惠利荣膺最佳球员",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xT3FqZmk5dG5sakdGRWFjaWVyWmZHTGQ1aEFhWUI2ZDRjN3pMUHY3ekF2aEE4VlZwZm5PVk9qY0FsZ3pyMlJTdzI4R0NYcVktQWFpWU5R?oc=5",
+"source": "QQ News",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T22:00:20+09:00",
+"found": "2026-12-26T05:46:00+09:00"
 },
 {
 "title": "이제는 ‘이강인 시대’…2년 연속 한국축구 최고 선수 선정",
