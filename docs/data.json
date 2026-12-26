@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-26T10:09:20+09:00",
+"updated": "2026-12-26T11:02:13+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Park Sung-eun เชียร์ลีดเดอร์สาวเกาหลีแห่ง KIA Tigers",
+"url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOamtuUnpUYVpkUkNWMkw0ZlJYVjBRZGVyWGctWkhXRzZVVW9SYkd4R1BFc0N2R2EtWW4yZmdvV2NadnU2SlVySFNOLUljUGE2QU03N1NJalZIUWNuUmsweDJSRExqNVh4ZHJ4akpwdUVoZjRteU1rNlVmVkxfbXprUHN1STR3YmstYjB0dXB3TjNLY2RaZkRNb3RfaHo5dnNOYnBJSjZCRnF2VjZKQ3pkdEhBZnh2am5LNXB1MU9ocUhKYU1PSlZpWFBTUjVxOUlPcnFRNkZTaHgzZHZCUzFFd2xuZUJzblZTVjRzZ3pWQ19SVWNFYTV4ZEMxakNWTW9EeDJiUGZqNWFQVllnZWJTOEhiaDc2Zkk0OC01OGEybVY1T2wwbFJtWjFjWTdUSkJDUDhNcVhGUjlIdFZ3RHNZRXgxaUU0SVNVR0tTTUxkbDIyY0p5R0pMQXBOcmtseFJVTjBIMGFiamZYVTZQbjBHQk0wMjNDLTRKbms2TmlLZm5ZaWdHeU8zUHY1RWthR2kyMHZ2LUllUU80VXRuN2FTYjRIRzZfZ1RldjN5WXFfeUxzQzNMdV9jRThZYWhFQS1uaGtfcmhiSEV2bzJY?oc=5",
+"source": "TrueID InTrend",
+"type": "news",
+"lang": "th",
+"date": "2026-12-26T10:58:05+09:00",
+"found": "2026-12-26T11:02:13+09:00"
+},
+{
 "title": "Futebol Sul-Coreano em Foco: Kim Gi-Dong e Lee Jung-Hyo Preparam Grande Confronto no Super Match de 2027",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iWVhHd1F1aU1XOG5YQ2xmQWFpbGI2VEpPc2QzV05adlR6djZJM0lDZVVHWnhFWDNfWURNcjNURWJRUF9rc3hOVmk4ODdIczJyQkhmNVZZb1RrRHVDT1lKaTlPOVNUZVJ5X3hHXzgtZFRyd0NNandzQzV3Rmk?oc=5",
 "source": "futebolnews.com.br",
@@ -51,6 +60,24 @@
 "lang": "pt",
 "date": "2026-12-26T09:41:21+09:00",
 "found": "2026-12-26T10:09:20+09:00"
+},
+{
+"title": "Korean media: Kim Gi-Dong vs Lee Jung-Hyo sets up explosive 2027 Super Match",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GTkwwRHJ6Z1BxZ2t1aFBtWlZmUTQwVVZRQUFJaTEyMnI0VGVIaUdON3lKaVNyNnI3Qng2RTdtS21JTlZjVXF3YVpjOURPVFdUbHRiSFQwOA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-26T09:24:00+09:00",
+"found": "2026-12-26T11:02:13+09:00"
+},
+{
+"title": "Cúp C2 châu Á: Truyền thông Hàn Quốc: Kim Gi-Dong đối đầu Lee Jung-Hyo tại Super Match 2027 bùng nổ",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nUnRrR3AwRURzNGdIaEZ2VFhoaURYZ1UyWDRfQlpSWDgwWnZNcFAzeTNxN25YcVd1SGJLOXZZWFlZUC1nNzl6NG50RDlxWmpZeC1ic2hYaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-26T09:24:00+09:00",
+"found": "2026-12-26T11:02:13+09:00"
 },
 {
 "title": "新赛季K联赛名帅云集，金基东卫冕迎战保罗-本托等人",
