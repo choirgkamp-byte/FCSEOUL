@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-27T01:45:01+09:00",
+"updated": "2026-12-27T02:40:20+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Prediksi Persib Bandung vs PSIM Yogyakarta: Mengapa PSIM Masih Bisa Membuat Persib Menang Tipis?",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3g0ODVWS1NMZ1ZwbFc4aFRoZkF2TlpocHJuSHVnTlpPOUNhNFl2bnpBZWlIMUVONG1naDljOFBkRVZoNE5WdHU5R1VacGlXWEtZQWVFYnJaTDFpUVZGLWIyeGM1eFk1OW94RVZ2TGxoRHhLbjFQcGpmR2N2NE1YUF9LN0tMZms?oc=5",
+"source": "https://www.liga.id/",
+"type": "news",
+"lang": "id",
+"date": "2026-12-27T01:02:25+09:00",
+"found": "2026-12-27T02:40:20+09:00"
+},
+{
+"title": "HS효성더클래스, FC서울과 2026 시즌 스폰서십 체결",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jbkpaQzlfbmE1Z2hzZ0ZNRXl3YUlseVRORVVncGhTRERZSjAtRF9GM1ZpSjBJNXd1TzJJbUE5dlgzdlhudUFFYUZ5R0tBTUk0ZzFxSUlXWHZuTktkOGc?oc=5",
+"source": "다나와 자동차",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-26T20:41:57+09:00",
+"found": "2026-12-27T02:40:20+09:00"
+},
 {
 "title": "Liga de Campeones 2 de la AFC: Medios coreanos: Kim Gi-Dong vs Lee Jung-Hyo, un Super Match 2027 explosivo",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4RHUtNHJMbXlGYXBrY0thTmp5bWFpZXRDUVFBSnJMRDY4T01LMXhweUhSc19MQURmcjIxLVBlVjE3Y0tKRHVLZzFQaGpjcDN3c2FEVDlObw?oc=5",
