@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-26T19:42:16+09:00",
+"updated": "2026-12-26T20:41:05+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "BRI Super League: Persib Hadapi PSIM, Thom Haye Belum Dipastikan Tampil",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmlCM085bmVmZlYtcGN6VW80SlRyMUZYd2x1NTMxQ3k1RUhnMzRZdVNGOTItTkNmSWpueUdPY2dsWW51bVNCS0JaMkE2MEZQQTBvSy1hX3lPc1BjZ2JmQWNXaGNWb1BUdy1keXNxWGlReDhvdjN3cVJ6TDVXN0JvOFU0X2c2RUZKTFJXTmpsNjgxQmZMUlVydkFKLVFWanYxal83MDVZSm55RVRLS21vVGlMSQ?oc=5",
+"source": "Bola.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-26T19:30:32+09:00",
+"found": "2026-12-26T20:41:05+09:00"
+},
 {
 "title": "[Oficial] El Jeonbuk de Bento incorpora a Seo Jae-min, nuevo motor del centro del campo con 'la mayor distancia recorrida'... \"Jugaré cada momento con un sentido de la responsabilidad\"",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iMzFhNkxJLVVKQjBVVld0NU9HOXJmZkpEQmkwQzZTcFMzM1d0UV9HMFI5Mi0wcE1lZlFFdEZib0Z2OWlzS0QydWRSbGFQejNiNktfRDY2QWRRby1WSHZXUWZUb2xZZkt6ZGdIY0FxeDNLMk9QS2hqTjN3?oc=5",
@@ -348,6 +357,15 @@
 "lang": "ar",
 "date": "2026-12-24T17:12:35+09:00",
 "found": "2026-12-25T00:55:51+09:00"
+},
+{
+"title": "김기동 감독 붙잡은 FC서울, 왕조 구축 위한 과제",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55eTVJV2xqRVUwbnNnbEFCUHlNemo0Z1BjNU95WFlGTmVJWU1lR0RoR01aNVpKRWNvR0JWamNMR2VEd283a29xbzZJMW1TMUV1ZTAwb0tGWlZRLVRrVXA4UXY4RXJGYkd4a1ZTTDZzTUl4c3Az0gF0QVVfeXFMTnl5NUlXbGpFVTBuc2dsQUJQeU16ajRnUGM1T3lYWUZOZUlZTWVHRGhHTVo1WkpFY29HQlZqY0xHZUR3bzdrb3FvNkkxbVMxRXVlMDBvS0ZaVlEtVGtVcDhRdjhFckZiR3hrVlNMNnNNSXhzcDM?oc=5",
+"source": "OhmyNews",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T17:04:00+09:00",
+"found": "2026-12-26T20:41:05+09:00"
 },
 {
 "title": "김기동 감독 붙잡은 FC서울, 왕조 구축 위한 과제",
@@ -1320,6 +1338,15 @@
 "lang": "en",
 "date": "2026-12-23T16:52:45+09:00",
 "found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "‘10년 무관 깬 명장’ 김기동, FC서울 지휘봉 계속 잡는다…크리스마스 재계약 선물",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NZURjLUVfQmdKWlVnamZ2TVU4VUF2bVdSTG5kM1kwREx1TnBZN3BEZVhEVkUwd3F2X29GMUVvNVl5Q1ktRFlzUU1haTUzVy10M2xtREtaVlM0RG5jVmVnRndoVDRvVnRScWE40gFvQVVfeXFMTTJpeW9ZTjc4TVhpaTJjU213U3dWWjN5ekJvWkNCNmkwdlZDZzNTeTZpVEk4TXhCdTdocVZQRllXOGhTZGw3S0JnZjFhTVBMTjdFZWRyRURxeGNDLWNITmNYMEFxZThNZDM4bk5wZHF3?oc=5",
+"source": "한국아이닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:50:04+09:00",
+"found": "2026-12-26T20:41:05+09:00"
 },
 {
 "title": "[오피셜] “어렵게 피워낸 꽃이 한 계절에 그치지 않도록…” FC서울, ‘10년 만의 우승’ 김기동 감독과 재계약 체결! → 세부 조건은 상호 합의하에 비공개",
