@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-26T21:57:54+09:00",
+"updated": "2026-12-26T22:50:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Liga de Campeones 2 de la AFC: Medios coreanos: Kim Gi-Dong vs Lee Jung-Hyo, un Super Match 2027 explosivo",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4RHUtNHJMbXlGYXBrY0thTmp5bWFpZXRDUVFBSnJMRDY4T01LMXhweUhSc19MQURmcjIxLVBlVjE3Y0tKRHVLZzFQaGpjcDN3c2FEVDlObw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-26T20:30:23+09:00",
+"found": "2026-12-26T22:50:36+09:00"
+},
 {
 "title": "BRI Super League: Persib Hadapi PSIM, Thom Haye Belum Dipastikan Tampil",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmlCM085bmVmZlYtcGN6VW80SlRyMUZYd2x1NTMxQ3k1RUhnMzRZdVNGOTItTkNmSWpueUdPY2dsWW51bVNCS0JaMkE2MEZQQTBvSy1hX3lPc1BjZ2JmQWNXaGNWb1BUdy1keXNxWGlReDhvdjN3cVJ6TDVXN0JvOFU0X2c2RUZKTFJXTmpsNjgxQmZMUlVydkFKLVFWanYxal83MDVZSm55RVRLS21vVGlMSQ?oc=5",
@@ -474,6 +483,15 @@
 "lang": "en",
 "date": "2026-12-24T12:00:24+09:00",
 "found": "2026-12-25T00:55:51+09:00"
+},
+{
+"title": "[오피셜] ‘10년만의 우승’ 김기동 감독, FC서울 계속 이끈다! 재계약 공식발표...“대한민국 대표하고 K리그 주도해야”",
+"url": "https://news.google.com/rss/articles/CBMiuwpBVV95cUxOQnpvWVoyNk9GWjFUZW96RE9KN29wUVRfT1NVbXFzd3JFd3dTa2sxeXVFNHVreGtzWjhYa2hyTTdsbnBFYmc1R2JJRF8zbHBSbWpwUE5SWmdKMzRHLU5OSlh5S1c5b21ORmZJNWpZU3g5bkd4VWRLUVo5dkdhNUU4ZmFibGFya1BLMmNQcklSYVk5WndrRU1QT2xuZGI1ak13ZGdjN2dIRzlDOHNPdS1wVFlDdVZ6MDl6U3lsdWprM2QyM2N4VXQwdVIxSEZFd2JDSW9rbl9EaHFUQlhGWHBIQnBTVFBFZWxKQjRHTFVwUU9TTGlJMGRNcVhTcEpVWTg2SGtFRzBoNkRSdjBSaW40VXFlSjRySFlBRTVyR2RWajViTTQtWldHSEwyRWItQUQ4d1JQMTdsYThHWHBSLWljSkd6RWVTS0xDZEFMWi1OcE9iN295X09hWUtuRVE2VWtjc21RT1BBREZCRWZDSmtIMnJpdkNuMi1qbkpiRTZlU2RzWXF6MmNFU1dRazNxb2lRX05HR1R5YmxvTDVLVlBMamNtdDNUdmMzVEN6bU9HSXhJSWY1bllQemJUQjdwMW9aQnRpaGEwbUNVQjBaemdLYWc5c1cyOWJ0MXRLOXZta29SRDJiY2w4MUM4cm1iYW40SVJvMUMwV2tlYTNzUEdOR1l6d0t2ZF81eGVlN1IwT3JNcUdUM3BuTXpNRWQ2dkV2ZXRBVzZhQXUyLXU2ZHlkZVVaTXd1eldjMXM3RHJBZEVSWThlSVUwVGdZa0s4SXpPUTJZRktuNGlPbzd5MWh3YkIwMUJlZ3gtOFhPWWd0TERHemYwemhEeEtDLWx0NklBR3pnbGhjVElLd3ZxUjNpcl90ckoteXZQQzBYcVRkbnlERHIzUS1Hem1aQjZzakFUXzlsY3Q4VUY2Q0tITXRBbU1ablBJNjhsRzd5LWhFQjJQd0I3bkE0TDNCTGtvd2FWNC1qdldkN2wxd25IQzA3WF8xNlZ5ZEExcFBPakVSZUtuampBbzAxNG5INDdwVGNWRWNVWXdiYU1qeW9ENk00ODBPMVRiRW5hWmdjRXJLUS1OQ241akRzcGR6c0I0NGNFUUFkQU44TW1EcmgyTXYxTFZsVEpESS1raFRrSVA1MEdpd0ZBZm81WFcxS2xHY2hLd2dLMmRpbDF0UXNNVFpCMlJUZGRiU2tOQ20tR2RZbmthWldhREVEMFB5YXFGQWplTWMxazdhYVE4MTJSUHdxWWl0NHdHV3VyaDZybHRKX0tPSnk0WEpQNGRQQ1Babjg2R1dnMWVLcjR6WG5CbEFEM1FCRzMzako2enZ6Z21tRUNFMUNtRldEcW12XzhlNEVxZ0dIU0kwTDZFZWdOTHNKcERQM1g2cnZkWV9YZ0VCaGE3cTNaUmh3X0VoZGJVZlNsdVNHbHJPTVZSTjU2NTJBSndfT2prUTJxLUxxNXFENFl2c1ZyQUpBdTdLTGtMdHBXM0FyZDJrTF9VRHFtV3ZOdWV0aWRROVBzVDI1dFJMQUV6QS1UQ09FMFdaYlBDeUJSbEdyM0tySVVzakJKb3lhV0JlTTNEQmNqd1JyQ2s0YW1zLU9nckx2Y3JHZ1pKbmwyQ0ZhSnY2VVlUQ0hNYVJqOFl6VzdnVXp0RjJFSGtoMzZRY3N0ajBpMzV4VXVya3RTeWVENXYxNnZMYzZTOU8wMjJyaW9FclI1OWZ2cWdJaUtWQTB0RWswd2FfNUVvbmpjWWpnOHE2Z0lXeU56SzZFOU9kaFIybEE5eUxn?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T11:35:44+09:00",
+"found": "2026-12-26T22:50:36+09:00"
 },
 {
 "title": "FC서울, 김기동 감독과 재계약…10년 만의 우승 이끌어",
@@ -3993,6 +4011,15 @@
 "lang": "ko",
 "date": "2026-12-21T23:27:00+09:00",
 "found": "2026-12-21T23:59:42+09:00"
+},
+{
+"title": "FC서울 정하원, '대형사고' 쳤다…덴마크 명문 미트윌란 이적, 조규성과 한솥밥",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FWmRHS0dJbkFFVm44TmhBQjhfblREWE9uTV9LV0FNc3VFUDJqOWxxYmZyNmRIb0FWbXI3WnRUUXd4VmNUOG5zUkNPRzhMMFF6N2xDRlQ2MXJqM0VabkhDeXJHaVEzTTg0Y3RGdU5FVkVwRVZMdUhiMA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-21T22:43:00+09:00",
+"found": "2026-12-26T22:50:36+09:00"
 },
 {
 "title": "FC서울 정하원, ‘대형사고’ 쳤다…덴마크 명문 미트윌란 이적, 조규성과 한솥밥",
