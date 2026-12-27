@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-27T12:57:06+09:00",
+"updated": "2026-12-27T13:57:17+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Mídia sul-coreana: Ulsan segue sem técnico após 45 dias, único clube do Campeonato Sul-Coreano com vaga aberta",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MSWs1UGhGMVNlMGh4YnEzLUdZeEN3THNtamtiUjc4V2dxMHcyanRjTEx5TWI3WEdLTjV6TWo1empTWmxzZzBnSHROYmVFVTVLclgzYW1IZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-27T13:33:13+09:00",
+"found": "2026-12-27T13:57:17+09:00"
+},
 {
 "title": "Estadísticas Copa Corea FA 2026/27",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aOG5nUXZCWWhSSzZ5cGZYWV9XQTZCZ0lsTmExcjFJSzZENS1wVC05czJEcG1TbjN0R0txdXZtMGJGVDhYci1ocDRQd2d5ZWpTdHViOUw3RkNSU2dvMzA1anpKdU1ub1NpZlgw?oc=5",
@@ -1070,6 +1079,15 @@
 "found": "2026-12-24T01:57:29+09:00"
 },
 {
+"title": "[Official] \"Melk!\" FC Seoul signs contract renewal with coach Kim Ki-dong, who led the team to its first league title in 10 years... \"We are confident we can pursue bigger dreams together\"",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZlBTQ293b01rS0xtUmR6MmNIa3lNTEVLUUdjR24yQXZBbkt0UFV1WWVxY05haWxuYjNCT1h4V3JBMXJ4M3FBaXZzRkJYNVd3YTR4Tl9ySXlRWlFKSi1rdndNdzVDNk9ZTUZKcjBR?oc=5",
+"source": "Sportal Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-23T18:16:52+09:00",
+"found": "2026-12-27T13:57:17+09:00"
+},
+{
 "title": "[オフィシャル]「メルク！」FCソウル、10年ぶりのリーグ優勝を導いたキム・ギドン監督と再契約締結…「より大きな夢を共に描いていけるという確信を得た」",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5URTUtVjFEWXZlS3hSQzdrS1lzekZ1Y0Rra0Q5RDQ3dWFRcC1HN3Rla1JQaHExVjNOWXluYUVzcHdFX29XMUsxM3FpR3ZXSzhQaWg2VERPcTNPUzlMYnl4VnA2ajFPcVRVUzJPVDJR?oc=5",
 "source": "스포탈코리아",
@@ -1403,6 +1421,15 @@
 "found": "2026-12-23T17:22:25+09:00"
 },
 {
+"title": "Torhüter Incheon United | 8. Spieltag | K League 1 2022",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0WU54NkJfQVV3S1NDSUs4elVxc0JZang3aXNhQXNWZzVsNG55QU1hQ2tRcGUtS0Fabzdycko4RnRNMnpCSXBIbjdFSHJPNTdHUEJWS1dxVVA0MnNHQk5YTmZ3b1JTaml6VHRfVUpHNzNnQl9FY0tlVDk3Z2diZw?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-23T17:00:00+09:00",
+"found": "2026-12-27T13:57:17+09:00"
+},
+{
 "title": "FC서울 우승 이끈 김기동 감독과 계약…포항은 네달란드 출신 멜빈 불 영입",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4S2hNWmRCaWh1emNSdDdsY1MxVVdtcGR4ZXlCejFFeFplOUJxRnFiTXh4NzZLRXZadzR2TkFXNUI1Qk9NMVBXaTVRODRRZ1ZjMjdrR2NRbXo1NUIzRE1yQnBfVXM?oc=5",
 "source": "한겨레",
@@ -1653,6 +1680,15 @@
 "lang": "id",
 "date": "2026-12-23T15:43:00+09:00",
 "found": "2026-12-25T17:20:41+09:00"
+},
+{
+"title": "梁韩彬：J联赛球员赛前1个半小时就到场准备",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IcjlUZVRUWF9KUklFbDRPYlc4Z21Za2tzdFZLU0hzR3dFS3p0TWR1bXNsZ2xKcjZ0YVFvczA0SG54MzcwQ2JqOUtSOXpWV0t1SUppZFZB?oc=5",
+"source": "QQ News",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T15:01:14+09:00",
+"found": "2026-12-27T13:57:17+09:00"
 },
 {
 "title": "이강인 한국 축구 향한 응원에 감사…월드컵 충격부터 FC서울 우승까지, 다사다난했던 2026년",
@@ -4668,6 +4704,15 @@
 "lang": "ko",
 "date": "2026-12-21T17:00:00+09:00",
 "found": "2026-12-21T18:09:46+09:00"
+},
+{
+"title": "Arema FC Pecat Andre Caldas, Mauricio Souza Jadi Pelatih Baru Usai Dibantai Persib - Kabar Mojokerto",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXU1bktJMnNjR1pRVUxCZ1lsZWhNU3R1Ul9YVzFqRFEwdGFwVlJ4YmNuWm9oejItNTRFVlVDbmYtMlN4OHJDalNvWV80eGh1ZGxiaEVIalRfb2lqQ3FXRDdzS3g3MEg1UmZiMmdaMTlXT1pHbjhhM28yNUh1aUVPX3ltX05uZ2RKclhWY2lsdEg4bUdwVVhicWVDZURmX3FWSVFFYk80aV8wMjRaclo2ZmIwVEhuQVFrN0NGcmJVeWNsQUJYbWhqbmtGb9IB0AFBVV95cUxPLWpyei1kdTJSYV9qNjZkbXV3a3JEdjNQOTJPZ2I3SjF0SlB6Q2Q3U2ZtaTJfNUd4RTJMbUtLMGRpQkNFaF9veXZHamtXZ3RzUkVzcWx6ak14a21kX1pjX0RlUHlhU05uUHZET1JtQWRxREhQMTFHdGZ6V096bU5zN0NtM1BWTzk5c2dpcnhaNU13Rmk5aE11M3MzX09BN1ZSWl96bk9Db1F4ZGVMcEF3RWdpbVRhRUhzUGIzcFNUSkFlaXRBQ1ItcGphRjVLeDhK?oc=5",
+"source": "Kabar Mojokerto",
+"type": "news",
+"lang": "id",
+"date": "2026-12-21T16:51:33+09:00",
+"found": "2026-12-27T13:57:17+09:00"
 },
 {
 "title": "'제2의 이한범 꿈꾼다!' FC서울 정하원, 미트윌란 전격 이적 \"유럽 무대 도전 기쁘다!\"",
