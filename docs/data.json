@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-27T21:57:35+09:00",
+"updated": "2026-12-27T22:52:40+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Corée du Sud – K League 2026 : bilan de la saison",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFM4anNXWFVvcmhRXzFqdXNMMUcydlRIdUtpd0NxcDZmbkI1SG9mMXlMZVgxcnRGb2pUaUgwdnNnY2I3QlpsbjUtdUNSbFVTc2lQZFM2YUpMdzFEa1dhVDZhV3ExbklIbDB0R0NfR1huYkl2eDBOakVJclRVak1jNTBXRnZOUHZKZ0pHT2toYjZzM2c0cUZsZVBrRDJ6MDJkb1NOVDdMRVJNYWFCNHFqaWNha0l3Zw?oc=5",
+"source": "Lucarne Opposée",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-27T22:31:15+09:00",
+"found": "2026-12-27T22:52:40+09:00"
+},
 {
 "title": "Rekap Rumor Transfer: Persib Bidik Kiper Bosnia, Persija Dikaitkan Striker FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWh4Wks5OVhVNkdUNGtDUlFyMFdLdXFROUFEcDh2R3NJMDE3ODRWMDRUVlBGcndFQ0dZN2RYVjUwYkRzRWlGYy1PTncxaUtMZnY3Yjljc1hRS1paeTVYWDFzUXEzWFFHN0ZHUVVNanFuQzZkVmxhWnNLUGlKWGlmS3FUc0dndlkzRFFvam5jSGFGcDAxSVlNVGRITzdQZDZMcThEdzJNb1pyR3VpbEZFVHdmOW5sMDFRZVNuNjlqYzNvd0ctc0JvbkZnakJJcWc?oc=5",
@@ -186,6 +195,15 @@
 "lang": "id",
 "date": "2026-12-26T19:30:32+09:00",
 "found": "2026-12-26T20:41:05+09:00"
+},
+{
+"title": "本托首签徐在民：单场跑13.443公里，包揽K1跑动前三",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hdm5qQS1yNTFGckgycnpvQkNaM3VCbWhzdlN1ekhaX1VIV1EtR21KOEY4dzItV1VEbUs4Ry1uTG9vMlRvdG45QWpGb00zZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-26T19:04:00+09:00",
+"found": "2026-12-27T22:52:40+09:00"
 },
 {
 "title": "[Oficial] El Jeonbuk de Bento incorpora a Seo Jae-min, nuevo motor del centro del campo con 'la mayor distancia recorrida'... \"Jugaré cada momento con un sentido de la responsabilidad\"",
