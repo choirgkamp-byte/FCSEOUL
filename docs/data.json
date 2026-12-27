@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T02:39:50+09:00",
+"updated": "2026-12-28T03:52:04+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Persib Hadapi Melbourne Victory untuk Pertahankan Puncak Grup E",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWE92UklGdkU0ZEptOHZuNGdwdGp5R29EU3hBTXk2cTNxUFlwbGE2U3kzeGIwMC03dXZWcENybkh1ZlhhT2RTRTJCY19JaHBkUE9HaHZDSENydWZLc3JaZUhYekJCNE1mNUVkenJDUnJ4MFNzZ0dZQWNrcGp4cmtXbnViLXNCTkVaWGZwdGVPVHdCSkNkakRXd0NfNTc3NGpaak1mX00wSkxCUQ?oc=5",
+"source": "MediaKompeten",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T03:31:00+09:00",
+"found": "2026-12-28T03:52:04+09:00"
+},
 {
 "title": "Rekap Rumor Transfer: Persib Bidik Kiper Bosnia, Persija Dikaitkan Striker FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORFdSbzBmNmJpWElHQXNLWldYdWdmcTRxYUVrUmhhaVotajlZWUhla19YQXBVaHZwOWw2R0Z5T3FMMHhvMFBSM3RpZmdoZ1IxNFRsazZkUm9vSlFZUVJueGlJbkNHalhJb0p5TDh3cGlSTEZpMlNZQTBsdDVGYnBqRXlSUGhtM2Ixb0VLUGZRbUdrbHVqMXJaYktrNGVCXzNiUEs4ME1kS04wY05vb2dRVFFCaEpvdkI3TmlRRUVCeTVuYlI4X3dUOdIBzgFBVV95cUxQS0lNZE84NTFNckYycFlMUjB0NEJ0NWtiRnAzeFJWOTY3Q2Yzbl9NRjlBY3N4QVBtVlF5TGZMNWN3OXdNR0xYY0JKamZua0pDWllNbWhjYmItbnB4TG9YVzlGRnByaFZ2eDNGaTlSRjZtY2RibmtxeTJ1T3dISlNzSlRWUDJfcWFsLVp4bW15a3RydXVGQ2ZodEVRUndkOHYybnBaQ3FJVVF1UC1hQmc5ZUJnV0stVkFja3ZnQ1ZnOWhGeFFLaDI5WXA1dHVyUQ?oc=5",
@@ -276,6 +285,15 @@
 "lang": "es",
 "date": "2026-12-26T16:08:49+09:00",
 "found": "2026-12-26T23:43:00+09:00"
+},
+{
+"title": "Coach Bento filmed it…Jeonbuk Football Club signs midfielder Seo Jae-min",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MdFZzWGVmT01lYVdGYjJERlJpbm1CcHA5eXRROTJ5ZmNpZE50WTFRSDlYYjI5N2VxaVNSNUhha012RTBqTXFiVWNBNFBBLWUwYmhZUDRFYnhfSXRiYzlfZU9EMG40YnZOQ0pfVVN3?oc=5",
+"source": "Sportal Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-26T15:50:33+09:00",
+"found": "2026-12-28T03:52:04+09:00"
 },
 {
 "title": "Park Sung-eun เชียร์ลีดเดอร์สาวเกาหลีแห่ง KIA Tigers",
@@ -1266,6 +1284,15 @@
 "lang": "ko",
 "date": "2026-12-23T18:11:00+09:00",
 "found": "2026-12-23T18:57:03+09:00"
+},
+{
+"title": "官方：FC首尔与主帅金基东续约，此前时隔10年问鼎K联赛",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44TXdiYlh2ZjA1aEJmVUcxRUV3WDJLdlZDa0Njb2hxQlVFV0pGRTRxVXdYeGlVdWdQYzNoSUJ3UTU5dHYzVlVmVi1WVEhYbnNld1lOd1Fn?oc=5",
+"source": "QQ News",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-23T18:09:13+09:00",
+"found": "2026-12-28T03:52:04+09:00"
 },
 {
 "title": "Kリーグ1王者FCソウル、キム・ギドン監督と契約更新…「さらに大きな夢を確信」",
