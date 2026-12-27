@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-27T19:43:55+09:00",
+"updated": "2026-12-27T20:46:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -168,6 +168,15 @@
 "lang": "es",
 "date": "2026-12-26T20:30:23+09:00",
 "found": "2026-12-26T22:50:36+09:00"
+},
+{
+"title": "Buriram United",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TXVQR2o4OFFsOVk1aGdwRkxyUmh1SGxqcjR1NnBZanFCQTlOekdrRllqelhodlZTLXRiejlrNzNoMlFHMlM0dk80ei1qb0tiRHJRUHlqdmh0TDBVaDVxNlE5NXk2WXZEUU9TUFJNa3NlRFNtUTFn?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-26T20:00:00+09:00",
+"found": "2026-12-27T20:46:36+09:00"
 },
 {
 "title": "BRI Super League: Persib Hadapi PSIM, Thom Haye Belum Dipastikan Tampil",
