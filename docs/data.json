@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T05:44:11+09:00",
+"updated": "2026-12-28T06:41:08+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,51 @@
 }
 ],
 "items": [
+{
+"title": "Persib Bandung Sempurna di AFC Champions League Two, Kunci Juara Grup E dengan 18 Poin",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHdQV3VIdXVBM2RRenBodVFMYzdjOE9UNFRSVzRtUXNZT1N3UnN4RnIyWXpONEVfbDZtNVNyNE9IYmNMcy1fYklCOVZqTXNkdkNDWU5Ka3ZtdkdEYWQwSFhfQkM0emRla2d3NmMwZXVodkpXXzZGNmJJRWpCQ01tams2LTZyQzlGVHNlRUt1Y2FzM1VfeEVYb1poTFpqUGdSaTZIUm4tS1R4cER5UWtNUWpyNVFXdw?oc=5",
+"source": "Inforiau",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T06:19:57+09:00",
+"found": "2026-12-28T06:41:08+09:00"
+},
+{
+"title": "FC Seoul wins K League 1 title after 10 years with clinical starts and resilience",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CdHE0aEhOc1dXYW9rOVFQQWhCUld6aEFiQzNRLWl4cElqeHdQQzVYQWgwMXpIa1Izd0tyN1o5OUt0YW5tT1ZyS0N3Qi1wVUJjNXJ3VEtPQnZEcDRPTHA1MW9oNDJrdk5xYkRwY2IyMWhEVGFjUnVPWElFVmFlVEHSAZMBQVVfeXFMTXoyM3B4eHJSY2FsQ2xYMFNPcXBpUVZfcU5vNmNqbXl3ZXNxWElqeFlUSkItbVlqMkFucVRtQnhaM2VXQkc3TFJEdkdCb1NzbTFqcmNNMGkzUzBmZlFfVXhuSWY2dlBqc3MwdVVKQ3RjTG5zc3RmMElQRVB0Q1BVUjd1bjBPMGQ4MkJZcXJlOG81V09B?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T06:14:00+09:00",
+"found": "2026-12-28T06:41:08+09:00"
+},
+{
+"title": "Santa Cruz oficializa contratação do zagueiro Ricardo Silva",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnhuU29VVlo4Tk55TDZSVUJxa2FRM2U3S1R1NWo2cVRPT1ZZU2F0UExnbXdfTHp6ZEg1dFk3N3Z6TEY1Rmp4Nnl6R3NxdG90MjZPV0E3VzNkZGdPZjZ1dEFtOWtsenRUQU56WHVsTU1yYUM0VEpvUjJXSHBIT0U2YTFNMkpraTlMU2w0M3h4WFNXaTcyT2VhSDdIOFZTNkdLOElYX0Z30gGqAUFVX3lxTE03VFdYTXlMcGN5V2JvbVJGWURTdFVOZHlXSEctbFp4Z0hBME15Mm9OYllKUkNUcjFNaXlCN3BsR1ZERmJVOThaN3JiY21TNEQ2OGdFT2NlRmhCR3BNRzNSLUI1WDdMT3g4eDJHY2F1Vk5pOWJwRDhCWENGYlhqSi1jQzlCNjNyUS1MdTQwX1A3SElFSHhNLTVQaFY5MnhoQ1ppTWJSYzhHX1Jn?oc=5",
+"source": "Folha de Pernambuco",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T06:09:00+09:00",
+"found": "2026-12-28T06:41:08+09:00"
+},
+{
+"title": "FC Seoul Reclaims K League 1 Title After 10 Years",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzZZcnN6VGE2alQ3aGlMUUJ2NDFEZFpYd1k1b2g0bVIwMmZHUEYzS1BuVTlaLTRpbjgtQUgza2NpaVBLSW5KeFdjTEN4Z0gyMGpmZWxfNTB3RG1qV3JOdWdSel9lbEdFQjZJTU9TdEZZV0NxNkFUcFNFNzgzajRlRDZwREZXdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T06:08:49+09:00",
+"found": "2026-12-28T06:41:08+09:00"
+},
+{
+"title": "Santa Cruz oficializa zagueiro, o 11º reforço confirmado",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGJSZmVLSmYydzlNZFJxVWk1Vzg1T25uSUJhVVZkallYd0tEMjgzb0Q2NmJ0azh3NU43bGNQWldhazQ2bVFGUmJDRkxrV3owYzhhTGZpaXRtSjRITmxPVWtNQUF4OW5nX2ZsT0g2bmlSdjVleEUxeUZmc2RMSFRhY29MWkxRa0ZfZGx0MDdjYURMdWM4UFZEdDhzanExNWFS?oc=5",
+"source": "LeiaJá",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T06:08:00+09:00",
+"found": "2026-12-28T06:41:08+09:00"
+},
 {
 "title": "Ricardo Silva é o novo zagueiro do Santa Cruz para a temporada 2027",
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdF9fOTl1OU1yajlNVUxiU1pORXlqMFQyYWxOS3RqQ0lVM1doWHA1OUkyUTMycXZSdWRLc0VxdmVIWTdxeVliMDdhVHB3cElaZXNSdUNaNmhqRzFaMmtsWDVoRWhvbWF0R3ZQcDgteWo5aXZvbW9nZnJTdXFHeXNTaXRTQ2h6ZzFtMnJvaG8yN09sdU5nY2lvT0RuQmhsU3RUQkM1RXJYZTlmalBhbEtxNXFyVWFhbU0?oc=5",
@@ -528,6 +573,15 @@
 "lang": "de",
 "date": "2026-12-25T09:55:14+09:00",
 "found": "2026-12-25T23:52:16+09:00"
+},
+{
+"title": "首尔19岁小将孙正范：想去德甲，明年目标10球5助",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzYkFNTTFDZXlfQ2w1aWQyVjhoWTVxQURuZ1RDNDJOYklFaG1kbzZpYmNySHdqYVZMY0dOeU9WVFZsTWI2TmVUcjNONlc5V0VHOVR5Z3dn?oc=5",
+"source": "腾讯新闻",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-25T07:06:19+09:00",
+"found": "2026-12-28T06:41:08+09:00"
 },
 {
 "title": "首尔19岁小将孙正范：想去德甲，明年目标10球5助",
@@ -2553,6 +2607,15 @@
 "lang": "zh",
 "date": "2026-12-22T22:00:20+09:00",
 "found": "2026-12-26T05:46:00+09:00"
+},
+{
+"title": "The 'Lee Kang-in Era' Begins... Named Player of the Year for 2nd Consecutive Year",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SZDhLTEdnV1A0REJQcGJVY2ExeENJczlNMFRnREdET1g3X0NHdV95TV9WM3lXdDJoUWF6Y3dqUFpZTWstRU9jUEVIWlFDbWZSbGtXbXN3N25vekc4ZTM2R1U0ZVBXUVdveVZDZkFB0gFmQVVfeXFMTWZ3VG0tdVJLOVl4VXJaX1ZSRF9qM3UyM2ZsNEhEVWkyOVphYTd1aVYzY2xFWDlIa1h1Q09YbE1rclJmaC12ZTI1SEtMS01XZmdSbm9ZY2FOTk9BLXBvNlVtdEdNY09R?oc=5",
+"source": "SBS 뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-22T21:06:04+09:00",
+"found": "2026-12-28T06:41:08+09:00"
 },
 {
 "title": "이제는 ‘이강인 시대’…2년 연속 한국축구 최고 선수 선정",
