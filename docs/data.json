@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T22:10:59+09:00",
+"updated": "2026-12-28T23:18:09+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Santa Cruz anuncia contratação de zagueiro Ricardo Silva, ex-América-MG",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9QUWU5V3d4WEJmRnNuTWs3YW5PNF9YcHJlbXc2U0Q2ZURNeVVEeDdFMGFNWndQaHpIdE9wOFN2d09KdVVPekMxOE9VTUJjQUoxMGE4SVNxZFdESGF1VFB3eEYyQUNsTW5WS0p5SDk5Sk1tclFLUkhCQlczbFMtNUZWSTQ4WmdVUGw3ZFFkaUxXNHpJc2dJTkl0MUM0Zw?oc=5",
+"source": "Jornal Opinião",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T23:06:20+09:00",
+"found": "2026-12-28T23:18:09+09:00"
+},
+{
+"title": "Brezilya Série A: Resmi: Bahia, Gremio'dan stoper Wagner Leonardo'yu kadrosuna kattı",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5MGlzTEh6S2lTMDBLZG1iUHozQTNGcmVvTW1PREt3c093THcwb1VQRkZvQnJ3dm1vdE1sQ1VXa1FVNEQtZ1JQR0ZfeGRjRXlzaV9OYnNIaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-28T22:24:31+09:00",
+"found": "2026-12-28T23:18:09+09:00"
+},
 {
 "title": "Atacante deixa o Vitória e acerta com time paulista comandado por Ramon Menezes",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHFlbnVGRE0zRU5LZ20yNUY0eU1lUDJadlVHR3lfb0M0R2FQZTFwbGhHNzZlSjdsbzF0ZmxzYWhmdk5rZGVicnE1dmduRUYzMENmRkJUa1NObUw3YmEwNGhJelo0N1J2VElrZVZpM2FMY3oyaHBYUWpLMzkya0psLWVZSEkzeXZHWEdMbFZtbGxHZnRwbjdvWUdWSHlfZlozdW0yVUluNlhNZXJBRkxiejVLM1ZfSm1uSE9MNnZB?oc=5",
@@ -80,6 +98,15 @@
 "found": "2026-12-28T20:00:28+09:00"
 },
 {
+"title": "韩媒：FC首尔与卢卡斯-席尔瓦或缘尽，将永久转会巴丁球队",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2ZjZIRUxSVzRheTlpUHpZdlZtaWRXUURIYTJCcVZzZzk4TGVCTDRqYnZ5UzZUeHNSMFk5Wk81My03aFhLN0lqQXVjeTRZcVh4b0twUXF5MEE4aWM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-28T18:50:00+09:00",
+"found": "2026-12-28T23:18:09+09:00"
+},
+{
 "title": "AFCチャンピオンズリーグ2: 韓国メディア：FCソウルとルーカス・シルヴァが決別へ、セリエDクラブへの完全移籍が接近",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhS3N4QUwxQk9SU01CU2dSYzNjaFNsOFNsZjJBLXEybkpyak13QTliMnZ0NW44RkpKM0N5U2U3QklEZXk1bDVTOGNNQlIySktoR1pMQ21JQQ?oc=5",
 "source": "懂球帝",
@@ -96,6 +123,15 @@
 "lang": "en",
 "date": "2026-12-28T18:45:00+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "[오피셜] FC서울, '10년 만의 우승 주역' 이승모와 재계약! 커리어 하이 찍고 동행 이어간다…\"아직 이루고 싶은 꿈 많아\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cDNtZEIzem92Yy1zSnpvcm55bE01S1FSUE55NHVjNXhCQUNZMldWc0RheWU0SHNKSzM1bWpnM3UzOXZnZmtJcTdEazg4amZBRDJSQ3J3?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:42:00+09:00",
+"found": "2026-12-28T23:18:09+09:00"
 },
 {
 "title": "FC서울 우승에 기여한 중원 핵심 이승모, 구단과 재계약… “이루고 싶은 꿈 많다”",
@@ -377,6 +413,15 @@
 "found": "2026-12-28T15:16:18+09:00"
 },
 {
+"title": "[오피셜] ‘김기동 애제자’ 이승모, FC서울과 재계약···“더 많은 영광의 순간 함께할 것”",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326fa01a674568afdff0b231fb318b&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EC%2595%25A0%25EC%25A0%259C%25EC%259E%2590-%25EC%259D%25B4%25EC%258A%25B9%25EB%25AA%25A8-fc%25EC%2584%259C%25EC%259A%25B8%25EA%25B3%25BC-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EB%258D%2594-%25EB%25A7%258E%25EC%259D%2580-%25EC%2598%2581%25EA%25B4%2591%25EC%259D%2598-%25EC%2588%259C%25EA%25B0%2584-%25ED%2595%25A8%25EA%25BB%2598%25ED%2595%25A0-%25EA%25B2%2583%2far-AA2ks4lc&c=18333755513662529399&mkt=en-us",
+"source": "스포츠경향 (Sports Kyunghyang) on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T15:06:00+09:00",
+"found": "2026-12-28T23:18:09+09:00"
+},
+{
 "title": "Prediksi Arema FC vs Persita 28 Desember 2026: Mampukah Singo Edan Bangkit di Kandang?",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0ZMRGpxdXBvXy1oTXFhWVp4WWpwRGpuNlNPdlRzX2ZSZGFJb3ZMVVRqM2ZPRkVXZGRzLWpKREFXUWZ6d3FmLTJBRnhrY0JYVDg0Y3pGODRyZlF6blZsV0VHTEExY293azBnRW0zU3VsMkpIYnE5QnJmczRyRklfcXV4by1mWGZLU3c3OHJ6NXfSAY8BQVVfeXFMTzFvRmRyT0dXYllUd1ZHejBkR1ZzMC1vbktJWVUzeEpYYUZaa3dpT19EVWJlMmh4dkFtZkpVRVliN3dXMTYxSDk5MnpDdEFlbndlTHhldFprT3lnZHE2eWxoM09DTDRpQzZOc2xMelhSMTF1NFg1VnFMcUctVzMxUEJsaXRUbHBHUndjV0ZJUm8?oc=5",
 "source": "MerahPutih",
@@ -411,6 +456,15 @@
 "lang": "ja",
 "date": "2026-12-28T14:50:10+09:00",
 "found": "2026-12-28T15:16:18+09:00"
+},
+{
+"title": "[오피셜] \"상암 '붉은 불꽃' 보던 꼬마, 우승 주역으로 남는다\"... '성덕' 이승모, FC서울과 재계약",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INU9SNlhJRXdVenJNX3lReVNHdWhYcUY3NWNCajQybDdPd2FOWGxaWTJmdGZHMXVKSDRIX3JhbGZoZkZqelBPQ0l1WWY4N1dQNDNGUmVWMjRiNW93VWlGV2J4RnNKYlhqMHkzSlpoOEI5SmhTR3c?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T14:45:05+09:00",
+"found": "2026-12-28T23:18:09+09:00"
 },
 {
 "title": "[오피셜] \"상암 '붉은 불꽃' 보던 꼬마, 우승 주역으로 남는다\"... '성덕' 이승모, FC서울과 재계약",
