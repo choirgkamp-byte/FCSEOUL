@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T07:52:01+09:00",
+"updated": "2026-12-29T08:49:27+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "清水所属選手の元同僚にJリーグ移籍浮上！市場価値1億円。ダブル流出の可能性も",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KQm85Z211cmRBam0xYWd0SlViOHlVUHd5ZVd1QzRwZjk4VTRNY1hjVm9ybjNMcVpBajlGZGp3RUFVVUZNNFBpV0ktc3F6ekFCcHVZcHpEUTE3d1FpYjFSVQ?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-29T08:04:00+09:00",
+"found": "2026-12-29T08:49:27+09:00"
+},
+{
+"title": "‘동상이몽2’ 김진수, FC서울 우승 후 3년 만에 복귀…새집 최초 공개",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCZ0FIWXhSbjl2aklESFpMakNxcjNsY0R1UDI5MUMzMTlaM0FrbFBmUmRmVU9VVDZTN0VKMVNraDJLN0puZzBNbDJQTDF0Wng2UXZsZ0NqR0xFNno0Z3QycjYzLTlUdw?oc=5",
+"source": "싱글리스트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T08:02:20+09:00",
+"found": "2026-12-29T08:49:27+09:00"
+},
+{
+"title": "Ex-Athletico, zagueiro troca rebaixado por clube recém-promovido",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmdfQURSeWhOVkNEQ3FYQzRqUFRRVjhEaGlYRjNWdHBZWjlxYVMyM2oxVy1McWhFWW40QXNJdU1sYkRyX05jaGJ1d3dtQnN0T2tmV0FGb3F3OWJrRUZYaDRaRm1vVHVPU3lYNTIxNThMN1Q4WjlNcWg1WVBQa0tJMFRaTE0xNWNMdkxaT0Y3REJ3YjNIMmZmTy1xaVNONEhkWHBJ?oc=5",
+"source": "UmDois Esportes",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-29T08:00:00+09:00",
+"found": "2026-12-29T08:49:27+09:00"
+},
+{
+"title": "FC서울 이승모, 개인 최다 6골로 10년 만의 우승 이끌고 재계약…김기동과 인연도 잇는다",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NendvNHJnX0dpelFuWTJDVGtMeHdRVlFfVkJoMWZDNktRX3BCOWw2QnZ3YzRXR1UxemNIaW1QalF2NElXcnZPMTBORHFoV3hxQ1pkeGNR?oc=5",
+"source": "위키트리",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T07:05:00+09:00",
+"found": "2026-12-29T08:49:27+09:00"
+},
 {
 "title": "孙正范：下个目标是重返国家队，梦想去德甲踢球",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BWUtlQmJPajN5ZHEwQVVaM0ZDMHJ6MWxuSjRnVF9GazVLNXpOcEJNekc2UHl0clRpczJXUVpaMjdDZU5PT0htNGF0VURvOHgyMUUxRmZUYw?oc=5",
@@ -114,6 +150,15 @@
 "lang": "pt",
 "date": "2026-12-28T23:06:20+09:00",
 "found": "2026-12-28T23:18:09+09:00"
+},
+{
+"title": "FC서울 이승모, 개인 최다 6골로 10년 만의 우승 이끌고 재계약…김기동과 인연도 잇는다",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f586f7d040b9a5f564752855d6cd&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EC%259D%25B4%25EC%258A%25B9%25EB%25AA%25A8-%25EA%25B0%259C%25EC%259D%25B8-%25EC%25B5%259C%25EB%258B%25A4-6%25EA%25B3%25A8%25EB%25A1%259C-10%25EB%2585%2584-%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EC%259D%25B4%25EB%2581%258C%25EA%25B3%25A0-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599%25EA%25B3%25BC-%25EC%259D%25B8%25EC%2597%25B0%25EB%258F%2584-%25EC%259E%2587%25EB%258A%2594%25EB%258B%25A4%2far-AA2kvaUQ&c=3192975333543604068&mkt=en-us",
+"source": "위키트리 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T23:05:29+09:00",
+"found": "2026-12-29T08:49:27+09:00"
 },
 {
 "title": "Brezilya Série A: Resmi: Bahia, Gremio'dan stoper Wagner Leonardo'yu kadrosuna kattı",
@@ -474,6 +519,15 @@
 "lang": "zh",
 "date": "2026-12-28T15:23:53+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "【官方】Tony Popovic卸任澳洲隊總教練 傳將接掌蔚山HD創隊史首例",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUtqNjUtSW9WR3dlLUpOM21xQy14NW1XX0hfMTlmM3NQa2NSVzMycF80VFJoVHlxdWxoUjlYeUdqaHpsQUVyd21aR280N2FsV1p3b2RUcDRGNER6ZXlPWkRPVDlfdDBod3dBcG9vZTV0bVF4bUFYN2lfbXZyaWhZRg?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-28T15:23:10+09:00",
+"found": "2026-12-29T08:49:27+09:00"
 },
 {
 "title": "[Oficial] \"El niño que veía la 'flama roja' en Sangam, quedará como protagonista del título\"... El \"fan de su equipo\" Lee Seung-mo renueva con el FC Seoul",
@@ -1599,6 +1653,15 @@
 "lang": "de",
 "date": "2026-12-24T17:00:00+09:00",
 "found": "2026-12-27T12:57:06+09:00"
+},
+{
+"title": "日媒：門興有意引進遠藤航，德媒稱其完美契合要求",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TM3A0MlJZeHhsT0pTOEFzYVB5YThzdkY1b3IyMjQ5MXpNVG94ZU94aG5JTmZKTTh4TVZ0YWdOYzNfdjFFa0JsazhBZUJSVVhvdUh6V3ptWUlUT0E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-24T16:33:00+09:00",
+"found": "2026-12-29T08:49:27+09:00"
 },
 {
 "title": "韩媒：K联赛主帅年薪超越球员，贫富差距却愈发明显",
@@ -3768,6 +3831,15 @@
 "lang": "zh",
 "date": "2026-12-22T17:05:07+09:00",
 "found": "2026-12-29T06:47:45+09:00"
+},
+{
+"title": "李剛仁41.7分力壓嚴智星，連續兩年當選韓國年度最佳",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMlFjb25YODMwOXQ1U0JlR1lvRFBvX2ZfcFNfWDRIbXRra2xkZzNVZDdrXzNHRzJJY1ZVUE1jUUNrT09mME83amJ5MW9lQkYwSFE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T17:05:00+09:00",
+"found": "2026-12-29T08:49:27+09:00"
 },
 {
 "title": "FC서울 손정범, 데뷔 첫해에 맞이한 황금빛 겨울 [KFA 어워즈]",
