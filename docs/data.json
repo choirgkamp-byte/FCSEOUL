@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T20:00:28+09:00",
+"updated": "2026-12-28T20:55:19+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Ex-atacante do Vitória acerta com SAF comandada por Ramon Menezes",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFNlZkNBeWR4ZURrZDh1RGtkUkFGVWtYcXExUXp3QUFfUWUwUjFnVmwwc1piY0xwQ0s3dThRWnhwazBwZ2ZBZlJoV3N5RTFmX2xoYTJDMnpxNnVydGdFUzlsODJzbnZQdllITFU2RWxMRGRYZ3hELWgxc0ZCdTRDako0M25xbGg3ZUx0cndqcXF5Z2oySXc?oc=5",
+"source": "bahia.ba",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T20:38:58+09:00",
+"found": "2026-12-28T20:55:19+09:00"
+},
+{
+"title": "Güney Kore basını: FC Seoul ve Lucas Silva yollarını ayırıyor, forvet Série D ekibine kalıcı transferde",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HVURVcjNFY1JRYkZORjRxLWx5UW9YQzUyRFZsSF9lZm0yRUNXWVktTFRlNHQ4OE5McjRRVXEtSzd5ZUJwWDY3MUQ3NVJnY0lfQ3lVUzBhVQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-28T20:25:40+09:00",
+"found": "2026-12-28T20:55:19+09:00"
+},
 {
 "title": "Sudah 115 Kali Tampil, Teja Paku Alam Punya Ambisi yang Belum Tuntas",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnlQemZ1TzhxVENROVdZY2tRZ2tzU2ZEN1pPZFhyRElSQTE5YzBkNnJ1TW9CMnlzQVNOcU40YVkwdWJQWEg0VTBxYV8yQUs4OG9mQTRyc0puLTVSaUIxVUIxWFQ2Q1VNNnFhYTFQZU03Zm9qR1ZieVJyUTFBaUt4enNmQjVnSWZnYXJnbU56eUJZZWg4U25CVXJZeUNKeUViRl9qSDB2WFpBa2_SAbMBQVVfeXFMTXRIT0tLS1p4VklLcUtSSnNBa2VpcFA3SXJrMjFBRTdON0RZYVMzQTVMTFJmWTJKeUlxQjVKZ3hycVNmRVh3eVJMNW8zWWJoMGpDeGE3ZEdGWE9NNkJ4WjA4LVN1cy1LeGVpb25CZzhEODJDOGNoaWxRT1hjRGRJc1RtR1hqMHZveEZ2OHRIWlRLeEdhQ1lKLWNUSzdwVUd5bkxmUUhIelBNWVlaYktmcl82eE0?oc=5",
@@ -105,6 +123,15 @@
 "lang": "ko",
 "date": "2026-12-28T18:21:56+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "Đội trưởng trường trung học Hàn Quốc Lee Tae-in gia nhập Vissel Kobe, cầu thủ thứ 6 của trường sang Nhật Bản",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pRXRlaXpJQmlpTTMzeE1lUmFScEJFUHh3MnBaVjlFUnRvd0xZVkRXOTdxS0d0X0QxZHJwaVFnZHNtdVg3RWJWS0NZdVB2QkVXQ21BcVhZaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-28T17:59:00+09:00",
+"found": "2026-12-28T20:55:19+09:00"
 },
 {
 "title": "K League Faces Stadium Crisis as Clubs Seek Alternative Venues",
@@ -3885,6 +3912,15 @@
 "lang": "ko",
 "date": "2026-12-22T16:08:03+09:00",
 "found": "2026-12-22T16:15:58+09:00"
+},
+{
+"title": "【組圖】2026 KFA Awards頒年度裁判獎 Choe Hyeon-jae分享得獎感言",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDZiQ2liel9QeHRFdFpySy1uMkd0R1hZOU1OTm9UMV80SFdsUWxoRWhCd2pkZ3A1dHdRZ1pHTWVlbmJycDlCM1V1MkY1TXU5ODFISVEyRnhRbmxFY3pJOEg4UTNVeHBPbjJPTnEzbWJmVUQ3U3hEUzhzWHd6NnQ0ZA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:07:17+09:00",
+"found": "2026-12-28T20:55:19+09:00"
 },
 {
 "title": "FC首爾總教練Kim Gi-dong獲年度最佳教練獎 亮相2026 KFA Awards",
