@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T16:45:38+09:00",
+"updated": "2026-12-28T18:12:05+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "K League Faces Stadium Crisis as Clubs Seek Alternative Venues",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWl83VG5Td3QydUIxMHVWdGtqQjMxS0RoMTkzSjdfR2dGV1VkbUFIWGRTd0JFbHgzUW5KQkNwaUQzWlV6eURqcmhPTUlncVdqb1gwdHd4SGVlbnlCcmJLV19xTTQ4VWQ4RENJWjk2OEhCOE1LaklwOXRIa3Rlb2x3XzVPdGlIZw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T17:34:59+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "Kim Jin-su ve eşi Kim Jeong-a, 10. evlilik yılında ayrı yaşama düzenine son verdi",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lWHZDU19GS0tFVFNJQXVSdnd2VFJjTmlXWHg3S0RrMXRUQlp4bFFIcmo0WEhWTldla09ZVTdxeG40cnlJMzdlaHpxUEs0d00?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-28T17:34:28+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "[오피셜]김기동 2기 '1호' 공식발표! 멀티 포지션 소화, 미드필더 이승모와 재계약…'기간은 미공개'",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ddl9RdDZmS2FjMzZBdExyal9Cc1c3a0RGMTBfV3AteVZGeWhyY3FtNXZPdjBZQXNsUmtOZ0pLczFzLXF5cENHWmozdm9IemtZZVNWREpIMEdCVnNXblMwalFmUmJEOVIxck1mY2tyY2pjUV85Sng2aGp1b3hLQQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T17:26:52+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
 {
 "title": "[공식발표] FC서울, `10년 만의 우승 주역` 이승모와 동행 이어간다…김기동 감독과 인연 계속",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNmhwRHJlbmtSVVJ0SVZyMThGOXU4Qzg4UVowVzgtMTdDVGQ1WGN2UXhUbXdoX3NFUmpjS0JRYTNCS09RVnhyYTNZYTZsQzNjT3Q2RThxYXdPOWZhb2t6N01yWGRaUQ?oc=5",
@@ -80,6 +107,15 @@
 "found": "2026-12-28T16:45:38+09:00"
 },
 {
+"title": "'K리그1 챔피언' FC서울, 미드필더 이승모와 재계약…올해 6골 2도움",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSWVTUVNiN1RKbFVlcmJyRzV5Q0E5bTFSTUtnUXlnWVp4ZEhCRlhIY21nZHdsUW80c1lYLTdiN1pCSTk2T1pzTVFlU3NZakRhUkxUM19Dc2w1bnBxMlZEWHR5NDNxTDlCUHU4STdhQm01c3BVSlhEYg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T15:34:00+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
 "title": "【オフィシャル】豪州代表ポポビッチ監督が退任、Kリーグ1・蔚山HD新監督就任の可能性",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kUldVcTBsLWFZaEZxRHhPY1laMzUxNjFSWXVodkhHSmFrWUZFOEUtR2E4LVhtN05yUTdyN0ZBenkyS0U2d05xaUdQMXlXQlVlb3VndGdvSWFYMzJfaTU0TnpWTVlFLUxoV1hWSkNDM0lnN0tLdXJPZS1B?oc=5",
 "source": "스타뉴스",
@@ -96,6 +132,24 @@
 "lang": "ko",
 "date": "2026-12-28T15:33:01+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "FC Seoul Re-Signs Utility Midfielder Lee Seung-mo",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOG9GcHRRc2owNkVLWFR1QlJDU0pVVjI4aUxVNC1nZFNWSFJ3SGY1Z0p2NEpyVmRVLXRKUll2VVhKTTF6NlhuVUY0TVRTREMyTUttTW9TVmVab1JGLUtHV2Vya296ZUVZbFN3ZzduYVBENTkxVncwdzRiTzB6QkJkM3ZCRE9QUlRXQUlkcl9fMlE0VDNG?oc=5",
+"source": "Seoul Economic Daily",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T15:29:55+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "FC서울, ‘멀티 자원’ 이승모 붙잡았다…우승 멤버 지키기 속도",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TSFR0ZkRGSk96OE1HaGduZ2NWdHdVSE84ZUVCSkhBVDNOVDU5blVLTnB4TWtKdnRPTnlvdXZXeUpIejYxMkNRbUNPRlF3VkZXaXfSAVNBVV95cUxPenkyUEZ0Y1hRMlFLRUQ4akFkMnFVSzVKSGN0Rkg3dUZFa1kydWRrY3YxTVBVREI2aWxkOTMxNGVvMXpzVDdkT0dsVjEwYTZiMElDcw?oc=5",
+"source": "서울경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T15:29:46+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "FC Seoul Renews Contract with Midfielder Lee Seung-mo, Contributor to First Title in 10 Years",
@@ -152,6 +206,15 @@
 "found": "2026-12-28T16:45:38+09:00"
 },
 {
+"title": "FC서울, 10년 만의 우승 주역 미드필더 이승모와 재계약",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VQUJwQjhkU0NnZTVoQWRNcm1RSjNxUG9kMVhGZXRjTEozU2xxUnl1cXppYnZWcWhwaXZDQlVGSlNrNklJMk1mUC1uMFlqcWU4SW9FUtIBWEFVX3lxTE5vTnRnQTdiLURWdFJ5SE1sUFlhSWpjR18zTnZJT1Frd3hFRWx4Tnc4QTZyYnJJeXBobkRVbW5YTE94WldOcXVzamVfNWlmcW9kRUwtSTlDdVM?oc=5",
+"source": "미디어펜",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T15:12:51+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
 "title": "[오피셜] FC서울, 김기동 감독 이어 '우승 주역' 이승모까지 잡았다…\"FC서울에서 이루고 싶은 꿈이 아직 많이 남아 있다\"",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQM2xnck15allTVnktTGpPRXNIQjd1RDZ2TEdMQzgtelltMmM0TDdiMm5iaWFZUWFhUHNwaWlSbUhXQzJ1NUJGenhiUWVGWUZHQzdXV3QxejBNd3FwUWIxZnhPS3lSV2RtNjlXZkdoRjE?oc=5",
 "source": "SPOTV NEWS",
@@ -197,6 +260,15 @@
 "found": "2026-12-28T15:16:18+09:00"
 },
 {
+"title": "[오피셜] \"상암 '붉은 불꽃' 보던 꼬마, 우승 주역으로 남는다\"... '성덕' 이승모, FC서울과 재계약",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RlNzcVZ5Ql9TbTNJeTI3QS10V0pNSHVZczZXWnZHdThJa3A1blFUekx6Smw2Q2FJNUlZVHhXclRLX2ltZ1lhdTV3OTAwUFJ4SmJweVZ1QnVucXhsbkZJTWNfbE1wSEl2MEHSAW9BVV95cUxQRXl1cVpKdjh2Zl9kQUpISFY4dm1nNklnaG03ZUV4ZFlqdkVoUTI3UkZrcVo3NTN6c3hmaC1yYXV6dkw3VEk1a2QxNHNoc0FBMkVuSzlGM0hFeGtqUHFaMnFObWtFUUxiSTFqclFOZFU?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T14:45:05+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
 "title": "FC서울, 이승모와 재계약 \"FC서울에서 이루고 싶은 꿈이 아직 많이 남아 있다\"",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GUmJCdUxCS3NNQnRqLXM2cUlFMUFKMUVBSWlXUi13TTRCeUZBM0RBUUxCWVJYWjZCbjJYTTMxbFowRHkta3JYSTlCNWFUcUx3YVVOT3U0dFJLcTN5VXBsNVV3Rms2MDRZX2tUaVd0aw?oc=5",
 "source": "스포르티보 미디어",
@@ -222,6 +294,15 @@
 "lang": "en",
 "date": "2026-12-28T14:28:00+09:00",
 "found": "2026-12-28T15:16:18+09:00"
+},
+{
+"title": "[공식발표] '10년 만의 우승 주역' 이승모, FC서울과 재계약! 김기동 감독과 동행 이어간다…\"아직 이루고 싶은 꿈 많다\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZaTJldjRjRlJKaElCSHEwTVhzUDRna0Q4d3Q4aTY3aDJQeDdadU9uaGVaVWN4SkNjNEEwQmpqS3prTkdCNGY4SExxOXdweThEZTk4NDE4b0VvdDJ3ZjdWSWdmOVZLNU0wVGttS1lKTEVVUDZEaHFsNA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T14:23:00+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "官方：FC首尔与中场李承模续约，将继续携手金基东",
@@ -332,6 +413,15 @@
 "found": "2026-12-28T10:18:56+09:00"
 },
 {
+"title": "[공식발표] FC서울, 10년 만의 우승 주역 이승모와 동행 이어간다…김기동 감독과 인연 계속",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3227e5d46f4a13817899136308b570&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EA%25B3%25B5%25EC%258B%259D%25EB%25B0%259C%25ED%2591%259C-fc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584-%25EB%25A7%258C%25EC%259D%2598-%25EC%259A%25B0%25EC%258A%25B9-%25EC%25A3%25BC%25EC%2597%25AD-%25EC%259D%25B4%25EC%258A%25B9%25EB%25AA%25A8%25EC%2599%2580-%25EB%258F%2599%25ED%2596%2589-%25EC%259D%25B4%25EC%2596%25B4%25EA%25B0%2584%25EB%258B%25A4-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599-%25EA%25B0%2590%25EB%258F%2585%25EA%25B3%25BC-%25EC%259D%25B8%25EC%2597%25B0-%25EA%25B3%2584%25EC%2586%258D%2far-AA2ks0jt&c=6898075953402413538&mkt=en-us",
+"source": "마이데일리 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T08:40:57+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
 "title": "Atacante do Vitória deve reforçar SAF treinada por ídolo do clube",
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1hqbXRHZ3phRDJhcVRWN2dpdVM1TmdydWFtampjUHlrbGtvakJGcDBxcVQtWFpqeGdacUx2MFNNbXZtZ2Q3WVR1R3hrZ0JMbHBYVExEZEREMFZDQnlkWmd2VS1FWmdrcFktVVpLNG5SQUNWOHMyUUlMV0J2UDNhVVV1bGh2UmJya1BDMnc4VG1XWHM2VUFNUXFnRHhkS04wYnBKaVgzeU5qTFFFYThfOHZwbGHSAbwBQVVfeXFMT2hFZDA4RUdCNFFQMlJvY21RajNVbXdGeWdya0xKS3ZWekRCRVpUdGpRTDd1ZHVzcTk3OXpzX1N4ems0RFFhU29Jb3VVY0h3TjFPVkljejlWSWdVYXplMktTOHRuMXBabzM0SFMxRUlGZURpLV9RaDFOSFAtbGxqUHpzNnQ5YjlxVFdhdDJ0M2Z4MlBWT0c4T1M5YTd2N1Exd1U0aXFRSWRBeDZ1MlZkTlVVcUVPd0J5cjBUaGU?oc=5",
 "source": "A TARDE",
@@ -339,6 +429,15 @@
 "lang": "pt",
 "date": "2026-12-28T08:30:20+09:00",
 "found": "2026-12-28T10:18:56+09:00"
+},
+{
+"title": "K리그1 챔피언 FC서울, 중원의 핵심 이승모와 재계약",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3227e5d46f4a13817899136308b570&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2fk%25EB%25A6%25AC%25EA%25B7%25B81-%25EC%25B1%2594%25ED%2594%25BC%25EC%2596%25B8-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%25A4%2591%25EC%259B%2590%25EC%259D%2598-%25ED%2595%25B5%25EC%258B%25AC-%25EC%259D%25B4%25EC%258A%25B9%25EB%25AA%25A8%25EC%2599%2580-%25EC%259E%25AC%25EA%25B3%2584%25EC%2595%25BD%2far-AA2ks5qs&c=4889997639877789193&mkt=en-us",
+"source": "이투데이 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T08:20:19+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "Após deixar o Vitória, Lucas Silva acerta com time do Campeonato Paulista",
@@ -375,6 +474,15 @@
 "lang": "pt",
 "date": "2026-12-28T07:12:00+09:00",
 "found": "2026-12-28T07:44:17+09:00"
+},
+{
+"title": "'선제골=승점 확보' 24경기 무패의 공포...10년 만에 왕좌 되찾은 김기동의 FC서울, 38경기 뜯어보니 더 무서웠다",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3227e5d46f4a13817899136308b570&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%2584%25A0%25EC%25A0%259C%25EA%25B3%25A8-%25EC%258A%25B9%25EC%25A0%2590-%25ED%2599%2595%25EB%25B3%25B4-24%25EA%25B2%25BD%25EA%25B8%25B0-%25EB%25AC%25B4%25ED%258C%25A8%25EC%259D%2598-%25EA%25B3%25B5%25ED%258F%25AC-10%25EB%2585%2584-%25EB%25A7%258C%25EC%2597%2590-%25EC%2599%2595%25EC%25A2%258C-%25EB%2590%2598%25EC%25B0%25BE%25EC%259D%2580-%25EA%25B9%2580%25EA%25B8%25B0%25EB%258F%2599%25EC%259D%2598-fc%25EC%2584%259C%25EC%259A%25B8-38%25EA%25B2%25BD%25EA%25B8%25B0-%25EB%259C%25AF%25EC%2596%25B4%25EB%25B3%25B4%25EB%258B%2588-%25EB%258D%2594-%25EB%25AC%25B4%25EC%2584%259C%25EC%259B%25A0%25EB%258B%25A4%2far-AA2kr688&c=797185639026181316&mkt=en-us",
+"source": "OSEN on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T07:00:00+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "Persib Bandung Sempurna di AFC Champions League Two, Kunci Juara Grup E dengan 18 Poin",
@@ -465,6 +573,15 @@
 "lang": "id",
 "date": "2026-12-28T03:31:00+09:00",
 "found": "2026-12-28T03:52:04+09:00"
+},
+{
+"title": "[공식발표] '10년 만의 우승 주역' 이승모, FC서울과 재계약! 김기동 감독과 동행 이어간다...\"아직 이루고 싶은 꿈 많다\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3227e5d46f4a13817899136308b570&url=https%3a%2f%2fbiz.chosun.com%2fsports%2ffootball%2f2026%2f12%2f28%2fMMZGEOJXMUZTKMZUGNSGIYRWGQ%2f&c=8100844448907182059&mkt=en-us",
+"source": "조선비즈",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T01:23:00+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "Rekap Rumor Transfer: Persib Bidik Kiper Bosnia, Persija Dikaitkan Striker FC Seoul",
@@ -602,6 +719,15 @@
 "found": "2026-12-27T13:57:17+09:00"
 },
 {
+"title": "Torhüter Jeju United | K League 1 2022",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PZVhrNDJ1U1EwVmhTeVdDWkFHRS1QRGNCZHVxekV3UVE4YmpxQzNGdnZaa1FaYW5YY3hscTFYQ0RsVGtyMlhKczhlWXZTemlBX1ZfVXpDbFpHWXBQc0VId2tHUmZhWUFDdjlVWmhfNA?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-27T12:36:48+09:00",
+"found": "2026-12-28T18:12:05+09:00"
+},
+{
 "title": "Estadísticas Copa Corea FA 2026/27",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aOG5nUXZCWWhSSzZ5cGZYWV9XQTZCZ0lsTmExcjFJSzZENS1wVC05czJEcG1TbjN0R0txdXZtMGJGVDhYci1ocDRQd2d5ZWpTdHViOUw3RkNSU2dvMzA1anpKdU1ub1NpZlgw?oc=5",
 "source": "BeSoccer ES",
@@ -672,6 +798,15 @@
 "lang": "es",
 "date": "2026-12-26T18:36:55+09:00",
 "found": "2026-12-26T18:45:38+09:00"
+},
+{
+"title": "[Chính thức] Toàn Bộ Jeonju của Bento, 'hoạt động hàng đầu' tiền vệ trung tâm mới Seo Jae-min... \"Sẽ chạy với trách nhiệm mỗi khoảnh khắc\"",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SSmhHMmk3cW1xc2s2LVhrVktVTWJfa2VTcVdaNzRncFlYQlNZUHpTVFZQc2VKOEFtbDNqdXdUTW5IVWtBNXNTcEJ4SzFHbzc4dGpzUUVtc29OV1VNQlVINlJaR3dxVHlwQWhNdEdQR2hfem5lLW9taGZB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-26T18:32:52+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "FC Seoul (Edwardson) vs Gangwon FC (Jekunam) on 26 Dec, 09:34 in ESportsBattle Champions League AFC | Football.com Ghana Live Betting",
@@ -1446,6 +1581,15 @@
 "lang": "ko",
 "date": "2026-12-23T23:11:00+09:00",
 "found": "2026-12-24T14:57:13+09:00"
+},
+{
+"title": "이강인 “한국 축구 향한 응원에 감사”…월드컵 충격부터 FC서울 우승까지, 다사다난했던 2026년",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nTXFXZ3R4OWxKZlcwVDU4RW5wMXRscVI5X2pQcGtyckFFa2N5RjhaXzdVbUZMVFFqR2ZfY1FlNHhCT2NjZWRSOU9NeC1DZS02dXRfNjdBcVMzR0k0YlZPSkdsSQ?oc=5",
+"source": "MHN스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T23:03:56+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "FC서울, 김기동 체제로 1월 4일 일본 전지훈련 출발…계약 기간 2년설 제기",
@@ -2706,6 +2850,15 @@
 "lang": "es",
 "date": "2026-12-23T07:56:00+09:00",
 "found": "2026-12-25T03:56:10+09:00"
+},
+{
+"title": "K-League 2: Byun Sung-hwan dẫn dắt Chungnam Asan, nói K League kém J1 về cường độ",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NQWV0SlNWcnJ4Sm84bk5CM2hidVIwdHBJRnBmNXBqbWtUekNnRGhFUmJIbDBhb1hSellHYmRNRUxMaDA3cEhxME16OFBqU0RhY21NYXVuZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-23T07:17:00+09:00",
+"found": "2026-12-28T18:12:05+09:00"
 },
 {
 "title": "Ex-Suwon-Coach Byun Sung-hwan übernimmt Chungnam Asan: K League hinkt J1 in Intensität hinterher",
