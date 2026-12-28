@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T19:10:55+09:00",
+"updated": "2026-12-28T20:00:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,33 @@
 ],
 "items": [
 {
+"title": "Sudah 115 Kali Tampil, Teja Paku Alam Punya Ambisi yang Belum Tuntas",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnlQemZ1TzhxVENROVdZY2tRZ2tzU2ZEN1pPZFhyRElSQTE5YzBkNnJ1TW9CMnlzQVNOcU40YVkwdWJQWEg0VTBxYV8yQUs4OG9mQTRyc0puLTVSaUIxVUIxWFQ2Q1VNNnFhYTFQZU03Zm9qR1ZieVJyUTFBaUt4enNmQjVnSWZnYXJnbU56eUJZZWg4U25CVXJZeUNKeUViRl9qSDB2WFpBa2_SAbMBQVVfeXFMTXRIT0tLS1p4VklLcUtSSnNBa2VpcFA3SXJrMjFBRTdON0RZYVMzQTVMTFJmWTJKeUlxQjVKZ3hycVNmRVh3eVJMNW8zWWJoMGpDeGE3ZEdGWE9NNkJ4WjA4LVN1cy1LeGVpb25CZzhEODJDOGNoaWxRT1hjRGRJc1RtR1hqMHZveEZ2OHRIWlRLeEdhQ1lKLWNUSzdwVUd5bkxmUUhIelBNWVlaYktmcl82eE0?oc=5",
+"source": "Radar Bandung",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T19:48:47+09:00",
+"found": "2026-12-28T20:00:28+09:00"
+},
+{
+"title": "'10년 만의 우승에 힘 보탠' 이승모, FC서울에 남는다...올해 리그 30경기 6골 2도움",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQS3VSYjVDTlY3bjg4WENGaExySlIwME5RY2J1U2RyQmx0Wm1TZWZtR3haUDlVeGdPY1VMbTB2Z0ItejdpSmpHMWpLN1BvNEdDSGVDU3Zsb3E3cWxaSVNaU2VFZy1ZbmhhSmRiN0pNNjRadVp0TFpEMk1IUQ?oc=5",
+"source": "마니아타임즈",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T19:31:08+09:00",
+"found": "2026-12-28T20:00:28+09:00"
+},
+{
+"title": "AFCチャンピオンズリーグ2: 韓国メディア：FCソウルとルーカス・シルヴァが決別へ、セリエDクラブへの完全移籍が接近",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhS3N4QUwxQk9SU01CU2dSYzNjaFNsOFNsZjJBLXEybkpyak13QTliMnZ0NW44RkpKM0N5U2U3QklEZXk1bDVTOGNNQlIySktoR1pMQ21JQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-28T18:50:00+09:00",
+"found": "2026-12-28T20:00:28+09:00"
+},
+{
 "title": "FC Seoul Re-Signs Midfielder Lee Seung-Mo in Coach Kim Ki-Dong's Second Term",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWlrTUJEUTg5TW9zWlhPZ3RMR216TWpKdXFRYmtxWUdhalFLdDNhMlI4WDVFaHNla0V2bFFoQVlDWVIxZF9OOWxNWWVaS1d2NGNLRGFnREVBWGR1c2dMSS15MGJ6bU9YUG5ROHhUWnIwWHlPS09iR1lESGhwZGEzckdMN3A3Zw?oc=5",
 "source": "조선일보",
@@ -51,6 +78,15 @@
 "lang": "ko",
 "date": "2026-12-28T18:41:07+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "[오피셜]김기동 2기 '1호' 공식발표! 멀티 포지션 소화, 미드필더 이승모와 재계약…'기간은 미공개'",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjJIZV8weDNSbUhrR0xsajQ5WmRkT29YOHJzcFB3blRUMi0yQjNFYVdoNjJGUjVxcnNsaXphMWFkVW1IN19zQTNjNDBWa2VrSXlkZGdWdHp2ZmdDYi1yWXVsbmd0UFR4VHdnR2kyOEdBS2Qwd3FkT0c5NFFSa3NOWjM3TQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:37:00+09:00",
+"found": "2026-12-28T20:00:28+09:00"
 },
 {
 "title": "FC 서울과 루카스 실바의 인연 마침표 찍나… 브라질 매체, 4부 클럽 프리마베라 완전 영입 보도",
@@ -1293,6 +1329,15 @@
 "lang": "ko",
 "date": "2026-12-24T22:00:00+09:00",
 "found": "2026-12-25T08:46:31+09:00"
+},
+{
+"title": "Bhayangkara FC Imbangi Persib 0-0, Oscar Bruzon Soroti Kesabaran Pemain",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejQ2N2dsN1hzSU1tVkloOHBxTlhNWDFKTDloT2NIZ2ZnVVFNV0RWSHNtVHg1SGMyWVFaOWs0X0x0akpEem1WRGszUVI5a01GTE1sT1dvWlVycTdpV0ZOWUVobzhwdjNVMVZreDVWZzZBX0F3NGZySDRnUURPSExyQ3gxTUItMmtzd01ralplanphYl9IREpybjdnemRZX3FWUEw4T1FhYXVHbF9lUEo0bkpiTG93dkVKc2hyWTZod0VTYVhmemhv?oc=5",
+"source": "Pikiran Rakyat Jateng",
+"type": "news",
+"lang": "id",
+"date": "2026-12-24T20:02:18+09:00",
+"found": "2026-12-28T20:00:28+09:00"
 },
 {
 "title": "تقييم Abdallah Khalaihal في FC 27: 68 – الإحصائيات وأساليب اللعب",
