@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T10:18:56+09:00",
+"updated": "2026-12-28T11:57:22+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Bobotoh Siap Wilujeng Sumping? Pemain Jebolan Akademi Persija Beri Kode Blak-blakan Mau Join Persib",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbUtQYlh5TDB5d2RXSnkxTkRSaDNSNGdNbncxQ3RSdkc1VnVqUkw0S2Y4Tk9YM19sU3NNcEpOOEVHMEllSllPZEt2RE1neENXaWcyWlhZLVBDUmJXbXRSd0U5ODVUbHlnRXozbDBUWmJScHJCd0FCdElDNkRQdm9yVlp4dkpCSkMzZ1gxRThQRlNRYzNLMHZQX0FSNmZDaFN1TWo5R1RKbjR2dWpVdy1yU3pocThDUnBjSDN1QjZTNzJ5OUptVUJJbDNQMTNkQlNTTEk0SU84WV9BX0tpZUZsVVBDVQ?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T09:46:59+09:00",
+"found": "2026-12-28T11:57:22+09:00"
+},
+{
 "title": "Após deixar o Vitória, atacante acerta com SAF treinada por ídolo rubro-negro",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX2xYZk1DOXR2OWc4RURQM2VHZklvYmVpUHhZU0d6M0RneUt3SllTQm9vQmliTjlqMTJaZ0FuZDdLMGw1TW9yMEJZZ1BFWGlEQlB0bDl2VFZXcHR4Nlp6TzkzeUpvdjdzaGtwSTdwQzYzVmFtSm9HUFFIbVpoWkMtTHJxRzNlTUV4dXp0dm95b0twVzlPRUljdTI2Vjh6Sk5SSl9nMHF5bEt1UlZIc2k3Ykp0aGg3ZVRZdFRzYzVTU2XSAcYBQVVfeXFMT1FxZExDU0FhRWxpVzlVVUZPcWczaDBydFpFMDdJVXZXeWhMYW85dGF4TTl5TndOSlBYVHh4SFBYRWhoSEd2TG03V1FXTWJ5SjFmUWxIa2pscXdaMjVCMjFnZEx6YWhKX2RJZEVXTnFNRy1abEY4MVVWYTkxTENEeXBnVGZVaFFPVHZhX0FqOVJnRjROS1pkWFdLeEUxNDRVWm4zZmFUd09HWTBhTlZlZnZISFZDUWJ0VnoySHFSM2otLWFaQl9n?oc=5",
 "source": "Bnews",
@@ -51,6 +60,15 @@
 "lang": "pt",
 "date": "2026-12-28T08:30:20+09:00",
 "found": "2026-12-28T10:18:56+09:00"
+},
+{
+"title": "Após deixar o Vitória, Lucas Silva acerta com time do Campeonato Paulista",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamRKaHZqS21KYVdrTE9wdWFLX2FhUDFMNU5FMVZ0TFgtRFJscWlSOGZIa2Y1bWhVOHA1TlVKWDd5a2VWYi1kdmk5Q3BzanQxdlNvUlpmMGs5dW42ZjN5dHZnLXNyS0NYU1gtNWE5WFVNYjRjN2ozNmJkV0NNZ29uMWh4cUxYcXBtajFwVk9ZVlp0WXNRaGdibWJ2b291TksyNnBz?oc=5",
+"source": "Arena Rubro-Negra",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T08:00:00+09:00",
+"found": "2026-12-28T11:57:22+09:00"
 },
 {
 "title": "Santa Cruz contrata zagueiro Ricardo Silva, ex-América-MG, para a temporada 2027",
