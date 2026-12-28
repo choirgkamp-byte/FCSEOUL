@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T20:55:19+09:00",
+"updated": "2026-12-28T22:10:59+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Atacante deixa o Vitória e acerta com time paulista comandado por Ramon Menezes",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHFlbnVGRE0zRU5LZ20yNUY0eU1lUDJadlVHR3lfb0M0R2FQZTFwbGhHNzZlSjdsbzF0ZmxzYWhmdk5rZGVicnE1dmduRUYzMENmRkJUa1NObUw3YmEwNGhJelo0N1J2VElrZVZpM2FMY3oyaHBYUWpLMzkya0psLWVZSEkzeXZHWEdMbFZtbGxHZnRwbjdvWUdWSHlfZlozdW0yVUluNlhNZXJBRkxiejVLM1ZfSm1uSE9MNnZB?oc=5",
+"source": "Futebol Baiano",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T21:00:00+09:00",
+"found": "2026-12-28T22:10:59+09:00"
+},
 {
 "title": "Ex-atacante do Vitória acerta com SAF comandada por Ramon Menezes",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFNlZkNBeWR4ZURrZDh1RGtkUkFGVWtYcXExUXp3QUFfUWUwUjFnVmwwc1piY0xwQ0s3dThRWnhwazBwZ2ZBZlJoV3N5RTFmX2xoYTJDMnpxNnVydGdFUzlsODJzbnZQdllITFU2RWxMRGRYZ3hELWgxc0ZCdTRDako0M25xbGg3ZUx0cndqcXF5Z2oySXc?oc=5",
@@ -231,6 +240,15 @@
 "lang": "tr",
 "date": "2026-12-28T15:47:17+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "FC서울, 10년 만의 우승 도운 이승모와 재계약",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yaUhrUGVERlhiSWtRcWdxaENGWFQ4ZWFuN0g4bFNwZnY2TDNmUXRuNmZBODhrLUdMb3JvUjctRkdFeTQxXzJfbDFEQQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T15:38:22+09:00",
+"found": "2026-12-28T22:10:59+09:00"
 },
 {
 "title": "'K리그1 챔피언' FC서울, 미드필더 이승모와 재계약…올해 6골 2도움",
@@ -609,6 +627,15 @@
 "lang": "ko",
 "date": "2026-12-28T07:33:01+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "FC서울, ‘멀티 자원’ 이승모 붙잡았다…우승 멤버 지키기 속도",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b325fe2155341f89a3f035f18673492&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-%25EB%25A9%2580%25ED%258B%25B0-%25EC%259E%2590%25EC%259B%2590-%25EC%259D%25B4%25EC%258A%25B9%25EB%25AA%25A8-%25EB%25B6%2599%25EC%259E%25A1%25EC%2595%2598%25EB%258B%25A4-%25EC%259A%25B0%25EC%258A%25B9-%25EB%25A9%25A4%25EB%25B2%2584-%25EC%25A7%2580%25ED%2582%25A4%25EA%25B8%25B0-%25EC%2586%258D%25EB%258F%2584%2far-AA2kscF5&c=6524806737522883245&mkt=en-us",
+"source": "서울경제 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T07:29:46+09:00",
+"found": "2026-12-28T22:10:59+09:00"
 },
 {
 "title": "FC서울, 10년 만의 우승 주역 미드필더 이승모와 재계약",
