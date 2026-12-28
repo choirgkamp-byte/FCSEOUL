@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T08:40:30+09:00",
+"updated": "2026-12-28T10:18:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Após deixar o Vitória, atacante acerta com SAF treinada por ídolo rubro-negro",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX2xYZk1DOXR2OWc4RURQM2VHZklvYmVpUHhZU0d6M0RneUt3SllTQm9vQmliTjlqMTJaZ0FuZDdLMGw1TW9yMEJZZ1BFWGlEQlB0bDl2VFZXcHR4Nlp6TzkzeUpvdjdzaGtwSTdwQzYzVmFtSm9HUFFIbVpoWkMtTHJxRzNlTUV4dXp0dm95b0twVzlPRUljdTI2Vjh6Sk5SSl9nMHF5bEt1UlZIc2k3Ykp0aGg3ZVRZdFRzYzVTU2XSAcYBQVVfeXFMT1FxZExDU0FhRWxpVzlVVUZPcWczaDBydFpFMDdJVXZXeWhMYW85dGF4TTl5TndOSlBYVHh4SFBYRWhoSEd2TG03V1FXTWJ5SjFmUWxIa2pscXdaMjVCMjFnZEx6YWhKX2RJZEVXTnFNRy1abEY4MVVWYTkxTENEeXBnVGZVaFFPVHZhX0FqOVJnRjROS1pkWFdLeEUxNDRVWm4zZmFUd09HWTBhTlZlZnZISFZDUWJ0VnoySHFSM2otLWFaQl9n?oc=5",
+"source": "Bnews",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T09:35:00+09:00",
+"found": "2026-12-28T10:18:56+09:00"
+},
+{
+"title": "Atacante do Vitória deve reforçar SAF treinada por ídolo do clube",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1hqbXRHZ3phRDJhcVRWN2dpdVM1TmdydWFtampjUHlrbGtvakJGcDBxcVQtWFpqeGdacUx2MFNNbXZtZ2Q3WVR1R3hrZ0JMbHBYVExEZEREMFZDQnlkWmd2VS1FWmdrcFktVVpLNG5SQUNWOHMyUUlMV0J2UDNhVVV1bGh2UmJya1BDMnc4VG1XWHM2VUFNUXFnRHhkS04wYnBKaVgzeU5qTFFFYThfOHZwbGHSAbwBQVVfeXFMT2hFZDA4RUdCNFFQMlJvY21RajNVbXdGeWdya0xKS3ZWekRCRVpUdGpRTDd1ZHVzcTk3OXpzX1N4ems0RFFhU29Jb3VVY0h3TjFPVkljejlWSWdVYXplMktTOHRuMXBabzM0SFMxRUlGZURpLV9RaDFOSFAtbGxqUHpzNnQ5YjlxVFdhdDJ0M2Z4MlBWT0c4T1M5YTd2N1Exd1U0aXFRSWRBeDZ1MlZkTlVVcUVPd0J5cjBUaGU?oc=5",
+"source": "A TARDE",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-28T08:30:20+09:00",
+"found": "2026-12-28T10:18:56+09:00"
+},
 {
 "title": "Santa Cruz contrata zagueiro Ricardo Silva, ex-América-MG, para a temporada 2027",
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYmU1bUF5cnUyc2tORnJITk5scTIzZk9xbmpkWV8wdzEwbDRnX3NXdVNTTHVka0F4dEZFMG51MG0zbEsyVkIxZTdlN3Q4V3k3YjBtZXdCTXdrUkR3Q3RMQmx1Y3VjMTR2UXVZZzA4TWI2QU51NmE4djZxZXpkRmhiYVpkRjhzdllyQkgyc3lxVHNUcE40dXRLQzBDVlFwb2lvOFNoZUZsMk5HRnRzME0yUVJDTVBONzd1QzJROTFvX3dFRXdLSEF3WjYxc1BEeEZxRS1BOWtNRms?oc=5",
