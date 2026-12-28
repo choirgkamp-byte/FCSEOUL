@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T02:53:46+09:00",
+"updated": "2026-12-29T03:58:46+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Lucas Silva deixa o Vitória e já tem novo clube acertado",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUFZiR0kxVkJZSzRNbkVsaE5hYUZWUDM2enNVeEJvSmQ0OF9SOUE3ckVoc20tN3h5ZVZ3cVRFRWthbUY3aU5fXzUtbE5uQXlFa0x6MldRRDNQd2E1Z21JWGVxTS0tY3lKaVhsalloR3AyVUhyX2JMdUhCUHZMczA?oc=5",
+"source": "Meu Vitória",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-29T03:40:28+09:00",
+"found": "2026-12-29T03:58:46+09:00"
+},
 {
 "title": "Daftar Pemain Masuk Rumor Transfer Persib Bandung Jelang Putaran Kedua, Ada Juan Villa dan Cahya",
 "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ1RrMHRndzBhQjJEMVZ3TzB4Q2R5TTJlSlFOQnhYZzNPMTJPa3hRTEs1NGIwTE9wdG05UE5ua1MxWGl4NUl4UmRmVG9IZ19Sdm45YkItX1FLTC1RMnN2R2U0LVFlcDJuY253RHdScFBsUkdLVVVDSU9QR2dhYlc1ci1Fei1BMXNfbEQ1dC1pWDkwVmxCbzVuQnVCQ2d3MTRWOHhzZnM0cWdfOTE4SmRYeC1GQ0pQeHlEZEVzR05vTVFDd3o0eXZQakY1dHVKWDVxUUJfZzNJYXpWQ1pIYTUxR1RvWdIB6AFBVV95cUxQd2VDNGdGRTBodmJKdVZPUjR2NUhQUG9lQk40VkkzdVZFT0FQdWxrbjFkQ3VUeW1WcHRYR0RVdERmWW9HaWtMbXlwYjFlXy1LX3lEaG0tZjgzaWNMay16UmF2cVFfNVQ5cF9LZXR3WDRsbDZvLTVVaTZ3enZZQXNZSXloVGpVUWNxRVh2WmtOeld2RFRlWFlSeEE1U3N5NzM5MHdoUEhVMnhtYVRjSm5wYzh4NVVJQUc0Tnk5YWt4Y1cwb3pXLXNwVFRpUXpnbUZGRFBGNkRtSzRiS014QTY2MUwxcHlDR1lo?oc=5",
@@ -168,6 +177,15 @@
 "lang": "en",
 "date": "2026-12-28T18:45:00+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "FC서울 우승에 기여한 중원 핵심 이승모, 구단과 재계약…\"이루고 싶은 꿈 많다\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OZm1ncXRRVVRmcGw2Y3BJRkx4MlBQeldTanZoVXpTWTR2MGNtTFVWRG1kTlFYNVB4YXhHRUtndFlUT1JtSUtPNmd3cGFaRVpoeUlTQzV1OFM4MW41NHBtVWc3enptdFpTUmJUQVhMS0ZDNjlxRDBNcA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:42:00+09:00",
+"found": "2026-12-29T03:58:46+09:00"
 },
 {
 "title": "[오피셜] FC서울, '10년 만의 우승 주역' 이승모와 재계약! 커리어 하이 찍고 동행 이어간다…\"아직 이루고 싶은 꿈 많아\"",
