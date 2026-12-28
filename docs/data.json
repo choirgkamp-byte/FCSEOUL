@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-28T18:12:05+09:00",
+"updated": "2026-12-28T19:10:55+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,42 @@
 ],
 "items": [
 {
+"title": "FC Seoul Re-Signs Midfielder Lee Seung-Mo in Coach Kim Ki-Dong's Second Term",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWlrTUJEUTg5TW9zWlhPZ3RMR216TWpKdXFRYmtxWUdhalFLdDNhMlI4WDVFaHNla0V2bFFoQVlDWVIxZF9OOWxNWWVaS1d2NGNLRGFnREVBWGR1c2dMSS15MGJ6bU9YUG5ROHhUWnIwWHlPS09iR1lESGhwZGEzckdMN3A3Zw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T18:45:00+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "FC서울 우승에 기여한 중원 핵심 이승모, 구단과 재계약… “이루고 싶은 꿈 많다”",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54ZEZ1NlNRdVdhcnNzSUloYjA1T0xqU3dhUExWVWpTdDktLS1ERnJhT2ZxOWo3OFNIcDFoT1NPeUxRVmtuejNOcDZrTzYydXlGYUM1dUpDR00wWUVPYUFlaG1B?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:41:07+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "FC 서울과 루카스 실바의 인연 마침표 찍나… 브라질 매체, 4부 클럽 프리마베라 완전 영입 보도",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81d2NpcUdVWkN1a3k2cW9LQURHTTZCWDNFUWt5Z00yWDFJQWw1ZTlXSzFGU0hTZ3VJaDBQbGlFekpTdEgzU3VEUkVPajB5NWljcl8yNjZWellOY0d0MEZFZ1BYVlM2bGU3dzFMbkJn?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:33:41+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "FC서울, '서울 모드리치' 이승모와 재계약…김기동 감독과 동행 지속",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeGRIWndLZ01uS1liRmxwcXFDQ21qSVZCRjEwLWZ4bFRSOVo3SDlzYlBJNWNYckdMWW4xODU2UlNobEt5RFZlRF81b2RXcll1R1RCRlpZUmljbWxKc0FIZ2Q4Z0xJakRYNUhKaGZFYjBqUzViVnVBQmk1cnJWdHFpVnpB?oc=5",
+"source": "글로벌이코노믹",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:21:56+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "K League Faces Stadium Crisis as Clubs Seek Alternative Venues",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWl83VG5Td3QydUIxMHVWdGtqQjMxS0RoMTkzSjdfR2dGV1VkbUFIWGRTd0JFbHgzUW5KQkNwaUQzWlV6eURqcmhPTUlncVdqb1gwdHd4SGVlbnlCcmJLV19xTTQ4VWQ4RENJWjk2OEhCOE1LaklwOXRIa3Rlb2x3XzVPdGlIZw?oc=5",
 "source": "조선일보",
@@ -53,6 +89,15 @@
 "found": "2026-12-28T18:12:05+09:00"
 },
 {
+"title": "“서울월드컵경기장 관중석 소년, 우승 주역으로”…이승모, FC서울과 재계약",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tUmtaUFlrMERvRkFHNWgxWm5vMzJnQXJDNzl6eUMyTEJkWnAyUy0tdW5TVDNLTFZ2QTg3TWc3aF9aZEN3dlBGeUs3MUFwVy0wVzNJQg?oc=5",
+"source": "세계일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T17:32:09+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "[오피셜]김기동 2기 '1호' 공식발표! 멀티 포지션 소화, 미드필더 이승모와 재계약…'기간은 미공개'",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ddl9RdDZmS2FjMzZBdExyal9Cc1c3a0RGMTBfV3AteVZGeWhyY3FtNXZPdjBZQXNsUmtOZ0pLczFzLXF5cENHWmozdm9IemtZZVNWREpIMEdCVnNXblMwalFmUmJEOVIxck1mY2tyY2pjUV85Sng2aGp1b3hLQQ?oc=5",
 "source": "스포츠조선",
@@ -60,6 +105,15 @@
 "lang": "ko",
 "date": "2026-12-28T17:26:52+09:00",
 "found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "Link Live Streaming Arema FC vs Persita 28 Desember 2026, Kick-off 15.30 WIB",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2F3X2J0MnpYcEtOVkgyd1lkVHkxeHlubEluMndXX3JuSDA0LXN6UzVtTnFhUEVQVUhuemxwaGltdVVkSDQ1ZHdGRGZKeUphNERuMDU3am9iXy0xTjYyeUpVSWZXYmlIUjBPUnJtUmxtbS1LUFBKbXRxQlFkRnhjMmhiS0hMTkNUTlQzdFd2MnpaOEhySkNUNdIBlwFBVV95cUxNYlBBempuLUVpWDV6Q3QwWTlOc0M1RjVtMERfZnBUM09vTjVkai10Y1RZNDBxR0l5YVg3Uy1uSndSUTloT1UwS05NQUFEbUZieWZ4TE9qTlhBYmJOOE9nNGEtWG80ZVhwZmdYVVJqelA1Qmg2ZzdhaGdTQWFxLURpNlFkYm5Tc01rZVphM0JhaDBqc0g4UG5j?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T16:57:00+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "[공식발표] FC서울, `10년 만의 우승 주역` 이승모와 동행 이어간다…김기동 감독과 인연 계속",
@@ -87,6 +141,15 @@
 "lang": "ko",
 "date": "2026-12-28T16:20:00+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "FC서울, 중원의 핵심 미드필더 이승모와 재계약!",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakpEdXp6ZVpuYkdjcFZ3SzVIR0lkVGlrckpiaWxJQmVTcTlqUnhWTE1GYlVHZkFaS28yZTJxeXhkaWVJRmMzSW5kLVVTNGVENHpoVVdibm03LVpmSnZ2bHNldncyUTA0NFlyQlB6RHpRR0EwX1ZYVg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T16:02:00+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "FC서울, 중원의 핵심 미드필더 이승모와 재계약!",
@@ -177,6 +240,15 @@
 "lang": "ru",
 "date": "2026-12-28T15:24:12+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "【官方】韓職1冠軍FC首爾續留中場核心Lee Seung-mo 雙方完成續約| STARNEWS",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdHo4aE1ITnNzeGNrQXNDaHdvMlBicXFOUlprTE0wWURfVWJGaW1ENFVXYk9tSDlFOVJpdHBQTmRfRVF2dWwtdTJrTDJ6MEpOUkZ5aXhxTUxKVmlxRkNZQjRsTmJ1UFdyNjVrSjg5ZWN3ZVVlbUZRSUZLcWU5QTR5aA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-28T15:23:53+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "[Oficial] \"El niño que veía la 'flama roja' en Sangam, quedará como protagonista del título\"... El \"fan de su equipo\" Lee Seung-mo renueva con el FC Seoul",
@@ -359,6 +431,15 @@
 "found": "2026-12-28T16:45:38+09:00"
 },
 {
+"title": "CLB Thể Công Viettel sử dụng sân nhà Mỹ Đình từ giai đoạn lượt về V-League 2026/27",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREFPdjJidmIwYVBZR0UwWUJLQk1kN1Uzdlo2TUp2OGV6ajNaZjItcHVFbVJhTmV5ZmJKQnUxREJPZXdlbDFOdHZ4SDl5T1VEOHRXY2c5enNtYWJWSC01QXY3MFEyQXI3Zml1V0xRVXYtdGxvdUVzeUFLemV6YTRBc3gwWldTX2M5Q0dGQ0tRLTJscUVuMFV3XzlENWVBZ1htSjdrREJyS2FiR3A3RWRJZHlLRnVaaGVqd1JPNVYxOHE?oc=5",
+"source": "thethaovanhoa.vn",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-28T13:34:00+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "韩媒：K联赛上座人数跌破场均1万，场馆老化与丑闻致危机",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aZG1xanRKUC1RVk9xUTNSRFZRSW1Yd2xxYnBQUDJ5NXNHanFlM0JpVXdCeWxHTzRBbjBkTHlncDB2LVR5Z2JaOXdQUm5yczVBM19hX29hZw?oc=5",
 "source": "懂球帝",
@@ -447,6 +528,15 @@
 "lang": "pt",
 "date": "2026-12-28T08:00:00+09:00",
 "found": "2026-12-28T11:57:22+09:00"
+},
+{
+"title": "In their 10th year of marriage, Kim Jin-su and Kim Jeong-a end living apart, return with grown kids and championship backstory",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3235aee0484150bb737952f5dd4803&url=https%3a%2f%2fwww.msn.com%2fen-xl%2fnews%2fother%2fin-their-10th-year-of-marriage-kim-jin-su-and-kim-jeong-a-end-living-apart-return-with-grown-kids-and-championship-backstory%2far-AA2ks7IY&c=9778645207949604682&mkt=en-us",
+"source": "Sports Chosun on MSN",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T07:43:07+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "'K리그1 챔피언' FC서울, 미드필더 이승모와 재계약…올해 6골 2도움",
@@ -575,6 +665,15 @@
 "found": "2026-12-28T03:52:04+09:00"
 },
 {
+"title": "FC Seoul Renews Contract with Midfielder Lee Seung-mo, Contributor to First Title in 10 Years",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3235aee0484150bb737952f5dd4803&url=https%3a%2f%2fnews.sbs.co.kr%2fenglish%2farticle.do%3fnews_id%3dN1008912785&c=8221260237767430829&mkt=en-us",
+"source": "SBS News",
+"type": "news",
+"lang": "en",
+"date": "2026-12-28T02:28:00+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "[공식발표] '10년 만의 우승 주역' 이승모, FC서울과 재계약! 김기동 감독과 동행 이어간다...\"아직 이루고 싶은 꿈 많다\"",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3227e5d46f4a13817899136308b570&url=https%3a%2f%2fbiz.chosun.com%2fsports%2ffootball%2f2026%2f12%2f28%2fMMZGEOJXMUZTKMZUGNSGIYRWGQ%2f&c=8100844448907182059&mkt=en-us",
 "source": "조선비즈",
@@ -699,6 +798,15 @@
 "lang": "id",
 "date": "2026-12-27T15:12:23+09:00",
 "found": "2026-12-27T16:02:06+09:00"
+},
+{
+"title": "【フォト】KCCプロバスケ、蔚山現代モービスのヤン・ドングン監督が作戦指示",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RYlcyby15eFBRTEJLeVJnbEpuaXJ6SlNmdVNtajRfYTZtNDNBOVRvZ0RvRklwVlQ0MjRCRlhuYVdpVFY1cUJqaC1XMGVTWkRTWFk2aTlyQVNBWXhuMVp3QkVhbmxVSkZnazByQzVMYUI1WUJobnNsQ2lB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-27T14:50:24+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "Prediksi Bhayangkara FC vs Persik 27 Desember 2026: Macan Putih Hentikan Rekor Tuan Rumah?",
@@ -3410,6 +3518,15 @@
 "found": "2026-12-22T17:20:24+09:00"
 },
 {
+"title": "【組圖】2026 KFA Awards落幕 Kim Gi-dong等得主合影留念",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc08wLWw5cG00QXBOenRNY2c0R2pPSjFqT0UxZlY5WnZmb0F1YzNuRlNpVXVCV3lXSUtQYkN1LXhsVkNLb1BFM09RaHYxQWlWUU9nVldldEY0VUdvWmhCUDlWb2pZQjhKUWoxZUVrZFJGRmw4ZUNPT1A2UWhqa0ttZg?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:48:08+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "【組圖】FC首爾Son Jeong-beom獲KFA Awards年度最佳新秀獎",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHRIMjdGNFlQNHpJOG8tUVRCQjhvVUI4dXV4NW04TTBlbGR2QkNkNnZOckYyQkg5d3BqNGNldnpHTERvaVZEdldKQWhJVmtxZHVGMnhyWFBZeUlmUUJIMk5CeldwWVJEV2VFR2RiQmx2M1ZRTFFka1RTN1dtdGJpaA?oc=5",
 "source": "스타뉴스",
@@ -3527,6 +3644,15 @@
 "found": "2026-12-24T20:53:36+09:00"
 },
 {
+"title": "【組圖】Suwon FC Women金惠利獲年度最佳球員獎 亮相2026 KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQlpXNG96ZFlYNjVhZ01kcUN5Y0drUno4ZnBNUXcxOF9BVlpIYjh4ZFROaEwtM1lZSDhydnR6aTgyYWVuRVE4cGhDMmt1YjJCMlEtWDBDYmUtRXpObTdEU3FnUUdsTncyUGlhWnBEQXdtYnliQ0d6aWt6a05CSG4yaA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:33:26+09:00",
+"found": "2026-12-28T19:10:55+09:00"
+},
+{
 "title": "【图片】荣获“KFA年度最佳球员奖”的女子足球运动员金惠利",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52LXFkSzR1R0xsdm1xS2xveWRWNm05OW1SR01VYno2Sk4ycEJHam1KQmQzNTFBRnZFcTNQSDg5LVFXenBrWFl6b3JzV2Y0ckFLREoxZ1NrSG44OGhta2UtZ2ZuOWRxLU52dTNTMFRud3JWMm1hbG1HN0JR?oc=5",
 "source": "스타뉴스",
@@ -3534,6 +3660,15 @@
 "lang": "zh",
 "date": "2026-12-22T16:32:43+09:00",
 "found": "2026-12-22T18:56:37+09:00"
+},
+{
+"title": "【組圖】Suwon FC Women Kim Hye-ri獲年度最佳球員獎 出席2026 KFA Awards",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWlueEk4TFZDWEF1SXl3WkFzcnpLOXU1VW80cnczQlZEMUVRVHBYYnBHaF93Zmc4akZYZ1ljclhVYTEyTHNlcG1YTUtWbFZNOU9iNmZMR3FoSHg3RG1icVZacno2TDc2ZUM3bjdxTHNtY3NGeHkwMGQtNlYyS0cwNA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:31:25+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "김기동 FC서울 감독 재계약 \"조만간 결말 나온다\" 직접 입 열어…\"2026년은 나의 해\"→내년 준비 박차",
@@ -3561,6 +3696,15 @@
 "lang": "ko",
 "date": "2026-12-22T16:30:00+09:00",
 "found": "2026-12-22T17:20:24+09:00"
+},
+{
+"title": "【組圖】馬德里競技李剛仁獲2026 KFA年度最佳球員",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSm44T2g1bE9xV3BIczAwN25vb09WV1VXOFdoVTlkT21vaW5rdngtOWQ1blNIWFFXRlNJUWRkMVNZR3dWcDUzbklKaVR2eTJNRjVDTkdIU0swUndYcThka3NQRGFXNDZxaHFPdlBaWWF0QjdwaWdLVmJSWmJEZ3B5MQ?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:26:27+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "[Photo] Coach Moreno Poses for Photos After 2026 KFA Awards in Seoul",
@@ -3723,6 +3867,15 @@
 "lang": "en",
 "date": "2026-12-22T16:06:02+09:00",
 "found": "2026-12-28T07:44:17+09:00"
+},
+{
+"title": "【組圖】Choi Hyun-jae獲年度裁判獎 2026 KFA Awards分享感言",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWRPQmRyLWNWeHdKNENVVjAxeGUwX1d4S2o2dUVsRG1LenVyREhLY2Iyd1ZNVmNDa1V0MEkyX2thWVdxZF95RDZmZ0JDV01TYmVselpRbnBzUTZvWUdvMjQtd0YxWkFiNzl0MWRaZlpWTnIyc2hfcWFCZG5xMmc3WQ?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T16:02:52+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "KFA 어워즈 수상자들",
@@ -4092,6 +4245,15 @@
 "lang": "zh",
 "date": "2026-12-22T15:11:32+09:00",
 "found": "2026-12-28T16:45:38+09:00"
+},
+{
+"title": "【組圖】Moreno出席2026 KFA Awards 親切向韓國足球前輩致意",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEpRQ1BidlBTYlFDT3NDc2lDa2VZejJ1MG9kZTh6a1A1WWZTdnJLNmpsY01mSEJYNUhCUWNUUm9NdjZNU3ZvSVlYSjBvYTFFbXdVVGwwNXoxQy0xMU9MOFpQT0NvekVRazBJb0NnVmFISHV2XzNwTTdjV2JMMUt3ZA?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-22T15:03:37+09:00",
+"found": "2026-12-28T19:10:55+09:00"
 },
 {
 "title": "【組圖】2026 KFA Awards 代理會長Lee Yong-soo親切迎接Moreno教練",
