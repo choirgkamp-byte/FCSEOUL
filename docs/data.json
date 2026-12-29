@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T22:05:22+09:00",
+"updated": "2026-12-29T23:07:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,96 @@
 }
 ],
 "items": [
+{
+"title": "K Ligi'nden açıklama: FC Seoul ve Suwon Bluewings bilet gelirinde zirvede",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GNklRVVpUa19VTWJsc2hYM3p0aFUzR0NONE43dmlqZWFkbldoNGxiVGpYUUd1M1dEbzdacUJvOHJaR051V21iN2g0MTJ4enZFOUpCQWhwRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-29T22:40:10+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "Shara Magomedov, Giga Chikadze'yi yere serdi; Dvalishvili: \"Tamamen çıldırmış\"",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqREVtREtfSjI1ZFdURmpsa2dTVmp5VG4tZUQtMXdWemhaMHBseTdfZkpidTR4WUhBOHQ5Ti1JdVFZczB4ekEzR2pEdzBudTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "tr",
+"date": "2026-12-29T22:36:22+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "K League Official: FC Seoul and Suwon Bluewings Top K1 and K2 Ticket Revenue",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oc2Y5TDd2S0pNVUxGQjdnZEdrQ0pHT2hmRDNwdER2X3hmR3ZZMFlmeU9JZzQ4SHpndy1jTFBMT01OSmE5X0NqdjJSc0ZBcUpYcVEzWFFNRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "Kリーグ公式：FCソウルと水原三星がK1・K2のチケット収入トップに",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJODJscG9ER1BQaWdBcUdyZklPZzhYY2RCR21BM0M2Z3BzeGh0cnlqYjZTcmFKUDIxdW96aEtQcFNKMHFTUjg2STFGZ0E5WFRyQlROaXJKaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "K联赛官方：首尔和水原三星分列K1、K2门票总收入第一",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FX1FCQ3kzWWdMeGlsdHN5c2lRNEFDVXNqZ2xDcjh3cGJaZnFpV2NiZTVSeklyZkkzdXFxNGlHSU40cFN2T2x0aXdaeXNDVFpiWGE2UDBVRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "K聯賽官方：首爾和水原三星分列K1、K2門票總收入第一",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV29mbXRkYzIwUjFLejR2dmRUa2ZEUVBxbzVicmVyNFRVTl9Kb2tGSU91WWdQWXRyVkFjWkdjdzRVLXIxTURhc2ZRdWlyN1FJRWstZmQyTjhLTnM?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "K League : Séoul et Suwon Bluewings en tête des recettes billetterie en K1 et K2",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10bTRUY0o1VE9iaFlHTld0VTNiSlAzT0hyUWNEX18tOXZ1MnFWYmtLa3FKX0F5dkJkRlpsbG8zSWJLM0RObzlyNXVEVW40amRpcWFDMnVyaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "K League công bố: FC Seoul và Suwon Bluewings dẫn đầu doanh thu vé K League 1 và K League 2",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHY1daYjAwV0s4Z2Y1WUMyMHp3SDluSTI3WDJodmRRUmdkeG44TTRENk9xbGpKaGF0eGtZeFRraS03b2VUeWRIRmd0OGJ0S0NScy1QUlh3OA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-29T22:21:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "MLS: Sporting KC sắp có HLV Dick Schreuder đầu tháng 1, hợp đồng 3,5 mùa",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIWDVXeTFNY2xLVENkbEhBRGVfVEswQlI1Z0RTRzExTFFmV2l2d3Nadm14UFZZbkRtUVhBbkZ4SG9YTVd3T1hOM0t0Q3BhTnFNODZHN2JENA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-29T22:20:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "FC서울·수원삼성, K리그1·2 총 입장 수입서 나란히 1위",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUGd5aC1JeHBlS3IwRUR1dGdkejFxYldySDVlZ1U1ZW5UeGZ3dktsRnR2YnpyeHRsRV9VR1NuVmxqajRFNnhCRkt2V0xTY015OHFxb3RkUTZXUFVueGctNEYwS2ZjSmc3MmlQUDVSNi1wcTFDX3B6Rzc1aU9kd3RyaDJVQ1lqOTlNZFREcWwzVWtqaXJvR3lBRjlza1E2WC1nMmRZcmVNeGdsdTQ2MGN0cFphRVhrZHRVNGdTXy1KbGJMNFoyYkl0XzJQR0pvemJyd2EtU2d2VDJMUFdFczU5bXRVcTBEaW14T3M4RQ?oc=5",
+"source": "데일리안",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T22:03:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
+},
 {
 "title": "セレッソ大阪、セルティックで期待外れに終わったFWの獲得が決定的に！",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XS1NNM2ZLSDdoSUpoY3k0Wl9pcUtHbmpHTzZQRVQ5dUlUR3RhOHYwUGdNdXJQSmRtemt2VHJVV3RUREs1Y3JrWmx2WWpWNmNoUDZDQjZRVG1HcXJvNEpmbA?oc=5",
@@ -2553,6 +2643,15 @@
 "lang": "ko",
 "date": "2026-12-24T07:58:21+09:00",
 "found": "2026-12-24T10:11:19+09:00"
+},
+{
+"title": "水原FC门将梁汉彬：第一次几乎打满全季并成就一番事业",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04LUtNMHNScDFsSzZ5TmFBYnBxRVVET1dDZmVOMWZPcTJGeDhyREY0Sk5rWjE5WkVhRDVXTzFHM3Znd3lwbUZ2REVXbUdIQTY4WmdPNUc3TQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-24T07:27:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
 },
 {
 "title": "水原FC門將梁漢彬：第一次幾乎打滿全季併成就一番事業",
@@ -26834,6 +26933,15 @@
 "lang": "en",
 "date": "2020-05-21T12:17:00+09:00",
 "found": "2026-12-09T00:17:34+09:00"
+},
+{
+"title": "FC Seoul apologizes after placing sex dolls in stands to pose as fans",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33be9c91dd4796bafc42e4a36336a3&url=https%3a%2f%2fwww.cbssports.com%2fsoccer%2fnews%2ffc-seoul-apologizes-after-placing-sex-dolls-in-stands-to-pose-as-fans%2f&c=13447764303252298079&mkt=en-us",
+"source": "CBSSports.com",
+"type": "news",
+"lang": "en",
+"date": "2020-05-18T22:32:00+09:00",
+"found": "2026-12-29T23:07:24+09:00"
 },
 {
 "date": null,
