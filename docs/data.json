@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T18:03:32+09:00",
+"updated": "2026-12-29T18:58:46+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -62,6 +62,15 @@
 "found": "2026-12-29T18:03:32+09:00"
 },
 {
+"title": "K聯賽總門票收入史上第2高 1、2級聯賽人均票房同創新高| STARNEWS",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlZJZUpOelBPdEd0ZWJDTnB4UjBELVR2TG00V3Y4ZnlWcnVLb3lqUDlhTjZFY2pwZVZFM3ZVYW56eW5ESnpTaGliMUxlLWU0SWNkY29Fb3RKbEZIbVliRnNoQ3VXX1VjYTQzbk5KcjdNZW84Z0trMW5ZT1pLR3JqTg?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T17:01:51+09:00",
+"found": "2026-12-29T18:58:46+09:00"
+},
+{
 "title": "Doanh thu vé vào cửa K-League mùa 2026 đạt 44,6 tỷ won, xếp thứ 2 trong lịch sử... Giá vé bình quân K-League 1 và 2 cùng lập kỷ lục mới",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fd01MUXJtaWdSZzR5T211N01kbTRKaDU4bldfX1gtZUJtOFc5amJEV3ZJLWxpUWwyY0phNEEyel9ibS0ta3FKM05GRDFHMGhlTXRGdk1JOEZkS25LUnpRVWhBb1phM3d3Q01XYlU0enItclEtMDNnS0JB?oc=5",
 "source": "스타뉴스",
@@ -69,6 +78,15 @@
 "lang": "vi",
 "date": "2026-12-29T16:58:18+09:00",
 "found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "2026시즌 K리그1·2 입장 수입 '446억원'…역대 두 번째",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CUHpKbmJ0Z2JZdkE5MVNIZThzTTFTN0lLUGZPeUpQMFVzQ19QTXM2Vl9XZ05CWjdJaWtjekF4c1BiLVd3empMM2o5aTQ1bUFwOXowb0dkODJSalo0dzdwRdIBeEFVX3lxTFBpSl9tOV94Rkd2Vjh6ampyQW5lSmJzQ3QyR3JXYW04YlJsd0EtTGJia3dEcm1MRW40OWtuRVd3ZXVHWjNZNkY5czFucklzY0xiRVMtUFVOOFhPUFoxUnYzS05WQmdqMUtnSkdLQ0d6eWdKc2tXZmN2Uw?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T16:46:18+09:00",
+"found": "2026-12-29T18:58:46+09:00"
 },
 {
 "title": "Daegu FC Records Highest Average Revenue per Spectator in K League; FC Seoul Tops Total Gate Revenue",
@@ -195,6 +213,15 @@
 "lang": "es",
 "date": "2026-12-29T14:37:07+09:00",
 "found": "2026-12-29T14:56:47+09:00"
+},
+{
+"title": "首爾後衛崔俊：很高興兌現承諾，我們要瞄準所有冠軍",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFYzZncEc0MVZfY2R3ZjhKaHVra25vQmlzN0xsRUV0cFN1bFRaeDczc21IbWl0UHEyYWhwbzEtOVhmbGNuRzVVSDE4dnVsUXhvOGpXbTlnX2pUaUE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T14:16:00+09:00",
+"found": "2026-12-29T18:58:46+09:00"
 },
 {
 "title": "Seoul defender Jun Choi: Happy to keep my promise, we must aim for every trophy",
@@ -447,6 +474,15 @@
 "lang": "ja",
 "date": "2026-12-29T05:40:48+09:00",
 "found": "2026-12-29T14:56:47+09:00"
+},
+{
+"title": "[단독] '김기동이 강력히 원했다' 대구의 핵심 고재현, '2026시즌 챔피언' FC서울 전격 이적...대구는 '함선우+현금' 품었다",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSkQwXzY4ZVpDbnBxV0ZWeENvZ3lPcTZpNHo3MEJXUlhGTmZ1SF9qeGxicWNOelF3a0VqemVmZm1CZHZYWjdfQzZ3WFllZms0WnVISjY5VEhCUUVIZk5Ed2haVWdZUmg3REZzOXhKelo?oc=5",
+"source": "SPOTV NEWS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T05:30:00+09:00",
+"found": "2026-12-29T18:58:46+09:00"
 },
 {
 "title": "Lucas Silva deixa o Vitória e já tem novo clube acertado",
@@ -1943,6 +1979,15 @@
 "found": "2026-12-26T18:45:38+09:00"
 },
 {
+"title": "Persib Bandung - BG Pathum United | Weitere Spiele: Fußball Live-Updates",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjAtc25lZGFXb2YwOVFTRERsTXJfLWFuaUNpZDJWNEd0SFp3bm1Ud0pRamg3cW1TdmZFamJzeXpleDZ0TVRuMjlMRG9qZ0w1THAwTUlsMW1MaHN0V1BSeFl0b0p3bVgxY0owVXhSaFVZekJ1ek1IVDlQcEpQSnRaQlpPUFBQQnJpcE5LU3pUbWdlRlVy?oc=5",
+"source": "Eurosport",
+"type": "news",
+"lang": "de",
+"date": "2026-12-25T17:01:20+09:00",
+"found": "2026-12-29T18:58:46+09:00"
+},
+{
 "title": "Jadwal Persib Vs PSIM di Super League: Kapan, Jam Berapa, dan Tayang di Mana?",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemstZnNVaUVZc25GNTlyNFRHcEgwTHY3dC1uUXQ1ZEdrNktUdDhSWWFuRmJicWhqV182cHBIb0xZcVZ5cTFVN1VCT0VlVVlqVXB2RFprZzZ1dFYyQUdCNzJOR3JpMkRZOHBPMEQ1Q3djYmhGWTd5RThMRzV3OTlUVkZkLVUxelRHMG5YNW9nMnlJYndKemhTbGRhaDk?oc=5",
 "source": "Inilah.com",
@@ -3336,6 +3381,15 @@
 "lang": "ko",
 "date": "2026-12-23T16:46:53+09:00",
 "found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] 김기동 감독, 서울과 재계약 확정 \"조건 비공개\"... 팬들에 초대형 '크리스마스 선물' 안겼다",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04UDZiRUZvQV9rSEgzSXdjVm12a0R2N3J1UC1kLUhpc0ROdG9BOHo3WDVKWFJpMERQRDVac2ZmeU85SGtUSUswaWNiSmRTcV9jWmZDcE1pZ1NSSHV4cmhEcmFUY21kRnVxRFYxSlpUVGZYQTJNeXc?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:46:35+09:00",
+"found": "2026-12-29T18:58:46+09:00"
 },
 {
 "title": "[오피셜] 김기동 감독, 서울과 재계약 확정 \"조건 비공개\"... 팬들에 초대형 '크리스마스 선물' 안겼다",
