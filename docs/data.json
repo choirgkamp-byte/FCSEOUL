@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T07:43:56+09:00",
+"updated": "2026-12-30T08:44:51+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -44,6 +44,15 @@
 "found": "2026-12-30T07:43:56+09:00"
 },
 {
+"title": "「これ全部でいくら？」キム・ジョンア、Kリーグ優勝の夫キム・ジンスに豪華手料理",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUczLWxELXpYWGtjdllFLXdRSVVQUXZLb2RBMDM5Z0xib0hydU00Q3E1eDZya1BOTV9rZXBqbXBLazdZa0J4aDViS1dTR1NYRmJzVEJWTzBXQTdRUjBfRGdWXzNXczNGbGZVcU1ZYlAtVURrQVo2VmFkX0lMb1d6MTVUcUlUa0VrdE9HekFB?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T06:49:00+09:00",
+"found": "2026-12-30T08:44:51+09:00"
+},
+{
 "title": "김진수 \"아내 조언 덕분\"…FC서울 이적→우승 비화[RE:TV]",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSERJWVVpaEpXaXlKVE5Rc014Rkw4RFcySmJjdklDa1BnbFk0RGNGYi1mS3RtQzJQVUlTVW95REp0U3J3ajVvOEV4WW81dFlvRVFpZ3JILXZ0ZUNrWTlLUA?oc=5",
 "source": "뉴스1",
@@ -69,6 +78,15 @@
 "lang": "ko",
 "date": "2026-12-30T00:47:00+09:00",
 "found": "2026-12-30T01:57:12+09:00"
+},
+{
+"title": "《同床异梦2》金珍洙公开首尔新家向大6岁妻子道歉- DiaryPoint",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGotUVFEN0l4eEJmVDM2SW52U1hKZUxNSGVfaWgxbDN4ODN2T2RHNl9MbzZHQ2ZaUnhvcElRM2dnSGc0OHhTZ2R5QjNTSUtBbngxMWtDSk1iM05SV2Y3SlhEekdGNjFJM2VyUzgtQ3JXbG9iZF94dW1JOVNVRkVOUkR6M0ZRSFdOOWNhSHo2ZnZkRmFWRXdLX3FFRFFyT2w4aFh1SlFJU3F6SlY4YjNMc0RESHpIdw?oc=5",
+"source": "www.diarypoint.com",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-30T00:43:03+09:00",
+"found": "2026-12-30T08:44:51+09:00"
 },
 {
 "title": "Kim Jung-ah Cooks FC Seoul Title Feast on \"Same Bed, Different Dreams 2\" [Same Bed, Different Dreams 2: You Are My Destiny][Star Night TView]",
@@ -465,6 +483,15 @@
 "lang": "ko",
 "date": "2026-12-29T16:34:29+09:00",
 "found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "올 프로축구 객단가 '역대 최고'…2부 대구FC 전체 1위",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRGNKYzZ4em5xM1RXWmFoS19vVjBxQjd6MHREWTVEZU9YS2NRZThpdzBmRUwtYVM2TXpBU25Qc28xRUtJMnFMSGJTWThzWUNka1dWU3BnSTBGeWFka2tENm13?oc=5",
+"source": "청년일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T16:21:53+09:00",
+"found": "2026-12-30T08:44:51+09:00"
 },
 {
 "title": "대구FC K리그 최상위 객단가…총 입장 수입 1위는 FC서울",
@@ -2580,6 +2607,15 @@
 "lang": "ko",
 "date": "2026-12-25T09:49:11+09:00",
 "found": "2026-12-29T16:29:06+09:00"
+},
+{
+"title": "‘영플레이어’ 휩쓴 미드필더 손정범 “내년엔 공격 포인트 더”",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNZV9paTZ5aS1wVGdqTElOTzctZ1hYbHRqVXo4T0cyRm02a0lPczFWbVpDekhLc3JxSjU0M2FDZTM4ZzZ5U1BnY0dPRkRnWHJDWmFKTXNRUm00OFBUeFNUU05ac0s?oc=5",
+"source": "한겨레",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-25T09:48:00+09:00",
+"found": "2026-12-30T08:44:51+09:00"
 },
 {
 "title": "首尔19岁小将孙正范：想去德甲，明年目标10球5助",
