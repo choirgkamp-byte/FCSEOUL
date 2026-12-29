@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T00:56:22+09:00",
+"updated": "2026-12-30T01:57:12+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "김진수, FC서울 주장으로 10년 만의 K리그1 우승",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wdXU5eDA1OG9mMElaWDVtZzVTVm5FUHJxRmJkMXFtWklfUGFWaW9TUTliWGEyazd0b0NVRXhmQ1FmMU5lOEJyaFkxcw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T00:47:00+09:00",
+"found": "2026-12-30T01:57:12+09:00"
+},
 {
 "title": "Kim Jung-ah Cooks FC Seoul Title Feast on \"Same Bed, Different Dreams 2\" [Same Bed, Different Dreams 2: You Are My Destiny][Star Night TView]",
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHlVcGhFa3lLZDFpTlpVdENaRTE0aUJtWFRVMHZtcFg0dGZ1YnBkajIyM2w5clgydHFacUdQSnN6Vldrb2hPQ3dWNWtFWlh0UDNHQlE5UXVjVl9iTUtMYWFMX013OVphbVk3T0E2cDBnYnZ4bmVMYXp2WUJJYnZSTExXRFI?oc=5",
@@ -78,6 +87,15 @@
 "lang": "en",
 "date": "2026-12-30T00:14:00+09:00",
 "found": "2026-12-30T00:56:22+09:00"
+},
+{
+"title": "FCソウルのキム・ジンス、授賞式で大失態…妻に言及せず「なぜ」",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjNBcVBZdUFCRUpwUm1ldzhfcUNUR3FsMUxROUF1Umw1UVRTSWRPeFA2akl6ZDJrd003ODAzblRWVUU1a1FwVVJJaWdxU01iVHROMnR5V3RhSy01MzFxdjFLQmJGUVMyREtLVnR6Rll1TC1kRzJZajE5d0tTMVJkY0FIcFBoMmh6SjBKc3lB?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T00:09:00+09:00",
+"found": "2026-12-30T01:57:12+09:00"
 },
 {
 "title": "‘FC서울’ 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 “왜 그랬을까” (‘동상이몽2’)",
@@ -222,6 +240,15 @@
 "lang": "vi",
 "date": "2026-12-29T22:20:00+09:00",
 "found": "2026-12-29T23:07:24+09:00"
+},
+{
+"title": "Chelseas João Pedro zum Premier-League-Spieler der Woche gewählt",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkTTd0VXEtNFpiQ0F0anY5a0MwZ0Nwc3JodmxEUnh6NjU2YXhYWHVBSEpDeWszT2l2Y0xUZ0thVVd3aEdUUXF1SnlQZEQ2b3lIZFROdmRsWQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-29T22:06:00+09:00",
+"found": "2026-12-30T01:57:12+09:00"
 },
 {
 "title": "FC서울·수원삼성, K리그1·2 총 입장 수입서 나란히 1위",
@@ -402,6 +429,15 @@
 "lang": "ko",
 "date": "2026-12-29T16:09:50+09:00",
 "found": "2026-12-30T00:56:22+09:00"
+},
+{
+"title": "Dari Mi Instan hingga Tabungan Nol, Ini Fakta Tantangan Hidup Rp10 Ribu Sehari Selama Sebulan",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeTNRUmljWVczUm5EbjhDUmZHQ1lOYVlyWTdRT0VoNVd0QUFCZ0lnQW1NUm5Db3BnRms5dG9IOHJDUmVBNGY0b2swWTNTczUyTE1OeTNZMXBWdGxUZFhkdldnQ2UxR1ppWlZOV29kWm9VMHhpS3pKMUpWZzlBWDh5VTUxN2VNc3MxN2F5U1VoUnNZNUR0Z093d1M3Q25KVnJ4Q0VtM0V0UUlzREliZTNITG9aN091Q0NaNkdIWW1lWEdEbWNILUE4Ylc2S1hEb0ZlS2ViQldPRzlvbU1nZ2Q5T3BB0gHnAUFVX3lxTFBOYmNRdUtsNzdpcmRoVjlIT1I1NnNxV0NkdGdUTTJOaEc4LTlzclE4RUloLWhXZjNtM2pyMzJhaWIyS3RpREFoVlNRQmpoNVpmUTBCLTNsczNZbG5teUJGMUxmU1ZXUzdzanNHYVJlb2hJemRzQk9KdWVhMGE2dTBhemg2Q3BEOVUwdTY5enJ5MTN3SElpQ3BOSy1iQ3p3cFJHYW9ySTRjT2hTd0o2M2YxQnQtRXhYM1c3ckZyU3lIdE15My1rejl6U1VtaXNRRU5XaGZuQWMxZkhsX0NHeTU2VndJY18tVQ?oc=5",
+"source": "Radar Tuban",
+"type": "news",
+"lang": "id",
+"date": "2026-12-29T16:03:18+09:00",
+"found": "2026-12-30T01:57:12+09:00"
 },
 {
 "title": "대구FC, K리그 전체 객단가 '1위'…총 입장 수입 최다는 FC서울",
@@ -2715,6 +2751,15 @@
 "lang": "ko",
 "date": "2026-12-24T10:14:33+09:00",
 "found": "2026-12-24T17:23:17+09:00"
+},
+{
+"title": "\"서울은 대한민국 대표하는 팀\"… 김기동 감독, 큰 꿈 향한 새 도전 선언",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zUmZRT2p4NUF3dV9iY0IyRTR1S1oxWE5lbWNWSHNiekJkQl92akRVN2FGYjhabzdoaVJOU29XbTByWlpyUVI4N196eEdqSXRtS2tKYm1xbjNDTW1GenNDbnRHSlFNLWE4?oc=5",
+"source": "https://www.asportstv.kr/",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T10:11:41+09:00",
+"found": "2026-12-30T01:57:12+09:00"
 },
 {
 "title": "Pelatih Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
