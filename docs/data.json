@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T06:49:39+09:00",
+"updated": "2026-12-30T07:43:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Kim Jung-ah Cooks Lavish Feast for Husband Kim Jin-soo's Championship",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmRwOHFEM244d1MwTDc0YjhlSDdRMk5XMGxfS0d0TjJXSHlrS3dGT1ZWMVZ6bFNweHFGeHE0RFRjamVyaGdCbEpReGZqSmxoZk4tZTZSUzdLV2hNRzNvTk1yWDJEMHlpZnY3bjcyRFNUYklEYVYwcHlpaFNRRjB3eWpYM1lHTUNFNm1ha0hR?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T07:02:50+09:00",
+"found": "2026-12-30T07:43:56+09:00"
+},
 {
 "title": "김진수 \"아내 조언 덕분\"…FC서울 이적→우승 비화[RE:TV]",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSERJWVVpaEpXaXlKVE5Rc014Rkw4RFcySmJjdklDa1BnbFk0RGNGYi1mS3RtQzJQVUlTVW95REp0U3J3ajVvOEV4WW81dFlvRVFpZ3JILXZ0ZUNrWTlLUA?oc=5",
@@ -339,6 +348,15 @@
 "lang": "en",
 "date": "2026-12-29T19:25:06+09:00",
 "found": "2026-12-29T19:58:02+09:00"
+},
+{
+"title": "大邱FC人均門票收入全K聯賽第一，僅比大田多13韓元",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Qi1vTXFnX3l3UVNzbV9fT1dWOUtSWHlMTmw3cHNWZGJabWJOWFB1dEpzazlOa2x2QWtmR2FMYjdjZUtLV2FRVEotRUg3Rm5ZT1hXYXFoZ1lqZXc?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T19:07:00+09:00",
+"found": "2026-12-30T07:43:56+09:00"
 },
 {
 "title": "大邱FC人均门票收入全K联赛第一，仅比大田多13韩元",
@@ -836,6 +854,15 @@
 "found": "2026-12-29T10:56:05+09:00"
 },
 {
+"title": "孙正范：下个目标是重返国家队，梦想去德甲踢球",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jMEVWMjhZVEhpNzgzdkJUd2hLOTd0dWhEWTFSMUpPRThqcjJsN1ZUbnNaNTY1eHJkNE1aU2tuWVJ2VzJMUHpiM0FiSDQ?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T06:35:01+09:00",
+"found": "2026-12-30T07:43:56+09:00"
+},
+{
 "title": "孫正范：下個目標是重返國家隊，夢想去德甲踢球",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZM1B2SUF6NTlVc3lhdmNWSGhfX2x5Unc5TGNRbHl3Mm9rMmJ2Q0xBNDkzZ0RUY1hBZ2s0R0dzeXJpcVpkVEhZN3dFcVZJdmVZV2JPcGpWdUZMVm8?oc=5",
 "source": "懂球帝",
@@ -1005,6 +1032,15 @@
 "lang": "tr",
 "date": "2026-12-28T20:25:40+09:00",
 "found": "2026-12-28T20:55:19+09:00"
+},
+{
+"title": "Link Live Streaming Borneo FC vs Madura United 28 Desember 2026, Kick-off 19.00 WIB",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmFPUTdhSk9fMThkclBmai04SVJPT1IwSWxCeWRBRWx5TUNOd191VEhuNWtXVWVmV09rWjB3NUZJQ3p0NlhJXzVVQ0RiVDFIaXNfT2tDLTBWajlpUHh0bzZkekRPbVN2aG1DZFBPT1Z3SmYtSkc5NDUyN1ZlMVpiNlRLSWRnRUY4bU02c0tkVTZDNXB3aEEweWxzY2VORElKNHfSAaABQVVfeXFMTlAza18xSFJFYzl1TDQzblFWZ09FYXRWNlBNYnpkRFZFdk1ha1FMV1Z2YzZHZjF0ZmZLdl91bDVPb1BHQnhQWlJiSlcxQjhQS0t0enhIUVlRb0hWMnhtRVFFaVk0aVNWQ0l4VVBRbWxmczJUU1N0c0ZycVF6dk5Ld0k4OE5JOFJCOHRFVkdPMzVQTi1uN2k3QnU5RjBUcjV0TA?oc=5",
+"source": "MerahPutih",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T20:04:00+09:00",
+"found": "2026-12-30T07:43:56+09:00"
 },
 {
 "title": "Sudah 115 Kali Tampil, Teja Paku Alam Punya Ambisi yang Belum Tuntas",
@@ -2114,6 +2150,15 @@
 "found": "2026-12-27T02:40:20+09:00"
 },
 {
+"title": "Persebaya Dibantai Bali United 0-4, Dua Pemain Green Force Diusir Wasit - Kabar Mojokerto",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXNGUHdHd1U4T2pwNHphZkNOdVpWdlA2ZW9aQ1gxVHB6dm5NYTNKODNlejRlTUFfOWRpYnRZVEtzSEZrdkNzQzFOd1hmUmRYMllxVjJ3aDVPQlgxM19fWGZFVkE4YkdVODE0V2FwYnBnakg2bkptTWxHRHI2NkczbXJ4WVhXWGNMRXFKZzR2M09ZRmVpNmV4SjNmOGM3bGhIaFN2TVJlX3UtNWlKelVNS1YyaWFOeWVaOC1EWNIBwgFBVV95cUxOeWI2THBDTlo1VVRxQWd5QTlNeVc1NTU3dzJ0RkxMN2thY3RDdDNub19VWVZzckZLRFVzMGNRb3llRUlLVm55RV9CeDhFMlZXVXY1WVo5RVVCNlZxWWhFTklURG1LQnFkSmYzV25YRlhkbTNheTN5UU9iR3VpMlZ2SFByQU83aGtfaWVPNlB3S0Q4Sm1MMUpaRVRwaHJPdXV2QW8xRWlOMWVsTkktdkM2SGlROWZjTjAyRkNCczBxbG8tQQ?oc=5",
+"source": "Kabar Mojokerto",
+"type": "news",
+"lang": "id",
+"date": "2026-12-26T21:10:54+09:00",
+"found": "2026-12-30T07:43:56+09:00"
+},
+{
 "title": "HS효성더클래스, FC서울과 2026 시즌 스폰서십 체결",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jbkpaQzlfbmE1Z2hzZ0ZNRXl3YUlseVRORVVncGhTRERZSjAtRF9GM1ZpSjBJNXd1TzJJbUE5dlgzdlhudUFFYUZ5R0tBTUk0ZzFxSUlXWHZuTktkOGc?oc=5",
 "source": "다나와 자동차",
@@ -2373,6 +2418,15 @@
 "lang": "zh",
 "date": "2026-12-26T07:08:00+09:00",
 "found": "2026-12-26T07:46:05+09:00"
+},
+{
+"title": "김기동부터 벤투까지…2027 K리그, 사령탑 지략 대결 예고",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0bzJ6b3JvSWxDX09PeWVIYnBwS01tNXg0RW9KRXRWMHJjeTZPbVE3WFlJakRkU0ktN0t1NV9oUVIyQ3g4NGJSeFg4MTQ1ZG1XZUx0Uw?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-26T07:00:00+09:00",
+"found": "2026-12-30T07:43:56+09:00"
 },
 {
 "title": "Persib Disorot AFC, Pertahanan Maung Bandung Terbaik Kedua di Zona Timur ACL 2 - radarcirebon.disway.id",
@@ -2913,6 +2967,15 @@
 "lang": "id",
 "date": "2026-12-24T08:52:05+09:00",
 "found": "2026-12-25T03:56:10+09:00"
+},
+{
+"title": "Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkh5SkFKYjEtbkNrbXpkSTEzWTZvdUd2SnJrNklfTzVWWVRsZHhOZ2RJQXc2Y3prSS1WektLY1FDUWVRVVdCOGR6ZHA2dXJIR09GU3ZEVFN4UElYaHhnV01iaVJrU3hLSzFsS3RxbU5BMC0welV5aEFqSy1XZUtLSUsyZXAwVHdiTnpkckh3SUpTZUZZa2JyWTVzNnBCMC0xenVWZ3RibVV0Q3JUVnQwbUIyY9IBuAFBVV95cUxPd2FmMVEtZDQ2LXdldUd6SWNpZkVVRC1ablNJamJUS2NJV0FLLUhjcm5kR0M3TkJveC1WaWFUaWhNZzdUT1ZreW9VZ1J5U3V4Vnk4LVNsX0xoMnVEYzRMUDNQX1ZxNHo2ZGhUR3J0VEdhdjZVa3pMZmVHZ0dSNG03REF0dHVNOWVwMWtZaVN4YlQ5MEdTejAwZlhZYkhKbllNdTRyY3ZVT25meUdSbTl3WFhoQjZQV0JF?oc=5",
+"source": "ANTARA News",
+"type": "news",
+"lang": "id",
+"date": "2026-12-24T08:35:31+09:00",
+"found": "2026-12-30T07:43:56+09:00"
 },
 {
 "title": "Kenapa Persib tak Bisa Kejar Persija dan Dipastikan Gagal Juara Paruh Musim?",
