@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T10:56:05+09:00",
+"updated": "2026-12-29T13:07:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,33 @@
 ],
 "items": [
 {
+"title": "Medios de Corea del Sur: Man United podría volver tras 18 años, desde la era Park Ji-sung",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xV3JVUHBvc2lTT29oSTJaTG5aUGJhREw5eHZQb2RrUk5IR1ZkRzAzUDdFUnRQTnNuMml3SkRRUllNNEx4TVZhRFM1YlF0ODYySHY0M09XZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-29T13:06:47+09:00",
+"found": "2026-12-29T13:07:28+09:00"
+},
+{
+"title": "김진수, FC서울 이적 후 ♥김정아와 서울 行…키즈카페급 새 집 공개 (동상이몽2)",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HYUk3eGd3SEtPV25YMS1TcmtlcjBkZVE3djNQRHBFZHVSa2dPMzEyMXU2NFk5b2NrVFZMRGh5X3pHczlwalU0UFdkNjJqODRXM3NWTk1HdTlkQnFxZHpDSW1rdzl3YUZibjBYV0RUUFJqa3JMNm5ZNllB?oc=5",
+"source": "픽콘",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T12:51:00+09:00",
+"found": "2026-12-29T13:07:28+09:00"
+},
+{
+"title": "K League Winning Captain Kim Jin-su Returns to 'You're My Destiny' After 3 Years... Almost Kneels Before Wife?",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56Mnd4Ump6YUJUQUsyajl2OEJnQ21WU0c3MGpieF9HMkxZMEdSSlNhQVk4ZERWUlg5RGdxUjZTclJHcTRHR2kwZWNucFN2M1AtUW9EbnNBU2NFN1hmbFlJVFdpNnk0OHkzLUdUdzN3?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T09:58:40+09:00",
+"found": "2026-12-29T13:07:28+09:00"
+},
+{
 "title": "Julio Cesar Fix Out dari Persib di Putaran 2? Kode Kerasnya Menyeruak, Orang Terdekat Beri Indikasi",
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGx6cjFtVEhXOVVWckFrM0pkYVRPSWh1b01oaVR3OWJYUmU0NVNnWm11TEI3eTRqSWY0VTh3UXVPcnJhU3BZaVU1WWFTSTdiRWFoWEtyQlIzd2dlTnlUNkE4MXBkNmxXOVhNYVJZRGJfMjM1MHJDY1U3bUtwTzVZYXBJc3ctTGNFU3dwZkNmaUxKRzBkRGp2RTNDSkhGQ3BNc0pzajdteVpvMTJEaGw5NmdfTjBOWi1Iei0tNENNSERMUm00TWRuRUdWSmljOUFGUGxjcXBnRnk?oc=5",
 "source": "TribunWow.com",
@@ -60,6 +87,24 @@
 "lang": "zh",
 "date": "2026-12-29T09:43:44+09:00",
 "found": "2026-12-29T10:56:05+09:00"
+},
+{
+"title": "FC Seoul Captain Kim Jin-su Returns to Same Bed, Different Dreams 2",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWR2TzdhalJZTV9mS25QM25rX2o3aWdyenhEdk9iaDVzLXFjZU5oRzJiVVpuTi1NUTZSOTZrWHlPTUN5d2EzYjVYVmRQZVVzc1lDWXhMX0VQcUlYVkxGOUdodmJqMlZWbEp0cENPVmdsSDgyTjRxc3YweW9UNXl6b3NTbzc5VHk5NVMzdkh3?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T09:17:07+09:00",
+"found": "2026-12-29T13:07:28+09:00"
+},
+{
+"title": "Kim Jin Soo and Kim Jung Ah reveal Seoul home and married life on TV",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEREMXBNOG5YVFNGRnJISFFLZkRTa2JRRFAzcm1nQUxqR2h1Y0tacWdJcHNLeUFjU1liZHA3SUI4ZzhqYjNrMV9SN0p3OElmQTYxQW1zd2Z1NjFzb2pEQUl1elY1LXlvVVEzNzNNV0J3bl9PNFQxYlBGVXBzbFpnM2tSSXpFRXNq0gGcAUFVX3lxTFB3MHYzNWVheDhyeUM3NEZuNUtPbWNpODllTEl5emVSY1c0dDVNbTZzRmNUN2RHTGxTV21OQXMyXzRSWjNrMWtOdXdDbDZ0N0prdGJCOWFOSjgxRzh5aEh2MDNITV85cVJjQzVOMUdvU1NCck9PVWZXZTNTcHZ3cWVDaW1pa2swaV9pMm00VEpxbGVETmxOT19tR3lfcw?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T09:14:00+09:00",
+"found": "2026-12-29T13:07:28+09:00"
 },
 {
 "title": "Kリーグ優勝キム・ジンス夫妻、結婚後初のソウル暮らし…キッズカフェ級自宅公開",
@@ -141,6 +186,15 @@
 "lang": "id",
 "date": "2026-12-29T06:55:50+09:00",
 "found": "2026-12-29T10:56:05+09:00"
+},
+{
+"title": "孫正范：下個目標是重返國家隊，夢想去德甲踢球",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZM1B2SUF6NTlVc3lhdmNWSGhfX2x5Unc5TGNRbHl3Mm9rMmJ2Q0xBNDkzZ0RUY1hBZ2s0R0dzeXJpcVpkVEhZN3dFcVZJdmVZV2JPcGpWdUZMVm8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T06:31:00+09:00",
+"found": "2026-12-29T13:07:28+09:00"
 },
 {
 "title": "孙正范：下个目标是重返国家队，梦想去德甲踢球",
