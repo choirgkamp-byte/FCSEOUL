@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T02:52:55+09:00",
+"updated": "2026-12-30T04:00:30+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -467,6 +467,15 @@
 "found": "2026-12-29T16:29:06+09:00"
 },
 {
+"title": "K League Admission Revenue Hits Second-Highest Record Despite Fewer Fans",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMWhhTnVsUEVwM3o3V25sYndLcUpFUUNVRFBqblp0R1JIWkZuM2ViQm9rYk0tZXBGSzZHN0VmTC1Xb0FzVG00U3BwWXJ1Zm16Ul9abjNWeWVteHhPdkJQRXhnY2JUWmgyVGpjbi16UmMtUVpjX1dGbTFocGZQQ1NkcjRUemV0dw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T15:57:12+09:00",
+"found": "2026-12-30T04:00:30+09:00"
+},
+{
 "title": "K League gate revenue reaches second-highest record as spending per fan hits highs",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBNXl6OTZGYWZFclFSRUJXOGhiVmM5ZDhldXBORlQ2LS05X0ZjaV8zZi1hTkozaVhTbEh1bDBNQk55WXVoS2FzWVhZNjh4aUpVUElUaFZRSDJpb3pYUzh1eXJoXzd5TFVMWS1oaVBHeXEwd2dPNTlvdWVsSWpVLUnSAZMBQVVfeXFMTWZvN3UzbmtBMUI4Ym16ZzFaLU9GUEQyWmhiV205bmR0c0ZHTVdkaEp2alZSaEpnSjZGU2F0a1ZzakJUUzVrLTlETDM0WE5PWHhicEdRU29KSWh0V1VUQ1l2cGNncS04VVdTVklBM0o3MzhheW1KTmhSbnB0U21DaWZNWUNxVU1sVnB4MnByOFFuaGNJ?oc=5",
 "source": "Chosunbiz",
@@ -627,6 +636,15 @@
 "lang": "ko",
 "date": "2026-12-29T12:51:00+09:00",
 "found": "2026-12-29T13:07:28+09:00"
+},
+{
+"title": "韩媒：曼联或时隔18年再访韩，朴智星时代后首次",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQLVp1dzRBX0RXV0Z2X0lmVl9qQTUxQ2poUE12bjhJQmhrVlM3NzAwdFllUzV1Y2dDQnNjS2NpNnlmZl9VUkYwS2ZyM19jdHU2T2tXanBkTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T12:41:00+09:00",
+"found": "2026-12-30T04:00:30+09:00"
 },
 {
 "title": "韓媒：曼聯或時隔18年再訪韓，朴智星時代後首次",
