@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T04:56:47+09:00",
+"updated": "2026-12-30T05:52:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "김진수 \"아내 조언 덕분\"…FC서울 이적→우승 비화[RE:TV]",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SSERJWVVpaEpXaXlKVE5Rc014Rkw4RFcySmJjdklDa1BnbFk0RGNGYi1mS3RtQzJQVUlTVW95REp0U3J3ajVvOEV4WW81dFlvRVFpZ3JILXZ0ZUNrWTlLUA?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T05:10:00+09:00",
+"found": "2026-12-30T05:52:32+09:00"
+},
 {
 "title": "Kim Jin-su Contemplates 3-Year-Old Son's Soccer Future on 'You're my destiny': \"I Wonder If I Should Have Him Play\"",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRODQ5bkRTOGgwWG9mdHNXWjFzQlZZT0toUWpxbWlKS1llMlU1Sk9hYlJYN2c1bDBKUVp6cmJKVFRCM3ZIOWFpRWFmWm1mOE5LWFJ3ZDhqeTRELXBicWtOZzI3VFduQ2VqMWc?oc=5",
@@ -510,6 +519,15 @@
 "lang": "ja",
 "date": "2026-12-29T15:29:00+09:00",
 "found": "2026-12-29T16:29:06+09:00"
+},
+{
+"title": "Gangwon FC - FC Seoul Stats: Football Scores & Results",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFFadTFHOHcyY1F6V2ktazRnLS13dC1XT2hjbGs2Q1V2MEhqVDFFXzhUc3dNNU94OE1RUVJNUHotTzJjRjJZNFA4cXMzOFNZak00T2hRd0M0b3JpWkF6TVRHUHNMam5ZcFBEbzAtTkpZdS16ZWI1ek5UdC1TSk9YMGNHb2k0WHZfX0pGSEtsM20yLUdyQkV1NGFuTE1wbml2SmVXVVFfX3p2UkRCdndLN1BzSWNpMnV0QUlCUw?oc=5",
+"source": "TNT Sports",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T15:25:12+09:00",
+"found": "2026-12-30T05:52:32+09:00"
 },
 {
 "title": "FC Seoul's Choe Jun Reflects on Championship Year and National Team Return",
