@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T19:58:02+09:00",
+"updated": "2026-12-29T20:53:22+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "Persib ชนะรวด 6 นัด 18 คะแนนใน ACL Two และเป็นแชมป์ลีกสามสมัยติด",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yZzJoR1BQbjJQdE03RWtmcE1lVW5MeVRmTndVLUJDcU9PYm9yekllbkRuMURhU1BhTGtNWjRZb2xIcWFlTm5KOVdsTXMtbEU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-29T19:42:10+09:00",
+"found": "2026-12-29T20:53:22+09:00"
+},
 {
 "title": "Persib Bandung يحرز لقب BRI Super League بثلاثية تاريخية و6 انتصارات في ACL Two",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EU3VVUjVSV2c0S3FIb28zX212ZEdOcUZ1d1JhOWxyQ2FoLWd0aXlaQ2NXY201Y2FsSUtZMmFkeFRYZWNCVE5yajYyckdSQ3c?oc=5",
@@ -69,6 +78,24 @@
 "lang": "zh",
 "date": "2026-12-29T19:07:00+09:00",
 "found": "2026-12-29T19:58:02+09:00"
+},
+{
+"title": "FC서울 주장 김진수, 동상이몽 2에서 서울살이 첫 공개·키즈카페급 놀이방 최초 공개",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bmdaa0JLd19LTXJPSmw4Z0w1SWFXN3RfU2hVZFB6ay1jNW1IMDNzcXB0VmtyUjIwUEpqMUlHMENtZlVMcV9ualE0WjNLSy05U0k2dkN4c2JHS1NkQlVySXA4OW0yRDlhR1F6Ug?oc=5",
+"source": "한국사회복지저널",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T19:04:59+09:00",
+"found": "2026-12-29T20:53:22+09:00"
+},
+{
+"title": "6 Bongkar Pasang Persib Bandung: 5 Disekolahkan & 1 Didepak Permanen? Ada yang Cuma 0 Menit Bermain",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdGZOSDFCR29XbjRRYUNrRjlXOEJraWJya0RzYS0zNG9jZGFsRnYtM3RaLThSaUlSenNPTXZnSnFjRUYybU5wRzlpaDYwN1BVd1BOR0w3TUJOV1Y0YURzdXh3ay1yX0pIQWpDTnE2bks1cjZGSWdmaVhSdnBKWXVIYlpHNzlkclpCSGZjVGd3YW5EeGIwM1E1azVrRXFIcG1XS255MGxWdk1BbHoxXzVydzFTdldxZVZONjN5WFg3bVRXN1VXeVJYYlhldWdHSE02VnJUa1Zn?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2026-12-29T18:09:29+09:00",
+"found": "2026-12-29T20:53:22+09:00"
 },
 {
 "title": "Kリーグ、入場収入は歴代2位 1、2部の客単価は過去最高",
