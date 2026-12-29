@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T16:29:06+09:00",
+"updated": "2026-12-29T18:03:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,69 @@
 }
 ],
 "items": [
+{
+"title": "Kリーグ、入場収入は歴代2位 1、2部の客単価は過去最高",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IckZxdXNyUVItZl9QbEJtdlY3bmdsWUd3REdZcGJnTEFfdWNuTHVORkx4SktmbGluRmowb18xV2pMbG5IVXpPTzNVbXkwV0NFci1uZlFySXZiZERiQUtac2g1X05sUUpDQWhJT01Bdk91X0t5UVVVMWlR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-29T17:20:29+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "FC서울 주장 김진수·김정아 부부, 29일 동상이몽 2에서 서울 신혼집 최초 공개",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HUzNmLVFOMUI3dGxTSklkWTYwbVlCZVE0N2p2WFZyVjZENzJPTGJ2T1VnTnJOdnlPSC12WEI4cFNQLWFULTlSX2JaRmlNbmozZERjZVFlUWdwaFZwQVo0SzFLVEhSWWV4bTlOdHV0TFlNZkU?oc=5",
+"source": "스페셜타임스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T17:10:09+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "2026赛季K联赛门票收入446亿韩元，位列历史第二……K联赛1、2部客单价均创历史新高",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03VzZKT0dITW5LWXBrcTlIRFhIb3RDaWVQWUFmalkwaGsyNG9qbEZlMjE2Z1l2TGZ2a2x4b2k1WXRYTml0bTREN3BUcWV2V1A3Q2xiUnY5aTROMUI4VUJNTnRWR0xDREtmRldvREV5NTl0SjF0Q2plZTJn?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T17:03:45+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "Doanh thu vé vào cửa K-League mùa 2026 đạt 44,6 tỷ won, xếp thứ 2 trong lịch sử... Giá vé bình quân K-League 1 và 2 cùng lập kỷ lục mới",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fd01MUXJtaWdSZzR5T211N01kbTRKaDU4bldfX1gtZUJtOFc5amJEV3ZJLWxpUWwyY0phNEEyel9ibS0ta3FKM05GRDFHMGhlTXRGdk1JOEZkS25LUnpRVWhBb1phM3d3Q01XYlU0enItclEtMDNnS0JB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-29T16:58:18+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "Daegu FC Records Highest Average Revenue per Spectator in K League; FC Seoul Tops Total Gate Revenue",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyclQ1YS1yX1FVSFhDek5QcnVsQWNuaWw2UVRQY215bXRyMkNFN0VZX3FjellsWVNHLU51eXFscGN6UF9rX2N3WkFuNy1Fak1qT3F6QWdZNnJmRjduNXUyRDRtT0lqZmRQQldHVkp3?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T16:35:54+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "대구FC, K리그 전체 객단가 '1위'…총 입장 수입 최다는 FC서울",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ka19fTFdaQnpndnZVT3Q4TVFFRTBNMDlNMFJGYWtxemVFcHBBYk9XQVBOQjI1aWhuVm1wNmhIa0daVlJiTlJoNnBkTnAydEdnVVJxRW1HbElTQW5RamtTTkw2RXpXZHJncWc?oc=5",
+"source": "SBS 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T16:34:29+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "대구FC K리그 최상위 객단가…총 입장 수입 1위는 FC서울",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01MW5yeGJLSmZyX0FWYmpDNHdoeTY1OV8tMUZ2Ukw1WmFwbHJNQWFPdEtEYjNXMks2d3dzeXZOcTM2TUYtTWFtZlJzX1NZVUpSNHQ5TTFubHZTRkpzN1RmYndNMWpVVWs2Vk9uWnppWVlCQQ?oc=5",
+"source": "톱스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T16:15:04+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
 {
 "title": "대구FC, K리그 전체 객단가 '1위'…총 입장 수입 최다는 FC서울",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uejdDSnRtYlp5ekFMTUdPcklJVlVWc280VW5hckE1VG9HVjNIS09ic3RvaHdqTmFPOXUwR3dPTG1Ga3pkQ3pVaVl5b1VSZ00ySmJ3a2Y3TjJaU2_SAWBBVV95cUxQNm1HZEhibVNSRk9Vd0JJTUthRUxBa1dTTjlCcTJxcklLUHdiVzQwZ3ZIdU9QMWU2QW9jYTB2V3BySExNcVYtaDZqTFRoNFlRczBRRENhLWdFckRyRU1hVXE?oc=5",
@@ -87,6 +150,15 @@
 "lang": "id",
 "date": "2026-12-29T15:22:48+09:00",
 "found": "2026-12-29T16:29:06+09:00"
+},
+{
+"title": "\"약속 지켜서 행복\" K리그 우승→A대표팀 복귀 '에너자이저' FC서울 최준 \"'디펜딩 챔피언'답게 모든 대회 우승 바라봐야 한다\"",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlhOY20zX19JODJScV9fNWNEOGxhdW9GOTZCT0tucHZYZmQzMmZqZGhBa3FjS3VSOVhnTHFYdjMyM011ZjVnTVV6MTZfZ21WT21PclBQdWJxdlh0b0tySVJrTmdFNktNX1FxVFZVMjlJeF9STVROa043TkdiZ1ozOWNLZw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T15:16:00+09:00",
+"found": "2026-12-29T18:03:32+09:00"
 },
 {
 "title": "AFC Şampiyonlar Ligi 2: FC Seoul savunmacısı Jun Choi: Sözümü tutmaktan mutluyum, her kupayı hedeflemeliyiz",
@@ -510,6 +582,15 @@
 "lang": "ko",
 "date": "2026-12-28T19:31:08+09:00",
 "found": "2026-12-28T20:00:28+09:00"
+},
+{
+"title": "Đội hình ra sân Stockport County gặp Huddersfield: sơ đồ, lực lượng & chấn thương",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IRHQ4TjhHUW5qS3B6QWw5Q3o2eUtRTk1YVmxVRkh0MGpqME9VVnlWdTZFX0FNT2lzR0lIWkpxR28xV3VZNFdfczVGRTdVM19GT1NSWkhR?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-28T19:03:03+09:00",
+"found": "2026-12-29T18:03:32+09:00"
 },
 {
 "title": "韩媒：FC首尔与卢卡斯-席尔瓦或缘尽，将永久转会巴丁球队",
@@ -1115,6 +1196,15 @@
 "found": "2026-12-28T13:05:07+09:00"
 },
 {
+"title": "江原FC、Kリーグ224試合のヨン・ジェウン獲得…チョン監督と再会",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nTUZuZEFEVnFNZ08xQnFBaUgxOGdBYXFrQ2l2OTlpVUJIYjlkU1gtTkpTbGZNaFdtb2liM3dZdEVlOWY3MUpVM3ZUTHVfangwb3BXQ1BvUjR5SjE1cVVwTTZVWGZoanRfZ3ZzMDJpanlrbW9oX1lsZEtkV2I0UWs?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-28T10:35:00+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
 "title": "Bobotoh Siap Wilujeng Sumping? Pemain Jebolan Akademi Persija Beri Kode Blak-blakan Mau Join Persib",
 "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbUtQYlh5TDB5d2RXSnkxTkRSaDNSNGdNbncxQ3RSdkc1VnVqUkw0S2Y4Tk9YM19sU3NNcEpOOEVHMEllSllPZEt2RE1neENXaWcyWlhZLVBDUmJXbXRSd0U5ODVUbHlnRXozbDBUWmJScHJCd0FCdElDNkRQdm9yVlp4dkpCSkMzZ1gxRThQRlNRYzNLMHZQX0FSNmZDaFN1TWo5R1RKbjR2dWpVdy1yU3pocThDUnBjSDN1QjZTNzJ5OUptVUJJbDNQMTNkQlNTTEk0SU84WV9BX0tpZUZsVVBDVQ?oc=5",
 "source": "TribunWow.com",
@@ -1581,6 +1671,15 @@
 "lang": "id",
 "date": "2026-12-26T19:30:32+09:00",
 "found": "2026-12-26T20:41:05+09:00"
+},
+{
+"title": "本托首簽徐在民：單場跑13.443公里，包攬K1跑動前三",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrdjFrcmx1QjRZRDAyYmpwSkZzcm5wN3NoV01ZdnlpdDk4SUlEakxIOERwM3h2Yk44NGZJWWNLb29WeVIwZm1wa1FwUGN6eXlQc1E?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-26T19:04:00+09:00",
+"found": "2026-12-29T18:03:32+09:00"
 },
 {
 "title": "跑动距离榜六次第一，徐载民加盟全北现代",
@@ -3158,6 +3257,15 @@
 "found": "2026-12-26T20:41:05+09:00"
 },
 {
+"title": "[오피셜] \"어렵게 피워낸 꽃이 한 계절에 그치지 않도록…\" FC서울, '10년 만의 우승' 김기동 감독과 재계약 체결! → 세부 조건은 상호 합의하에 비공개",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qUzNKUDctdjI4RmU0OTgwaWJlSlJmSktXR1VJc2V3dVRZbHF4VHRtSWlOVXVpRnFzZnQ2NmJWeW9JZXFiTWJhUENrS0JyUEROd2YtZks2SUV4WDB2WG1OaXNkay1GcDhiQjMwdzJNcG5IZUFFbzAyRw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:50:00+09:00",
+"found": "2026-12-29T18:03:32+09:00"
+},
+{
 "title": "[오피셜] “어렵게 피워낸 꽃이 한 계절에 그치지 않도록…” FC서울, ‘10년 만의 우승’ 김기동 감독과 재계약 체결! → 세부 조건은 상호 합의하에 비공개",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HVWxHVjJYd1lPSk44LVVLdm4xMWMzcklQZy1mZkN4cFhmdFlHRDZvcGhZUHhMSjg2SlBJbFYyTGVzN0xiZ096REYtbFBkZm10dDRSN2ttY041MGUwOVo3WmVnbjV0YndqUkg2T3pR?oc=5",
 "source": "베스트일레븐",
@@ -3228,6 +3336,15 @@
 "lang": "ko",
 "date": "2026-12-23T16:46:53+09:00",
 "found": "2026-12-23T17:22:25+09:00"
+},
+{
+"title": "[오피셜] 김기동 감독, 서울과 재계약 확정 \"조건 비공개\"... 팬들에 초대형 '크리스마스 선물' 안겼다",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1odnZGNnkwN0k2QjRGRDBuYjQ1em5pUlhZclZoSzZnOXRHejlBVnQ4TTk1QW82dlRQNk9yMFdmdS1fZzZVYlpvTVp1WWlxblk5d25QVHB2anFvMXZYTTBwWExvVHFRdHlRM1HSAW9BVV95cUxNT3FzNTlPZjZ2NWhWcUpycGxtbmR3VVI3NGtMd012M0d4X2lDY3NxdzJMdTlUYVZ4U2k0bWlZemI2ZHFxalpqWlVfbEJWc1pyWVJvOGxvS0RialJPa3N3cTlHMHdDOGhQUTdfUkQ5ejg?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-23T16:46:35+09:00",
+"found": "2026-12-29T18:03:32+09:00"
 },
 {
 "title": "首尔官方：与率队时隔10年夺冠的主帅金基东完成续约",
