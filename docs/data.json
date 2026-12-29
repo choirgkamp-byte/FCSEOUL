@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-29T18:58:46+09:00",
+"updated": "2026-12-29T19:58:02+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,42 @@
 }
 ],
 "items": [
+{
+"title": "Persib Bandung يحرز لقب BRI Super League بثلاثية تاريخية و6 انتصارات في ACL Two",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EU3VVUjVSV2c0S3FIb28zX212ZEdOcUZ1d1JhOWxyQ2FoLWd0aXlaQ2NXY201Y2FsSUtZMmFkeFRYZWNCVE5yajYyckdSQ3c?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ar",
+"date": "2026-12-29T19:37:31+09:00",
+"found": "2026-12-29T19:58:02+09:00"
+},
+{
+"title": "Zuschauerzahlen gesunken, doch Ticketeinnahmen zweithöchster Wert der Geschichte",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnTm5KQ2J0UWdjTmhVSmhsWGxoVWMwV1V4QWh5YVU1bk1pUUlXQUlOaEhvZG9LdDJ6LTBfNktFR0hzRjVmQ0I0RTFremJtZTJWbVRJUXZQdmc3a2NhYXl3QQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-29T19:25:18+09:00",
+"found": "2026-12-29T19:58:02+09:00"
+},
+{
+"title": "Though Attendance Dropped, Gate Revenue Hit Second-Highest Ever",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpYjVwemxXbjl5cmo3TWJ3dldOSW1xcXM3bTZkdlJGeHZ5a0V5Y012Qk5VajdPRFdHYkNTZ2F5RGFvcGlNZFE2ZnVEUXE2eGR1bmJJQ2otdzByWVVDa2xLRU5B?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T19:25:06+09:00",
+"found": "2026-12-29T19:58:02+09:00"
+},
+{
+"title": "大邱FC人均门票收入全K联赛第一，仅比大田多13韩元",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41clR5Tm9LY2otNndqU0pTUjUtZU5tMndIdWhFRW1fdUZyTTdQNENVV2tDM214MGg1QWZ6N1NXYXN2WFNwbDRTODgzdC1YaXJ5YWQwZWNqTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-29T19:07:00+09:00",
+"found": "2026-12-29T19:58:02+09:00"
+},
 {
 "title": "Kリーグ、入場収入は歴代2位 1、2部の客単価は過去最高",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IckZxdXNyUVItZl9QbEJtdlY3bmdsWUd3REdZcGJnTEFfdWNuTHVORkx4SktmbGluRmowb18xV2pMbG5IVXpPTzNVbXkwV0NFci1uZlFySXZiZERiQUtac2g1X05sUUpDQWhJT01Bdk91X0t5UVVVMWlR?oc=5",
@@ -87,6 +123,15 @@
 "lang": "ko",
 "date": "2026-12-29T16:46:18+09:00",
 "found": "2026-12-29T18:58:46+09:00"
+},
+{
+"title": "Estadísticas FC Seoul - Gangwon FC: Resultados Fútbol",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjFlcWtrcmgzYk5RSkhwNjRjQUV2WXBoTjFzREdMQVBUSWd2a1lfWXJOS1hfeFJjM25pYjFCdEMyMkgxamFSZG05TkpfNVBWZVBfNXF0UGtaSV9xai10WlJSMUszZE8wM3dUTUpYVjFJZmRXaFlYLXlrVmY1T1d1RUFwUC02THFwMjA2dEN6R1YyOVNxQVpWVW92dnF3anEw?oc=5",
+"source": "Eurosport",
+"type": "news",
+"lang": "es",
+"date": "2026-12-29T16:37:18+09:00",
+"found": "2026-12-29T19:58:02+09:00"
 },
 {
 "title": "Daegu FC Records Highest Average Revenue per Spectator in K League; FC Seoul Tops Total Gate Revenue",
