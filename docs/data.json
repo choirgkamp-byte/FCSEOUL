@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T02:51:22+09:00",
+"updated": "2026-12-31T03:58:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -269,6 +269,15 @@
 "found": "2026-12-30T18:56:07+09:00"
 },
 {
+"title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nTTZueTE2RGg0VmRkX3BtaG5vQV9ocFExZEZWVmNQeHlFYmFpazhkU1ZOc3VhQnQwdEdLUVJweS1sV0ZkSG9zcUtTWFd2dThWZlR2Rkxn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T17:48:00+09:00",
+"found": "2026-12-31T03:58:32+09:00"
+},
+{
 "title": "Jalani 22 Laga dalam Tiga Bulan, Persib Bandung Akhirnya Libur hingga 6 Januari 2027",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHRsaG1XMWRHdGlTeElFQTJicnVnSWNfcjZvVkh3WDZqV0FDRXFPamJSTHV4OEYtS3VGMzZ2a0lRWE11ZTFWQXBJUXBZbzdKUGw3WklqREphaHdpRWctR2NyVGV1QmJTZWUxbXJwSjJ4UUpSOHJVdWlhSlpYd0lDVzY1eG1yeUZuckN0VHhvd3YyLXVncjVYTTFhbHo4b283YmxLYkxUcVRjenJFd3F5alNqWlFSZkNfOVRQWTFXa0plRmQ0c09aZ0Vqa0hoc0Z20gHWAUFVX3lxTFBRT1lDLW1qNVJYcEx0S1lUMEpfa2k4dUpOamh3cDN2Y0ZsUjYyZ2RHMVNGLWtXa1ZzaTU0Q05STmZhNE5XZkVqbjZZYXlJU0p3RDQzVlcyeWNpVUJiN09aR0daTnJyN25wazIyMG4tVWRoMUtjNjJZTU1aMHFpb0hhTHpqWlVZVFcxNlpBc2lDNk5MQW5hdENuS2k5WGdFQ0xhVVM0d3JHQ3h5TFUzT2VhZllVRUFVTHhHS0F6VC1fR3VjYWVPZC1NbW5ORFBTQ0xMXzVPYmc?oc=5",
 "source": "Radar Madiun",
@@ -528,6 +537,15 @@
 "lang": "tr",
 "date": "2026-12-30T11:38:30+09:00",
 "found": "2026-12-30T11:58:11+09:00"
+},
+{
+"title": "'FC Seoul Interested' Lingard, FA Status Imminent! 1 day before the contract expires…'2 Goals in 34 Matches'—A Disastrous Failure in Brazil Challenge, Will He Return to the K League",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rVUpxaHNiYUh0V0ZMSW9OODl0VVlGSHNGc0hnZlY5WWkyWmgwMDd1X2dIb09lTjF2cjRhZlU4NHU5Z3VtVmpZTDJHRUF3aXlQelgwa2tMd2d4b3FUbmI4cl8xeldzaWRNZklBcmZn?oc=5",
+"source": "Sportal Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T11:37:14+09:00",
+"found": "2026-12-31T03:58:32+09:00"
 },
 {
 "title": "'FC서울 관심' 린가드, 결국 FA 임박! 계약 만료 D-1…'34경기 2골' 브라질 도전 처참한 실패, K리그로 돌아올까",
@@ -2780,6 +2798,15 @@
 "found": "2026-12-28T15:16:18+09:00"
 },
 {
+"title": "[공식발표] '10년 만의 우승 주역' 이승모, FC서울과 재계약! 김기동 감독과 동행 이어간다...\"아직 이루고 싶은 꿈 많다\"",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRU1MbFhWM3NYYzVKcmRsTndmVXhTZWRfUzY0NkloT1NnT3FrcHdzdjJWeXRHU2xTU0liTk0tYkNXa0VyVEd4N2JSeUgtVmNZVkluanJPVnN6QWdhZnM4Y1VPZlZJMUVTUjBmMEtMM0tJTmpTQVVxRzJXZnNjVnBQYUFZWQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T14:23:00+09:00",
+"found": "2026-12-31T03:58:32+09:00"
+},
+{
 "title": "[공식발표] '10년 만의 우승 주역' 이승모, FC서울과 재계약! 김기동 감독과 동행 이어간다…\"아직 이루고 싶은 꿈 많다\"",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZaTJldjRjRlJKaElCSHEwTVhzUDRna0Q4d3Q4aTY3aDJQeDdadU9uaGVaVWN4SkNjNEEwQmpqS3prTkdCNGY4SExxOXdweThEZTk4NDE4b0VvdDJ3ZjdWSWdmOVZLNU0wVGttS1lKTEVVUDZEaHFsNA?oc=5",
 "source": "네이트",
@@ -3221,6 +3248,15 @@
 "found": "2026-12-27T22:52:40+09:00"
 },
 {
+"title": "澳職：阿德萊德聯 3-0 中岸水手",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTlMdEdPRXZFTl9PWmIzZ3JrNk1kSjFMUV9ZZElPbUM5eHpBc1MxM0VFdG93eHA3SklHS3Rzb1JUZmRjZl9ab00zV3JwTEdDZWRPUUpyd0xJb0R5eWV4Q3FVdUpGYXZtcGh3NzZKTzQwQlc4LU5HNml3dy1KQ2hNU3BTU09NelB3ZENyLUc5X0M4UThVT29YcWkydGhkWEh3WWlabmZfUFFPcHRvMjUzX19uUEIxRWpnblFOTkZKbGpCbXc3VlZEZ210dkotUQ?oc=5",
+"source": "TVB",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-27T21:55:00+09:00",
+"found": "2026-12-31T03:58:32+09:00"
+},
+{
 "title": "FC Seoul (Virtual_15) vs Al Hilal (Virtual_11) on 27 Dec, 14:16 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Nigeria Live Betting",
 "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdS1zOUlCeG8zWnlNcHdqTlZYNTd4czU3WktGb0pvYnJsMzhoN0JBdnNZaFFxblRqc2pCdnNaMU5vN2ozby1ncFQwcTlqU2pZeVg0azVRVjUzRGpVOWdoc0xrOFhVY1dlNmx1a2pIVnhKelY1dUFDbWcyRVNqOU9Vb2NxRklLYzhqQ2t3MXhlQWJaak5Na2F3d3hYLWw5V09kcU9uM2hpT01mUDBiZnF3WjVXZUVPaGZXYmxpaGdtNWpzaTE2ampmc1Z4NWdQMWJua1h2ZUQyMHRzNVBhSXNUSWdUYzNMS1FlZE9lTGdzVmhiN2Q0cVlZZ3hQQlVXTmc5MzdOdU5HaEpNQ3QwMnc?oc=5",
 "source": "Football.com",
@@ -3597,6 +3633,15 @@
 "lang": "es",
 "date": "2026-12-26T16:08:49+09:00",
 "found": "2026-12-26T23:43:00+09:00"
+},
+{
+"title": "'제2의 황인범' 될까…'벤투호' 전북, 미드필더 서재민 영입",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xV0RaUGpNVDhhd3A5YW5INVF2TVBJTmE0ZTBXVTlSNEpHYUFiYURpWDdKZ0xUT3M1ZVhFcl9EbUNrckpUc2xSSVBIalN3OUJYTlduci05WG0xVFlWZEQ5LVBqZUNQSnIwT2Y5Y0szYTlQQ3ZqanlOQQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-26T16:01:00+09:00",
+"found": "2026-12-31T03:58:32+09:00"
 },
 {
 "title": "벤투 감독이 찍었다…프로축구 전북, 미드필더 서재민 영입",
