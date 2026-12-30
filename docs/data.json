@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T23:06:03+09:00",
+"updated": "2026-12-30T23:58:37+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -69,6 +69,15 @@
 "lang": "id",
 "date": "2026-12-30T22:06:00+09:00",
 "found": "2026-12-30T23:06:03+09:00"
+},
+{
+"title": "Persib",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzNsXzI3ZC1NS3IzN2N0T3pfWS1CLTZROWdrTjZ6QzQybjE1SllIOXJuQTY4SExfWm1YRll1U0tScWdoR1dIUTAzNG1KR1YwTE5MSTBKbm1CMG5tdWgtcWVZYkxIM05PZUxQbjl6c2xWWGRIQ3owTk9XN1hkQzREN3hxZmU2WXZFUk1feHZBMl9fSzVOU1NkNmpMWUpiWVZkWHo5U0FabHBjNDdW?oc=5",
+"source": "persib.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-30T22:00:00+09:00",
+"found": "2026-12-30T23:58:37+09:00"
 },
 {
 "title": "Eski Suwon Bluewings orta sahası Choi Sung-keun üç çapraz bağ sakatlığının ardından emekli oldu",
@@ -429,6 +438,15 @@
 "lang": "ko",
 "date": "2026-12-30T12:46:53+09:00",
 "found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "김진수 축구선수, 소아암 어린이에 3000만원…아빠 마음으로",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzZk1aRC16UlZ4ZGpTX3VFODJRc1pyNkNiRjBDaEtjbDlYRHJCczlXQ2szOGQ4R01LMDkwWm5kX0daeGNmbnA2RVBhNA?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T12:41:00+09:00",
+"found": "2026-12-30T23:58:37+09:00"
 },
 {
 "title": "43年の歴史で史上初の日本人監督も誕生！ 韓国Kリーグで近年増えている日本人指導者たち（慎武宏） - エキスパート",
@@ -1743,6 +1761,15 @@
 "lang": "es",
 "date": "2026-12-29T13:06:47+09:00",
 "found": "2026-12-29T13:07:28+09:00"
+},
+{
+"title": "'K리그 우승' 김진수, ♥아내 앞 대형 사고…무릎 꿇을 뻔한 사연은? (동상2)",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pVl9jTnRXWV82bmJsYnZyYnRmNXJCVmxvdjhOX092RjhXWmROVFN5ZWc5V0tuZVpvalhhN3JBeWd6aEgxSDRDNzQyODBuS2h0Y0hsQw?oc=5",
+"source": "iMBC 연예",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T13:05:00+09:00",
+"found": "2026-12-30T23:58:37+09:00"
 },
 {
 "title": "김진수, FC서울 이적 후 ♥김정아와 서울 行…키즈카페급 새 집 공개 (동상이몽2)",
