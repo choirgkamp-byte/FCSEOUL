@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T06:49:28+09:00",
+"updated": "2026-12-31T07:48:09+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "FC서울 떠난 린가드의 씁쓸한 결말…자동 연장 조건 충족 실패→코린치안스도 재계약 계획 없다 “필요한 피지컬과 경기 강도 부족”",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LdFF5V3U1RF84b2F4QngwbW1hT0I5NlZVZ1c4U1JtZjNoMFFfbkl6eTUtMDhyUXdLX255aEJMT1hqeUJVLUVuTm80WEU0YklKUFQ0RXQwWTZtVHVfYnZ1TDQwdWdBb1VtT0t6cGFzTVE0XzJT?oc=5",
+"source": "인터풋볼",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T07:35:00+09:00",
+"found": "2026-12-31T07:48:09+09:00"
+},
+{
+"title": "“파란 유니폼은 상상 못 했는데”… 대표팀 수비수 이태석, 수원 삼성 합류",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4Yk11cDVBTFhfWVB1cndxSG1DMmRhanl5NHFUbUZHdGU2YkFGT0NFd3lKLUgxWm1pT0cwbHUwTncxVk9pOGpRWktIWHlxU0kxY2o1ZVBvYjdneUp4TjdpWHJB?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T07:32:23+09:00",
+"found": "2026-12-31T07:48:09+09:00"
+},
 {
 "title": "Cruzeiro e Santos fecham acordo com obrigação de compra de Gabigol",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2RPYUlQYzR3OVNYWFJiQWVmNG43VUpSMDNzcDcwM1dkek51TmZpS0p5WWxaYWxydWYyWHdGV3UxWG1Ga1FDV3VjT3VHSFk2WkJ0cFp5d3h4aXN3YUk5dkV0T1NYTUMydDJoRXBQNTJWUUlINEVWLTZpbmVMZVpoX21FY28zTDJYWDhuSG1UQ3dPTHdEN2VNSElFZ244UFhUNEJZaWVRdElIaGlSYUE?oc=5",
@@ -1572,6 +1590,15 @@
 "lang": "zh",
 "date": "2026-12-29T17:03:45+09:00",
 "found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "K League Sets Ticket Revenue Per Fan Records in Both Divisions",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qODAxcTlFSUtXcUZRY2xNMloxT3JWdkNkM3gtWDZuZzJQeXBnN1FOOXpqSDNmaW1DZlRLeFlsVUtuUnM0RWN6V1dPNURvenJzanJHYVhrZDJOX3dXQW5zWDIzY0VVMUYxNGpmU2Z3X05kTXdHSmtYYTFB?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T17:02:24+09:00",
+"found": "2026-12-31T07:48:09+09:00"
 },
 {
 "title": "K聯賽總門票收入史上第2高 1、2級聯賽人均票房同創新高| STARNEWS",
