@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T14:03:42+09:00",
+"updated": "2026-12-30T14:58:46+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "“아픈 아이들 그냥 지나칠 수 없어”…FC서울 주장 김진수, 1억1000만원 기부로 ‘아너스클럽’ 위촉",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sT1hlZm5fcC1VTjRrWDBoamZpYnlQLWNJUkI5MlhfQ2JGSFlKY24zUmxfNGZBY3Q1UzN6aGxqWnhVY3ZSOXRIRGtoeGxUOGpEbmRkdVNSTjlkdjNCYXdrNDdwQ05KX3FNM3c?oc=5",
+"source": "비즈월드",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T13:59:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
+},
+{
 "title": "Berkat Persib dan Borneo, Liga Indonesia Jadi Pengumpul Poin Terbanyak Kedua di AFC Zona Timur",
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUWhlRmh1bmR1SnJjSkVaMnFSOFNpMkJrTEpLYjlpZHBYdnBKbm5BM0R3N0czSnU1M1FpcDZidktCLUZkM1hrS0FkZUpSVGl5SGNqd2owbHRleV90WkN1VFU4bmIzWnhoSmZrMnIwbjlsRVNxUVBMSHNwZUJOSV83ZkpqM29YRjZpNlMwNl9FZ1lfYWNHZnZJRHdYN180OXVsWVluSWlvSW1nVEpJdkh0NUdqak5Hcm1MM21jS2ZmUE9XRkZTbmt3VUlLOUk1TEZ1TG5nZ2NDRzA1RXRROGlz0gHkAUFVX3lxTFBfSGNpbGl2RFYwTUVOd3VGMnZMLV9kOHY5M0FyRjJJWldiLTBIaFBMdXk3UXVNMkVfZTN1cmpBQjVpOTRvMlZIVUxsb3VoYm1SSGFtWnllaUxwU1VOcVRWaFQ3N3NjSXF5eWxfdVJyeGctWk1PNW0yNWl6MHl0VHpnSFpkSmwyUExPZm5Vc2VocVRMdU1QQ1MwQmx4UXRUc2IyUWQ5cldwV25qeG1CaDBsb2YyanlKNS1OSGpnWmpmNnF5ODJXWHZmM0w5eDFBejFPYTFTX19vRHlDSll3YjJtM01mdQ?oc=5",
 "source": "tvOneNews",
@@ -42,6 +51,15 @@
 "lang": "id",
 "date": "2026-12-30T13:46:00+09:00",
 "found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "Seoul E-Land nombra a Mitsuhiro Toda como primer DT japonés en la historia de la K League",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52bXhrMjhCVm5STUdSX1ZhRHY1VnhkeW8xM3VaRjFwRkdFZXdhOGpuenRhbVgxWFh2cjc5U0RicG5uUm5zTlNkLVFNZDl0WW9VamVUVGhucw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-30T13:14:56+09:00",
+"found": "2026-12-30T14:58:46+09:00"
 },
 {
 "title": "Manchester United may return to South Korea on 2027 Asia tour",
@@ -125,6 +143,15 @@
 "found": "2026-12-30T12:59:48+09:00"
 },
 {
+"title": "Same Bed, Different Dreams 2: Kim Jin-su und Kim Jung-ah geben nach drei Jahren Einblick in ihr Leben in Seoul",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QazRGMG1OcHJWR1dWVXRQUl8zZmhzZTV1VWUwbzlCZ0w2dGIzTXVMQXY3SVpMZWU4dHBLbWxoMHRlODBwYU5kTVFiWG15ZEpnNnlnZ1FjUk9PVVc4M1ZwRw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-30T11:35:13+09:00",
+"found": "2026-12-30T14:58:46+09:00"
+},
+{
 "title": "Kim Jin-su et Kim Jung-ah dévoilent leur vie à Séoul dans « Same Bed, Different Dreams 2 » après 3 ans",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rY3gwT3NJSWZVeXpiTzZzTEFJNWZSNWY2OW84WnIxYU42NmxOMzB3aWxtbU02M0JxbThKbXBvcktwdFZXNUVEQWZzQ0xvLU04YWZrV0tsaEpycElUeER2Sw?oc=5",
 "source": "재경일보",
@@ -177,6 +204,42 @@
 "lang": "en",
 "date": "2026-12-30T11:35:03+09:00",
 "found": "2026-12-30T12:59:48+09:00"
+},
+{
+"title": "Seoul E-Land holt Mitsuhiro Toda als ersten japanischen Trainer der K-League-Geschichte",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPMXlLeHRkWDBMTnpUcnlqZzA0N3BjS3REVjV2Z0R3TGJXeXZVQnd0STN6YXFFYXhkcllzcTZXUUh6WEZJYTNrQ2ZXR0pqMFhTb3NiNWlJOA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-30T11:14:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
+},
+{
+"title": "Seoul E-Land, Mitsuhiro Toda è il primo allenatore giapponese nella storia della K League",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iczQ2bnZlQW1BamZGazdadzVlRk80OEE1TVN6dGZmckNfbEdsZ19EcUtpUHdVaWtkb1UzNHhkMF80N2lERWJhRTlfcUtxUFZkNXhORmt6aw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-30T11:14:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
+},
+{
+"title": "Liga Champions Asia 2: Seoul E-Land Tunjuk Mitsuhiro Toda, Pelatih Jepang Pertama dalam Sejarah K League",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qZWF0bUt4dW5oZjZSdm1IWUo1Z2toeExzUUFtVnJweWhOUTBqbzlIY1lUUVZfa0VUU2IycUM0eUdlaEFPVVJtQXBFWmpvUWhScEkzZUNxbw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-30T11:14:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
+},
+{
+"title": "Cúp C2 châu Á: Seoul E-Land bổ nhiệm Mitsuhiro Toda, HLV người Nhật đầu tiên trong lịch sử K League",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FTEpablRZZ2VoelJERU90OW9TRV90ckdXTW5fak1QMDM1Zm9GVUlKNzlicDUwZFI2bmhuSWR3bUNRbjBEWlJwNkFqVmxqSHpQendWRWd6aw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-30T11:14:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
 },
 {
 "title": "Seoul E-Land appoint Mitsuhiro Toda as first Japanese head coach in K League history",
@@ -1518,6 +1581,15 @@
 "lang": "tr",
 "date": "2026-12-28T22:24:31+09:00",
 "found": "2026-12-28T23:18:09+09:00"
+},
+{
+"title": "Offiziell: Bahia verpflichtet Grêmio-Innenverteidiger Wagner Leonardo",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52NzR1bVhwZnpjSjFvMy1JYWhlWTNLSDlvTmVTNlZJa1hsQlBUdllnUEFyMWZxTWVLTW5HQ19hWVo0Vl9IUXhpT1d3dEFyZ2Iyd1ZzSzJKaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-28T22:11:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
 },
 {
 "title": "Foto : Kata-kata Teja Paku Alam Usai Perpanjang Kontrak dengan Persib",
@@ -4659,6 +4731,15 @@
 "lang": "ko",
 "date": "2026-12-23T15:55:17+09:00",
 "found": "2026-12-24T00:55:51+09:00"
+},
+{
+"title": "Südkoreanische Medien: Suwon-Bluewings-Stürmer Kim Gyeol vor Wechsel zu Hwaseong FC",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55UV9yWl9vQjlNN1NaUU5HV05DWnhpUG54Mm93YkNaUmI4S1VLU05KaFBUaHE5OGtPVV9LQmdlT3NQR0dEV0FGRWE2a1MtZ2szaHFZM1hPRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-23T15:53:00+09:00",
+"found": "2026-12-30T14:58:46+09:00"
 },
 {
 "title": "Prediksi Skor Persib vs Bhayangkara FC 23 Desember 2026: Maung Bandung Amankan Posisi 4 Besar",
