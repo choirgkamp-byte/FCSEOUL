@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T00:56:32+09:00",
+"updated": "2026-12-31T01:54:56+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "김진수 동상이몽2 출연 “아내를 정말 사랑하고 있다”",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZi1HQWRmMURvZVNYaGlrcG5RdExnN1l6NUVEWVktQW5hVDVfbzh5R3J0c05RVUxMTzZRSElhMkZwX3FvTFhtaXZXWQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T00:51:00+09:00",
+"found": "2026-12-31T01:54:56+09:00"
+},
+{
+"title": "김진수 축구선수 기부 1억 원…“그냥 지나칠 수 없었다”",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BVzliYV9LUnFPV0NFdHFHV2dvRjZYeVFqOVBpUjFHQnpHWU9tS1BIYS1yd0lCSWxJMVBfYzc5UVl4Q1hBN1lxS0tsNA?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T00:50:00+09:00",
+"found": "2026-12-31T01:54:56+09:00"
+},
 {
 "title": "Ki Sung-yueng Ends 18-Month Pohang Spell, Keeps Steelyard Roar in His Heart",
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02VVEydmdkdndYU2xtNk5zbnc5UlVwaWlxVWtXTm1EZE5oenBiSkJidkRzTFpzbUhPTnc0OUZNLTdQRl8yUW00TGFaLW13ODQtcGVaRzgyRG4?oc=5",
@@ -2373,6 +2391,15 @@
 "lang": "ko",
 "date": "2026-12-28T17:26:52+09:00",
 "found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "[2026 K리그 1 37라운드 프리뷰] ‘10년의 기다림’ FC 서울의 우승 대관식과 올해 마지막 현대가 더비",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iRXZLYWpVYmx4QjNESjhZdkRnTjk3N1UzNnYwSUloYkp1dmt4ZWhXVy1mcTI2Y1RWRVJvVWRXQm9sdnhzZHg1QWFUWmdJcjBUR1lHUjg2b1lfVl82N3NjS1UzUlc4MXhobFBaZA?oc=5",
+"source": "데일리25",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T17:00:00+09:00",
+"found": "2026-12-31T01:54:56+09:00"
 },
 {
 "title": "Link Live Streaming Arema FC vs Persita 28 Desember 2026, Kick-off 15.30 WIB",
