@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T12:59:48+09:00",
+"updated": "2026-12-30T14:03:42+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "Berkat Persib dan Borneo, Liga Indonesia Jadi Pengumpul Poin Terbanyak Kedua di AFC Zona Timur",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUWhlRmh1bmR1SnJjSkVaMnFSOFNpMkJrTEpLYjlpZHBYdnBKbm5BM0R3N0czSnU1M1FpcDZidktCLUZkM1hrS0FkZUpSVGl5SGNqd2owbHRleV90WkN1VFU4bmIzWnhoSmZrMnIwbjlsRVNxUVBMSHNwZUJOSV83ZkpqM29YRjZpNlMwNl9FZ1lfYWNHZnZJRHdYN180OXVsWVluSWlvSW1nVEpJdkh0NUdqak5Hcm1MM21jS2ZmUE9XRkZTbmt3VUlLOUk1TEZ1TG5nZ2NDRzA1RXRROGlz0gHkAUFVX3lxTFBfSGNpbGl2RFYwTUVOd3VGMnZMLV9kOHY5M0FyRjJJWldiLTBIaFBMdXk3UXVNMkVfZTN1cmpBQjVpOTRvMlZIVUxsb3VoYm1SSGFtWnllaUxwU1VOcVRWaFQ3N3NjSXF5eWxfdVJyeGctWk1PNW0yNWl6MHl0VHpnSFpkSmwyUExPZm5Vc2VocVRMdU1QQ1MwQmx4UXRUc2IyUWQ5cldwV25qeG1CaDBsb2YyanlKNS1OSGpnWmpmNnF5ODJXWHZmM0w5eDFBejFPYTFTX19vRHlDSll3YjJtM01mdQ?oc=5",
+"source": "tvOneNews",
+"type": "news",
+"lang": "id",
+"date": "2026-12-30T13:46:00+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "Manchester United may return to South Korea on 2027 Asia tour",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HQkdIOGw4UTBXTE5rQnJ5Sk00THgtaTRzTjY5UkMxY2Q5Z21DaXVZVi1CSGR4Z3AtZTNHbHVRZGN0blBNdkdzNGhxRkM1bzg5NWt2ZmV5YXhmc1ZiVTNCbGF5eU1PTk9vTV9zRHFxNWhPR1RkMDQydGtCcmJwM1nSAZMBQVVfeXFMTTUzZE12bFVOTkdyQkZEY1h1alR3a19tdnlmbVVXU3VTT0FhaGx0dVVoRm1LT2JTcDByaEs4Wm0wOWI3Z2RxdTNwZ2E1T0xvVUZRMWxqQk03OWVJTmVoTnVFWTJyd0x2WTlmQ2E4anptaGxWZXBHZmlUZzFROUJuVUV0TENPMWQ3T0xaaDhTb3RNSGdz?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T13:07:00+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "43年の歴史で史上初の日本人監督も誕生！ 韓国Kリーグで近年増えている日本人指導者たち",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTTU4anFlVUxSZmNDQ2xoX19xNkc5ZWNPMXl4VkJnMFhIQ1QyaUN3OHQ0SU9aLWVvUUFZZTJaSmV3UFRPdFRIbG13LUVLMmM5U2xRTXhYWHJNVHhuNm1vd0l0OGMzbXlNR18wRXhtaElBdy1UVTRjY2x3RXRiVXp3WGdzS2lGOWlxdHZhaEFZeXZOSVU0anR6cjNYMVZ2aDRNT0tLbXFQOFRKalJ2aUNwVFREYUt1S3N1N2Z2UHNpdTF0SGwxclE3WktqZk56UEpEMklmOEhqWEt0TmUtWE9YbNIBkAFBVV95cUxPSTd1ejBQTGx3MXdrSlVZMDQ2T1NiNENyNlA3QjVRQ0ZwUTFGYTdObUdtLXpfeDltcy15MEh2QmhNRFMxbXFPcHpxQ1JScjBZZjloel95elE4d25MbVZEUjN1U3J4V0xuVXRoUk9GSEZISVF1WFRtUE1UeTNrd2F3SkNfV3BxbWRMajk0NWlXZy0?oc=5",
+"source": "ｄメニューニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T13:06:00+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "Manchester United May Visit South Korea in 2027 Asia Tour",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjg2NXZlNEdHWGNyNEdLWE5QcV9Eb2pCYU16Tk5tMXZhM0x5SkVRTEc4aWdRaklrdjJPQS13em1zNzdCN1o1VEhxc3hrY1ZmdVl2c0JNMzRUcVhvNzd3VG9lVlduUEtxVFJCMHJua2hYTUNBYmpuNmY0d3A3WkVEUjNIU2RSUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T13:00:09+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "パク・チソン時代に6万人動員のマンU、2027年訪韓か",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ld3daanhMTkpIRWVVVDBJNGMyZXJOcUxQS2pZeTBFM3JWU2ZxUm5zV3JfVGRvWWkxZmxIeVphdmNJTHlJX0RSZ05lcHlFWkZVcklqUm9JMjdjSURqY1NISDlSTW9BOTItSjY4eW1XSEdiNHFWNHUzYWdoS0E0TzA?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T12:55:00+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "FC서울 주장 김진수 ‘희망브리지 아너스클럽’ 위촉패 받아",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZDl3MFoyZ25hblhZV0JkaGVCX2QxYW1QOFdWZ21BZzdwcGI1LWY2Yk8zSHQ2T2c2MU16OUhiQ1RHbTF5d3RQNm9yMDRLZm5SbFB5Q0o4Y0YwMnRQYjdYTGNrNERPbzkwd1Qw0gFuQVVfeXFMT0RBMkU3Z2xDcF9RZ1JWMVdLS1V0d1U0T21Wb29pYXU1Mi03b1FlX0xJY1ByLU5TTi1HbGJnYW53aDdzM3BxT2VfZFVDdVprQ0kweXpLZnJxRVBQOHloR3FTZnNuZ0ZreXI3YjhJbVE?oc=5",
+"source": "세이프투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T12:46:53+09:00",
+"found": "2026-12-30T14:03:42+09:00"
+},
 {
 "title": "Sim Sang-min joins Suwon Samsung to reunite with coach Lee Jeong-hyo",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zdGZteER6T0ZWLWZteXJGQzl5N2Mxc05uRlBMaWs5WDVTRlVDR25xM091aXlfYmF2RXhiZkp1MTF5U3N6YWQwZ29ENmNnczFaTTZSLW1pQkVfaWtxeFRDcGxCeHgtWjM1NWVSdDAzN2hFLV9mSWU4NFRzYzAtbVHSAZMBQVVfeXFMT1IyajNyTmhWcmRFNWZOR18zcGx6SS1aQVpkMHR4YlZGZ0VkckVQaEZybFcyNlNNQzJ5dThnYU04THVwem00cVdRcXk0cFlOempaNDJVSV9CRDJMUnc1bC1ERVdSTHBXeW41aUQ1NlBMaXFrd0tidEgwOW4wN0tOQXREdVM5aWdyenhxcFdLYXAtOUM4?oc=5",
@@ -78,6 +132,15 @@
 "lang": "fr",
 "date": "2026-12-30T11:35:11+09:00",
 "found": "2026-12-30T11:58:11+09:00"
+},
+{
+"title": "金珍洙回归《同床异梦2》，“家里最花心思的地方”",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSmM5al9OQS1TcHlOVDcwbXJUaHkwY1Z3aHpnMXZuTDNMNVZQZkdlclRyN21OWmxXNWNVNUNqNnp6djhqam54QWxCc3RtYkhfdWdRWElmcjhBVUs4ZjdINzdn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-30T11:35:08+09:00",
+"found": "2026-12-30T14:03:42+09:00"
 },
 {
 "title": "《同床异梦2》金珍洙与金正雅时隔3年公开首尔生活",
@@ -375,6 +438,15 @@
 "lang": "en",
 "date": "2026-12-30T07:02:50+09:00",
 "found": "2026-12-30T07:43:56+09:00"
+},
+{
+"title": "코트 위 캐리어 이벤트부터 FC서울 마스코트까지… 장충체육관 물들인 스포츠 마케팅",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CVVRjSmZNQ1dMaGRkWjJlLVZQNHR4anljd0hDV0dZQ3M3R2NkOXd6Wlg4TlNZd05jWDRvQTBFLTNIVXNRSzhoYkNBVTE2MXhZZWU5cmNwZ2psSU1tMmV4TnJwVWlScGlVR2c?oc=5",
+"source": "테니스피플",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T06:59:36+09:00",
+"found": "2026-12-30T14:03:42+09:00"
 },
 {
 "title": "「これ全部でいくら？」キム・ジョンア、Kリーグ優勝の夫キム・ジンスに豪華手料理",
