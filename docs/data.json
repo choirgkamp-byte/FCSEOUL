@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T18:56:07+09:00",
+"updated": "2026-12-30T19:53:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "[프로축구] '이을용 아들' 이태석, 수원과 계약…\"19년 만에 우승을 목표\"",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Tamhuam5uemNrb1JELW9aQy1yejB0eHRkZ2JSVXN6a0pyNmlkMnhQbVFTT01TSDRZYlBXcEtFX0FKUW1DdTk3NFJCMy1ZVlUxcUt3N0E2MmI0RFNI?oc=5",
+"source": "뉴스핌",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T19:26:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
+"title": "「イ・ウルヨンの息子」イ・テソク、Kリーグ復帰…水原三星ブルーウィングスと契約【公式発表】",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ya0JGM2Q0Z3N4NExsQ0pCcGdkWklaM0tCdDlRSEJrUG1WS2hYZlRfb1B3NVZNeG41bVh2S1JKMVVZMFhpTmNVem82dUdMaEh4?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T19:09:29+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
+"title": "\"파란 유니폼 입을줄은 꿈에도...\" '이을용 아들X서울 유스' 이태석, 이정효 품으로…'승격' 수원 삼성 19년만의 우승 정조준",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxVmFuQ1JRcDAtcnJFYVdablFfaXFHMGplT3hjYWxfckVrY3M1RU1jTGdIMzVuS1NUVGdSV0RMU3lrRThhVDU3a1lkNkVKTThwQVpRZVFRYlZBYVljNDU3QWY5T0dsa3EtUDVHbFhhY1d0X29aQ1NyZG5DMnVHdw?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T18:56:15+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
+"title": "South Korea defender Lee Tae-seok joins promoted Suwon after Austria Wien stint",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtWlJjMjZfak5qYTliUzd2RnVBdFE0LW1YbUxKU0s0RUhDUDJCYmUyMEF3eUs5UnVaWm9tb2Y3cEZOdGloMGFlY0JkcFlvczJpNXV0NG15RHJpaHpkTUN4TFpvd3ljYk5RZHhEaUM2b3FMYzQ5YkdQN2k3WGx4T3PSAZMBQVVfeXFMTW8xX09WNkxPUm9qaWRlLWQ1UWZKZ0hTTUVTY01aclRzZmRRVDNic2tGMnJTMHBGSTd3dFJUekFDeUpPUV9LcFdYN3BVay15TzlqREYxWGJLUDB3QWpUMWJMRm50WDdHM3UzRHNKVjNtWWRmajhzd1NlVWtkb0VXVXdhZjQ4RW9lTHkxZGNRNF9KcHJJ?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T18:28:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
+"title": "「青いユニホーム夢にも思わず」水原三星、元ソウルのイ・テソク獲得",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NWRsOXRGbjU0amZyVGVuX3pfU29GWHN1NUhJNl92TjFKR3lGUTNjaW0wdkZhRVNuQllWX1ZRN0E2Q3pEckNkakcyeENTVWJsN01ENmJYTUNjWUFMSUplWnJQOVczeERNZXRocDc3czFQamNKZC1MdXNCTk83czA?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T18:23:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
+"title": "FC서울서 데뷔한 '이을용 아들'이 수원으로… 이태석, 유럽 1년 만에 K리그 충격 유턴",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MSmZrdzR3OU16ekVwOW5ndEw2Wm53ZGsxQVgxdlV0UTdyVWpKYlJ5cVQxXzZzdFVlTmdVOVpkelBGdURMX1JxYXRVbkN2N3pIcFhQWjZjVzNaQQ?oc=5",
+"source": "파이낸셜뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T18:12:45+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
 {
 "title": "Fullback Lee Tae-seok Moves to Suwon, Returning to K League After a Year",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcDJyY2djRU1vcTFJYlNhVlBMdjhIcEtJZko2bmpHb3R2QXpVbTZRTDBUYnJmUVd5Q01wdkxjcEY5QURqN1NhVXhCcC13ZDEwd0syekE1U0lLQU1jcWdqOEd0UHBUQmVuaU9rTGd3?oc=5",
@@ -98,6 +152,15 @@
 "found": "2026-12-30T17:21:14+09:00"
 },
 {
+"title": "坡州フロンティアFCのライセンス取り消し、Kリーグ2は来季14クラブ体制に",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IS3g4UGhVSFlpeFlsWGtIbzJ3eDlqRlhXbm9yRm0yVVJnMjQ0TFJLajRCUXBBT2QzNktLa0hPNzB5VUVMNXR3a3FGMmJMOG9OS2hxMGhZTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T16:39:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
 "title": "Chính thức: Paju Frontier FC bị thu hồi giấy phép, K League 2 sẽ có 14 đội vào năm tới",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45YUJFQjFsQl9SbVBNcm15TWJjdkZVZFdSZkZjNGhWN1VPRFdRdGVncExlaXNJVXdvam1qWXZFVU04WGRJYjViTFA2MnAzNzE0MC1ldkx6Zw?oc=5",
 "source": "懂球帝",
@@ -105,6 +168,15 @@
 "lang": "vi",
 "date": "2026-12-30T16:39:00+09:00",
 "found": "2026-12-30T18:56:07+09:00"
+},
+{
+"title": "首爾官方：閔時英、鄭賢雄、李成允三名五山高青訓球員轉正",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tOTV3ak1HRkFjRWVaWVZJQWc0OC1wcmxtdExSM0dtZ09GaXZWbVhTV2RzRmYxN19KQUhKaHdyeWE0Tmt1QXVobUpjR01LU0VIVFI1aThMY01DLVk?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-30T16:37:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
 },
 {
 "title": "[오피셜] ‘제2의 손정범 탄생할까’ FC서울, 민시영·정현웅·이성윤 프로 계약 체결",
@@ -132,6 +204,15 @@
 "lang": "en",
 "date": "2026-12-30T15:16:13+09:00",
 "found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "김진수 FC서울 주장, 희망브리지 아너스클럽 위촉… 누적 기부금 1억 1000만 원",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44RlZ5YzVYUGNudVhWWmRpQVQ4SUNBbXRRRF9YMVRJNXJOSnRadXVWSkhxbW1QR09ZaGRFbEZJbzU3djlFRDdlV2k3X1RUY2RiXzdBelpqSWZzRkNzN0xacjJwc01EejVGMWE0NkVjdS1lQdIBckFVX3lxTE44RlZ5YzVYUGNudVhWWmRpQVQ4SUNBbXRRRF9YMVRJNXJOSnRadXVWSkhxbW1QR09ZaGRFbEZJbzU3djlFRDdlV2k3X1RUY2RiXzdBelpqSWZzRkNzN0xacjJwc01EejVGMWE0NkVjdS1lQQ?oc=5",
+"source": "일요주간",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T15:13:35+09:00",
+"found": "2026-12-30T19:53:48+09:00"
 },
 {
 "title": "Teja Paku Alam tekad tingkatkan performa untuk Persib Bandung",
@@ -222,6 +303,15 @@
 "lang": "ko",
 "date": "2026-12-30T12:46:53+09:00",
 "found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "43年の歴史で史上初の日本人監督も誕生！ 韓国Kリーグで近年増えている日本人指導者たち（慎武宏） - エキスパート",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDZWbndGeTUyTnFiakJMTUJDLVExNUQzWXdna25PQ3JtVXJ3SWxDZ1plN0kxeHNxVDluUVcyOUJuYTVndFJtOWlQQy14SFpfVXlQQlhrSHdiYXVyVmFQVXUtWnB3UWlTbUM5RlFSTGFudkl2UUVYaFJEM0FrTnZySEdDZjRxTDJs?oc=5",
+"source": "Yahoo!ニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T12:36:09+09:00",
+"found": "2026-12-30T19:53:48+09:00"
 },
 {
 "title": "Sim Sang-min joins Suwon Samsung to reunite with coach Lee Jeong-hyo",
@@ -2501,6 +2591,15 @@
 "found": "2026-12-29T16:29:06+09:00"
 },
 {
+"title": "'동상이몽2' 김진수, K리그 우승 뒤 아내 앞 무릎 꿇을 뻔한 이유",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55cmQyaUp1V2l3dG8zdDJKQjQzeWhwdjhtMkdDNWpiTTltczBCZ3Z0Z2tqRFFRZ1BGd1czREVUSTBoRE9GRVRfeWtkMXdNYUQwSGVoWkQwR0N5WTI0VVZUNUZHZGFGSnFlZG5JeVhjZnNMZw?oc=5",
+"source": "톱스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T13:49:19+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
 "title": "Daegu re-sign forward Edgar for another year",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1NvYlc4YVg5T3J4MnEwUTdhZTE5MjlKUWZ2R2RPY2FOTkllcTFwVnRuV1V3d20td3BhaG5Jbk1nMXRtc1dWZURUekxkUWdDYldJT2tmWUhFN2Rha2R6VnhyQ1hteFl4aXNyUmdUT3Y5MDRtTmplTS1KZnViNy1uNGpqcXVQcXRGRkNUdmFrOEV3MnUxWjFQYTVB?oc=5",
 "source": "Korea JoongAng Daily",
@@ -3554,6 +3653,15 @@
 "found": "2026-12-25T10:12:32+09:00"
 },
 {
+"title": "首尔19岁新星孙正范：拿双料新人奖，梦想德甲和A代表首秀",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wNnQzMl8xM0ZJd1RibXZmd3ZtVzJZM3RXNjZTbXRLeTFKdThZUk5SLXZVajdfRXliMEs1WFVqNzhmQXhDV3dGVGNhSHltQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-25T06:17:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
+},
+{
 "title": "[Interview] 'K-Bellingham' FC Seoul's Son Jeong-beom: \"I Dream of Debuting on the National Team Beyond Being an Young Player\"",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hYWZYVDJZME1lVVV0bGNGeHB6UGNDWTJRUDhCcUU2RENoeTBfdWx5OXlMNEhqdVR1YS1iOEtvUnVXb1RFdlVwRjlVdDVBTVQzV1VYbTFvRk94YkpSY1Z1aXgwMllIall4ZkM0OTF3?oc=5",
 "source": "Sportal Korea",
@@ -3813,6 +3921,15 @@
 "lang": "ko",
 "date": "2026-12-24T11:20:48+09:00",
 "found": "2026-12-25T12:59:03+09:00"
+},
+{
+"title": "FC首尔与金基东续约：首年第四、次年第六，第三年74分夺冠",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4eDhXb3QzLXBsdjlQNEMwdXJsTVYyeEJtN3pQVEg1UUI2Nm1Bb2FYYjVXRTZlY2pPaElEalJ0c3RIRjJ3dGNXamMtaUVadw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-24T11:03:00+09:00",
+"found": "2026-12-30T19:53:48+09:00"
 },
 {
 "title": "Pelatih Korban Keganasan Persib di ACL 2 Resmi Dapat Perpanjangan Kontrak usai Raih Juara Liga",
