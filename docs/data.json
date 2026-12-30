@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T11:58:11+09:00",
+"updated": "2026-12-30T12:59:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,24 @@
 ],
 "items": [
 {
+"title": "Sim Sang-min joins Suwon Samsung to reunite with coach Lee Jeong-hyo",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zdGZteER6T0ZWLWZteXJGQzl5N2Mxc05uRlBMaWs5WDVTRlVDR25xM091aXlfYmF2RXhiZkp1MTF5U3N6YWQwZ29ENmNnczFaTTZSLW1pQkVfaWtxeFRDcGxCeHgtWjM1NWVSdDAzN2hFLV9mSWU4NFRzYzAtbVHSAZMBQVVfeXFMT1IyajNyTmhWcmRFNWZOR18zcGx6SS1aQVpkMHR4YlZGZ0VkckVQaEZybFcyNlNNQzJ5dThnYU04THVwem00cVdRcXk0cFlOempaNDJVSV9CRDJMUnc1bC1ERVdSTHBXeW41aUQ1NlBMaXFrd0tidEgwOW4wN0tOQXREdVM5aWdyenhxcFdLYXAtOUM4?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T12:07:00+09:00",
+"found": "2026-12-30T12:59:48+09:00"
+},
+{
+"title": "シム・サンミン、水原サムスン加入…イ・ジョンヒョ監督と再会",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QS2lhMk5KOFpGTmFEazVPYVNhS05NRmY4ZTBMeEo5dkd6N25GQXY2eXFVSkJObkQwTWU2MllRdVh6WjFPV0J5LWRZTnl3eUZONzlvdE1CWHJuTU5wa1d6c25VSWJWN29VeGM3UThwTlFnVThvaTVEeWplY1Q1ZVU?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T11:55:00+09:00",
+"found": "2026-12-30T12:59:48+09:00"
+},
+{
 "title": "AFC Şampiyonlar Ligi 2: Seoul E-Land, K League tarihinde ilk Japon teknik direktörü Mitsuhiro Toda'yı atadı",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JWVJhOWpESTNwMV90OWczR0diNzNINFltUEw4UWhwclI2ZG44dTAtZ211RjBCdnJxS1JoY19aYlVZN3lWWVlLUG9laXZkalE0VWhvTGcwNA?oc=5",
 "source": "懂球帝",
@@ -44,6 +62,15 @@
 "found": "2026-12-30T11:58:11+09:00"
 },
 {
+"title": "Kim Jin-su kehrt zu „Same Bed, Different Dreams 2“ zurück: „Der Ort im Haus, dem ich die meiste Aufmerksamkeit geschenkt habe“",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rM0k5enRUdTZKVDJEN1FfaXFsZC1FMnN1ZnM4ZW1ySV9paTluT0lIc2k1WVZUN0l0aEVoQUJudmpVcl91c200OFRKeUtfbVdUdDJkLWNwbnJXaTNRaHdfTQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-30T11:35:15+09:00",
+"found": "2026-12-30T12:59:48+09:00"
+},
+{
 "title": "Kim Jin-su et Kim Jung-ah dévoilent leur vie à Séoul dans « Same Bed, Different Dreams 2 » après 3 ans",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rY3gwT3NJSWZVeXpiTzZzTEFJNWZSNWY2OW84WnIxYU42NmxOMzB3aWxtbU02M0JxbThKbXBvcktwdFZXNUVEQWZzQ0xvLU04YWZrV0tsaEpycElUeER2Sw?oc=5",
 "source": "재경일보",
@@ -51,6 +78,15 @@
 "lang": "fr",
 "date": "2026-12-30T11:35:11+09:00",
 "found": "2026-12-30T11:58:11+09:00"
+},
+{
+"title": "《同床异梦2》金珍洙与金正雅时隔3年公开首尔生活",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xLUwyOXpJN0RvLWthdkc3WS0ybHNzcVBOSlI3RlRLU2lJdzI3Nm01c01hWHJoeE1KOURxcE9YX1VfOWR5VkRMVkdPWFNBdDMyQWVBQ3JIWW9VR2laMUp2aTZn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-30T11:35:06+09:00",
+"found": "2026-12-30T12:59:48+09:00"
 },
 {
 "title": "キム・ジンス「同床異夢2」カムバック、「自宅で最もこだわった場所」",
@@ -69,6 +105,15 @@
 "lang": "ja",
 "date": "2026-12-30T11:35:04+09:00",
 "found": "2026-12-30T11:58:11+09:00"
+},
+{
+"title": "Kim Jin-su and Kim Jung-ah Reveal Life in Seoul on \"Same Bed, Different Dreams 2\" After 3 Years",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wVDFXTDMxMGJvbGdMM3pUR1JSR0RkMl9rMHpYeHZVaFlsZ3lyRUxkOWdSdnRxUGotdkp0d0pIazdlSTRmamRkTnlUUTVlaXRFdDNlNkp3MTZQRmRLSUIxNjBR?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T11:35:03+09:00",
+"found": "2026-12-30T12:59:48+09:00"
 },
 {
 "title": "Seoul E-Land appoint Mitsuhiro Toda as first Japanese head coach in K League history",
@@ -96,6 +141,15 @@
 "lang": "en",
 "date": "2026-12-30T11:07:00+09:00",
 "found": "2026-12-30T11:58:11+09:00"
+},
+{
+"title": "降格でも入場収入10億ウォン近く増、水原三星はKリーグ全体3位",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95MzhZT2RRc29pdXgwT0tJWHBPZ0xuNjhoSXZqUENfejhfZ3pXaGRJZEMzUDNWMjhsRV9VbmhXSWJkQi1zQjZ2SmxBVGg1ZjVBWHY0Snc0QnhQdDVxZGFyODVIWkZDRG1JNVNuYVZOU2JsVUtMektpOWFMWGpDeFk?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-30T11:00:00+09:00",
+"found": "2026-12-30T12:59:48+09:00"
 },
 {
 "title": "[공식발표] 서울 '제2의 손정범' 나올까...유스 출신 민시영-정현웅-이성윤과 프로 계약 체결, \"구단의 미래 경쟁력 강화\"",
@@ -141,6 +195,15 @@
 "lang": "en",
 "date": "2026-12-30T10:14:00+09:00",
 "found": "2026-12-30T11:07:52+09:00"
+},
+{
+"title": "FC서울 주장 김진수, 고액기부자 모임 ‘희망브리지 아너스클럽’ 위촉",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtQVJRYWE2OGxIVWFSSlQwY2pTQUR6aFdKYUhwRFNXXzRvM2FKTlVtaDV5ZThVNjlIcURqek9YZGtBeXdhQUlHOE51c0EyYS15bDV1UjdTSWNoVGEtZDFOOXBaUmp5UFhQVXVSOVVvQmvSAXRBVV95cUxPbjJCbFFObHEzenpwb1dsVEs1VXFja1laQzJDRlFlcjg5WEpWTEQ0ZFZLNzlzeHJWdFl3dTZVWVBBcWUzdzhGQUZXaDE3VmRfaEtHWFljMFpvMTYycFg5d2U1cXlrV1pwelMtQWR5bnBGQ0R4VQ?oc=5",
+"source": "우먼타임스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T10:12:13+09:00",
+"found": "2026-12-30T12:59:48+09:00"
 },
 {
 "title": "[공식발표] '제2의 손정범 나올까' FC서울, 오산고 출신 민시영·정현웅·이성윤과 프로 계약...모두 연령별 대표 출신",
@@ -2096,6 +2159,15 @@
 "found": "2026-12-28T13:05:07+09:00"
 },
 {
+"title": "Persib Tutup 2026 Tanpa Gol, Tolic Soroti Penyelesaian Akhir",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGZLajNObE5JUjNzX2g3VllnV20zMXdFM1ZTd0dMVEZVUlBaUEtDb09OakZYdG9kV2NYcnYwcXRwdlpTOUtfZ05Qb0JQRjVwRFhfUUJKZ193WVQ1OC1FblpfWTdVM01TX0N0amlBZ093eVoyRFZwckxDd0p0d2hPLVVuekpmQ1RwTlF2bg?oc=5",
+"source": "rmoljabar.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T10:38:53+09:00",
+"found": "2026-12-30T12:59:48+09:00"
+},
+{
 "title": "江原FC、Kリーグ224試合のヨン・ジェウン獲得…チョン監督と再会",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nTUZuZEFEVnFNZ08xQnFBaUgxOGdBYXFrQ2l2OTlpVUJIYjlkU1gtTkpTbGZNaFdtb2liM3dZdEVlOWY3MUpVM3ZUTHVfangwb3BXQ1BvUjR5SjE1cVVwTTZVWGZoanRfZ3ZzMDJpanlrbW9oX1lsZEtkV2I0UWs?oc=5",
 "source": "조선일보",
@@ -2103,6 +2175,15 @@
 "lang": "ja",
 "date": "2026-12-28T10:35:00+09:00",
 "found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "Marc Klok Sebut Persib Tim Tersibuk di Dunia, Ungkap Fakta 34 Pertandingan dalam 5 Bulan",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVkZVTzAwTm55ZzdiNmFmbWxBaHdacXVmemxRSVowaXFjRlQ5LURVRkdnTlJMYTc3VGJ2ekQzamxEQVI5Wjg1M1hLTERtQVZJUVRXQU5zSVgyY3RMYnRicENFaXg3TE1yazRudThFTjVqUmdBVFlla2FIYnBPTlBncmxzTXdKalZRYUp1dE4wMFlWdFozVXdmU0JybVZhZVZveWxhYU5DWnA0cTNjZWI5ODR5aUJ1YnF2ZmRnUEJZWXJoUmtF0gHKAUFVX3lxTE1lNjN6VlFROUJiUzFRa1dybUZMY2VEb2l2SjBsZy02MVk1MTVmUWlVdDZRSHh4WlBzRGhoaDFVQzJ1OHU1M1lWVmhULU81Sm1jc3F4cUZhLXl5eU9NSHY1WnZOdGpfWHNqaXBjUDhfT2Z0b01JaGFRNTFPbFpGOWJZS1BoUjUtS0xmNDlZMWE2bl9YZ1Btckl0N2tacFFxbUtReVFIenlZUENfVG9SdHg2U0hYcUJSYk5ua2tZczVNSExNQkhQOUM5cGc?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T09:56:00+09:00",
+"found": "2026-12-30T12:59:48+09:00"
 },
 {
 "title": "Bobotoh Siap Wilujeng Sumping? Pemain Jebolan Akademi Persija Beri Kode Blak-blakan Mau Join Persib",
