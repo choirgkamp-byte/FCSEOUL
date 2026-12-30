@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-30T16:16:16+09:00",
+"updated": "2026-12-30T17:21:14+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "손정범 이어 또 터졌다…FC서울, 18세 유망주 2명 포함 3명 프로 직행",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RSVB5T25IZEhINFQ1bWFMSWQxUk9SNHZRQjVTOGZoOUxUdkE1YW14bEJzaXJoWF81dE8tb25VS1dmbzkzQzVLMEI1cXV2UVY0MG5IMWI1M3rSAVdBVV95cUxPT0dwdFRoQS1IbG81cnhfdEVFeEM3WmcwbkhsZkxPby1IcUcwLXJSM05FWkJuRDlfWnh0dkh4ZU90RGRtS19zMGVSeXM2dk43U2xwMEo5SGM?oc=5",
+"source": "세계일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T17:00:45+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "eFootball ESportsBattle - Champions League AFC",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM0RnWExzMGhEaHR5aXJMSjRjTi1raTlVTHBqenFMYUxuaUxaSHdDWmJSOEZxLWN0SkkydVdkN3JFSVlXV0JZel9GTnJDWGFHbE53QjJjb2pYVnA3cmNYUWNvNzJKQ042ODdRYUFOUzNmM0dSckZRa0ZRWlViZHlPblVYckFPRWhkX1RaM0FUbUVoNW5JYkx0SENRcHFTc3A4RzF4VzJlbi1kNEtWUVUxN2NUN0FwWjNzY1pfWnpmY0tEMkkzOGROVmk0T2lIQ1Y5clBkNGVteHZKY0tIRWVDazVIMmxFNWZr?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T16:47:46+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "[오피셜] ‘제2의 손정범 탄생할까’ FC서울, 민시영·정현웅·이성윤 프로 계약 체결",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10V3dYZkhZX0o0dWRLSnozYzhzZXZ3OEFIWmJISUF6SDh0M1RJbmJ3MUJxcFlVdzFpeVRFOGI5aTNCbkJZLVhIRDdTc2tQdjZiTkFib0g3aTFWb0RNdjBFcWFrNVVwZjM0UVI2OFQwZ0U0dTNq?oc=5",
+"source": "인터풋볼",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T16:25:00+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "官方：水原三星签下左后卫沈相旼，连续两天补强边后卫",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwcmpQbWhZS0FRU2o1YmY4a3NVOFhZa001X3Z4SmFCQzlIbFBwcnlQWjQ0c2tTTEFGNHJfeWtYRzFQVzVEbG5SbmowTE1RZlZqX0Zyb3NyRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-30T16:14:00+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "eFootball Virtual EСomp - Asian Champions League (Virtual eComp)",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdC1ZdXZPbTVJRkVBZ3NZV3BEUlkwRUotZy01VHVwbG9fVVVRTU5qckJFdjFEQUhkNW1Fb1lwRnVyTFJQZjc1aEVjM1RzUUVUMHdRdjJKMWhQVWpkUjRtWHNua0pzM0xJMWU3RUFvb0pjeVNJQkJsTWtYcGt5TXBFOUxGUVBxNjV2TWduVzNPLTB2cVJrcjlhSVpZbTNRcGNBYjdWc1JTMDRSNDFFS01tYkU5WWZIcmtGTEZXUDB2bTBIdWtQVmJHRTRxVU9uV1VZVy11LXNuVkFCTmthUkU1TFJxbkxqUEg2SUQ0M2xXdlI2bTdXclUxRjI1anQybXczRFRPUmtyZWVsWGYxZ1E?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T15:16:13+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "Teja Paku Alam tekad tingkatkan performa untuk Persib Bandung",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWk0djl3YV9aQlRjOFNSQXNMVUhjaU9ad0JDUmhIcTJ5Z0VkUTd6YndyLW5pU0xxcjllamo5WHNsd3Fjam1rblM1TThCLUM5QzgyYjFlSmM4cHNqbUVSNmo5T2VnTFpjWFZRTUhlZUdHb1lMN0hqcVBjSDVhYUQzUFh2el9KZ3paYllJeGRJRWxBSWJKUENIQl9MaXI0cV9BdDk2WkdDaw?oc=5",
+"source": "ANTARA News Kepri",
+"type": "news",
+"lang": "id",
+"date": "2026-12-30T15:09:06+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
 {
 "title": "“아픈 아이들 그냥 지나칠 수 없어”…FC서울 주장 김진수, 1억1000만원 기부로 ‘아너스클럽’ 위촉",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sT1hlZm5fcC1VTjRrWDBoamZpYnlQLWNJUkI5MlhfQ2JGSFlKY24zUmxfNGZBY3Q1UzN6aGxqWnhVY3ZSOXRIRGtoeGxUOGpEbmRkdVNSTjlkdjNCYXdrNDdwQ05KX3FNM3c?oc=5",
@@ -123,6 +177,15 @@
 "lang": "ja",
 "date": "2026-12-30T11:55:00+09:00",
 "found": "2026-12-30T12:59:48+09:00"
+},
+{
+"title": "K리그1 복귀 수원, '이정효 감독과 인연' 풀백 심상민 영입",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qRWRGV2poeUhQeHUxQTBjRWZMTG1YZUhIbDFnM3VvT3ZWMGVjUnNteHlBWWY4Q2p2QXItR01ZZGp4RVVFcFp0eEdmSnptLWVqNFlGekNISGt5dnfSAWBBVV95cUxOVzh5VjZCZ1BXOWxoU3lUY1l3VC1WeGFFdkZyT2MyZmRUTS1FN3lPd3d0cElkNVRGa2oyRUloN3pxRmxSTW9PZXlkMDZEOUVLamJOaFB5MUFtQTFMNWVFdjE?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T11:48:59+09:00",
+"found": "2026-12-30T17:21:14+09:00"
 },
 {
 "title": "AFC Şampiyonlar Ligi 2: Seoul E-Land, K League tarihinde ilk Japon teknik direktörü Mitsuhiro Toda'yı atadı",
@@ -368,6 +431,15 @@
 "found": "2026-12-30T10:09:14+09:00"
 },
 {
+"title": "[오피셜] FC 서울, '오산고 출신' 민시영·정현웅·이성윤과 프로 계약…각기 다른 길 거쳐 프로 무대 도전",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vVnRhQlEzM2xDZXJfNW5NTUxqbnZLbC1WV0F5RzREc3NfdWl3MW1XcFdEeUpPSFhDMldDN3BrcU8wZS0zakE4ay1IUnZ5elhJdXVYRjBn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T09:45:00+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
 "title": "[오피셜] FC 서울, ‘오산고 출신’ 민시영·정현웅·이성윤과 프로 계약… 각기 다른 길 거쳐 프로 무대 도전",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Pa0xtek1aeGpEYWFsMHB5c2s0LVE1YVRzUlc4TE1CMXlkWVY3V1hOQjJZZmFFcG1WUlZmQlEzd3ZYdUdwaFlzVnVfeTZJY2JEaTRmcFl6RFNhZU96Y2x3WFl4dTI2cV8tSmNIWWxn?oc=5",
 "source": "베스트일레븐",
@@ -447,6 +519,15 @@
 "lang": "en",
 "date": "2026-12-30T09:02:22+09:00",
 "found": "2026-12-30T10:09:14+09:00"
+},
+{
+"title": "손정범 이어 또 터졌다…FC서울, 18세 유망주 2명 포함 3명 프로 직행",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34befa4e4e469685de9ae5912983ac&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%2586%2590%25EC%25A0%2595%25EB%25B2%2594-%25EC%259D%25B4%25EC%2596%25B4-%25EB%2598%2590-%25ED%2584%25B0%25EC%25A1%258C%25EB%258B%25A4-fc%25EC%2584%259C%25EC%259A%25B8-18%25EC%2584%25B8-%25EC%259C%25A0%25EB%25A7%259D%25EC%25A3%25BC-2%25EB%25AA%2585-%25ED%258F%25AC%25ED%2595%25A8-3%25EB%25AA%2585-%25ED%2594%2584%25EB%25A1%259C-%25EC%25A7%2581%25ED%2596%2589%2far-AA2kBfyY&c=4399435779907240973&mkt=en-us",
+"source": "세계일보 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-30T09:00:45+09:00",
+"found": "2026-12-30T17:21:14+09:00"
 },
 {
 "title": "10년 만의 FC서울 우승 이끈 김진수, 그라운드 밖에서도 선한 영향력…누적 기부금 1억 1천만 원",
@@ -944,6 +1025,15 @@
 "found": "2026-12-29T20:53:22+09:00"
 },
 {
+"title": "2026년 K리그 입장 수입 446억원…1·2부 객단가는 역대 최고",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRU9MNGFyV3NBeEhKU3QyQlVRckVsbzR0Mi0wR28zSTJUWlZmdGMwZ1VaUVRQdVFHaWdyd2dGOC1qMkNRYTF6RXB5ZFlnVFphZ3BiTGdjenlXQQ?oc=5",
+"source": "아주경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-29T17:47:23+09:00",
+"found": "2026-12-30T17:21:14+09:00"
+},
+{
 "title": "Kリーグ、入場収入は歴代2位 1、2部の客単価は過去最高",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IckZxdXNyUVItZl9QbEJtdlY3bmdsWUd3REdZcGJnTEFfdWNuTHVORkx4SktmbGluRmowb18xV2pMbG5IVXpPTzNVbXkwV0NFci1uZlFySXZiZERiQUtac2g1X05sUUpDQWhJT01Bdk91X0t5UVVVMWlR?oc=5",
 "source": "스타뉴스",
@@ -1212,6 +1302,15 @@
 "lang": "zh",
 "date": "2026-12-29T14:16:00+09:00",
 "found": "2026-12-29T14:56:47+09:00"
+},
+{
+"title": "Ulsan close in on Tony Popovic as the K League enters its foreign-coach era",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZG11NmhkWEw5TnhITG1ka1pqWFo3eEQ5TEt2d3dtSmVUZUtOengyeEgtR1A3VTNXdUlDbXVXREpuS00zY1JJcVljM3pMdFkzRE04RmtWUXNLWmhScEEzc012MzJzQ3lqbnNaek4yUFY?oc=5",
+"source": "https://www.football-asian.com/",
+"type": "news",
+"lang": "en",
+"date": "2026-12-29T14:14:08+09:00",
+"found": "2026-12-30T17:21:14+09:00"
 },
 {
 "title": "\"약속 지켜서 행복\" K리그 우승→A대표팀 복귀 '에너자이저' FC서울 최준 \"'디펜딩 챔피언'답게 모든 대회 우승 바라봐야 한다\"",
@@ -1743,6 +1842,15 @@
 "lang": "ko",
 "date": "2026-12-28T18:21:56+09:00",
 "found": "2026-12-28T19:10:55+09:00"
+},
+{
+"title": "[오피셜] 김기동 감독도 잡고, 감독의 페르소나도 잡았다… 서울, 중원의 핵 이승모와 재계약",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BRlNxeDVvTlRsS3owOG92SDZvLTl2enl4WUpxUTdjYkoxcW9OM2JWWGxtNUtpZWRNbzNPSDFuT1N1OXBKODdyMEJLVHNOazZaT2ViZWs0MFhBZDFvZjZHUjlHTlhxRkZaYUhXc2hn?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-28T18:16:29+09:00",
+"found": "2026-12-30T17:21:14+09:00"
 },
 {
 "title": "Đội trưởng trường trung học Hàn Quốc Lee Tae-in gia nhập Vissel Kobe, cầu thủ thứ 6 của trường sang Nhật Bản",
@@ -3633,6 +3741,15 @@
 "lang": "ko",
 "date": "2026-12-24T07:58:21+09:00",
 "found": "2026-12-24T10:11:19+09:00"
+},
+{
+"title": "FC서울, 10년 만의 리그 우승 지휘한 김기동 감독과 재계약",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBTkNaMHRfblRRR2Z6TjVub1lRR3lRUGNxb3p0MTU3cFJ0eVFBZ3kxQjBvSTNPOS1oVFU4SHBNQkJuV1RtU3NwZUIzSDBBaklhLWxqdWJ2N0tfTm9YMjRVTVZqRkVNdHpjVElva3pmWUE0UQ?oc=5",
+"source": "스포츠타임스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-24T07:28:06+09:00",
+"found": "2026-12-30T17:21:14+09:00"
 },
 {
 "title": "水原FC门将梁汉彬：第一次几乎打满全季并成就一番事业",
