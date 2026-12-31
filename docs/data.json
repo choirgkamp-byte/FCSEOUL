@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T06:45:19+09:00",
+"updated": "2027-01-01T07:46:06+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "[오피셜] 160cm '작은 거인' 우승 팀 FC서울 전격 이적…대전하나 떠난 김현욱, \"수호신 응원 등에 업고, 열심히 뛰는 모습 보일 것\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BaEFCUmFEcVo4NTVSQTFVVl9mN3BROWZXZHNUZTNmSHFkTWZKSzB2MnFXTEJpOUJRY1RiQTJYZmloMVNGbFZXNlMzaWR2eHVvTXdBd3lwWGgyN2Eza2JyTGo3djJILTh0SnFMajhNUE5lcE9tMF9pdA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T06:36:00+09:00",
+"found": "2027-01-01T07:46:06+09:00"
+},
+{
 "title": "Suwon Samsung and Daegu FC Outspend All but Four K League 1 Clubs",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXpmaVdfRk1odmFSdXo3aWp1NzNPVVVSSDl2M0hqSTBFTzhxTDJlVkpJYjAzWmFEZ0M4RENJMVBXUGtHaFZ0bWhBLUJRZXVMdlhLYlNvcnp4VDZJRV9FTlI1bDV2TkRzNWdpZlFPUGRTcTNSOWEyWTFHdllrSklmSmI4bGp6Zw?oc=5",
 "source": "조선일보",
@@ -42,6 +51,15 @@
 "lang": "en",
 "date": "2027-01-01T06:20:07+09:00",
 "found": "2027-01-01T06:45:19+09:00"
+},
+{
+"title": "FC서울, 베테랑 미드필더 김현욱 영입…'작은 거인' 품었다",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xdHlwQkdRWXlJSVNfdTVZcUllWldGNTUzQkVfSm1FX1FQX2Fnb196Ujc5NTY3Y2lTS0dPcU9tTUF4MWlCcnZEMG1wVk9WSUVtQlVERHNiT1oyc2ZvVWNTRFpvVzliR3lrT2ZXdTZkUlVwaGdFU2x1eA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T06:04:00+09:00",
+"found": "2027-01-01T07:46:06+09:00"
 },
 {
 "title": "FC서울, 베테랑 미드필더 김현욱 영입… ‘작은 거인’ 품었다",
