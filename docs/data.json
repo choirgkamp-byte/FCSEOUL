@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T04:50:33+09:00",
+"updated": "2027-01-01T05:48:31+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -204,6 +204,15 @@
 "lang": "ko",
 "date": "2026-12-31T21:42:05+09:00",
 "found": "2026-12-31T22:01:28+09:00"
+},
+{
+"title": "[오피셜] 160cm 작은 체구에 담긴 232경기 내공…FC서울 'K리그 베테랑' 김현욱 영입",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaDJ1bHZybjd3cDJEdXdPcnVFdjA1V2JjLWcwdFplaXo0TzdmTmFuUFcwV2hTUDFacFJ6amdQRWNNLXVvS1g4RmZYczM2dWpuVl9OczVlUDN5Qmx6OV9JcnJ0M1BseFQxM3ZXREVLekVPRlN3WnZ6Qw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T21:36:00+09:00",
+"found": "2027-01-01T05:48:31+09:00"
 },
 {
 "title": "‘대전보다 66억 덜 쓰고 우승’ FC서울…연봉킹은 세징야 20억 5천",
@@ -420,6 +429,15 @@
 "lang": "ko",
 "date": "2026-12-31T16:27:00+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "Seoul Win Title While Spending 6.6 Billion Won Less Than Daejeon; Lee Seung-woo Tops Korean Salary List",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZFpOUjNEUXhmR2FYUnU4VEdUTms0YUVWcWZZQW9hekJOTGc5Ni1vb2xHdEQ1Y0NkUU9seDJfX2RXTVVja29qZ1VwNEMyOXFOUkVmM0RDVUVQTzlG?oc=5",
+"source": "국민일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T16:26:11+09:00",
+"found": "2027-01-01T05:48:31+09:00"
 },
 {
 "title": "RESMİ: Chungbuk Cheongju FC, kaleci Jung Jin-wook'u bir yıl sonra yeniden kadrosuna kattı",
