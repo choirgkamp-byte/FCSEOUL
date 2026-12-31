@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T07:46:06+09:00",
+"updated": "2027-01-01T08:43:07+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -285,6 +285,15 @@
 "lang": "es",
 "date": "2026-12-31T19:37:28+09:00",
 "found": "2026-12-31T19:54:57+09:00"
+},
+{
+"title": "FC서울, 대전보다 66억 덜 쓰고 K리그 우승",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e88a90ea414b891fc989e6fa2a5a&url=https%3a%2f%2fwww.yna.co.kr%2fview%2fMYH20270101005600038&c=6287772180841784500&mkt=en-us",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T19:21:00+09:00",
+"found": "2027-01-01T08:43:07+09:00"
 },
 {
 "title": "Jalan Terjal di 2026: Persib Bandung Cetak Sejarah di Melbourne, Amankan Tiket 16 Besar ACL Two",
