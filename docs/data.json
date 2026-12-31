@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T08:44:35+09:00",
+"updated": "2026-12-31T10:05:47+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -35,6 +35,60 @@
 ],
 "items": [
 {
+"title": "K리그 사령탑 원한다...충남아산서 다시 능력 입증한 안드레 감독, 한국서 지도자 커리어 이어갈 의지 보여",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwWnpnQUtSMzAtY2ZQbllhYzdCeTg3VlVIbHVZVnJYWlAzdVJqeDM1THE5Nmd5aWJOTDJ0M1NrOUt3YmRMeU5zVXZ4dkZvV2ZhUDM3c2JjQXZzZ3lIbHB1eGloR29mOGZMMlR5VFBXcGpLQXFQUVlLMnFMclZiQQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:45:50+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "FC서울, 대전보다 연봉 66억 덜 쓰고 우승…이승우 국내 선수 1위",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00T3hxc3Jzb1BLbGdLck1JUy04aGc3ekxCcUdmRUs1QTEwNUlPNm9kWUc0QURxV0V2RE1nM2VUQkdPQ1Y4TW9vcjNsTWNremxNWkhiMDhxN1ExTEFXSU1RYU03azdIZw?oc=5",
+"source": "싱글리스트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:43:59+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "이승우 17억6천만원…서울, 대전보다 66억 덜 쓰고 우승",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ueE1CQ0Z3M1dkSEVxcXFCM21YQ2haOHREcWRWM2ZtVktsbzhINHowMHFEZ2V5bDJGOEpCRmFUdFpkRm9aSmNYRy1SaHJRb1E4bGtzQ1ZhVWNvblpwTFJ1ek00WEhVWUtSczU1MlltY3pHUQ?oc=5",
+"source": "톱스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:41:51+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "서울, 대전보다 66억 덜 쓰고 K리그 제패…국내 연봉 1위 이승우",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTmJuUjRaMFdlbHJGUGduRzByYUtwdEFYajBOUThuZGJUaFdSajREbkJTaWlXM25mM1FLbzFNS1hMU0pLZkFCV0NXMG1WNWJMQTBXZTgxbFNlYm_SAWBBVV95cUxOY0NRemZMQ0lNaVRwX2JGTERvNGZUNFZHc3B5V1p3dkpOLWJqbFh0SDZLbjJpbWdWa3kxVlJsM3dYWnBaUXh1clBfaEE4QlZxQjY2MmFubUlzdGlQb2UtWGg?oc=5",
+"source": "연합뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:30:08+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "K리그1 우승 차지한 서울, 연봉 순위에서는 4위… ‘준우승’ 대전보다 66억원 덜 썼다",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XT29nU3ZMbXBpS01MZ1ltREtiaW54a2g0YzhieXZKY0drNWFkeUFGaWJwbnlHWUNIX3RJYV9Da1VZcUQxUU0yYTZLNGNES0Fl?oc=5",
+"source": "문화일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:20:12+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "Fiel elege volante revelado pelo Corinthians como pior contratação da temporada",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2QtcXpZS3hJdnhIT1VIeGMwMW1KeFktZzBEeXBndDhES2o3SXlkS1NILU9Qa1ozazJ0a2ZQTDN1SllWNU9HRG50WTdfTWNzR1pUdVQxSDQ2S1NWem5zSXR4RXlYOUhqWHBWcEVra0o4RFVjSjJZTUEzaFVfRHJUXzBBWHhjcWJuczh2UkVXV0xBN2ZONlhGb2JHTFpxV0hjR3VtQmhXVVRVRjJwX192TlBBdTZTWUpRV0JRdG11VDhibnoydGJYZTY2bThFdllCQWM1OA?oc=5",
+"source": "Meu Timão",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-31T09:04:00+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
 "title": "손정범·정하원 다음은 누구? FC서울, 오산고 출신 민시영·정현웅·이성윤과 프로 계약",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52UnczYjdOV2lxVGZITEZ2aFRZb1ZqcC01bE54Z1dPdDVOaGtSNFRGTF9iWmNyRzd1WlpWcWF4VXNqRXQ1c253NVhYOHFVS2h3STFJXzdSU0FzWFVGdWpRTnN3?oc=5",
 "source": "스포츠월드",
@@ -42,6 +96,24 @@
 "lang": "ko",
 "date": "2026-12-31T08:35:33+09:00",
 "found": "2026-12-31T08:44:35+09:00"
+},
+{
+"title": "韩媒：离开FC首尔后不顺，林加德预计离开科林蒂安",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sMWk0bFlFWFFtZEQ1c3FjQ2JXVDlWV2dEbjVYQWdId20tZ19sTGJpRGhyc1Bzb3pwUFpIckxqek1tQjh0QUtKTjZQeE4wWm1zV1pXNHN3NA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T07:43:00+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "FC서울 떠난 린가드의 씁쓸한 결말…자동 연장 조건 충족 실패→코린치안스도 재계약 계획 없다 \"필요한 피지컬과 경기 강도 부족\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OSmg0dEFUMGlFNzdwVDY0OXdoOUYxc2J6Ml9ZYjczb2dKdWNwa3BINjMzOHJ5alFTdHdjdlpPOVd1LXpBUGpvZkZERVMtd0pRV2dWcWd3?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T07:35:00+09:00",
+"found": "2026-12-31T10:05:47+09:00"
 },
 {
 "title": "FC서울 떠난 린가드의 씁쓸한 결말…자동 연장 조건 충족 실패→코린치안스도 재계약 계획 없다 “필요한 피지컬과 경기 강도 부족”",
@@ -87,6 +159,24 @@
 "lang": "id",
 "date": "2026-12-31T05:06:03+09:00",
 "found": "2026-12-31T05:51:59+09:00"
+},
+{
+"title": "ค่าพลัง Norbert Barczak FC 27: 63 OVR สถิติและสไตล์การเล่น",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMRHUwSXBRZkczNkFkdnRpUUw5QnNPRnlSSkotZ01yaTV4VTF0LVhmOTNmOURzbnNoZVhnVmtMZEVIWFF1d2ZqRFNqOXdydE4wYmNhRW54dmdUVi1yMkdWSGtQMm9XQzc0N3hzOVlR?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "th",
+"date": "2026-12-31T03:14:41+09:00",
+"found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "카라in상암 (@kara_in_seoul) on X",
+"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XSFROWk1xbWV0aV9QZHZQR2d4TEVBTURIdU85cS1hcS1kUmxjZGNxNjRITXd6WGVhM0Y4?oc=5",
+"source": "Howl.Link",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T01:10:56+09:00",
+"found": "2026-12-31T10:05:47+09:00"
 },
 {
 "title": "김진수 동상이몽2 출연 “아내를 정말 사랑하고 있다”",
