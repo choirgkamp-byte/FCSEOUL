@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T00:55:47+09:00",
+"updated": "2027-01-01T01:56:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "정승원, FC서울과 이미 계약 해지, \"사실관계 바로잡고자 입장문 발표...FA 신분으로 향후 행선지 밝힐 예정\"",
+"url": "https://news.google.com/rss/articles/CBMiowpBVV95cUxOenhSRVU2Mk9OTkNjTEFGTTFGOEVmT3B6Rm4zd3BBQm9fanUwQTBfa0hNMHd1VEpEMVo1cHVVektUSlZqZ0NZYkVoWjZGNzZaZEJWS1dVb2ItRnAxek9vaXVTaTBrakNmM3dRZmlxeXk1c2thYUo4S3g0SnFtWmxuZDVIMFdLLWRhUVZJbW1NY21tU3ZfM1ZLY2VUVUNUaXNGWENXVEEyMUc2eFFiZUpsSjlLTGdTWlJvZU1BYXVqUWFSczJYYlF4UHpvUHIwWXRjcnVoaTNFNnk1TExBXzR3dWNWalFIclBTVHNXYjVKZ2ZMeEcxS1M5RzRSRzlvLU1QUlU2azQwUWdHWGttQzlBNGMyM3pzQWFCcEZCblh0VDRhc1VKbWRoek9ITUpWampQMHcwMmdhaXZTc3RVYTF2QzhuaFVqaEtLLU9saGl6dEZkczNIZXAwdWR3d3JYQVR2WTFGSnFBc2JVUkRBUlRzeEx1eW04M0U2VkJOT181a2hUVE9jaTN3cmRTV0dvamFGU0Nubk5BMXBFZmF2WkdleS1xVmFmMXNwSHExbGFUNVZQR2ZISXQyTVVsYU9SencxMExhOVpDMlJHb0x4UDk2Y0E3VjUwanFzanZtVGtwd2ptX3YxVFc1N01RTTAwRDBiTW9yMnNxMDVBX0hkemVJcDRuVlgyRnNaczhwcXZkbjlyT0FqcG5rVlk4SWMxNURTeG5rTXNRYTE4N1pIWFplLVZUZERjOTN4N3N0b3N0Y3V1bGFnT1k5S19wYnUxN2d5OU9RYmxqbEw5QlNNUkpxeXhJS1BXWnlyc2NCVmNMak50cVZhOEIzWEFxUnRtOGczcGllYnpkVktweWYtbTloZm9TNk13LXFZVEYxam1yaVUtRkVkMGpnQUE4ZnZOazR3ZU9VRTBwSTJQN2RPMngtNUhNeXU1ckY4MXRhZm1vSThSdGphS0FBbFNhc3g5TVdPaDhUZG9yamhlcW1jdWw5WXhDVTJPOTBEamlUZk1acTRkOFR3bkt4dlJDT2ZPRy1FaVRGb05SQXlMaW40cHprYUUzemVuMjhVell5cTlzS1Y5eXZJeUpaSTRTNGI4Z1pJU19td3VYTTJyRFFubFhCWlZNdVVodE1KQWVrNXJOZEFQeVdJYVJpUi1yeHNLQXphc2lZNG84TDhlaFh5NEszLUd3Q2Y5bm92RnJpay1PVG5DSlFWRnVYZG90bWF5RDFfQTBDQWR0SHlVeG1EMFVFZG52V2NxcTRZTWNid2hLNHZBdDZSWURjM0MteVE4X2JIR2k5STRIbDJNdUpJRHRMajlUa0NVOW1TdjJJVXQ4anBseGh3VmVRcnRBYWI5dlNsU0Q4ZU4wVDhGYzFZUXVNbmVYSmlMdWVBQTY0QkoxWVYzWnJXWGlyRHFwcXNEVDNsUU5XY1JNMm0yc3ZiaVkwTHUyT3AxSUp0WkVnXzU0X2NTeVpWbVFXOXlreUE2NTJyTDV2ZFZBbk5qZUMzSlFMSzFmQjRsb2FBZHJlVlU1bXZuaUhaZ1pCcF9IcWxfbm43OXh5OFk0NGNsRzVOOGY3bXpnc1MtQmMxdEt2V0I5YlYzYzZMVzhDU1pRcWI4RlI3cG9rMjB5VE9iSEpMVTFhQ2xsd2xrM2V0SFFhTjh4b2JYZzItSlFOa3JCTVhybmRYQ2R6R0J0dTRnOG10TlNKSTFVV2FVQ2tZTWRaV0NjMlJJSG9qWTdqbzY0TXhFb3hJLUJv?oc=5",
+"source": "Goal.com",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T00:55:35+09:00",
+"found": "2027-01-01T01:56:48+09:00"
+},
+{
 "title": "Jung Seung-won Leaves FC Seoul After 10-Year Title, Negotiating With Domestic Clubs and J.League",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRndET0RyblpFVjQtQXByM2ZxRVRTMnFpcTN2U1NMdGN0X0tpSm5JNDFqczNYMklPeDVlSlF1VGNFTUZkaVlDNVoteFNXRUZjNnBLcVJUUzFYMDF1NG9scGF1Q3VRMGpoblFDZ3ByMFFDbUhvVkhfN0Q3U3dCUGxKRFlRTXpjUQ?oc=5",
 "source": "조선일보",
@@ -42,6 +51,15 @@
 "lang": "en",
 "date": "2027-01-01T00:13:43+09:00",
 "found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "Naver Sports: Seoul E-Land Segera Rekrut Kiper Free Agent Koo Sang-min",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSnR2ZzRxN0dBMzBLM0VTZElfUjhmQjVVMUNRaldHeDQwLTZxdUVOX3hlX3BVWUMyTjRVU195WUlxbzBTLTZNb1hLTkNUU1NBOUpEeDRqZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T00:11:00+09:00",
+"found": "2027-01-01T01:56:48+09:00"
 },
 {
 "title": "AFCチャンピオンズリーグ2: ソウルEランド、FAのGKク・サンミン獲得へ＝ネイバースポーツ",
