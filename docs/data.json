@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T18:56:59+09:00",
+"updated": "2026-12-31T19:54:57+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Medios surcoreanos: el defensa del Seoul Yazan Al-Arab está cerca de fichar por el Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TeFUyYVNjUUY5WkxvcmY2U0YtT2otdHFMc0JLUDBuWlgtN0xyckxWcEVqVk53Rks2SEdxNWtVZFkzWmVJaWxjcHphMXJ4NDhLdnItWnpQdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-31T19:37:28+09:00",
+"found": "2026-12-31T19:54:57+09:00"
+},
+{
+"title": "Mídia coreana: zagueiro do Seoul, Yazan Al-Arab, perto do Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PSFFzUkFwbVVUNkd0LUJNQm9TSW53NDlSc3VFYzdXc3I3X214UkFZaHVzVW1YWFlmclo0NmFzT3BrTGp0aHY2UFktbVlNSHdDekxBN3M2bw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "pt",
+"date": "2026-12-31T19:07:08+09:00",
+"found": "2026-12-31T19:54:57+09:00"
+},
+{
+"title": "忠北清州FC、ソウルEランド移籍から4カ月でホン・ソクジュンと再契約か",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IQ0RNS2plQmItODJSU0Q5dkNmcldXb05LM0g3TE14SHRqa0x4YUpfSHlVdUg5Z0xnMGdKR2tZNXRQcUJoaHo2RVBKMFptRF9VLWlPU0NNMA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T18:42:00+09:00",
+"found": "2026-12-31T19:54:57+09:00"
+},
 {
 "title": "[공식발표] FC서울, 베테랑 공격자원 김현욱 영입…'검붉은 작은 거인이 온다'",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RWlhpNzFCZ3lHdFdGWjBVRGJ2alhoeWxIUFlHQXpDUVJJRk8wV3hUSFFYQkdVdkIyZ0xmTTJCWFNjRDc1OEZfVFVKNldLbGhwdHhNQnZR?oc=5",
@@ -204,6 +231,15 @@
 "lang": "ko",
 "date": "2026-12-31T14:57:00+09:00",
 "found": "2026-12-31T16:20:06+09:00"
+},
+{
+"title": "Stampa coreana: il difensore del Seoul Yazan Al-Arab vicino al Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwLVNuem00d0xFaVBCTTBlY0doSGtEWG1PTUE2V013Z1ZubVFvekxjVjAyRFB0b0tjSnFMaTdPQWZ6M25MdmN3OWJ3S1NGakhwYUtCeG5Rcw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-31T14:39:00+09:00",
+"found": "2026-12-31T19:54:57+09:00"
 },
 {
 "title": "韓媒獨家：首爾核心中衞亞贊-阿拉伯接近轉會大阪鋼巴",
@@ -474,6 +510,15 @@
 "lang": "ko",
 "date": "2026-12-31T13:17:28+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "El capitán del FC Seoul, Kim Jin-su, sorprende vistiendo el vestido de su esposa",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEeC1jRGV6RERTMmE4RHlyREFFRDRTVm5wLVJzeHM3QUpCT1R1ckZJZWJwYk5jR1R5UDVRUkJ1c3Y3VWVQVEZLMjliY0R3Q3pGSTd1Sl9walVCQS1YcFlQaWg3U2VndU55aDJqSHdFRHIyZw?oc=5",
+"source": "www.famtimes.co.kr",
+"type": "news",
+"lang": "es",
+"date": "2026-12-31T13:16:07+09:00",
+"found": "2026-12-31T19:54:57+09:00"
 },
 {
 "title": "FCソウルのキム・ジンス、妻の服を着用し家族にいたずら",
@@ -998,6 +1043,15 @@
 "found": "2026-12-31T08:44:35+09:00"
 },
 {
+"title": "Stampa coreana: Lingard lascerà il Corinthians dopo un periodo difficile",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwelBXenJaQWRxU29LU2hLdlRGMEx5M3VMZTZFUGc5U3lYMERzRTlqZkVtSTdDU1pwZHQ4aFBxMkNDcVZmakFsSmx1M09FUjBtQ1RPSU1FWQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-31T07:43:00+09:00",
+"found": "2026-12-31T19:54:57+09:00"
+},
+{
 "title": "韩媒：离开FC首尔后不顺，林加德预计离开科林蒂安",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sMWk0bFlFWFFtZEQ1c3FjQ2JXVDlWV2dEbjVYQWdId20tZ19sTGJpRGhyc1Bzb3pwUFpIckxqek1tQjh0QUtKTjZQeE4wWm1zV1pXNHN3NA?oc=5",
 "source": "懂球帝",
@@ -1239,6 +1293,15 @@
 "lang": "ko",
 "date": "2026-12-30T21:05:00+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "Pelanggaran Keamanan di GBLA Bayangi Persib, PSSI Ingatkan Risiko Sanksi",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLV9NcU9DLXZuLVhvNkJtbjJOYl80NDNIczVXZnd6SVhuU1g5QVBsdHl2WTc2NEpqcVdBQ2taM1dESWZpMl9qeWhhdFhhTV8yUUxETjA0bzRnMFFtdGp1Sy1melRwb2ZkM2xaNmhoLUhnUVFBQjFRUzFGVFVCSGlsRXY2VGFiTC1Hak1YdDlYSFlIb2dQV3NnWnQyVF9oNGNlazRoSWNIdFlNdkpiRXZETHRoNGlzdVlWSUpWYzZVdU9OMXV5?oc=5",
+"source": "Pikiran Rakyat Koran",
+"type": "news",
+"lang": "id",
+"date": "2026-12-30T20:22:30+09:00",
+"found": "2026-12-31T19:54:57+09:00"
 },
 {
 "title": "\"파란 유니폼 입을줄은 꿈에도...\" '이을용 아들X서울 유스' 이태석, 이정효 품으로…'승격' 수원 삼성 19년만의 우승 정조준",
