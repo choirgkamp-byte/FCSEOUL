@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T14:03:09+09:00",
+"updated": "2026-12-31T14:59:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,42 @@
 ],
 "items": [
 {
+"title": "'챔피언' 서울, 베테랑 공격수 김현욱 영입…측면 공격 강화",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Yy1XT0h0MEhacm01TVFvNnBDQ3NOcGJLZ0pNeGR2RWJlNnpqakFtVkZSZTNRbFM4R1Q2aVlSdllXaGVIcnFuRE9CTXgzWkJvQm9rdA?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T14:30:22+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "Sejingya of Daegu FC Tops K League Salary Rankings in 2026",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOURiNDA2aFpFQnpjX0ZCOGlmRzhGektsTFpJX25sZ2NVWEtpNWlLWmVoVG4wTUhQM3lzOXVYMXpDMDh1QVhKR19sU0c1TlR5MTFqYTgxbGRtRG1fRnlUQUs5RnFhNWZuS245WFdGQy03WE1JYy1haTF5YWFnVGhneDdiNkVJdw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T14:28:48+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "프로축구 K리그1 우승 FC서울, 연봉 지출 4위로 정상...1위 대전보다 66억원 적게 쓰고 10년 만의 우승",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfY1BkaG1wUlk4NWtXdWVfU29TWFk1RTNOLV92SURwVXJqNmRtMV9sd2RDMEtGUDR4TzJOQXg0YlhoM1VhcnBFWXpBZXZaUS11ZjVreW9jZkNDckFlaUNLU3hoTkY4dDFBSTFlSlVwdVZ1bThyakowVWJtMA?oc=5",
+"source": "www.maniareport.com",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T14:22:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "[오피셜] “내 팀이 됐다는 사실이 영광스럽고 설렌다” 검붉은 ‘작은 거인’이 온다… FC 서울, 베테랑 공격 자원 김현욱 영입",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HYVNTd0drRGdKbkZOblprUTM3UlozVE1RYUU1M29VWVplY3BEV0YxVFFwX0hpRHVsMGtPelBORnd2UHZyMzkxQkk5RGU0Q3IxOUNCRl8xYmwxTzg3UlgyT1FpTnhqS3NIMTl3b2pR?oc=5",
+"source": "베스트일레븐",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T14:14:48+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "[오피셜] 제시 린가드 앞에서 '둘리 춤' 맞불 놓았던 '작은 거인' 김현욱, FC서울 유니폼 입었다",
 "url": "https://news.google.com/rss/articles/CBMipAlBVV95cUxQTDVIZ1h3UXR6Y09fRFF5YzViMC1HQ0w4dGtuUXh2Q3pUTVU0NHNpRkpNRmlKMzFhSTNmenBlTHplYVRMUnJWQlI0M3lIbjNhQS05ZGktT3o5cHYtQnZuOXpvQ2g2aVNDVTZURDlPSXBySmJ3ZGFOa2Z5aWYyY0ptQ09Xa0Y1NEx6RXAydWtLeFRFaWlCS3ZnOW5QRF90ZTZuYUtOb1pZb0s1QUEwMlJfZVJGM09nN0JfOTdCeGZRM0UtdzBFVEprdnU5Y2g4NUJFcW81TThDWXJGZ2Z4dFVyU3dRMlpGcVRLaTkwd3RrcElGQy1ONEk3WTVXZjRsQjItemctVTVHM0QxNWNzN2YtSVJQQTlkSW5rdkJOUnpmd1NCSlpaT1F1dUtPWkZHQzk4ZjJjdVhaV2hhdTN5elVkNndNYTRfbVhkeDZkTjhkTmRsSGRCT0FMZVNBUTVISjBJT3VkenBZaXZReDNxUlpSSWZzalRVZFpENDVzOTBPQ3Q5MlNoTzRiNVl2VWNTQ1lPNjhkUmREZ3AtRjR1dVQ5X3dOT2Nab0VjMVdpR2FjckRrYmFkcU5reFZ3SjZxTklBWVlqWVlvbDljRElOMHAxeDNFRzlrM2hpS1NhS0wzbUxLMFdfb2lucm0yNTRFLUVGbkc2RGt1TWl5SzRSVkFOSkR6TDdGenNCNDBzWXg5TmlIM2ZkQkJabm1xN2UxMUhfcE9kdWgwb3I2c2lhbDU0TTB5T3dXdjZqZUFESV9keFlfZEJUNFBXclJia3FQQ3ItaU9vSzRCVmVidnBkZUd0ckQyT1JaNWVSV05UaDdPSDE3ZjNvZFB4dkZNRWMxVDBwd2Z3RnFvSWxma1B5S1BtYnl2QmhGRG9oN0t4Y1FJRmlLaEJBcUNCbExJeG5kZWdJQmI3cVBPZ2d6MDUxaUdtajM5bENOM3JJRFZ6YURCeDZjeFZRZGxBbThzN1ZqTm4xUXRibnh4dHdnTi1vNEpxUzBiZTA0WjBIdEFfamVfRzk1R1l5RV9EdFVRWkFickl4ekJCLVlXdVdVSWZ5SVB0dXVjR05KMVdjWVlNbkpsRmFzb2Q1ODJ3akVPYXdrcHBmd3hlTWxlTmNXUFBwTFBNMjNNMXRHcUhJSnZSMTRscEhvNU9rZTdPTWNnZ1h6UnFoTUJPMUhFQ1hRdG96ZWZvNkpqeFJrczFuNmMyVUlpemg3UWZoVlhVNXpjMmIzb3dyNmg0N0FSNzNaQjM0TjlyYkk2WnQ0QjZoOEJha2dIQy1SbW5RY01QMHhiOENSWk1EdW1yX2dhVTBUZkotVFlPbnVOTzR6SWhxV1VCNjF5SW40UWpxcjNLUkVjWlBMc3dXNUJtOVFFdHY3QkdsZmI4dXItU2dwSVJTODZ1VGRMa1VwZUNpazY4ci1DU1VMUHV0YTVfVlNhaC0zYjR4V0pmcnpISU05dDdmckJkYUlIY1pMU002dHNCYWNXU3VrS0RLNktjclU0dUVaMkZuT0szbHdZQ2pVS2xyams1WnpkYUVmVU5tTVBUT045cUNDMjF3cWZKWm1oVTE2NTZEQXo0V0JLb2o?oc=5",
 "source": "Goal.com",
@@ -42,6 +78,42 @@
 "lang": "ko",
 "date": "2026-12-31T14:00:14+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "[오피셜] 디펜딩 챔피언 FC서울, '160cm 작은 거인' 김현욱 품었다...\"영광스럽고 설렌다\"",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sTDRDdldGZ0puWi1SQmo2eHl5amNBNGZicVVTYmJPZ0ZFWnd2Z0p2Z1pEZzlPVE8yUXlGVEpmOUZfVFNocTRIMnlmVlMwNVBub0VJeE5KVzlhMks1WkpHeXIzMy1EbEtXWU9Xbk1MZTQ?oc=5",
+"source": "SPOTV NEWS",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T14:00:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "\"7번째 별로 보답, 주어진 소임 다했다\"…정승원, FC서울과 작별 예고",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KQWJpTl9SNzQyUEwyZjY0dEhRTlJPZXdEd2M1eGxST1U1VVVGa2N6UGdkSG0yQW80LTJEWk9hUUEzc0R0WDg0VU9fbzZCT05QODUtVQ?oc=5",
+"source": "뉴스1",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:59:35+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "FC Seoul Signs 'Little Giant' Kim Hyun-wook from Daejeon",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fY3NCdE9udVNUbUVUbjFKX21TcWFOMlRlbm1ldWkza1RZb1dPNktHeEJjenRlRWhULVNHVGdCZlo5U2NLRVQ2OElXblBKbU8zVVdodzJkRk5mNWx2aFBMQWpWVVBUeXVKUFRlSjh3?oc=5",
+"source": "news.sbs.co.kr",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T13:59:17+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "FC서울, ‘작은 거인’ 김현욱 영입…베테랑 공격자원 보강",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BNDV0Wms4YVpwNTZkQkc1UUJ6MFpHb0VXRXBERG9RZGZWblYzU2VXcXpBZThYcnR5dGRjaXVfY3dZdmJsNzBBSEJDdw?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:58:36+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "김현욱, 10년 만의 서울 복귀…FC서울 공격 강화",
@@ -53,6 +125,15 @@
 "found": "2026-12-31T14:03:09+09:00"
 },
 {
+"title": "Jung Seung-won leaves FC Seoul after helping club win 7th league title",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBia3J5ejRNUTdobl9lSkk0OF9SNkZmNVdNS3VEV0J4a2xKYS1WZ1QxTUxRelJ2VGc4Z3psUVZrVEJfel9nY1NGR2RCSTdwZ1ZUNzBPT0lPcG16ZmN0bjlUOVlwVDRmZmlJVDV4SmgzQWwtVjZ0c2h4RlQ4WThkREnSAZMBQVVfeXFMUHdvWVpsWThUYnJZX1N6QU5yODlvd0JqUzk2ODNwY21LQXJfOWFVLU5Rc1Azbm1HM0V6RzlPQVpaQ09OOS03Ulk4U0xIRTZUYmhrZ3NKZGdEZWUxRG1UYndsR1lyVWc1U1lKNGhFN0JvT3BOcjc2RzAyOTNleFVMOWpTMF9LdTQtQklFVnZVRE0xWVVn?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T13:49:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "Jeong Seung-won Leaves FC Seoul After Delivering First Championship in 10 Years",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWlp2dTdZYmJXak85NkJoSmFjSFJZUHNiSnJ6Smc0ang3cGlRMGNPa1RnM1pNOVkxSS02cnVEVlZ4LWxNZF9iTkhVVkdXOFI4VjFvcWNMdUdvajJwa2VyODFONmZxdDl2V3R5VDJQMXJOT1NFWGw2LUtFZXp5Q1ZaLTVoSGZKUQ?oc=5",
 "source": "조선일보",
@@ -60,6 +141,15 @@
 "lang": "en",
 "date": "2026-12-31T13:47:42+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "「優勝重ねるチームを倒したかった」FCソウル退団のチョン・スンウォンの最後の手紙",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03dTJpQlV4emItaWROaEU0djN1UXRBZkdOMm9URjA0VXpHV20wcm5NQnVtQk5XRUhHMVZRQnRkN0l0TmVTSnBFLUZEamdiVEs5WlBFUXdKS05Sa1ltUjE2dS1Gc3kwRFF6U29GS0ZCYzQ3MVp2V25EUmtZaTZPaEk?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T13:42:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "[공식발표] \"우승을 거듭하는 팀들을 꺾고 싶었다\" 서울 왕좌에 앉히고 떠나는 정승원...수호신에 마지막 편지",
@@ -251,6 +341,15 @@
 "found": "2026-12-31T12:59:11+09:00"
 },
 {
+"title": "Le footballeur Kim Jin-su fait un don de 100 millions de wons : \"Je ne pouvais pas rester les bras croisés\"",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4MjNOZnJPZTRXVWlPWV9McFhuZU04eS1xdUVhbG1tSTd2al9MOVpVZ3ZtTEJ0UEY1WXdJLS1YenJ3VXlkbTBxTnhVRWRUZEVqX0xTS05OVDQwM1o2Y0tKMg?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-31T12:26:47+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "El futbolista Kim Jin-su dona 100 millones de wones: \"No podía simplemente ignorarlo\"",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyc2FuQXlfVWZDZXkzYmtZeGVTeks5OFl5U1VheGtnblFaRXl0dmRZRHlleDZoT0Zob1BEMjQtMnRZRU4wUFJ0bXlpTFdwUmdab1MtNzQ5SkZEVGM0a0NwcWtB?oc=5",
 "source": "재경일보",
@@ -260,6 +359,15 @@
 "found": "2026-12-31T12:59:11+09:00"
 },
 {
+"title": "足球运动员金珍洙捐赠1亿韩元：\\“无法视而不见\\”",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jUDE3cFFwMmN6OVpXcEhqY196T3VQTFFpVXczWU5OQnVTcWlydnVUVGZJNTNzQ21PMld1ZVNveTF0MGtpNnBmeE92MlI5U3NjYUNnT1EyRGlMLTZDaHBzOGFn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T12:26:43+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "サッカー選手の金珍洙、1億ウォンを寄付…「見過ごすことはできなかった」",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zUDVoTlVPdXNsVGczUkR3ZTdtbzNRdjY5d0w1YWw3UDF2dDljV1U5ZHpUNGFyQUo0T0dob2FLV1ZuZlVNazVoTVdycVZVQTUtQzFXU2xUMUpmWklVZ0FDZ1RtRQ?oc=5",
 "source": "재경일보",
@@ -267,6 +375,24 @@
 "lang": "ja",
 "date": "2026-12-31T12:26:41+09:00",
 "found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "Soccer player Kim Jin-su donates 100 million won... \"I couldn't just walk by\"",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxeFB4UndjQzNJY2dUb0RjazdKV2sySGs2S0tvT2NOTlBoODJ3ZklUOVB0czZwdlQwcUlTMVVlQTcyX1lXQzRyRTdxNWowYzNBRXlraV9IbmhHNzNzNVJYT1Zn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T12:26:39+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
+"title": "Ki Sung-yueng verlässt Pohang: „Ich werde mich an jeden Moment erinnern, den wir zusammen verbracht haben“",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oWmhPdDIzZFBYX1JselJZR2kxcklMZ0FvazUyV3MtMlhnOTI1S1dOVnRUR3pXM0kxcVQtNVA0bllxaHFUVlBxRGphcUgyTFFjWlgzcVVGVlFRODE3Y2V6aQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-31T12:20:19+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "Ki Sung-yueng se despide del Pohang: \"Recordaré cada momento que pasamos juntos\"",
@@ -402,6 +528,15 @@
 "lang": "zh",
 "date": "2026-12-31T10:54:00+09:00",
 "found": "2026-12-31T11:58:24+09:00"
+},
+{
+"title": "CHÍNH THỨC: Seoul E-Land gia hạn hợp đồng với tiền vệ Seo Jin-seok",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rRWMwenhIaDFuOHpvdlhOU19OUHlVblBLNTlyNGJIMk9PeXJsaFBKTnZfQnhkYnhkYVZkbGpxdnhGSzJDNkQ2Xzc4dW91Q09qMFpVM0xCYw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2026-12-31T10:50:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "Seoul Reclaims K League Title After 10 Years, Spending 6.6 Billion Won Less",
@@ -3158,6 +3293,15 @@
 "found": "2026-12-28T16:45:38+09:00"
 },
 {
+"title": "Persib Klub Indonesia Paling Sibuk di 2026: Total 55 Laga Setahun",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3RxRDhUOE8zV1RpN0s1MWYxanp0UWxZVlo1UjBvWUVKcnNIZlZ1eVU3Q1cwd3cwN3BvSHFIUUhaT1hISjExMi1MUUJfUGpNRk1sVk5uWUZ4UmJJSlVOZm5IZ0tkRTEtSUUxQ3oxSlZJV0pRa1JYYlpGWHJJSTExNENYbU5oUTNDcTlmUFJobHVtRVdrQ01jNGZXdVF3cm40bVlrSF92czRyc0FFTTZRaE04YnY1RElLaTVPaGtRR0RzY01HcXl1NNIBzgFBVV95cUxQVmxLQzV6SXdjU3BrTDFMa1RidWQ4VWZEdUVya1RjSVFVbUw5SVBhX0F2UjctcDRiczdHZEdwaWdKeWxDNGl5OVRXZFhVUWVUWHBzakYxZW83aGxvMjB0bnB6MUtoRFpJV2I2bjhpY1ZwUFYyRWt0ajRUQnBaN29WSHFxdl8zQThSYlZJeEJqVGFKNUdNOXlhT284MnpvOXA1czhZeF92cVlFdDlpWlIyU1NwaHZDTGR4VktpZFNXVDRqTFVmek1QYW55MXE2dw?oc=5",
+"source": "CNN Indonesia",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T16:33:17+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "Prediksi Skor Borneo FC vs Madura United 28 Desember 2026: Laskar Sape Kerrab Wajib Waspada",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeERTM2gxZE5YTzBkNXFlc3FUN0hmZHlua1RsX3lZV1BtaXdKM2xNZ1ZXa3FoR2NMWU9jOHFHa3ZJbFRxaGZwc094VEhjTHpTeXZvZUdudnU5UzlmZWlfb2RHbFlUQzVTRmh3YVVOLTNtOXQ1d25DZklNeW1zQllqbnlBOHRsd0wtQkw0ckE1RVBTV1habzBScVpR0gGYAUFVX3lxTFBoUW5XRktZUkpST0JnWS0wVVpNc1lKLVVLZFpoMTVMcmZqRVFBUF9FRzhGdlVTM1FOYlpPOG1Dc1B5TmU5Z3pSX3RQaG9WdEctUGlDQ1A5UWE0dzM3MmhlVmZhT1ZWQVlUSGs5enl1blF3UHpMTDVrWVRPMUNaeTdzX0M4cUNrUlRQUXA3a0JYbDg3a1BZbWEw?oc=5",
 "source": "MerahPutih",
@@ -3689,6 +3833,15 @@
 "found": "2026-12-28T11:57:22+09:00"
 },
 {
+"title": "Marc Klok Ungkap Kekecewaannya Usai Persib Imbang Dua Kali di Kandang",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vQkpmYWRfbFptanRubV9hT3FOZW1JdHFYTEpxVnhYSUhBS3hHZG1XVkQ3Vk8ybEVzTGJ1QWd4Vm0xNWRzQWtGVDhiN0ZfSml4TFVfRWxwMFNwMFpudFk1RFln?oc=5",
+"source": "WowKeren",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T09:39:01+09:00",
+"found": "2026-12-31T14:59:24+09:00"
+},
+{
 "title": "Após deixar o Vitória, atacante acerta com SAF treinada por ídolo rubro-negro",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX2xYZk1DOXR2OWc4RURQM2VHZklvYmVpUHhZU0d6M0RneUt3SllTQm9vQmliTjlqMTJaZ0FuZDdLMGw1TW9yMEJZZ1BFWGlEQlB0bDl2VFZXcHR4Nlp6TzkzeUpvdjdzaGtwSTdwQzYzVmFtSm9HUFFIbVpoWkMtTHJxRzNlTUV4dXp0dm95b0twVzlPRUljdTI2Vjh6Sk5SSl9nMHF5bEt1UlZIc2k3Ykp0aGg3ZVRZdFRzYzVTU2XSAcYBQVVfeXFMT1FxZExDU0FhRWxpVzlVVUZPcWczaDBydFpFMDdJVXZXeWhMYW85dGF4TTl5TndOSlBYVHh4SFBYRWhoSEd2TG03V1FXTWJ5SjFmUWxIa2pscXdaMjVCMjFnZEx6YWhKX2RJZEVXTnFNRy1abEY4MVVWYTkxTENEeXBnVGZVaFFPVHZhX0FqOVJnRjROS1pkWFdLeEUxNDRVWm4zZmFUd09HWTBhTlZlZnZISFZDUWJ0VnoySHFSM2otLWFaQl9n?oc=5",
 "source": "Bnews",
@@ -4146,6 +4299,15 @@
 "lang": "de",
 "date": "2026-12-27T12:36:48+09:00",
 "found": "2026-12-28T18:12:05+09:00"
+},
+{
+"title": "Persija Tertahan, Persib Punya Peluang Pepet Macan Kemayoran",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3B6MHoxSU1ibnBOQ1ptb1BqVXhKdUlNa3lWLXlwTXJkd0JvVzBmWHAzQWV3clBqZzFMYnlkSzJLeHNIMWlxa19UV0VRYmtQWHVDNEcyUnNSTFB3V1A5X2VMc2hTcnNDUlg1dlJVSjFQZUR4QW5FM0syUGhxTVNOZkt4dEdoZnFHaWoybFhlMC13Sm03OWdBQWJBMzZZRk5DY2RuZlBSbVFaQ19GM1licG5xT3RLbkJYaEpxa0FCR3c2QdIBxwFBVV95cUxQS3J3Zm41ZmFUbG5lZ1ZGMTY3MGlXekJDV2FQWTdkM3ozSVhkdUpqOWphTldPaF92ZHB6NWhqVFRfQ1dKTGpuTlZUYXhKbjJYNEk5YS1PX25USE8xLVI4ZTBVWkplVVJXMTJuTFNGYlYzX29hVEV3TUk5ZndpaFJ3MkZMYW5JR2NQV29UaVRyeEFVSzB1cVBRbkhfOFFEZm1YN3NaRlgzMXpiU3Nfc0NLemJKV3dSbU5mWVpxdGlDZERjbkd2TEhr?oc=5",
+"source": "CNN Indonesia",
+"type": "news",
+"lang": "id",
+"date": "2026-12-27T12:31:12+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "Estadísticas Copa Corea FA 2026/27",
@@ -4830,6 +4992,15 @@
 "lang": "ko",
 "date": "2026-12-24T16:32:00+09:00",
 "found": "2026-12-29T16:29:06+09:00"
+},
+{
+"title": "金基东续约首尔FC至2028年，K联赛主帅年薪已超李承佑、塞津亚",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YRk9EUWRndjdpdjBVQTRMbjFWWTZZWmpmYlVBcUlkb0J1MUp0YjgyYkFFeW5IcGhnOGtHY2pmbGRNWk9uM3hQaHRadU04Zw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-24T15:18:00+09:00",
+"found": "2026-12-31T14:59:24+09:00"
 },
 {
 "title": "韩媒：K联赛主帅年薪超越球员，贫富差距却愈发明显",
