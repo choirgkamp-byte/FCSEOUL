@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T19:54:57+09:00",
+"updated": "2026-12-31T20:51:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "Persib Fokus Pulihkan Kondisi Pemain",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1VLWXVyX0RYUVlCblpRd0dEM2gwajFxYWFBdWtaSm9wcFRkUmJadXR0NVVzSEJnOHlEVFIzTDhZaDk5T1hUc0Z1RVNWaXdNWUlHZTNLM0dqYnZ3aVlJMzRoOElURGpkVWJnQ3dHZnhsSDFPUzRpWkw1b0c2em1ILWhYNGI0bGJu?oc=5",
+"source": "Media Indonesia",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T20:41:00+09:00",
+"found": "2026-12-31T20:51:00+09:00"
+},
+{
 "title": "Medios surcoreanos: el defensa del Seoul Yazan Al-Arab está cerca de fichar por el Gamba Osaka",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TeFUyYVNjUUY5WkxvcmY2U0YtT2otdHFMc0JLUDBuWlgtN0xyckxWcEVqVk53Rks2SEdxNWtVZFkzWmVJaWxjcHphMXJ4NDhLdnItWnpQdw?oc=5",
 "source": "懂球帝",
@@ -60,6 +69,15 @@
 "lang": "ja",
 "date": "2026-12-31T18:42:00+09:00",
 "found": "2026-12-31T19:54:57+09:00"
+},
+{
+"title": "郑承元告别首尔FC：38场9球10助攻，助队十年后再夺K联赛冠军",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuRTdRc1NBcGI5YzVlUEZQSFFiT2pVaWZDYXJ0bUpzNmRjUnNNWU5wWEZEY3RsVk53MkZpa2ZEdXZtTkliSUxMVDYyWG5RZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T17:34:00+09:00",
+"found": "2026-12-31T20:51:00+09:00"
 },
 {
 "title": "[공식발표] FC서울, 베테랑 공격자원 김현욱 영입…'검붉은 작은 거인이 온다'",
@@ -132,6 +150,15 @@
 "lang": "ja",
 "date": "2026-12-31T17:11:00+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "Juru Bicara Gwangju: Gestur jempol ke bawah Wali Kota untuk menenangkan fans, video diambil di luar konteks",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZNDVSQlpBb0ctRF9JQktKV2dZNHNNS3B5R0s5d3I5ZWU0WWh0UFI4ckZvOFE1b2lGd3ZIMWtLM21TOE5PZXRfWjBzRF9uOGVhWkprXy1VSQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T17:10:00+09:00",
+"found": "2026-12-31T20:51:00+09:00"
 },
 {
 "title": "每分仅花1.66亿韩元，江原FC登顶K1联赛性价比榜",
@@ -1419,6 +1446,15 @@
 "lang": "ko",
 "date": "2026-12-30T18:04:00+09:00",
 "found": "2026-12-30T23:06:03+09:00"
+},
+{
+"title": "'Lee Eul-yong's son' Lee Tae-seok heads to Suwon for promotion…Returns after one year in Europe",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JM01TeXR5VUdZNU8zNEZudTZGeDZrSThGdi14dVVObHp3RGJUMW9FRGZ0bUoxc0lOZF9Pa1NkeTNwNlZQUUpveWZjckNOMnc3Ty1QYU9pYmJRbl9Bb0ZNT080T2hoU0J3Wk03UUpB?oc=5",
+"source": "Sportal Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T18:03:24+09:00",
+"found": "2026-12-31T20:51:00+09:00"
 },
 {
 "title": "Fullback Lee Tae-seok Moves to Suwon, Returning to K League After a Year",
