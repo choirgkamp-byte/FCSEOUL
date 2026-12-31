@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T23:58:35+09:00",
+"updated": "2027-01-01T00:55:47+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": true,
-"note": ""
+"ok": false,
+"note": "실패(4)"
 },
 {
 "name": "네이버",
@@ -34,6 +34,51 @@
 }
 ],
 "items": [
+{
+"title": "Jung Seung-won Leaves FC Seoul After 10-Year Title, Negotiating With Domestic Clubs and J.League",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRndET0RyblpFVjQtQXByM2ZxRVRTMnFpcTN2U1NMdGN0X0tpSm5JNDFqczNYMklPeDVlSlF1VGNFTUZkaVlDNVoteFNXRUZjNnBLcVJUUzFYMDF1NG9scGF1Q3VRMGpoblFDZ3ByMFFDbUhvVkhfN0Q3U3dCUGxKRFlRTXpjUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T00:13:43+09:00",
+"found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "AFCチャンピオンズリーグ2: ソウルEランド、FAのGKク・サンミン獲得へ＝ネイバースポーツ",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ha0pWcENUa3YwOTNSMVdpVldVejdLcl8ySUY5YmpyY2FuanhiOUozRi1Mbjk4WmpqOUdxQ3g2d3BBSDB2dS1tckJGQ2NZbm9yTldhTmdWSQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T00:11:00+09:00",
+"found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "Naver Sports: Seoul E-Land chuẩn bị chiêu mộ thủ môn tự do Koo Sang-min",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DaVpzaG1iZXZjX1RCeGpFZHBjaUZDUHZzVnJOdXYyOG9UZy1Jb3NWYnRhckpIZE1Cd0I5LXp5eEJDQlpsYks3NHJvSkRFdFF0UEJ0cmhvSQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "vi",
+"date": "2027-01-01T00:11:00+09:00",
+"found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "Jeong Seung-won leaves FC Seoul after title win as clubs pursue him",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMbWRJYTQyVDBYYm9DcTNtTkcwMHpTQjk5d3FkYU5mNE00NnJCam5jTjFVWWNSaWdhSXF6bjd4MG53Wi1vaFZ2QWFJNFN1Y0JGU294OFlkUDBSemhKTDEwUWlpRndyOVNlZ2JURk1ZVWN6WmZXZ3pLVWg5bU5HMlnSAZMBQVVfeXFMTS1xcWZIcDVIV3ZVYWFFNjVLS1J1eHNjMzhwc3dSUzhQSXkwanRDMjloQ1JvT0JwQjNZeVNqY0hpVkZILWlZbUcwYUtydHdBZUk0amVfNHlINzBfR2JlaTk5V090ZFJ0ejY2eGFHYmswOU5YSU1Wbm9IOXNULXF6NzViVVp1bVBaREZURGdZQTlWRC1r?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T00:07:00+09:00",
+"found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "「7つ目の星」届けたチョン・スンウォン退団、韓国の複数クラブ・Jリーグと交渉",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNXg0NlVsb2FVWVBMWDBYTnVydy1QWVd5eWNsOGdYVzZCd0p0RDZDeUt5RzRvX0RfOFNHUXRBOEV1S0xWWDVzTENiWDNGamVPNm9BSFFSeTVGTzY4eURERkVBc1l1eENheFA4ekExa1d0Y1lWOEV4YlVvRDJnakU?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T00:04:00+09:00",
+"found": "2027-01-01T00:55:47+09:00"
+},
 {
 "title": "首尔FC孙正范获年度最佳年轻球员双冠_足球新闻",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13ZTA3NzVBUG1IM090SVlwdWllaWdfZVoyaWtoTTVfN0doOThsMWhqeWFWYWNmY2NTUjlSNXo5NjlYdlhOaWF6c2lQSERvdw?oc=5",
@@ -78,6 +123,15 @@
 "lang": "es",
 "date": "2026-12-31T19:37:28+09:00",
 "found": "2026-12-31T19:54:57+09:00"
+},
+{
+"title": "Jalan Terjal di 2026: Persib Bandung Cetak Sejarah di Melbourne, Amankan Tiket 16 Besar ACL Two",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQekprUnB2U2F4M0VQczg0SnRrOGJqYlBXelp6OEpnUEEydkFYZHdjdkFxdUhUTTVjM2paaHc5YnNtejU3MTRuYXpaQUhGM0k5QmUwUlhnUm1MRkZSa1NWOHpWUjc4MHMzbzVLd1ppZVptWVdnMldLTkRHbnFhUDV4bjN0dnhta0w3NF9yQlVPLV9UWHU4Zm5vZVZFZHZTUG9YR1N3cDdDb1Bwa0NtbTdKeDJuMHl2ZTNFZGZ6ajQtSEh2SGtDM1RrMEFKemp3R250aUFfaF9oeVdGSGYwN2VFb3pXRS00VTgzN2F3WWNJTQ?oc=5",
+"source": "Jawa Pos",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T19:13:56+09:00",
+"found": "2027-01-01T00:55:47+09:00"
 },
 {
 "title": "Mídia coreana: zagueiro do Seoul, Yazan Al-Arab, perto do Gamba Osaka",
@@ -1059,6 +1113,15 @@
 "lang": "fr",
 "date": "2026-12-31T10:20:06+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "'연봉 1위' 대전보다 28.9% 덜 썼다…FC서울, 10년 한 푼 '역대급 가성비 우승'",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qSDJyVkhyUkFua3BOWTdRd2pKeUhFX3h4Nl8zejVkdEFOaE9CZjRYOGlVU3NERFNfRlB4LW5iRnlmSE9uODdLX1o0MlBOS1diYko4S05n?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T10:12:00+09:00",
+"found": "2027-01-01T00:55:47+09:00"
 },
 {
 "title": "'연봉 1위' 대전보다 28.9% 덜 썼다…FC서울, 10년 한 푼 '역대급 가성비 우승'",
