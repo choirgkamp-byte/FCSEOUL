@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T10:05:47+09:00",
+"updated": "2026-12-31T11:05:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "K리그 2026시즌 연봉 공개…서울, 66억 적게 쓰고도 10년 만의 정상 탈환",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lOGx3dEdJd1VuOS1iZXFoTFlLTXFoUEllV2drVXZ4WkZmbElha2xlSVZMbTZrMmx6UlFybFNDNHZla1EwM3BrUExWdTdBaUNOaUHSAVNBVV95cUxNTzlvRkMyLUVfSVljZHQtLVA0ZVg2V09pUkhLdUNxajdGbHRxUmR4ckQtNG1wajhaSEZIVE5LbnAweHA5NTZSRmFBUkdzdkVCWHp3NA?oc=5",
+"source": "서울경제",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T10:37:33+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "\"7번째 별로 보답, 소임 다해\"…서울 우승 주역 정승원 '작별 편지'",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sN1dDR0NKdEp2S0taYmh0X0hsQjVaRFpia25rdlN5TlhhN3puT1VmaTBiY19KcjZ2RHNCUW8xM1pXZUVnSHFQQWtfRGJlZzhRWWw4Qk04UHpQZm5ZNGQ0aNIBeEFVX3lxTFAwajNmdjZwc1lNTGV0Q3FJbmtjTUpjQWhNQWdVM0QtMTM1Q0VBRDRmS1k3NV96UXU2Q2R1WUtjYjMtZWVQWnZqcDNweUd5SFdXbHlTMVdwcGtvdy1Ccl9SWTJyZHJCMzRSZzRxVnM5Y1VrdUY1MXhoRA?oc=5",
+"source": "뉴시스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T10:35:54+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "'연봉 1위' 대전보다 28.9% 덜 썼다…FC서울, 10년 한 푼 '역대급 가성비 우승'",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RNmp4VkFxTjF5RkRPQmI1M3pEbjVhMUtQQWZHQnNCTWpleDE5YXd1NjExMi1kY2ZPY3YyWWxKVW1mOFpGa083MUlKRUNWa2poZkE?oc=5",
+"source": "노컷뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T10:09:43+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "Ki Sung-yueng leaves Pohang Steelers without announcing retirement",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuY0NtUHBoV3hVb0QwbWZtQTMzSTZGMjlzNUV5S25OWG4zTk9RcDNKN1ZQclZ5aGc5d0ZFNzgyUXRzbHRXV25YVEJxVkUtQ1dqWjJtRGs3dnBncENQdjk1a2luNkwxeEduYWZXbllaX2xJR0tzM3c0bFFaQ2g2Y1nSAZMBQVVfeXFMUHRBRng4eGxSNWhJcDQwYkItanlKSW1JYjlfRVd6dXl2RnNBTlpCUS1VeHRsYUlNM1l1TFlKbTRWc01Gc25JTlA2dG5vcThhbVRmUzZwUEtxU0dnQXpyWkxLRzRJQUUybmp2V1N2Q2ZLVDhUWmlXZlc2SkJEWlV3Q29MeDNKdWNla1V3SF95OWN5bm9n?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T10:07:00+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "キ・ソンヨン、浦項と別れ…「サッカー人生終わりに」引退明言せず",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mUXJ4bXRwSW1JR3RORkZYQjc1Qjk2YklLZUpDRWxQamVsM0J2d3hGeDN3aXFrRWdZVk9HbG1DLVNwR29ZTmFTNWJwMDdwRVJJOVUtMjNOSVhVd3ZuUmdiSXQySzhVLUd3dUs0NlRYMnA4c0J4UmZnTkp0Zklmajg?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T10:02:00+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "奇诚庸官宣离开浦项铁人：我的足球生涯似乎即将结束",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zSTlaWk9jMEkzdzJZTWRkUFZCR2JvMlB6ekh5V1lPVGw4dDBodlpHVG5OUnctRWFoN2ZWek4zV2hmdlVhNDlGRTRrbHRmR2xyS0ZGdFJvQU5uS2N5Ti1tNg?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T10:00:39+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
 {
 "title": "K리그 사령탑 원한다...충남아산서 다시 능력 입증한 안드레 감독, 한국서 지도자 커리어 이어갈 의지 보여",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwWnpnQUtSMzAtY2ZQbllhYzdCeTg3VlVIbHVZVnJYWlAzdVJqeDM1THE5Nmd5aWJOTDJ0M1NrOUt3YmRMeU5zVXZ4dkZvV2ZhUDM3c2JjQXZzZ3lIbHB1eGloR29mOGZMMlR5VFBXcGpLQXFQUVlLMnFMclZiQQ?oc=5",
@@ -168,6 +222,24 @@
 "lang": "th",
 "date": "2026-12-31T03:14:41+09:00",
 "found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "'연봉 1위' 대전보다 28.9% 덜 썼다…FC서울, 10년 한 푼 '역대급 가성비 우승'",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b864fd634d489bd3b8a6ad12606c&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fother%2f%25EC%2597%25B0%25EB%25B4%2589-1%25EC%259C%2584-%25EB%258C%2580%25EC%25A0%2584%25EB%25B3%25B4%25EB%258B%25A4-289-%25EB%258D%259C-%25EC%258D%25BC%25EB%258B%25A4-fc%25EC%2584%259C%25EC%259A%25B8-10%25EB%2585%2584-%25ED%2595%259C-%25ED%2591%25BC-%25EC%2597%25AD%25EB%258C%2580%25EA%25B8%2589-%25EA%25B0%2580%25EC%2584%25B1%25EB%25B9%2584-%25EC%259A%25B0%25EC%258A%25B9%2far-AA2kDXo1&c=2302861454070663290&mkt=en-us",
+"source": "노컷뉴스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T02:20:00+09:00",
+"found": "2026-12-31T11:05:24+09:00"
+},
+{
+"title": "AFC Champions League - Gruppe F heute | Spielplan & Ergebnisse | Gruppenphase, 6. Spieltag | 2016",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NaGlSNzJaUGpEc01ocTJhTEhoYW42LTBOcGVCT01uUW1ZWlM3ZkdtcHhQZV9kbFl3N3NOU0w5bDFxLS1ialZWbzNTbzhHM0pWOE5fWXFpdEpNWFNUczhzWTg0Skh0Ry1QN3paTndYbFU?oc=5",
+"source": "kicker.ch",
+"type": "news",
+"lang": "de",
+"date": "2026-12-31T01:18:27+09:00",
+"found": "2026-12-31T11:05:24+09:00"
 },
 {
 "title": "카라in상암 (@kara_in_seoul) on X",
