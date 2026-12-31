@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T17:57:07+09:00",
+"updated": "2026-12-31T18:56:59+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "[공식발표] FC서울, 베테랑 공격자원 김현욱 영입…'검붉은 작은 거인이 온다'",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RWlhpNzFCZ3lHdFdGWjBVRGJ2alhoeWxIUFlHQXpDUVJJRk8wV3hUSFFYQkdVdkIyZ0xmTTJCWFNjRDc1OEZfVFVKNldLbGhwdHhNQnZR?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T17:21:00+09:00",
+"found": "2026-12-31T18:56:59+09:00"
+},
 {
 "title": "[오피셜] “선택에 망설임은 없었다” FC서울, ‘160cm 작은 거인’ 김현욱 영입…“영광스럽고 설렌다”",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ac0l4MkZ4a1hFY3RFODRnczNwQnJfUTdra09uNHJzdG84UldjbU9EaklNT25xN29OTXBXMWk3SXUwb3lYbkZOeTNTWFpWOHBpMnNtUWc3R2REWmFwcXFaTTczNEtWZUhnNGRwX1JTTmRpT1BQ?oc=5",
@@ -69,6 +78,24 @@
 "lang": "ja",
 "date": "2026-12-31T17:12:00+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "G大阪が“Kリーグ最強CB”を補強か「移籍が急加速」 2年連続ベスト11…現地報道「方向性固めた」（FOOTBALL ZONE）",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUMTFLLWpWbGdIaTV6N2hyUkxyWUp0bHBlSHRMRk55N0lNUFF5b25oa2podHlKYTllZkxzaTBKclpjNVdLTGl2QU01TE1aYVVuVl9FZk8tRVJZMmd1aWd3aVpxS3BHODhpaTlMZHNGek5nRDhXdVNfNVQyZndCeDQ?oc=5",
+"source": "Yahoo!ニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T17:11:00+09:00",
+"found": "2026-12-31T18:56:59+09:00"
+},
+{
+"title": "G大阪が“Kリーグ最強CB”を補強か「移籍が急加速」 2年連続ベスト11…現地報道「方向性固めた」",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KVVdfUkNwcmwzbU5wTVVraWl3MzUxWmxmUmNPeHZKMTUtLVFFeVdlS2duck1XVnJRbU9OTFN1UV9jYzBMZU5mREtHajZ6UHd6OFZBZDI5Y2pzVFBsZU9V?oc=5",
+"source": "ライブドアニュース",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T17:11:00+09:00",
+"found": "2026-12-31T18:56:59+09:00"
 },
 {
 "title": "G大阪が“Kリーグ最強CB”を補強か「移籍が急加速」　2年連続ベスト11…現地報道「方向性固めた」",
@@ -177,6 +204,15 @@
 "lang": "ko",
 "date": "2026-12-31T14:57:00+09:00",
 "found": "2026-12-31T16:20:06+09:00"
+},
+{
+"title": "韓媒獨家：首爾核心中衞亞贊-阿拉伯接近轉會大阪鋼巴",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tVjFrM3R0a0hKalVnaTVtWW5KRFBVa292b1pEUHlXc2hMXy00cWdKN09rRHlMc0p4VUtiT3hlTk1COWVJaGpjTUdtVzFyR25LdVNvakY5czBWR2M?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T14:39:00+09:00",
+"found": "2026-12-31T18:56:59+09:00"
 },
 {
 "title": "韓国メディア：FCソウルのDFヤザン・アル＝アラブ、ガンバ大阪移籍が接近",
@@ -411,6 +447,15 @@
 "lang": "ko",
 "date": "2026-12-31T13:26:00+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "官方：首爾簽下31歲中場金賢旭，身高160cm左腳將加盟",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tWHJ6UEtXSkN0QWZyWldLaWM4RDFTSnlvSWt6dVlLRHNPN2NvLUNJUkhTeVpqSUd3QWpGQzM4S29oS3FNNWZzN2JSekhReHJEQnNBQkZTbUZ5LWs?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T13:19:00+09:00",
+"found": "2026-12-31T18:56:59+09:00"
 },
 {
 "title": "官方：首尔签下31岁中场金贤旭，身高160cm左脚将加盟",
