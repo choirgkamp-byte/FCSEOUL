@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T23:05:49+09:00",
+"updated": "2026-12-31T23:58:35+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -51,6 +51,15 @@
 "lang": "ko",
 "date": "2026-12-31T21:42:05+09:00",
 "found": "2026-12-31T22:01:28+09:00"
+},
+{
+"title": "‘대전보다 66억 덜 쓰고 우승’ FC서울…연봉킹은 세징야 20억 5천",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjZ1Zwek5yMU8zeWk5Tnl0cWI3NjJNTmtoRDU5azZtcnNPNXdaSGFfTG9NUEdpVTdENnpyWEYwM1QyWURyNktRc2JPazZ3a1NENnFBT2Ezc21ZVEluZUhmN0xvR0RiMzA?oc=5",
+"source": "제민일보",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T21:06:10+09:00",
+"found": "2026-12-31T23:58:35+09:00"
 },
 {
 "title": "Persib Fokus Pulihkan Kondisi Pemain",
