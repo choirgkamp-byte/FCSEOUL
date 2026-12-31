@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T22:01:28+09:00",
+"updated": "2026-12-31T23:05:49+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "首尔FC孙正范获年度最佳年轻球员双冠_足球新闻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13ZTA3NzVBUG1IM090SVlwdWllaWdfZVoyaWtoTTVfN0doOThsMWhqeWFWYWNmY2NTUjlSNXo5NjlYdlhOaWF6c2lQSERvdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T22:51:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
+},
 {
 "title": "[오피셜] 160cm 작은 체구에 담긴 232경기 내공…FC서울 ‘K리그 베테랑’ 김현욱 영입",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kUng2cTZfM0h3dF9LNHRhempfVE1HWjFQdWZ1U3BYNWFYV0VTazk2aThmbXh0Q0RoQmh1LWE0ZGt6Y1hBMC1OT2NGNUMzd0g0elpGM09RZkRQZ3JWUTB4OEJwRQ?oc=5",
@@ -89,6 +98,15 @@
 "found": "2026-12-31T20:51:00+09:00"
 },
 {
+"title": "[오피셜] \"선택에 망설임은 없었다\" FC서울, '160cm 작은 거인' 김현욱 영입…\"영광스럽고 설렌다\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tMVJLMzdvMVRwbFg4cU9DeFlmNUgwM0Z3YXJLQ051UVFOZWdqaFhGSGpTQ1JUUHg1N2hCRGVXTTlianlkMFRubkpqWnlfWjc2VFhLMUxWNFpDMjR5aTJhNmp1dFpiODljT3hFZFpicF9IYlhWN1FMcA?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T17:21:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
+},
+{
 "title": "[공식발표] FC서울, 베테랑 공격자원 김현욱 영입…'검붉은 작은 거인이 온다'",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RWlhpNzFCZ3lHdFdGWjBVRGJ2alhoeWxIUFlHQXpDUVJJRk8wV3hUSFFYQkdVdkIyZ0xmTTJCWFNjRDc1OEZfVFVKNldLbGhwdHhNQnZR?oc=5",
 "source": "네이트",
@@ -132,6 +150,15 @@
 "lang": "ja",
 "date": "2026-12-31T17:12:00+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "G大阪が“Kリーグ最強CB”を補強か「移籍が急加速」 2年連続ベスト11…現地報道「方向性固めた」",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FRmdvLXc1MThoTnllMGRqdXliR0Zod1hIckMxNE9sajhZdEpiWHFUaU00WkNLbHNOR1BrNjFQSFdlMC1YMTVOT0lreU1MVWQ2OXg5cW5LdFY?oc=5",
+"source": "FOOTBALL ZONE",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T17:11:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
 },
 {
 "title": "G大阪が“Kリーグ最強CB”を補強か「移籍が急加速」 2年連続ベスト11…現地報道「方向性固めた」（FOOTBALL ZONE）",
@@ -458,6 +485,15 @@
 "found": "2026-12-31T14:03:09+09:00"
 },
 {
+"title": "‘K리그1 챔피언’ 서울, 대전서 ‘작은 거인’ 김현욱 영입",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1US3RucmRoNkVSVmNFSFlJdzNRRzhPcWJVWDYzOC1mY0twaThTWlByRG1pODdXa2FRTzk5dU4yeUlyQXF5ZGJ3TnNHQUVPWTNXVjNmdQ?oc=5",
+"source": "이투데이",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:45:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
+},
+{
 "title": "서울, 베테랑 공격 자원 김현욱 영입…\"망설임 없이 서울 선택\"",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYaFhFQThUX0x2dE5lbDZLRUhHQWlqZzVxTWk2TnZXZ0ZYUng3RXZOMkczOVdSTENCZHZTaW5KUlE4VnQyek9fSk1yVHdHQU9kT1M5c3JpU1hOd2JQZTdMYVo2VXlIVDFkZWxPVmp0c0pwMG51LW42Yw?oc=5",
 "source": "네이트",
@@ -510,6 +546,24 @@
 "lang": "ko",
 "date": "2026-12-31T13:36:39+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "[오피셜] 160cm 작은 체구에 담긴 232경기 내공…FC서울 K리그 베테랑 김현욱 영입",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36613c6ec8416b924262ba1eb10072&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2f%25EC%259D%25BC%25EB%25B0%2598%2f%25EC%2598%25A4%25ED%2594%25BC%25EC%2585%259C-160cm-%25EC%259E%2591%25EC%259D%2580-%25EC%25B2%25B4%25EA%25B5%25AC%25EC%2597%2590-%25EB%258B%25B4%25EA%25B8%25B4-232%25EA%25B2%25BD%25EA%25B8%25B0-%25EB%2582%25B4%25EA%25B3%25B5-fc%25EC%2584%259C%25EC%259A%25B8-k%25EB%25A6%25AC%25EA%25B7%25B8-%25EB%25B2%25A0%25ED%2585%258C%25EB%259E%2591-%25EA%25B9%2580%25ED%2598%2584%25EC%259A%25B1-%25EC%2598%2581%25EC%259E%2585%2far-AA2kG3XT&c=8355107677464165331&mkt=en-us",
+"source": "MHN스포츠 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:35:32+09:00",
+"found": "2026-12-31T23:05:49+09:00"
+},
+{
+"title": "'K리그1 챔피언' 서울, 베테랑 공격수 김현욱 품었다",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VTFBlUHRSNDlncTZTQjFKd3pHN0pXT29JcHlCbzlzc2o1TXdORDl0aHV6V1lNaGpNcUY1WmNCSnN3alN5T0FpVmRoRHVBSlA3UlJZdmZNTEpFWDZZVVI1ZlZ2VndJaHZMb2pMVUlpN1MyaURKVjBfdw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:31:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
 },
 {
 "title": "'K리그1 챔피언' 서울, 베테랑 공격수 김현욱 품었다",
@@ -827,6 +881,15 @@
 "found": "2026-12-31T11:58:24+09:00"
 },
 {
+"title": "Melbourne Victory, Grimaldi da 9.2 contro il Newcastle Jets tra i quattro candidati di dicembre",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZ1oxMVZsMWpIQW04cllMMjNGNmFZcHkzcEtBU1oyaDhGOF85VVpRQ096QWtfd3ZQdXo0Rl9ETmY4aVN3OVJsUkIxc3lNLVU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2026-12-31T11:47:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
+},
+{
 "title": "기성용, 포항과 1년 반 동행 마무리…현역 연장 여부에 관심",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wNU51Y2NGQzd1UEJMbjdBbjRCdVpTTGJHMG16bXBMYjk3UEx3WkllUk93YzhsSEF2TEt3SHFnXzgyeU5IMnpCYW1EenhoalBNcWRKVko1TTBKQjQ0UXY0Mw?oc=5",
 "source": "TSN KOREA",
@@ -897,6 +960,15 @@
 "lang": "ko",
 "date": "2026-12-31T11:30:00+09:00",
 "found": "2026-12-31T11:58:24+09:00"
+},
+{
+"title": "서울도 전북도 울산도 아니었다…K리그 연봉 1위는 대전, 무려 229억 원",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RazRGUl9UU1Z1Q2FYTjNrLVdUTHRPbVhCcm9HcnpjSkRBdVdjZTFkQmJnSTNHLTZyRDJ3cnNQV05QSnRfU1c1UlZITG1DbWZUMG5iYWpuakpoSW1kWTR5ZTZSTXZMOWRyLTEtVkJYcEI4YkJKeVhrSw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T11:18:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
 },
 {
 "title": "서울도 전북도 울산도 아니었다...K리그 연봉 1위는 대전, 무려 229억 원",
@@ -1203,6 +1275,15 @@
 "lang": "id",
 "date": "2026-12-31T05:06:03+09:00",
 "found": "2026-12-31T05:51:59+09:00"
+},
+{
+"title": "Lee Tae-seok gabung Suwon Samsung, kembali ke K League usai 30 laga dan 3 gol di Austria Wien",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvbGVrZS1ZRWdaYWhMU3hxTll0dy1MS2ljTDJaU3NRUlFLczM1QTFWSExEbmtpWUhQM0JuN1BQd0FjQ1VNd2xJeHlyZkIzOEE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T05:04:00+09:00",
+"found": "2026-12-31T23:05:49+09:00"
 },
 {
 "title": "ค่าพลัง Norbert Barczak FC 27: 63 OVR สถิติและสไตล์การเล่น",
