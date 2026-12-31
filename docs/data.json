@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T20:51:00+09:00",
+"updated": "2026-12-31T22:01:28+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "[오피셜] 160cm 작은 체구에 담긴 232경기 내공…FC서울 ‘K리그 베테랑’ 김현욱 영입",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kUng2cTZfM0h3dF9LNHRhempfVE1HWjFQdWZ1U3BYNWFYV0VTazk2aThmbXh0Q0RoQmh1LWE0ZGt6Y1hBMC1OT2NGNUMzd0g0elpGM09RZkRQZ3JWUTB4OEJwRQ?oc=5",
+"source": "MHN스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T21:42:05+09:00",
+"found": "2026-12-31T22:01:28+09:00"
+},
 {
 "title": "Persib Fokus Pulihkan Kondisi Pemain",
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1VLWXVyX0RYUVlCblpRd0dEM2gwajFxYWFBdWtaSm9wcFRkUmJadXR0NVVzSEJnOHlEVFIzTDhZaDk5T1hUc0Z1RVNWaXdNWUlHZTNLM0dqYnZ3aVlJMzRoOElURGpkVWJnQ3dHZnhsSDFPUzRpWkw1b0c2em1ILWhYNGI0bGJu?oc=5",
@@ -260,6 +269,15 @@
 "found": "2026-12-31T16:20:06+09:00"
 },
 {
+"title": "Corée du Sud : le défenseur du FC Séoul Yazan Al-Arab proche de Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TLXJ5TWltVndfNlVjVkJmUXBzeG53ZDJtbkJZUlhUbG0zR0N2cUZ0S0t6Zk1QU0swNW1nbDE1RlF1cWViQ0FqNXA5Um1zWS1kaVdYeXNkTQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-31T14:39:00+09:00",
+"found": "2026-12-31T22:01:28+09:00"
+},
+{
 "title": "Stampa coreana: il difensore del Seoul Yazan Al-Arab vicino al Gamba Osaka",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwLVNuem00d0xFaVBCTTBlY0doSGtEWG1PTUE2V013Z1ZubVFvekxjVjAyRFB0b0tjSnFMaTdPQWZ6M25MdmN3OWJ3S1NGakhwYUtCeG5Rcw?oc=5",
 "source": "懂球帝",
@@ -438,6 +456,15 @@
 "lang": "en",
 "date": "2026-12-31T13:47:42+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "서울, 베테랑 공격 자원 김현욱 영입…\"망설임 없이 서울 선택\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYaFhFQThUX0x2dE5lbDZLRUhHQWlqZzVxTWk2TnZXZ0ZYUng3RXZOMkczOVdSTENCZHZTaW5KUlE4VnQyek9fSk1yVHdHQU9kT1M5c3JpU1hOd2JQZTdMYVo2VXlIVDFkZWxPVmp0c0pwMG51LW42Yw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T13:43:00+09:00",
+"found": "2026-12-31T22:01:28+09:00"
 },
 {
 "title": "CHÍNH THỨC: Chungbuk Cheongju chiêu mộ lại thủ môn Jung Jin-wook sau một năm xa cách",
@@ -1017,6 +1044,15 @@
 },
 {
 "title": "서울, 대전보다 66억 덜 쓰고 K리그 제패…국내 연봉 1위 이승우",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jWHVxMG1Da1JMWkJKWm1mMGNKX3lOenhBbEloVk9CZzlfbzRBOVhycVRFYVBuTzktWkI5UUZNeTZjTVRHRUJfR1BreVNLYURGS09hSDVR?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T09:31:00+09:00",
+"found": "2026-12-31T22:01:28+09:00"
+},
+{
+"title": "서울, 대전보다 66억 덜 쓰고 K리그 제패…국내 연봉 1위 이승우",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTmJuUjRaMFdlbHJGUGduRzByYUtwdEFYajBOUThuZGJUaFdSajREbkJTaWlXM25mM1FLbzFNS1hMU0pLZkFCV0NXMG1WNWJMQTBXZTgxbFNlYm_SAWBBVV95cUxOY0NRemZMQ0lNaVRwX2JGTERvNGZUNFZHc3B5V1p3dkpOLWJqbFh0SDZLbjJpbWdWa3kxVlJsM3dYWnBaUXh1clBfaEE4QlZxQjY2MmFubUlzdGlQb2UtWGg?oc=5",
 "source": "연합뉴스",
 "type": "news",
@@ -1140,6 +1176,15 @@
 "lang": "en",
 "date": "2026-12-31T06:30:02+09:00",
 "found": "2026-12-31T08:44:35+09:00"
+},
+{
+"title": "Adriano Michael Jackson",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDZKZ0J2X2RpVmtNakk1NHlvV0FVN2ItdUxOY0lfQzZYOExyUW9UTTBFOVRPWWp2Z2VWN20zdjB2T2lLZzNTMjRfNjlaelNMR3V5WW1CSDdyU1hxSXNDTk00eFE1YnlkcGdvNDdsWExFQUJnYndmcXFJT2Rla2hNUXB4SXZIQ2xmeHFkUw?oc=5",
+"source": "www.transfermarkt.us",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T05:57:02+09:00",
+"found": "2026-12-31T22:01:28+09:00"
 },
 {
 "title": "Cruzeiro e Santos fecham acordo com obrigação de compra de Gabigol",
