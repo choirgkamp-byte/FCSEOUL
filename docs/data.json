@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T05:48:31+09:00",
+"updated": "2027-01-01T06:45:19+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -9,8 +9,8 @@
 },
 {
 "name": "Bing 뉴스",
-"ok": false,
-"note": "실패(4)"
+"ok": true,
+"note": ""
 },
 {
 "name": "네이버",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Suwon Samsung and Daegu FC Outspend All but Four K League 1 Clubs",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXpmaVdfRk1odmFSdXo3aWp1NzNPVVVSSDl2M0hqSTBFTzhxTDJlVkpJYjAzWmFEZ0M4RENJMVBXUGtHaFZ0bWhBLUJRZXVMdlhLYlNvcnp4VDZJRV9FTlI1bDV2TkRzNWdpZlFPUGRTcTNSOWEyWTFHdllrSklmSmI4bGp6Zw?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T06:20:07+09:00",
+"found": "2027-01-01T06:45:19+09:00"
+},
+{
+"title": "FC서울, 베테랑 미드필더 김현욱 영입… ‘작은 거인’ 품었다",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XSkVyeFNYa0RSWThJbFdIRWh6YS1nTGxUQk8tbGRBMzAwbUdfUDJoUVVNQ2NwODF2Vm5vZ0dwLXhlc1V4UGtwRzBwRUVNRmx5UjFKbHlPUDB6WnFsYjFjNGpn?oc=5",
+"source": "스포츠월드",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T06:00:00+09:00",
+"found": "2027-01-01T06:45:19+09:00"
+},
+{
+"title": "Persib Peringkat Ketujuh Asia Dengan 16.000 Poin, Ungguli Al Nassr",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjVNMktIWG85eVVpNkN3bGNrQVZJUEF3RHhyUGtPcjdVLUNCZ2piaGRnd3U1dGR3UGpGTTNrdmlTU2lGMmhnZnM5SERfRTA3cmMtajU0S0dtWXJXNUUyWFQ2QzVpbnZsZ1VKTmkyeXBQcEtBZUtBbUNqdk1PeFoxcnJFcnl6X2ppeTZr?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T05:24:06+09:00",
+"found": "2027-01-01T06:45:19+09:00"
+},
 {
 "title": "The Cong vs FC Seoul: Duel Panas di Hang Day, Siapa Pecah Telur Lebih Dulu?",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdm9TdkRYeXhGcVZEazRDbFV5U0M3di1yWVhYeDZaN05rZTJlcEdFM21nOV9PVl9NUjNsVFBpaDJXTWFzNXNxSzFiVkwwX3lSWlVBc1FwdnMyTFZSaXlfZmNSWmRoWGU1ZHdXanh1aklWRlNlV0RBTUp0Z2dXSE1tdDYteTViVXpmR0dja2NLQV9XTE1IZm1vR0kxMDBrRVp3RzRB?oc=5",
@@ -1671,6 +1698,15 @@
 "lang": "ko",
 "date": "2026-12-30T21:05:00+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "Suwon sign Lee Tae-seok, Seoul youth product with 51 Austria Wien appearances",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHcUJLbHVYeldOOTFMNTh6Zm82dHJJNUp4T1VkdEEwYmZNTkVTMnFaZjBpQnBwQ0ZzaTI2VlhzeVc4aGVRMTlTM2ZmRk9FbFE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T20:49:00+09:00",
+"found": "2027-01-01T06:45:19+09:00"
 },
 {
 "title": "Pelanggaran Keamanan di GBLA Bayangi Persib, PSSI Ingatkan Risiko Sanksi",
