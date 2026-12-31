@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2026-12-31T11:58:24+09:00",
+"updated": "2026-12-31T12:59:11+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,78 @@
 }
 ],
 "items": [
+{
+"title": "Ki Sung-yueng Leaves K League's Pohang Steelers After 18 Months",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qczJub3F4V3lFRVI0NEI0NFBYdlBBVklSNk50eFVkc1kyaHZJY3FXVHhNQm1ud3RfN294WWRxVW1lM0xzd0F3N0FWN2lHWlhNSHhkRVAwbTRsWVZGMXg3c052enNITW5Jb1NzbGw2LVhCODVTZkxraXd3?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T12:53:36+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "2026年Kリーグ、「このチーム」が最も多くの資金を投入…年俸1位はイ・スンウ",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BTTFBQVpKRlh3cFFzQTFNc0NPa1J4MlhYc0FHVnZnMWlXd05VcVhJRUY3aFhjM2I5Z29zUk5ISnNtS0JXYmFnT2NqM3VfMVB1?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T12:34:56+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "Fußballprofi Jin-su Kim spendet 100 Millionen Won: „Ich konnte nicht einfach wegsehen“",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iY093Q2Z4bXpYa2VCSTNrcF84QWhIZGxRZHhIQWUyUnpPUERwbEpGYXNDcTFIa2lieUhsQXhNMEttdC0xU3luVjRuOHFaUGtnNHVGN051SVVuWXE0dlJDeg?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "de",
+"date": "2026-12-31T12:26:49+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "El futbolista Kim Jin-su dona 100 millones de wones: \"No podía simplemente ignorarlo\"",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyc2FuQXlfVWZDZXkzYmtZeGVTeks5OFl5U1VheGtnblFaRXl0dmRZRHlleDZoT0Zob1BEMjQtMnRZRU4wUFJ0bXlpTFdwUmdab1MtNzQ5SkZEVGM0a0NwcWtB?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "es",
+"date": "2026-12-31T12:26:45+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "サッカー選手の金珍洙、1億ウォンを寄付…「見過ごすことはできなかった」",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zUDVoTlVPdXNsVGczUkR3ZTdtbzNRdjY5d0w1YWw3UDF2dDljV1U5ZHpUNGFyQUo0T0dob2FLV1ZuZlVNazVoTVdycVZVQTUtQzFXU2xUMUpmWklVZ0FDZ1RtRQ?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T12:26:41+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "Ki Sung-yueng se despide del Pohang: \"Recordaré cada momento que pasamos juntos\"",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IMVl5TXJEQXgwaU1MNEdQM1dvNEE2Z3VuRGhNU2x1cm9RR293N1FldlZjQWJIakIzZGlIcjExdmFmMlVtUkhlZkFQSzB1dVA5eGh5VVNOYlBFOXEwQVY0alNn?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "es",
+"date": "2026-12-31T12:20:15+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "奇诚庸离开浦项：铭记共同度过的每一个瞬间",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CdF9ZbzhKSzJFcHVSQlBIXzhFbTlkWDd0alM5YWlaRWdiWjhKOC1nMzRONGs4dy1QTkpheVh1X2xlbEZ0Q2RTQjV1Z0sxOENiOHBQelp6MjhzTHNGMkhyQXp3?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T12:20:13+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "Jリーグ移籍報道も！清水MF小塚和季の元チームメイトが退団明言",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uNnVXUzFyVUZuMEJwc3FSYzNWYm5sX2FZSmUxTVpFOU9vdTZDQzRQd0JUdk9HMFRleGdOVlJaZF93SGNvVEI3d2Q3OEdDTDJ0ekdRUWNxcjhoTWxOdHVv?oc=5",
+"source": "千葉テレビ放送株式会社",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T12:03:24+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
 {
 "title": "FC서울, 대전보다 66억 덜 쓰고 K리그 우승…국내 연봉 1위 이승우",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zOUhPbGtyWDZYQ0lDMVZxaDE3N1NxTFV6TDR3aGlkS19NZmstR3RKYmNhZFlYby1kdFkzT3d5emxyVnpha1RyTng3TXg2S3YzbjBGOFJIT0VGSndCWjZaYThPSmtGN0E?oc=5",
@@ -78,6 +150,24 @@
 "lang": "ja",
 "date": "2026-12-31T11:36:00+09:00",
 "found": "2026-12-31T11:58:24+09:00"
+},
+{
+"title": "Seoul wins K League title as Gangwon reaches fourth on modest salary budgets",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5za1NTVUVzcWhhdjZCakp5SFVjOC1GT2FqVTFTZU5hM2hZS1BTYW5hOGFVMWNsSUFnaWk4QXRHUzdfQXlrY2NfdjJPSjU1TWE0YjFnNWdjUElSMmgwVEFuZTZkNHVZbmhzYzlmM3g4bjFsaFFISlQyZFBsMDFhZlHSAZMBQVVfeXFMTVM4WEFNT1pOSzVpR0w2N1RITHVla1NCRDZPYnJlT1pvQlkzQ2JCSDRsM29FQXJwM0U4MEZ1NFNaOWJxZENfcUEyZVVYTHZEc21qallLVV9rNE9zbWc2NXp2ZGVYT2U4T1ZTcXpoMnBfRExRTkhJQ3M2VVBVWlREdWNqWWxWZUJBcDZiVTR6d2JIdTZF?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T11:35:00+09:00",
+"found": "2026-12-31T12:59:11+09:00"
+},
+{
+"title": "これぞ「コスパサッカー」…163億ウォンで優勝のソウル、91億ウォンで4位の江原",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VUW40ZFd6VDA4cVE3ZG5zSDBieGNVT1VYcXJvT2hVUjFVcjBHQzhIMjl5anRCcldDMmxPOHZreGYzNkR5TkVocVpWSHpZVTZ3bEpONnIwTHlWNWIxdXhLQU5td2h5OXIzYWNabTB5aWJIMEhSWDJXUUxJZUstVlk?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T11:30:00+09:00",
+"found": "2026-12-31T12:59:11+09:00"
 },
 {
 "title": "'이게 진짜 가성비 축구' 163억으로 우승한 서울, 91억으로 4위 오른 강원...K리그 연봉 공개에 더 빛난 두 구단",
