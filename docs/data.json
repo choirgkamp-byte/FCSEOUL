@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T03:54:22+09:00",
+"updated": "2027-01-01T04:50:33+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,15 @@
 ],
 "items": [
 {
+"title": "The Cong vs FC Seoul: Duel Panas di Hang Day, Siapa Pecah Telur Lebih Dulu?",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdm9TdkRYeXhGcVZEazRDbFV5U0M3di1yWVhYeDZaN05rZTJlcEdFM21nOV9PVl9NUjNsVFBpaDJXTWFzNXNxSzFiVkwwX3lSWlVBc1FwdnMyTFZSaXlfZmNSWmRoWGU1ZHdXanh1aklWRlNlV0RBTUp0Z2dXSE1tdDYteTViVXpmR0dja2NLQV9XTE1IZm1vR0kxMDBrRVp3RzRB?oc=5",
+"source": "Inforiau",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T04:33:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
+},
+{
 "title": "Seung-won Jeong ยิง 9 แอสซิสต์ 10 พา FC Seoul คว้าแชมป์ K League 1 แล้วอำลาทีม",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jaTZDMkgtcF9aNE4zcGFEZ2dLVi1Ea3F5WWFWemdWZ1U2MXJod0hKWi1PZU5GcVQ2SWw3MjQ0SDdZRVBid3lBZGFYZDZDRXc?oc=5",
 "source": "懂球帝",
@@ -51,6 +60,15 @@
 "lang": "zh",
 "date": "2027-01-01T03:33:00+09:00",
 "found": "2027-01-01T03:54:22+09:00"
+},
+{
+"title": "Seung-won Jeong、38試合9ゴール10アシストでFCソウルを10年ぶりKリーグ制覇に導き退団",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxZnE3ekZrZXVXVmFHVGxXTTlQZGIxV2ZBT1VoWktNaEZBYjd5Q1VzQ2NYR3NNZ0E3OHNNako3SmlJbFE2U3VkWUtIdUY2WU0?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T03:18:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
 },
 {
 "title": "郑升元：11月26日已签解约协议，12月31日合同到期",
@@ -87,6 +105,24 @@
 "lang": "ko",
 "date": "2027-01-01T00:55:35+09:00",
 "found": "2027-01-01T01:56:48+09:00"
+},
+{
+"title": "K League 1 Champion FC Seoul Spent 6.6 Billion Won Less on Salaries Than Daejeon",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OdlE3ZmVfWFM3TmdSMzY3SEVpVXpqYXFqYzZicGpKcWN4SmNDSVVMRVlzUDJFU01YNy1aQURWVVpIZm9VRXBQZzZ0Q2YwWHRzVklfVEdzcWpvdUw0?oc=5",
+"source": "국민일보",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T00:38:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
+},
+{
+"title": "정승원 FC서울 작별… 38경기 9골 10도움으로 7번째 별 안기고 떠난다",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vd0cyNTV0dml4Z05ZYzNzLWllaDZJQXdObHZXdHFiMWdaUmRHVy1lemM5WmI1a0Nlc2NRZ3R6OW0wMldBM1pKODF4ZWpiMFpJcUJvTnJmWmFUNFNLN2FxTFE1Y0d5ZnVURmhtNXB3cF_SAXRBVV95cUxQMGFEa2ZuODJ2LVBkOHkzd3g2TGNmWGhsUUdTZ2wxWWVINzQ4SU5tcll2N3p5c1VvdG1yYWMxcG10dGJLX0hYR1dxcmo1ZUQ5UzZ2UWIzbmpJSEVWMU4tT3JFc2w0ZnlUazZNZURCTll2akJuMA?oc=5",
+"source": "뉴스클레임",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T00:17:41+09:00",
+"found": "2027-01-01T04:50:33+09:00"
 },
 {
 "title": "Jung Seung-won Leaves FC Seoul After 10-Year Title, Negotiating With Domestic Clubs and J.League",
@@ -423,6 +459,15 @@
 },
 {
 "title": "[프로축구] \"7번째 별로 보답, 소임 다했다\"…정승원, FC서울과 작별 예고",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85MkpCZzlrVkluZmFfTXR1dW03VXktNlJPcmdBNzVrRnp1S3FRbGNoZUdEU3VGdk9JSWtaaGUxbGVSRG5obHZjQ0Q1bmJGdW9wRV9semxR?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T14:59:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
+},
+{
+"title": "[프로축구] \"7번째 별로 보답, 소임 다했다\"…정승원, FC서울과 작별 예고",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwc2dCTVQwbVJYdlQwQk9NdGhyaXJFVHdXWUpOVzByZjNfRGRtZkFZMkwtMFpvUnJaZXEzWnlnWFlBeUJOVmpxYVZBX0N2T3hVVVBuMEE3TUNYUWtt?oc=5",
 "source": "뉴스핌",
 "type": "news",
@@ -602,6 +647,15 @@
 "found": "2026-12-31T14:03:09+09:00"
 },
 {
+"title": "Chungbuk Cheongju FC rappelle Jin-wook Jeong, 23 matches et 6 clean sheets en K League",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pbmJNbThvWlV4MFJkR280XzJ2NE5IVmUzUlQxOXdRc0xNQnBELWItcmdnVzdERHp4Y25hTnY0NGNfSG1lUVRaYVdGalB5TUU?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2026-12-31T13:49:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
+},
+{
 "title": "Jung Seung-won leaves FC Seoul after helping club win 7th league title",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBia3J5ejRNUTdobl9lSkk0OF9SNkZmNVdNS3VEV0J4a2xKYS1WZ1QxTUxRelJ2VGc4Z3psUVZrVEJfel9nY1NGR2RCSTdwZ1ZUNzBPT0lPcG16ZmN0bjlUOVlwVDRmZmlJVDV4SmgzQWwtVjZ0c2h4RlQ4WThkREnSAZMBQVVfeXFMUHdvWVpsWThUYnJZX1N6QU5yODlvd0JqUzk2ODNwY21LQXJfOWFVLU5Rc1Azbm1HM0V6RzlPQVpaQ09OOS03Ulk4U0xIRTZUYmhrZ3NKZGdEZWUxRG1UYndsR1lyVWc1U1lKNGhFN0JvT3BOcjc2RzAyOTNleFVMOWpTMF9LdTQtQklFVnZVRE0xWVVn?oc=5",
 "source": "Chosunbiz",
@@ -726,6 +780,15 @@
 "lang": "ko",
 "date": "2026-12-31T13:26:00+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "Persib Bandung Tak Pernah Kalah 25 Laga di Kandang Sepanjang 2026! Pada Era Bojan Hodak dan Igor Tolic - karawangbekasi.disway.id",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMkN5QUNqZk81aWtMYTZKaENRZElWU01zb0JCR0VjckUtSnNnVEtJVG5ZdkxFTmd6UVcyUHBWUnJ1V3hDZFROM01fZmlFd1dONXdCcFR2REhCVjNHSlZnYnRpLWhPYmQwYUk2TDRXNHp3Q200WnJ4QkRRNjhIUVlqVXh0dEkwWXFRMUtzcXpsVW9QcnJDRGM2aDVZSGt5UEFFdndYb3lUSnFJWEh0T2ZWNXRGaVQ5M3FaSjhDXzNWak1XaGEwR0pTcTRIOWk3QWNhSFdwRlFCQldOcjQzT1ZTeNIB4AFBVV95cUxQMkN5QUNqZk81aWtMYTZKaENRZElWU01zb0JCR0VjckUtSnNnVEtJVG5ZdkxFTmd6UVcyUHBWUnJ1V3hDZFROM01fZmlFd1dONXdCcFR2REhCVjNHSlZnYnRpLWhPYmQwYUk2TDRXNHp3Q200WnJ4QkRRNjhIUVlqVXh0dEkwWXFRMUtzcXpsVW9QcnJDRGM2aDVZSGt5UEFFdndYb3lUSnFJWEh0T2ZWNXRGaVQ5M3FaSjhDXzNWak1XaGEwR0pTcTRIOWk3QWNhSFdwRlFCQldOcjQzT1ZTeA?oc=5",
+"source": "karawang bekasi disway",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T13:20:00+09:00",
+"found": "2027-01-01T04:50:33+09:00"
 },
 {
 "title": "官方：首爾簽下31歲中場金賢旭，身高160cm左腳將加盟",
