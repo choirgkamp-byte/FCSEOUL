@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T04:51:01+09:00",
+"updated": "2027-01-02T05:48:26+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -402,6 +402,15 @@
 "lang": "tr",
 "date": "2027-01-01T14:39:01+09:00",
 "found": "2027-01-01T15:02:31+09:00"
+},
+{
+"title": "Gangwon FC - FC Seoul Altre partite: Live Calcio Aggiornamenti",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRm12bG5jbjJBS2xjQlRKWG5MczhOVmZEcTdlcG9zNllzX2h4b0xpc1pxczc0QXB6OFRsQk43XzkzWXMwNG1zVjZCS3d0QlZUdkVfX0xDa0c2SVFsTnR3Nm1PVzRtWFdkU2VtaWtCUlRMbGRtdVVyMVpxbFMtWWcxWTZxZW95RXM3cmp5eEhFem9la25vaTVoNGhoZmphbzVrVWc?oc=5",
+"source": "www.eurosport.it",
+"type": "news",
+"lang": "it",
+"date": "2027-01-01T14:38:34+09:00",
+"found": "2027-01-02T05:48:26+09:00"
 },
 {
 "title": "FC서울, K리그1 최소 34실점 수비에 198cm 박호영 영입해 높이 더했다",
@@ -2157,6 +2166,15 @@
 "lang": "ko",
 "date": "2026-12-31T14:57:00+09:00",
 "found": "2026-12-31T16:20:06+09:00"
+},
+{
+"title": "Südkoreanische Medien: Seouls Verteidiger Yazan Al-Arab vor Wechsel zu Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JeTJNaFVoc0IzcUN0SjFxY01rVmhfOGpBcWZRcTJSLVlOdzE4NzVraE1OdVNPUDd0VWlQWEpNYUVHM1FNNXRhNFpLZlc1dFFEaW5Hd214bw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "de",
+"date": "2026-12-31T14:39:00+09:00",
+"found": "2027-01-02T05:48:26+09:00"
 },
 {
 "title": "Media Korea: Bek FC Seoul Yazan Al-Arab Dekat ke Gamba Osaka",
