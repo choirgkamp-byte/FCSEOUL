@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T15:02:31+09:00",
+"updated": "2027-01-01T16:21:17+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -35,6 +35,60 @@
 ],
 "items": [
 {
+"title": "Acordo de rescisão revelado! Jung Seung-won responde à controvérsia sobre a saída do Seoul",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2UzOGd5eWphNDJ6SXJiSC14YVZVQmFjZk15U1ZUaXZHRGFRbENfU1B4QlpJLTJPWWpGd1hoY2hiS3BzcFF5OExOQmhjM2JaZ1NNLWM0WTc3UEMyT1hWM20zWTQ3U2w0UmVFR2h1dVNkdHNxM0hkbXFvcmdVZjFPQWNmSjlLRmVwamVrdk1jVkJCVWM?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "pt",
+"date": "2027-01-01T16:12:59+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "Oficial do Jeonnam Dragons: Contratados três estrangeiros brasileiros, Denisson entre eles, e emprestado um jovem do Seoul",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnNtT2d1ZEFvQXEzaHVscS1DT0hSSGZQcXhmTkFtUVlnVXYzNnIxSlRGRUNxYzgzZTB5enBwM1dsM2x3VWh2aW5qMklrQjhfa3Q3MEN4SWR6SlFobG00SnpHRE9WRzNtZURwaXNaTVRwNVlIZXowbFdpSjlOS2JDZ2V5dnZmdVNELWgtR0E1N1Q2VG5fclZYQmt3?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "pt",
+"date": "2027-01-01T16:12:59+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "프로축구 FC 서울, 198cm 중앙 수비수 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YTXZwZERqUnA2MTBsYnRzSndfNE9KUnk5UEJQMVNnNEdneTVHaDFiQkFxSXJtZ0NNN3R0VEhCQ1N6a2t1dE92NHdoQzhjcWRHbDI0V2RFcE5UcnhIckowT3NhVUJoUWU4S0ducl9zeXJhZXdXOFE?oc=5",
+"source": "서울신문",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T15:29:25+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "Gangwon FC: Tandatangani Matko dan Jang Han-gyeol Park dalam Satu Hari",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0NQNGNVRTEyQkZIbGY1NXVLa3VpeUh3bVdjeGRDVTJjY2ZrMHI0TTl3a0tmVUIxX0dJSFliWGRUa1ZxcWVNZUpVS1lDYUhISDh4dWxUTXluUmg1SjBocnNGVC15R1dEMVNlZ0txWm81NHptODJQbWRPOFhBaVdXZHcwd0VaT1BDTjNfNWw4cnJHdEE?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T15:22:02+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "K League 1 - Clasificación",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2RDZWcxbDBsWkFJTnFSSERfN3luWUU3cmtWSlZNeHlZcEw0dThtb0UwQXVZd2sweDNseDNpRWgwUnZSUW5BQlNuWjZJZVU4LWJxUENqUmRBTThvbktOeGZyM1dRWjBkMWZkbUlGMW1XSlk2NWxWRlEzU1ctZURtLXZMV3M?oc=5",
+"source": "Transfermarkt",
+"type": "news",
+"lang": "es",
+"date": "2027-01-01T15:20:05+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "Jeonnam Dragons Umumkan Perekrutan Tiga Pemain Asing Asal Brasil, Termasuk Denisson Silva, Pinjam Pemain Muda FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzZTNW1PWXU0M0ZhcmFDdVVHYjBLWFZDSEhZLTdlbGhCd0JXUDlFaVZlbU55SU91N2ZVajR0VGVzZzdtazhUVGpCQVVlRzh2SndfLVE0U0x5Q3VDU2dDTE9mcjVWbnltWXZvOS1EQTMtUGtCbHRMYmFheTJUeHd3Zy02ZjhmU1BmMDJuM0pHQjFvUGVVU3NaYXpVZC1FUQ?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T14:55:41+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
 "title": "RESMİ: Gangwon FC bir günde iki transfer yaptı, Matko ve Jang Han-gyeol Park kadroda",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92c0JzY1pscHhhckdiRkZseDAya3NyNlVFRE1WVzRkZ09kZGZjWjRQZDZ2UDRtR01YM1BFbV9yekVjdzd3cEhGVHM3Qm1nandNSUlRTHpObw?oc=5",
 "source": "懂球帝",
@@ -60,6 +114,15 @@
 "lang": "ko",
 "date": "2027-01-01T14:30:00+09:00",
 "found": "2027-01-01T15:02:31+09:00"
+},
+{
+"title": "Công khai thỏa thuận chấm dứt hợp đồng! Jung Seung-won đáp trả tranh cãi chia tay FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3BpeDM3endIX3VOX3dxa2NJUC1MTTBfbUt4X3N5MkNoRXFheUlGT25pa25aSzNjXzdLeUxWVW9FckdYSHV2ZHl0N211S0MyRG1jcEg4U1NKLTRRMHd1enVCLVFFOC1LeHE0Vkh4TzJwMk5zeVUwUXQ2NnVkeVFNc013ZkN4cXc?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "vi",
+"date": "2027-01-01T14:28:28+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "AFCチャンピオンズリーグ2: 江原FC、マトコとパク・ハンギョルを同日に獲得と正式発表",
@@ -123,6 +186,15 @@
 "lang": "en",
 "date": "2027-01-01T14:14:35+09:00",
 "found": "2027-01-01T15:02:31+09:00"
+},
+{
+"title": "Gangwon FC signs Matko and Park Jang-han-gyeol to strengthen defense and midfield",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NSlItaWZGMlBCZEl6VW9SajhJQTBNRVc3am1EZVBfc2JacnVrc0dYVlc2bm9oY2UtQTBXMi02clVTeXE0cS05UHZHWEs3VHh0amxFWVdDT2thU0hjaUVheWVhMkNjX2tCWk1YYzZwMnJJd19TMlBHMzJOeGx5QU3SAZMBQVVfeXFMTkxjYkxrc25YM3NXdXY3TVZNQ0FGV1pSRVlXRkVUMTk1OGN5Qk5fWlFsUUpaa3lCdERYUW9jMHNuQjliNVlneEpUbW8xTFJaa0NGVHFEOFNLbnhkclM5QTdOaEFxSE53Nld1QjRqYWY4aDN0MXRxUC1MdWExX25fNFFPM25OcTV0TjRIVWZYRFU4dUow?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T14:14:00+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "江原FC、1日で2人獲得…マトコとパク・チャンハンギョルで中盤・守備補強",
@@ -258,6 +330,15 @@
 "lang": "vi",
 "date": "2027-01-01T13:32:00+09:00",
 "found": "2027-01-01T14:06:59+09:00"
+},
+{
+"title": "江原FC公式：マテコ、パク・チャンハンギョルと1日で2選手獲得",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCWWhvaVFVcnhKa0RaTkl0VktsSlNXallzc2twdGNROWc3MmRpbklIbG45RGFXeExzcWZMcTFQMVVheUNTUGIxNDVDMTM1bWJxWnFKOUY1emdkQTdlRUVoa1Nya09zVktV?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T13:31:59+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "OFFICIAL: Gangwon sign 23-year-old Seoul midfielder Park Jang Han-gyeol",
@@ -458,6 +539,15 @@
 "found": "2027-01-01T14:06:59+09:00"
 },
 {
+"title": "全南ドラゴンズ、デニソンらブラジル人外国人選手3名を獲得、FCソウルから若手選手を期限付き移籍で獲得",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZkpEMjZVQkRxNUJnSEVMdVFqZUwyMmEtVDBRLTM1VFhYdl9zck1pOXlFX3FKTHVFSl9nWFlYTlVWUmhLcEdPSldQSU1JejIxVmFOR3BocUlfbk5CM3owN2FVMzFEUQ?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T12:55:41+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
 "title": "FC서울 박호영 영입…“어릴 때부터 꿈꿨다”",
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nSlZQN2JZallTN3VYVlBsaVJEeWR5SThvU3hkX3hnWm1BMENJd0FrV2NGWW9oTFJGdFBITFBRbjVpN3JadXpocVpuRQ?oc=5",
 "source": "재경일보",
@@ -483,6 +573,24 @@
 "lang": "ko",
 "date": "2027-01-01T12:30:00+09:00",
 "found": "2027-01-01T13:00:24+09:00"
+},
+{
+"title": "公開された契約解除合意書！チョン・スンウォンがFCソウルとの別れを巡る議論に反論",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83SnQxeFp1VFBHUG9odUJMVW1QOXd6Qy1TTjVQT1E5dUY2WEJSNlZHdnRma3VFUFktSjVyLUxJRGtMeXZ0QkFrYjBTRGFRbl9qY3pLbkhqNlUweGJPMC1ybU5PSQ?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T12:28:28+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "급하면 최전방까지…FC서울, 198㎝ 장신 수비수 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fNDh1R0RVV3JQLUNxMXpOMmZ2ckhRaENEQVB5bWwyUHVseVdxM0lsb054VXVHTEhrWUJpRFVjbVpIdi1hM3RoM1BtV0pWVlB3M3dJSGN5N3h0aFBJTGk0N2NQMGl1bzRWekJIam9yMmxGdDduRHN0Vg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T12:25:00+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "급하면 최전방까지...FC서울, 198㎝ 장신 수비수 박호영 영입",
@@ -881,6 +989,15 @@
 "found": "2027-01-01T13:00:24+09:00"
 },
 {
+"title": "Yeoncheon FC contro Seoul Nowon United FC risultati in diretta, testa a testa e formazioni",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjBEMVZza3pEVTQ0eDFicG1MTWlzVVZZUEVWbTByeTJxR3dWVnhWckQxUlBOQ1l4alZQX0FkTlVHZ19JTUJNU3l0Y3RDX3B0cEx5bV8tR3d1aFVESWtPWGVpdXBYYlBWTnRPSzQzLWNzbmxQQUZCa3cyZUFjN0h0bmh4YkM4Mmc0UGVRTURjajd1Zw?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "it",
+"date": "2027-01-01T09:34:25+09:00",
+"found": "2027-01-01T16:21:17+09:00"
+},
+{
 "title": "韩国国脚郑承原自宣与FC首尔解约：我认为我的使命已完成",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlTWJ6cmtqa29mZjlKLVJmVjRQQ29uaUtZNkpETmNDZmdoU1llV0dyUmFMcEh6SDVUaXVlRzlSSTVvMmpIaUZlcHZSMDJYVlNqdG10SjdwZFFhYnJIMmdpLQ?oc=5",
 "source": "企鹅体育",
@@ -888,6 +1005,15 @@
 "lang": "zh",
 "date": "2027-01-01T09:30:55+09:00",
 "found": "2027-01-01T10:15:44+09:00"
+},
+{
+"title": "FC서울 떠나는 정승원, 결별 발표 논란에 입 열었다... \"이미 11월에 합의했다\"",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3753edf8e0466e82561b0fc3d7c818&url=https%3a%2f%2fwww.insight.co.kr%2fnews%2f588231&c=17994104353963633275&mkt=en-us",
+"source": "인사이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T08:21:00+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "FC서울, 대전보다 66억 덜 쓰고 K리그 우승",
@@ -915,6 +1041,15 @@
 "lang": "ko",
 "date": "2027-01-01T06:36:00+09:00",
 "found": "2027-01-01T07:46:06+09:00"
+},
+{
+"title": "FC서울, K리그1 최소 34실점 수비에 198cm 박호영 영입해 높이 더했다",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3753edf8e0466e82561b0fc3d7c818&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2ffc%25EC%2584%259C%25EC%259A%25B8-k%25EB%25A6%25AC%25EA%25B7%25B81-%25EC%25B5%259C%25EC%2586%258C-34%25EC%258B%25A4%25EC%25A0%2590-%25EC%2588%2598%25EB%25B9%2584%25EC%2597%2590-198cm-%25EB%25B0%2595%25ED%2598%25B8%25EC%2598%2581-%25EC%2598%2581%25EC%259E%2585%25ED%2595%25B4-%25EB%2586%2592%25EC%259D%25B4-%25EB%258D%2594%25ED%2596%2588%25EB%258B%25A4%2far-AA2kIEbI&c=6902600279433165099&mkt=en-us",
+"source": "위키트리 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T06:35:47+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "Suwon Samsung and Daegu FC Outspend All but Four K League 1 Clubs",
@@ -1194,6 +1329,15 @@
 "lang": "ko",
 "date": "2026-12-31T21:36:00+09:00",
 "found": "2027-01-01T05:48:31+09:00"
+},
+{
+"title": "Persib Jadi Klub Nomor 1 ASEAN Versi AFC, Lewati JDT dan Sejumlah Raksasa Asia",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMC1NQkM3Tm15ZnFPdVU0SWx1UWZndDFEMF91YXI3ak15SUJUNlF3VDc3czg4eUZIdWx4OVA4N0xVS2I4UWM5czU3MndzRU5XR01OdnE5S2cydVhYVkZDSUhKNDhtZEpRTnMyZnFPNHRMOEpWRFRrc2ZuSmJDTXBMeS1faTNDc1ItNTk1ZllVRDNJQmFfV2lvbGJvcDViMlZSWk1BWGUtS3M1ME5CZVdCMjEyRzg2YlXSAbwBQVVfeXFMT1E1TzgwZlpaTVZvNi1Xc0xDXzB6a1FuUW9mcW5XM3VVM25DbmZlZ1I3azN6SUFBd2FDM1V4cUJtMl95TEdiU2FnQ3Q1OXpiSGF2Rkg0aF9NTzQtRVhhNDRRTDBxQ3FiUUZ0TFpxaEY0em5FdUY4OHdDeXl5c2lSXzk3LWdRZVYyeFk2bXFMYXFxLS1MYUFTWW9Ba0hIeTdOdFhOTDU1QVlyWVlmbl9seU0xN1VsRk5pUlU1WDU?oc=5",
+"source": "Republik Bobotoh",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T21:15:35+09:00",
+"found": "2027-01-01T16:21:17+09:00"
 },
 {
 "title": "‘대전보다 66억 덜 쓰고 우승’ FC서울…연봉킹은 세징야 20억 5천",
