@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T18:55:55+09:00",
+"updated": "2027-01-01T19:54:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Eks Celtic Bomber FC Seoul Membelot Persija Jakarta? 2 Indikasi jadi Jawabannya, Pernah Tolak Persib",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkVBVkNaTXFFODdvUUowNEJQVDhlNFRVX0Y2eWlZU1NkaFZHLXU3SGdrVTNKOHBGSGFqNzAyVFRfcF9wWlRpWW1maEVCNDVFdVRvMmU2MmJqUnc1ZldUTUhScmFtdlEySlBIUGFWeFRQcDlUR1lMVEZjUVQ3LUFwcXN0dXphdW5nVlMwMFNTalIyeWFNdnk5NHN4Y1ZBRUxzOXNrSTZFWC1yam45YWNxN1BLY2JPYl9YWEkyYWMxUzRDcXFJTWprMzVYbU1KTEZLWENLelBfRDY2dw?oc=5",
+"source": "TribunWow.com",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T19:24:56+09:00",
+"found": "2027-01-01T19:54:48+09:00"
+},
+{
+"title": "Ki Sung-yueng, Who Turned Down 13 Billion Won, Is a Free Agent Again; Retire or Keep Playing?",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZ2xXZURmS1J3LUpHTkllSGJSZXZEM2RfNXZLNFNZSVAxNzFVN29CZzdDTlhWQXppM05wMW92Y3BqM3RLM1VpUERyWjNTTEJ3a3A0Yg?oc=5",
+"source": "매일경제",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T19:11:38+09:00",
+"found": "2027-01-01T19:54:48+09:00"
+},
 {
 "title": "FC Seoul Signs 1.98m Central Defender Park Ho-young",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTkzM3ZGd25PQ081WE5IeVFZUGpTQ3ozNmpRZTRzek04RjlUQ19ENmZGOEtoa0FSUzFiWnJTa3EyaXRBR1lpTnBoVzNRc1VnU3I4R2dxVVdxUnJ6NGEzeHVyM0xSa3kxcnpuSDJPbUlGaEtEWFp1c0oxRGptUXR6OUhQVUs1QQ?oc=5",
@@ -78,6 +96,15 @@
 "lang": "ko",
 "date": "2027-01-01T17:30:00+09:00",
 "found": "2027-01-01T17:57:30+09:00"
+},
+{
+"title": "[프로축구] 'FC서울 우승 주역' 정승원, 계약해지 합의서까지 꺼냈다",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTeHFJSzRseVFtZXFfUHBLMTA1bU1CVnNDUDYwQVdBRVRvel9xMi1oX3JoLTNEUDJKb1dYOHNjamtLSllKaHpSWFdtSFVHb0N0R1VqYXR3?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T17:10:00+09:00",
+"found": "2027-01-01T19:54:48+09:00"
 },
 {
 "title": "[프로축구] 'FC서울 우승 주역' 정승원, 계약해지 합의서까지 꺼냈다",
@@ -612,6 +639,15 @@
 },
 {
 "title": "정승원 직접 입 열었다, FC서울과 계약해지 합의서 공개... \"선수로서 의무와 책임 성실히 이행\" 허위사실 유포엔 법적 대응",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pU3JhZjFZbkZub3I1THpILThEMzRUZUFMQk5TYURaQ1hUbm42S2hudDJCbW9sZ3J6RERGbDFTcjRtdlI5UzAtWVJHQ1h4MXV1UWVJVUtDQlo4RzVrLUJiWUN0MjFhaDhFc3UwSkszTUlrT0RPNkE?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T13:10:25+09:00",
+"found": "2027-01-01T19:54:48+09:00"
+},
+{
+"title": "정승원 직접 입 열었다, FC서울과 계약해지 합의서 공개... \"선수로서 의무와 책임 성실히 이행\" 허위사실 유포엔 법적 대응",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zLU1mbTVDUnktYjNsWXJxTzR3bGdkVXVVLUlMR2tOc0dZYzJNZ0FtOGY2XzVXbWZyVEpTZHlENUVWUkpFQXJpSmpUTjN1LTZkSWVXckp3TEY4TENJVGxsZk55aTdUbDVPNUHSAW9BVV95cUxNa0dfc1VMeVZuSHRnRV8tc0ZIT2JmbWJjcXI1dVZJLVV4dkRqZ1FHWHJnZnBJakR1Z2JSR2VLY0NENU9TS201dnVETXd6NUxTUmwzWG8zbnBDUUtoSHJONlN0VUx6dWota1lMUUROZTA?oc=5",
 "source": "머니투데이",
 "type": "news",
@@ -645,6 +681,15 @@
 "lang": "en",
 "date": "2027-01-01T12:36:23+09:00",
 "found": "2027-01-01T13:00:24+09:00"
+},
+{
+"title": "FC서울, 198cm 중앙 수비수 박호영 영입…2027시즌 수비 보강",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yUUFLQ1daWVpBRE55M3Uzem1ic3B5eVBYb2dFaXdBeGxzNEMzODc5bW9UNVdrNWl5YlRBczI1czFJVHNsWkpaQ1c2cDNOQ1NZT1VUNUJCMWcwNDhucG5FYkFERGZnaXVJTzJzVmNxOFhLQTjSAXZBVV95cUxNUnA1bW9FdUhiTmVYSHZRZ1ByQ0Z2cHJqRnQxc0tNZzFWQTNfbHJsTHFhZnhhUkRONVhmY0JTRy1zR1hJaUhYTmRYT05Mak5WWjZvSzFaN041dEhrM3VVUEwxc0JwdEh3czBWZW5xZFJNODY0Vjl3?oc=5",
+"source": "발리볼코리아닷컴",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T12:34:38+09:00",
+"found": "2027-01-01T19:54:48+09:00"
 },
 {
 "title": "[오피셜] “어렸을 때부터 FC 서울에서 뛰는 내 모습을 상상했다”… 198cm 장신 수비수 박호영, FC 서울 이적",
