@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T17:57:30+09:00",
+"updated": "2027-01-01T18:55:55+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul Signs 1.98m Central Defender Park Ho-young",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTkzM3ZGd25PQ081WE5IeVFZUGpTQ3ozNmpRZTRzek04RjlUQ19ENmZGOEtoa0FSUzFiWnJTa3EyaXRBR1lpTnBoVzNRc1VnU3I4R2dxVVdxUnJ6NGEzeHVyM0xSa3kxcnpuSDJPbUlGaEtEWFp1c0oxRGptUXR6OUhQVUs1QQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T18:46:01+09:00",
+"found": "2027-01-01T18:55:55+09:00"
+},
+{
+"title": "Jeonnam Dragons annuncia tre acquisti brasiliani e un prestito dal Seoul",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGhIbm9fYmROZi1zNUlEdEd6VDRDaVA3NUM4am1aX0ItY3ZPRHBRZDdud1Y4a0g4OVFTU09ZeVdRRHE0TkFLYmJKZkVMbWJveW1Zd2dFN3BneEczTFZYX2dXaGNhR3VFWko2THhvTzBXVXRLQ3J0ZlJqMVJNeU5uemlKd09DeUpKWThvOFNnMWhFdWhOakkxVUt1Zk5pSWNh?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "it",
+"date": "2027-01-01T18:14:24+09:00",
+"found": "2027-01-01T18:55:55+09:00"
+},
+{
+"title": "'198cm 장신 제공권' K리그1 디펜딩 챔피언 FC서울, 강원 중앙 수비수 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsSGpCdWhnWDlEQzNIS1pfRjJRNzVVZ083Z19FSTBKUDJBMXZYMXFYMlJ2OVVqTXpQVzFsZElhVXRpVlhaMDVMUGZISWdHR2plZVBTQkx5amVNVFRDN0hpZFo3cFNTa1RzcTN4c0Zsa29zLXVLOU53dmNHMA?oc=5",
+"source": "마니아타임즈",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T18:06:37+09:00",
+"found": "2027-01-01T18:55:55+09:00"
+},
 {
 "title": "강원FC, FC서울 출신 미드필더 박장한결 영입…새 시즌 중원 보강",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGeHBhOWw3SmVMTFBGVV9VNXBlUEk4RFhOVGM4a2xTM19vMVZ1SmxoLU4xMlU1QThhYTN5SkROUnlUWVJIUk1Eb18xMFgtYk5zYXNWcHgtRDc1dWFadVZ3MkhhWTl0R29ITkZtYkR3?oc=5",
@@ -78,6 +105,15 @@
 "lang": "pt",
 "date": "2027-01-01T16:12:59+09:00",
 "found": "2027-01-01T16:21:17+09:00"
+},
+{
+"title": "Setelah 10 Tahun Tanpa Gelar, Jeonbuk Rekrut Paulo Bento, Ulsan HD Gaet Tony Popovic",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnpjc3JHMjE4bXg4a1ZEQjhMSDMzUnBqMWx6a3YtNDFCNUhmRGg2eEQxRGhsQlFhbTdUcVFwZ0lrbHhPTmpfbkpWdzZiTWt2UXgzdDd5N3BfTzNTMEYwMXNBRmhwWWRocThJVFdUcHZ1OHgxYnAwVlpLRnNHWnBqdnBreVV5M3lTR2pYazI0NUU?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T16:11:47+09:00",
+"found": "2027-01-01T18:55:55+09:00"
 },
 {
 "title": "프로축구 FC 서울, 198cm 중앙 수비수 박호영 영입",
@@ -1025,6 +1061,15 @@
 "found": "2027-01-01T11:17:33+09:00"
 },
 {
+"title": "Yeoncheon FC vs Seoul Nowon United FC live score, H2H and lineups",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3hJQVYxUFFrVEoyZzUtak5tUTRZdVpqWlBPdnoxZ3pmRUZIRXgtX05xci0wUk1Wb1MwWENnZEZnT1hCTzlwakE2QV9JRGJrZFpqYW5NOWMwbkY5a3RCYk9kcnU5a0xEY2xvWFViUDMwQmlYTjFhYXBEMHRHYnRFZlFTaWlrckhQX29Zdldn?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T09:41:44+09:00",
+"found": "2027-01-01T18:55:55+09:00"
+},
+{
 "title": "Seoul Nowon United FC contro Incheon Namdong FC risultati in diretta, testa a testa e formazioni",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDlqY2Rla2FYUUtJSkw4RHBqOG93WEh4ampPY2E0cjAzbkFmMXo2VkJZbncyWjVzR3BjRHFGSFpHQmRHNTF0YTJ4dTZHWmhjNVhvcjFlbFVmNTJMNFBQWm5sVzRWQV9STEtRbEZ6LTFscElETHBkbFFybk1leVRMWDZTMTVZb3pjS2pLUS04U0wxRU5USGJSOE13?oc=5",
 "source": "Sofascore",
@@ -1619,6 +1664,15 @@
 "found": "2026-12-31T17:57:07+09:00"
 },
 {
+"title": "G大阪击败川崎、FC东京、町田，签下约旦世界杯国脚亚赞",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jSjgxakFpTjVWeFpHTWFFTkIwOG1GWGMtQXhBaDZrRHBQMlZRNThZdWJoRzRzSmpaVFRYMkFOaTY2ajc4dUNfN0JGSzVBUQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T16:49:00+09:00",
+"found": "2027-01-01T18:55:55+09:00"
+},
+{
 "title": "Ki Sung-yueng leaves Pohang as he weighs future in football",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rTDdpV3dQNzdiNmZiZlhCeU9xTGVwOTVOeWdUZGhFamNmNGl5MVJOVWJORlpCalBSajMxcFRKc0c5WDgxMTA5MDMzUElRTndMVmF5NHJOV20tWWdNejJQMWZxRGotbmcyaGNNZnNhNVpaMk9SSXJETkt1WmJzQTjSAZMBQVVfeXFMUGNJalA1OEFxNjVWMHJKYVl0NUh2djdBdms0UkM4WUNBSk1wNXJYMHJ0cFdWZVRoU0JSWmxoMDczTGJNQndTalR3NnF5TTFjaW16amNPQ1VjVmdsUkV1WGNYd0cxeDY5cWZmNDZUbFhzUXVYMUY3aFhTVW4wOTRyX0YtVTVlUmI2TGJiMjB2WmMzM3A0?oc=5",
 "source": "Chosunbiz",
@@ -1662,6 +1716,15 @@
 "lang": "ko",
 "date": "2026-12-31T16:27:00+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "「異例の行動」クラブより先に「セルフ退団」を決めたチョン・スンウォン、「FCソウル＋一部選手」をアンフォロー？ 「本当にファンのためになるやり方じゃない」",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zRnBPTkxGX1JqWVVsWnVBQUdpMzVCeVg0ZTlxNmNCSFpkTC16dURuZnNNQkZzY1I4X2ZnbTBCTkQtUTk0eUZfay1KR3VRSF9YTmhROEFrMXFHSVBYdGlCME5Qbm5fTFFrQjItSWpn?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T16:26:52+09:00",
+"found": "2027-01-01T18:55:55+09:00"
 },
 {
 "title": "Seoul Win Title While Spending 6.6 Billion Won Less Than Daejeon; Lee Seung-woo Tops Korean Salary List",
