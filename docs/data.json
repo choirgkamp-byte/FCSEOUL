@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T16:21:17+09:00",
+"updated": "2027-01-01T17:57:30+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "강원FC, FC서울 출신 미드필더 박장한결 영입…새 시즌 중원 보강",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGeHBhOWw3SmVMTFBGVV9VNXBlUEk4RFhOVGM4a2xTM19vMVZ1SmxoLU4xMlU1QThhYTN5SkROUnlUWVJIUk1Eb18xMFgtYk5zYXNWcHgtRDc1dWFadVZ3MkhhWTl0R29ITkZtYkR3?oc=5",
+"source": "www.gukjenews.com",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T17:44:10+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
+{
+"title": "[오피셜]'1m98 압도적 피지컬' FC서울, 장신 수비수 박호영 영입 \"챔피언팀 일원 돼 영광…수호신과 승리 기쁨 나누고 싶다\"",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qUzZQOGljMWQwcEhPVXctS0NESWliaUxYdk5qcHFjdEJkdlhkUXpNZ3BWdm1mZjZkS0VpSGQtVzJYemk4c01SbzdvV3ZFMm9LeXg1OFdPcWplZV9nREJaUGRuVVRzNXNXMm5KUkxrM0RnOEVhOWpQRXVxMkxQUQ?oc=5",
+"source": "스포츠조선",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T17:30:00+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
+{
+"title": "[프로축구] 'FC서울 우승 주역' 정승원, 계약해지 합의서까지 꺼냈다",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wLTU1cEd4UXdtN3VDTGlJdk9SaFFPeUZyUU9xdFU5c2FORWVXckVwUUVod3ZFTG5ueTVKLUZyYlYyWmtRNFN0MEhtUGkyV040VE5EbXFLYlBlZmxS?oc=5",
+"source": "뉴스핌",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T17:09:00+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
 {
 "title": "Acordo de rescisão revelado! Jung Seung-won responde à controvérsia sobre a saída do Seoul",
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2UzOGd5eWphNDJ6SXJiSC14YVZVQmFjZk15U1ZUaXZHRGFRbENfU1B4QlpJLTJPWWpGd1hoY2hiS3BzcFF5OExOQmhjM2JaZ1NNLWM0WTc3UEMyT1hWM20zWTQ3U2w0UmVFR2h1dVNkdHNxM0hkbXFvcmdVZjFPQWNmSjlLRmVwamVrdk1jVkJCVWM?oc=5",
@@ -80,6 +107,15 @@
 "found": "2027-01-01T16:21:17+09:00"
 },
 {
+"title": "K League 1's Gwangju FC Parts With 13 Players After Survival",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OazVOckdSVnNZMEVGNWJXWEE1eVF0aDdJZWJqVUFsSmpZODh5MVEwTGxBdER2SnNEXzZ4NEpiNEVDYUNuUnlUUnJnam8zcngtZXBDaDZ0UXpBMXFKZVh3THZ3YWlzYjRZWXdvX2xVUWlEd3RGVXVLMm5n?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2027-01-01T15:17:36+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
+{
 "title": "Jeonnam Dragons Umumkan Perekrutan Tiga Pemain Asing Asal Brasil, Termasuk Denisson Silva, Pinjam Pemain Muda FC Seoul",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzZTNW1PWXU0M0ZhcmFDdVVHYjBLWFZDSEhZLTdlbGhCd0JXUDlFaVZlbU55SU91N2ZVajR0VGVzZzdtazhUVGpCQVVlRzh2SndfLVE0U0x5Q3VDU2dDTE9mcjVWbnltWXZvOS1EQTMtUGtCbHRMYmFheTJUeHd3Zy02ZjhmU1BmMDJuM0pHQjFvUGVVU3NaYXpVZC1FUQ?oc=5",
 "source": "AllFootball",
@@ -114,6 +150,15 @@
 "lang": "ko",
 "date": "2027-01-01T14:30:00+09:00",
 "found": "2027-01-01T15:02:31+09:00"
+},
+{
+"title": "FC Seoul dan Jeong Seung-won Putus Kontrak, Sang Pemain Buka Perjanjian Resmi",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUxEWHFkT0s3NGN2dUZ4VEV1OXFCUU5ia3kzVFN2cmNpVVYzYmlyRndCY3FEcnJCVHRYbC1fTEJaMW5Nb1lNaWJtZ09QY1FPWVE2N2RHb202YmdLalRfSGlMdmJ2RU94TnhhRFR2dzlMVWY1UGZIM3BMZ0EyZllQNU9JU3dsZw?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2027-01-01T14:28:28+09:00",
+"found": "2027-01-01T17:57:30+09:00"
 },
 {
 "title": "Công khai thỏa thuận chấm dứt hợp đồng! Jung Seung-won đáp trả tranh cãi chia tay FC Seoul",
@@ -1007,6 +1052,15 @@
 "found": "2027-01-01T10:15:44+09:00"
 },
 {
+"title": "FC서울, 198cm 장신 센터백 박호영 영입",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b376a790b56491092f444ab8b279754&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fnews%2fother%2ffc%25EC%2584%259C%25EC%259A%25B8-198cm-%25EC%259E%25A5%25EC%258B%25A0-%25EC%2584%25BC%25ED%2584%25B0%25EB%25B0%25B1-%25EB%25B0%2595%25ED%2598%25B8%25EC%2598%2581-%25EC%2598%2581%25EC%259E%2585%2far-AA2kJgzw&c=13971466145787063440&mkt=en-us",
+"source": "미디어펜 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T08:37:15+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
+{
 "title": "FC서울 떠나는 정승원, 결별 발표 논란에 입 열었다... \"이미 11월에 합의했다\"",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3753edf8e0466e82561b0fc3d7c818&url=https%3a%2f%2fwww.insight.co.kr%2fnews%2f588231&c=17994104353963633275&mkt=en-us",
 "source": "인사이트",
@@ -1421,6 +1475,15 @@
 "found": "2026-12-31T19:54:57+09:00"
 },
 {
+"title": "Gangwon FC Puncaki Daftar K1 League Paling Hemat, Hanya Habis 166 Juta Won per Poin",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdVdkV05VLXZqOE4waG4yeWQwcXBUM1pfdGl2RHZheFM0U1psd1M3ZUU3bFF4RjhpZGt4cDZEdDBMVFItb3B0MXRtLU95Rk5LTktNbVJBYW5XUVZuNVhDS3pFbUVaTElJR0lndU9iVWd3TnRDN0FETXMyQld0Zm5xalBMSVZmNW9MeVZhdkxaVQ?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T18:11:42+09:00",
+"found": "2027-01-01T17:57:30+09:00"
+},
+{
 "title": "郑承元告别首尔FC：38场9球10助攻，助队十年后再夺K联赛冠军",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuRTdRc1NBcGI5YzVlUEZQSFFiT2pVaWZDYXJ0bUpzNmRjUnNNWU5wWEZEY3RsVk53MkZpa2ZEdXZtTkliSUxMVDYyWG5RZw?oc=5",
 "source": "懂球帝",
@@ -1428,6 +1491,15 @@
 "lang": "zh",
 "date": "2026-12-31T17:34:00+09:00",
 "found": "2026-12-31T20:51:00+09:00"
+},
+{
+"title": "Jeonnam Dragons Umumkan Perekrutan Tiga Penyerang Denisson, Samuel, dan Oh Ha-lam",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlplU01icENWWXFXc0lUTHpPX1Nmb2R0WmFlNkhzRmZ2WjUzYXVaXzA1OWhPQ1FlYmlOSHd4Y2V3VU5wUHZuZmctaDhHZF9JdXRRaVB5RWxRQ19SQzR2T1BMd3Y3VHZCdHVDWEp5TW1hMUU0N3pJcy1YRWJEN2pHcVViS3R2c2JFSmwwZVVfUmVET0hjY1NmaEVRTmVQcXIyVmc?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T17:23:58+09:00",
+"found": "2027-01-01T17:57:30+09:00"
 },
 {
 "title": "[오피셜] \"선택에 망설임은 없었다\" FC서울, '160cm 작은 거인' 김현욱 영입…\"영광스럽고 설렌다\"",
@@ -2589,6 +2661,15 @@
 "lang": "pt",
 "date": "2026-12-31T09:04:00+09:00",
 "found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "FCソウルの年俸支出K1で4位も、大田、全北、蔚山を抑えてリーグ優勝",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0YmdmUW5aYktKUnByalcxM1VEN295R1lGZ19ic0g5V09aZ3RUWjhNR0pBeVlCUGNCSUhxdHFGSHlReTQ5Ql9lUTZ6MjBEOEpEUTgzaV9LSTM3QmFGRk5qTWZLSDF5d3RBY1E?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T08:36:34+09:00",
+"found": "2027-01-01T17:57:30+09:00"
 },
 {
 "title": "손정범·정하원 다음은 누구? FC서울, 오산고 출신 민시영·정현웅·이성윤과 프로 계약",
