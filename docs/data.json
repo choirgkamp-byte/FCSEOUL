@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T02:42:50+09:00",
+"updated": "2027-01-02T03:55:34+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -107,6 +107,15 @@
 "found": "2027-01-02T00:55:07+09:00"
 },
 {
+"title": "【記事全文】G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVnVpY2tQVVktV1BwZDI3Z09ZOXpQWkE2a1dhS28xWXBKdzZVU3ZDbUdia0oteURWeXlWaEF4UE5Ya1c5U3prSUg4b1V6dF9IZmRueFZiRGQ5eEgxN3BmcnVoNUQ3dVNwMU1KVWJ2cktUeVZsZUpMVHFFUDhZVzRDeEYwdndNdVE5QUQ3RnBxa1l5Zw?oc=5",
+"source": "スポニチ Sponichi Annex",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T00:00:00+09:00",
+"found": "2027-01-02T03:55:34+09:00"
+},
+{
 "title": "G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wV2pkR3hlVllDbHNWd2l0MU1qNTRJV1lBUEt6QS1QX1hLTzhhWk9hcl8yUC1SdE9UR1RwMGpEV3ZKNUlubzFlOXlNeHlyRV85b2dPV19mZ2poM01Tek9N?oc=5",
 "source": "ライブドアニュース",
@@ -141,6 +150,15 @@
 "lang": "ko",
 "date": "2027-01-01T21:25:53+09:00",
 "found": "2027-01-01T23:55:59+09:00"
+},
+{
+"title": "FC서울, 198cm 수비수 박호영 영입 공식 발표",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oWGZadExPNTdkalU5NVFzY0xJLVFlTGF1LW1EUlAyT0ZIbHE3bGFpa2lMb1JYOXNnaXlCdi1kWlJ3c29UNXoyNEhPOA?oc=5",
+"source": "재경일보",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T21:23:51+09:00",
+"found": "2027-01-02T03:55:34+09:00"
 },
 {
 "title": "Ngerinya Persija Jakarta & Persebaya Surabaya: Intens Serobot Bintang K-League yang Gagal ke Persib",
@@ -285,6 +303,15 @@
 "lang": "ko",
 "date": "2027-01-01T17:09:00+09:00",
 "found": "2027-01-01T17:57:30+09:00"
+},
+{
+"title": "FC서울, 198cm 장신 센터백 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YZzFpNWdXUnRMNFNFQWhiVFBEOGh4T09IdjdidXFESW1NaUs4a3FGLW1KWUdYVXhPMms0ZjNjaXdmOHBGS2c3Nm56RmpWbGNfbVZicNIBWEFVX3lxTFB5ZEo0eFBQeWZLQjZIVjBXdzB2c2lqVUtlb09kakFpcklzdTAzSzdVbE9uQWFSd3RjcEUtbW9VYzE1UTNXd0Z0RUdGZEZNbVpWNEc4LU1MT1Y?oc=5",
+"source": "미디어펜",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T16:37:15+09:00",
+"found": "2027-01-02T03:55:34+09:00"
 },
 {
 "title": "Acordo de rescisão revelado! Jung Seung-won responde à controvérsia sobre a saída do Seoul",
