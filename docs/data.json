@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T23:01:24+09:00",
+"updated": "2027-01-01T23:55:59+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "[오피셜] K리그1 챔피언 FC 서울, 198cm 장신 수비수 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EeXVnRmhxQ0V0bWt6R1FxYUJVd01fT3lmUUkzb0tidG82dXB4TUxFWHNNelpPUnBPMmVsZE9aNEZlelN3ZDY1a3ZaTEJPS1Y5LXdYZlN0OFE5Zl8tN01MQURncHdmTS1PRURkUk1R?oc=5",
+"source": "데일리25",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T21:25:53+09:00",
+"found": "2027-01-01T23:55:59+09:00"
+},
 {
 "title": "Ngerinya Persija Jakarta & Persebaya Surabaya: Intens Serobot Bintang K-League yang Gagal ke Persib",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc09MaVJmVVZ1WlNVZEtXMUpudXV3Znc3cjI5SnAxaC1EeTJQOFB1QmxYdm41RGhvbVlIenYzWUxzNkNISlFnRWVHelBRbW5uXzNBT0xxZlpua21OXzczN3kyT3B4SE1wWjFnRTUtRFA0MFVtaUdCNEloTndicG5vUnJsLUdQUWVvOUlZQXpnTlJ4OFF4WXcwVzB4d1dsVllqQ0labjdCNHp6eVdNSDBOMlAxaWhFSTFnekF5dExPUjNBUGxMT01adnRSYjkzR1JmWkNoOUhyYw?oc=5",
@@ -1140,6 +1149,15 @@
 "lang": "id",
 "date": "2027-01-01T10:22:00+09:00",
 "found": "2027-01-01T11:17:33+09:00"
+},
+{
+"title": "Marcador en directo, H2H y alineaciones del Yeoncheon FC – Seoul Nowon United FC",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTnktSlRPZjdPbUtLUU1POGdLajNYYVpYRllUQ3Q1VE5ORmFrMVlubzNuaXlUTFcwcVpEMHZDcW55cUliWDJ5OURmZFIwdXFuRV9lSGwwakRoazAzVEFSUTloRG42SnNSZnFYcVV6RXRMcFlIa2h3S09wNUViTGVhVjNFR0RIMXI5NGdxRmdIZlZEZw?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "es",
+"date": "2027-01-01T09:46:46+09:00",
+"found": "2027-01-01T23:55:59+09:00"
 },
 {
 "title": "Yeoncheon FC vs Seoul Nowon United FC live score, H2H and lineups",
@@ -2762,6 +2780,15 @@
 "found": "2026-12-31T11:05:24+09:00"
 },
 {
+"title": "19岁孙正范双料新人奖：34场4球2助，明年想10球5助",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UcUpmREFpeEk5NGE2VXlZQjBEVmRlcTJuWlc3b0xZRV9Cbm9tNXRRbDhVWG9VdDRCLUNySjN1MlZESmlyR3Vpck5TWjdIQQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T10:02:00+09:00",
+"found": "2027-01-01T23:55:59+09:00"
+},
+{
 "title": "キ・ソンヨン、浦項と別れ…「サッカー人生終わりに」引退明言せず",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mUXJ4bXRwSW1JR3RORkZYQjc1Qjk2YklLZUpDRWxQamVsM0J2d3hGeDN3aXFrRWdZVk9HbG1DLVNwR29ZTmFTNWJwMDdwRVJJOVUtMjNOSVhVd3ZuUmdiSXQySzhVLUd3dUs0NlRYMnA4c0J4UmZnTkp0Zklmajg?oc=5",
 "source": "조선일보",
@@ -3426,6 +3453,15 @@
 "lang": "vi",
 "date": "2026-12-30T16:39:00+09:00",
 "found": "2026-12-30T18:56:07+09:00"
+},
+{
+"title": "FC Seoul sign academy trio Min Si-yeong, Hyun-woong Jeong and Lee Seong-yun on pro deals",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yN1VRUEZjUWFNZFB0TjBzYmdkNDF5ZG1VNG93clRSU0lxQkpfdGx0Qk9JaXhPQlNqZUh1T1BYaDBOSV9iTVpXdElkUDkySFlSU2dlcWY1NA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T16:37:00+09:00",
+"found": "2027-01-01T23:55:59+09:00"
 },
 {
 "title": "FC Seoul verpflichtet Akademie-Trio Min Si-yeong, Hyun-woong Jeong und Lee Seong-yun",
@@ -14136,6 +14172,15 @@
 "lang": "ko",
 "date": "2026-12-18T00:02:01+09:00",
 "found": "2026-12-18T00:49:52+09:00"
+},
+{
+"title": "FC Seoul and Gangwon FC Clash in ACL2 Round of 16",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37be7f0d7a4773b102c11dbf0d12eb&url=https%3a%2f%2fwww.chosun.com%2fenglish%2fsports-en%2f2026%2f12%2f17%2f45NJGCJCB5AHLON3ASNCH6GAAA%2f&c=2058147742705047428&mkt=en-us",
+"source": "The Chosun Ilbo",
+"type": "news",
+"lang": "en",
+"date": "2026-12-18T00:01:00+09:00",
+"found": "2027-01-01T23:55:59+09:00"
 },
 {
 "title": "Al Shorta vs Kuwait SC: horario y canales de TV",
