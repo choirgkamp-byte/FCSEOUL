@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T01:53:32+09:00",
+"updated": "2027-01-02T02:42:50+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -150,6 +150,15 @@
 "lang": "id",
 "date": "2027-01-01T20:19:21+09:00",
 "found": "2027-01-01T22:00:19+09:00"
+},
+{
+"title": "澳職：奧克蘭FC 1-2 阿德萊德聯",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOTl5LTd3MDdKQlh3X0xMTGtfanExYjhoZnRHVjBzMFZtR3VBRFlsYWcyQ3doWkF4MDNUU2paSU9CUEkzTlJLVWJMR0ZMTjFVRzAweXZ2cFFjcEhSaW5iMnBUZnBCakhnMnlYa2FuaWR1NF9aZ2tNLXZpZ19kbzRlblZHUkNVRjljQVltcHU0NUJYeW5JbzVrdGN3bHVzLVRWVGhGdGFWd3FXaHdqc3h5bmNOOUVtZjJmMmpIQ0N2RnBTNVpk?oc=5",
+"source": "TVB",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-01T20:19:00+09:00",
+"found": "2027-01-02T02:42:50+09:00"
 },
 {
 "title": "Classifica K League 1 (Corea del Sud) 2026 Oggi: #1 Seoul (74, +15)",
@@ -375,6 +384,15 @@
 "lang": "ko",
 "date": "2027-01-01T14:35:00+09:00",
 "found": "2027-01-01T15:02:31+09:00"
+},
+{
+"title": "계약 해지 합의서까지 공개했다…FC 서울 팬들에게 작별 인사 남긴 정승원, \"1월 1일부로 자유계약선수 신분\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nSklpeDFYa2k1YmVDcEhsNzVOY0pnQXFyaXQ1dzdTLTZhNEd5SUM5aExzVUpwSDNOUnhTQ1RhY0c2ZnFlOWZjcFZtTjZXN0ljZDJrUVQ5Q1JPNmRlZmhpLXhHUFByZ1NGblYxWDZmNlVjLW8zNEg1WQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T14:30:00+09:00",
+"found": "2027-01-02T02:42:50+09:00"
 },
 {
 "title": "계약 해지 합의서까지 공개했다… FC 서울 팬들에게 작별 인사 남긴 정승원, “1월 1일부로 자유계약선수 신분”",
