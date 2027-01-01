@@ -1,11 +1,11 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T07:46:16+09:00",
+"updated": "2027-01-02T08:42:25+09:00",
 "status": [
 {
 "name": "Google 뉴스",
-"ok": false,
-"note": "실패(503)"
+"ok": true,
+"note": ""
 },
 {
 "name": "Bing 뉴스",
@@ -105,6 +105,15 @@
 "lang": "ko",
 "date": "2027-01-02T00:09:00+09:00",
 "found": "2027-01-02T00:55:07+09:00"
+},
+{
+"title": "G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeUxFQTdqM3oxcGZKMW5sWjVzSzNLR2dOY3RiOXo1bkRHRGtYeWQwOUF0ekE3WGp1YUphM2VSekpfaWdqSm93NG5nWWxjeExDUXhPOEJDdTNGT2dRNkNhVFBnRkNSdU1UMnNTRUM1emIxdkg1Yk9zZTRvQzg5bU9BektrRUtON054eUFDUQ?oc=5",
+"source": "スポニチ Sponichi Annex",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T00:00:00+09:00",
+"found": "2027-01-02T08:42:25+09:00"
 },
 {
 "title": "【記事全文】G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11",
@@ -654,6 +663,15 @@
 "lang": "tr",
 "date": "2027-01-01T13:36:56+09:00",
 "found": "2027-01-01T14:06:59+09:00"
+},
+{
+"title": "FC서울, 198cm 장신 수비수 박호영 영입",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HdlEyT2JUY0lTcE1lOXByb2doMTZ0NWFaWDAtMHFTZ3VQYlE1dTEtcjJtandLVzZjT1ZDd2NjVmRRUzlJR1JJcWpCcVg2R3NIeV9tMEtBSGw1SGZLMjd1NHJRWGRqd0VhMmxtUUFyWXV0bUFNVmhPOQ?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T13:36:00+09:00",
+"found": "2027-01-02T08:42:25+09:00"
 },
 {
 "title": "Choi Ga-on Wins South Korea's First Olympic Snow Sports Gold",
@@ -2256,6 +2274,15 @@
 "lang": "en",
 "date": "2026-12-31T14:37:20+09:00",
 "found": "2026-12-31T17:57:07+09:00"
+},
+{
+"title": "[オフィシャル]「必ずまた会える時間はある」韓国サッカーのレジェンド、キ・ソンヨンがついにポハンと別れを告げる···ファンへの最後の挨拶、引退の有無は未定",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfSTFvMDJZcWkxNHpDTXhHV1ZwdXhyQjVFNTIxcUZ1cDFIYkhURHlfcUdwMG9JbXlXVUNkX1otdE1KQ3dSWUxUZEZEOGVqTHNTWlE0ZTAtMmF5NnpoM0R2SGFfUDJLRnFlVmltcXRR?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T14:35:37+09:00",
+"found": "2027-01-02T08:42:25+09:00"
 },
 {
 "title": "'챔피언' 서울, 베테랑 공격수 김현욱 영입…측면 공격 강화",
@@ -6450,6 +6477,15 @@
 "lang": "id",
 "date": "2026-12-28T10:38:53+09:00",
 "found": "2026-12-30T12:59:48+09:00"
+},
+{
+"title": "Liga Champions Asia 2: Seoul E-Land Resmi Rekrut Kim Joo-sung, Bek 24 Tahun yang Bisa Main di Dua Sisi",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEQTRTazY4Qm1jblVNMDltVWxQcHA2VzZrZWpSc1hjbkVId3JDT0JJMFRqLWRQbnZueVFMZFhoM0ktamVtTkJwc0FTNkhKX2hrWlY3akZTRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-28T10:37:00+09:00",
+"found": "2027-01-02T08:42:25+09:00"
 },
 {
 "title": "Seoul E-Land verpflichtet offiziell den 24-jährigen beidfüßigen Außenverteidiger Kim Joo-sung",
