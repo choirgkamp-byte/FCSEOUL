@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T08:43:07+09:00",
+"updated": "2027-01-01T10:15:44+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "韩国国脚郑承原自宣与FC首尔解约：我认为我的使命已完成",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlTWJ6cmtqa29mZjlKLVJmVjRQQ29uaUtZNkpETmNDZmdoU1llV0dyUmFMcEh6SDVUaXVlRzlSSTVvMmpIaUZlcHZSMDJYVlNqdG10SjdwZFFhYnJIMmdpLQ?oc=5",
+"source": "企鹅体育",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-01T09:30:55+09:00",
+"found": "2027-01-01T10:15:44+09:00"
+},
+{
+"title": "FC서울, 대전보다 66억 덜 쓰고 K리그 우승",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nQ180Zm5vMUdobkhybXNtU0EzWGQ1NHRHTWpxZnZFR201UFZvWFNWenRzMTFST0cyMmo2dlV1S09kVUVMZV9LWUlNY29fWTdvX0V2YkQxR0tST2lOZThBQzh2Q09Oanc?oc=5",
+"source": "연합뉴스TV",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T08:21:00+09:00",
+"found": "2027-01-01T10:15:44+09:00"
+},
 {
 "title": "[오피셜] 160cm '작은 거인' 우승 팀 FC서울 전격 이적…대전하나 떠난 김현욱, \"수호신 응원 등에 업고, 열심히 뛰는 모습 보일 것\"",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BaEFCUmFEcVo4NTVSQTFVVl9mN3BROWZXZHNUZTNmSHFkTWZKSzB2MnFXTEJpOUJRY1RiQTJYZmloMVNGbFZXNlMzaWR2eHVvTXdBd3lwWGgyN2Eza2JyTGo3djJILTh0SnFMajhNUE5lcE9tMF9pdA?oc=5",
@@ -143,6 +161,15 @@
 "found": "2027-01-01T03:54:22+09:00"
 },
 {
+"title": "정승원, 공식 입장문 게재 \"26년 11월 26일, 구단 사무실에서 계약 해지 합의서 작성\"…사실 관계 직접 바로잡았다",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yTjFoSDM2bEI3SFhrTG56U2d6ajg5bnhnQ1lCVUw4ajVvWENkOTVBTDFvd2Vyd21BdUQ4X3VXNTFwLXNuOVk0bmlRY0dITzFJNjFIV2Zn?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-01T02:07:00+09:00",
+"found": "2027-01-01T10:15:44+09:00"
+},
+{
 "title": "정승원, FC서울과 이미 계약 해지, \"사실관계 바로잡고자 입장문 발표...FA 신분으로 향후 행선지 밝힐 예정\"",
 "url": "https://news.google.com/rss/articles/CBMiowpBVV95cUxOenhSRVU2Mk9OTkNjTEFGTTFGOEVmT3B6Rm4zd3BBQm9fanUwQTBfa0hNMHd1VEpEMVo1cHVVektUSlZqZ0NZYkVoWjZGNzZaZEJWS1dVb2ItRnAxek9vaXVTaTBrakNmM3dRZmlxeXk1c2thYUo4S3g0SnFtWmxuZDVIMFdLLWRhUVZJbW1NY21tU3ZfM1ZLY2VUVUNUaXNGWENXVEEyMUc2eFFiZUpsSjlLTGdTWlJvZU1BYXVqUWFSczJYYlF4UHpvUHIwWXRjcnVoaTNFNnk1TExBXzR3dWNWalFIclBTVHNXYjVKZ2ZMeEcxS1M5RzRSRzlvLU1QUlU2azQwUWdHWGttQzlBNGMyM3pzQWFCcEZCblh0VDRhc1VKbWRoek9ITUpWampQMHcwMmdhaXZTc3RVYTF2QzhuaFVqaEtLLU9saGl6dEZkczNIZXAwdWR3d3JYQVR2WTFGSnFBc2JVUkRBUlRzeEx1eW04M0U2VkJOT181a2hUVE9jaTN3cmRTV0dvamFGU0Nubk5BMXBFZmF2WkdleS1xVmFmMXNwSHExbGFUNVZQR2ZISXQyTVVsYU9SencxMExhOVpDMlJHb0x4UDk2Y0E3VjUwanFzanZtVGtwd2ptX3YxVFc1N01RTTAwRDBiTW9yMnNxMDVBX0hkemVJcDRuVlgyRnNaczhwcXZkbjlyT0FqcG5rVlk4SWMxNURTeG5rTXNRYTE4N1pIWFplLVZUZERjOTN4N3N0b3N0Y3V1bGFnT1k5S19wYnUxN2d5OU9RYmxqbEw5QlNNUkpxeXhJS1BXWnlyc2NCVmNMak50cVZhOEIzWEFxUnRtOGczcGllYnpkVktweWYtbTloZm9TNk13LXFZVEYxam1yaVUtRkVkMGpnQUE4ZnZOazR3ZU9VRTBwSTJQN2RPMngtNUhNeXU1ckY4MXRhZm1vSThSdGphS0FBbFNhc3g5TVdPaDhUZG9yamhlcW1jdWw5WXhDVTJPOTBEamlUZk1acTRkOFR3bkt4dlJDT2ZPRy1FaVRGb05SQXlMaW40cHprYUUzemVuMjhVell5cTlzS1Y5eXZJeUpaSTRTNGI4Z1pJU19td3VYTTJyRFFubFhCWlZNdVVodE1KQWVrNXJOZEFQeVdJYVJpUi1yeHNLQXphc2lZNG84TDhlaFh5NEszLUd3Q2Y5bm92RnJpay1PVG5DSlFWRnVYZG90bWF5RDFfQTBDQWR0SHlVeG1EMFVFZG52V2NxcTRZTWNid2hLNHZBdDZSWURjM0MteVE4X2JIR2k5STRIbDJNdUpJRHRMajlUa0NVOW1TdjJJVXQ4anBseGh3VmVRcnRBYWI5dlNsU0Q4ZU4wVDhGYzFZUXVNbmVYSmlMdWVBQTY0QkoxWVYzWnJXWGlyRHFwcXNEVDNsUU5XY1JNMm0yc3ZiaVkwTHUyT3AxSUp0WkVnXzU0X2NTeVpWbVFXOXlreUE2NTJyTDV2ZFZBbk5qZUMzSlFMSzFmQjRsb2FBZHJlVlU1bXZuaUhaZ1pCcF9IcWxfbm43OXh5OFk0NGNsRzVOOGY3bXpnc1MtQmMxdEt2V0I5YlYzYzZMVzhDU1pRcWI4RlI3cG9rMjB5VE9iSEpMVTFhQ2xsd2xrM2V0SFFhTjh4b2JYZzItSlFOa3JCTVhybmRYQ2R6R0J0dTRnOG10TlNKSTFVV2FVQ2tZTWRaV0NjMlJJSG9qWTdqbzY0TXhFb3hJLUJv?oc=5",
 "source": "Goal.com",
@@ -150,6 +177,15 @@
 "lang": "ko",
 "date": "2027-01-01T00:55:35+09:00",
 "found": "2027-01-01T01:56:48+09:00"
+},
+{
+"title": "Hwang In-Beom- FC Porto",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LbWJ2ZnFER3RyM0Z0bDJub2VFRmh4RTRHLXN6N1NRWDFiTzNBcEJjNmZmQW94ZlNkbUlwUlQ5R1ZwWTYwR2lzQ2wyZ2RHa0JPdWdNNWdBeVdUN0pGLUNBTnlmVHZfN1Q3S01FbQ?oc=5",
+"source": "ligue1.com",
+"type": "news",
+"lang": "fr",
+"date": "2027-01-01T00:47:41+09:00",
+"found": "2027-01-01T10:15:44+09:00"
 },
 {
 "title": "K League 1 Champion FC Seoul Spent 6.6 Billion Won Less on Salaries Than Daejeon",
@@ -276,6 +312,15 @@
 "lang": "id",
 "date": "2026-12-31T20:41:00+09:00",
 "found": "2026-12-31T20:51:00+09:00"
+},
+{
+"title": "'우승 주역' 정승원, 돌연 작별 선언‥\"주어진 소임 다했다\"",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90dWdreTQwMUdaX3pnZFJrdnNYSVFjaGZSVGhiY183eWlZSG45NEYwQ21Rb1pXTWFjckt5NnRFQVNpdFJoM3FjTGtOTlB2RmZEdURhbmZkMW1XMUo5SXVZdnZlRXV3ZmNmNkhOQkdDMEl4cVk0SHU5LTZn0gF6QVVfeXFMT0ZXajhfNWMzNUJnbWdncENSTHRvMTkxWUtfQThwVV9Gc0hlcmtfSFRnOUxXSF9nV012a0toY3h6cjZ1Uy05OUFGRWs3c1J1VTl4b2xaa1V0a19hN1c5Q3dNREN5OG8yTU9iUWdXekpVQ0hpMEFmTnByQkE?oc=5",
+"source": "MBC 뉴스",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T20:40:45+09:00",
+"found": "2027-01-01T10:15:44+09:00"
 },
 {
 "title": "Medios surcoreanos: el defensa del Seoul Yazan Al-Arab está cerca de fichar por el Gamba Osaka",
@@ -476,6 +521,15 @@
 "found": "2026-12-31T17:57:07+09:00"
 },
 {
+"title": "'이례적 행보' 구단보다 먼저 퇴단 밝힌 정승원, 'FC서울+일부 선수' 언팔로우? \"진정으로 팬들 위하는 방식 아니야\"",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hRmV3YW5vWXFINkNra1hROGgzYzZYcllkR1dFMUZkMmx5VDZSWlFma2FyOWswVmVfWXZPWjVDb0FCS1FycVMyQ2lQeV93QzNVU3RGTlRVd0w3ckNLX203Y1ZLaDllUGlhWWEteUN3dVhoRk5XZUFsbg?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2026-12-31T16:27:00+09:00",
+"found": "2027-01-01T10:15:44+09:00"
+},
+{
 "title": "'이례적 행보' 구단보다 먼저 '셀프 퇴단' 못 박은 정승원, 'FC서울+일부 선수' 언팔로우? \"진정으로 팬들 위하는 방식 아니야\"",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waFVVM0lVOGxiRVpTbXROdXN2YzFWUHdULW5XMzFQanNyTjJRczN6TnlNVk1MXzd4c1VvdmFiVWxJZE50ZDBVN0hReER6S0Z6RVZySzBR?oc=5",
 "source": "네이트",
@@ -546,6 +600,15 @@
 "lang": "ko",
 "date": "2026-12-31T14:57:00+09:00",
 "found": "2026-12-31T16:20:06+09:00"
+},
+{
+"title": "Media Korea: Bek FC Seoul Yazan Al-Arab Dekat ke Gamba Osaka",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1ZkNhb1hWSnNkQkVlSEdaa1hRY09namNNRUZLZ2hMV3J2clROck1MQmJENUEyOGlTYWYzbUhhNzdOVE4tQ0pXcTJHZWlPM1pGaTlZWHBDRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T14:39:00+09:00",
+"found": "2027-01-01T10:15:44+09:00"
 },
 {
 "title": "Corée du Sud : le défenseur du FC Séoul Yazan Al-Arab proche de Gamba Osaka",
@@ -1572,6 +1635,15 @@
 "lang": "th",
 "date": "2026-12-31T03:14:41+09:00",
 "found": "2026-12-31T10:05:47+09:00"
+},
+{
+"title": "K League 1 de Corea del Sur: Seoul gana la K League pese a tener la cuarta nómina más alta",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZ2JnY3VxUmV4UUxNZk1wN0loRU5maFBtZnVRaUFRVHlXM00zY1VxdmF6V2hKZUFkLTN5VnZGdENpbWZyTHlRSkVUcEd5RDVhOTRTRmozNA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2026-12-31T02:20:00+09:00",
+"found": "2027-01-01T10:15:44+09:00"
 },
 {
 "title": "'연봉 1위' 대전보다 28.9% 덜 썼다…FC서울, 10년 한 푼 '역대급 가성비 우승'",
