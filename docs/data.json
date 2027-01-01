@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T00:55:07+09:00",
+"updated": "2027-01-02T01:53:32+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -53,6 +53,24 @@
 "found": "2027-01-02T00:55:07+09:00"
 },
 {
+"title": "Jeong Seung-won leaves FC Seoul after title-winning season",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vc19iejB6ai1pZ2c1Wm1OZ0NjLWdOZkViZ0ZzVXNBNXNtYURPMENIR3RoSTdhWkFfWDVBcjB1b3ZuODBPQ2pHakRNelNVakt5MmhZSVJFczd3aTBKRlVxWWh0MEwyOUVIZ3NaOFVteDVpQ0NpQTdLRVRqZ0gzMkHSAZMBQVVfeXFMT2ItbHZndUcxRlJ1Q280ZmpWX1NSODhETWVudlB5emtJMEFuclF5WlhVM0hJV05FRzFzRjlBX0RzZWQ4VW1US0VqNzRURmZMSXpFcVpsMWxZeWZEcy15dEMta3BCY2RwdGtNWFRrMWRUMmU5bUhycjBkX1lRRzJFUU9walB3clBrNXhFaklralpJajVR?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2027-01-02T00:14:00+09:00",
+"found": "2027-01-02T01:53:32+09:00"
+},
+{
+"title": "우승하고 MVP 후보가 팀을 떠났다? 'FC서울 우승 주역' 정승원은 왜 돌연 계약해지를 결정했을까?",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1haWJEcWVQcThpaXQyek0yRnVNMmszUTEwbnVwbEg2Q090OG9sOUFLNzRMdkdJR21IcnhSY2tFallNMDlOZmpYTnJPNEIxdlBJdWVxb0R5VjhwRzhCbkZuZ1VXY0xNSXYzSEVjaERFckNKNXhUUGt4aw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T00:10:00+09:00",
+"found": "2027-01-02T01:53:32+09:00"
+},
+{
 "title": "K League 1 most assists 2027: top assist providers",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0FfN3VyRXZMX196NVJfUVh5bG5pcGVWLXNTY2pQN2l5bTQxMDN5NTNraDdmaW9sNEhCQUlkaDUyQ1IxQ05mOFJvUXRmLWNLUDVRcWFaOElDWUdTaG9uTjM3SHB5T3pob1QtZTdZN01QLUw3d3dmNjk0UEY5WFJsZ3FqRkhCX1l3Q2d2Z0tfV3NhQUZjZUZTdzBpdEFLOF9CcW5HNDF1OGxwUmR6Unc?oc=5",
 "source": "www.footballtransfers.com",
@@ -60,6 +78,15 @@
 "lang": "en",
 "date": "2027-01-02T00:09:11+09:00",
 "found": "2027-01-02T00:55:07+09:00"
+},
+{
+"title": "FCソウル優勝の立役者チョン・スンウォン、突然契約解除のなぜ",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWWZZbGdyZTBMUXpSUVN0UzExaEhhNXVzQURuUmZiTTRCTWtfa0pkWlgzQWs4YmlLaHJjRlNpZW9jVzk2RDlZN0J2aVFOYVAtUDNsUGVjQ2c2cUhkb05CN1R4cXdZdHNxLTNlQWJtN0pDVkFtenJKdTZqZFFUd1E?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T00:09:00+09:00",
+"found": "2027-01-02T01:53:32+09:00"
 },
 {
 "title": "우승하고 MVP 후보가 팀을 떠났다? 'FC서울 우승 주역' 정승원은 왜 돌연 계약해지를 결정했을까?",
@@ -204,6 +231,15 @@
 "lang": "ko",
 "date": "2027-01-01T18:06:37+09:00",
 "found": "2027-01-01T18:55:55+09:00"
+},
+{
+"title": "Cho Young Wook FC 27 : note 64, stats et styles de jeu",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZcnJjOWxHLUZkX3NFQnphbjZqRlBnWXQxWUlmYS0zRjA3dmhJV1JhR3IweHp0ZkFsNEFEa1A4MVRwODBPSk5LSWdaU1JhdU9YSHNKVkxqdlQxSXA4bDhwcEFLQVJadlRnM2Jrcg?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2027-01-01T17:51:11+09:00",
+"found": "2027-01-02T01:53:32+09:00"
 },
 {
 "title": "강원FC, FC서울 출신 미드필더 박장한결 영입…새 시즌 중원 보강",
@@ -690,6 +726,15 @@
 "lang": "ja",
 "date": "2027-01-01T13:20:43+09:00",
 "found": "2027-01-01T14:06:59+09:00"
+},
+{
+"title": "「Kリーグ1チャンピオン」ソウル、江原から198cmのDFパク・ホヨンを獲得",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xNTdRaWdPenJYcVYzTXlJaWFIWmpxUmV4QUtyZ0x4MzliS0NUbEk0d2JFZkNpcmRXa1VRbHlyQldEdlpRR3RzNUtHeTc4M1VqbmpSUU1KamN4ZzUxVWhKclhlcmxaWjJlQ2JyUVhn?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-01T13:20:39+09:00",
+"found": "2027-01-02T01:53:32+09:00"
 },
 {
 "title": "Seung-won Jeong publishes mutual termination agreement to address Seoul exit controversy",
@@ -1259,6 +1304,15 @@
 "found": "2027-01-01T23:55:59+09:00"
 },
 {
+"title": "Yeoncheon FC vs. Seoul Nowon United FC resultados en vivo, H2H y alineaciones",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQW5Hamg4QWRuMXRWT1Vva0hPUld1RUJvRkRTSWZ1MTBUTGxDQnRlZ05jTGtIWjFlNHhBNDM0NmZvWE5Db3BBdDN4SThKbzhydmlNcHBFcnoxX2ZfZzBvTmRFY21wU3E3MUw4ZllyU2NxR3lIa2JwMHhxQjh3Ulg0MVc0QTdoWTNyMDFEUFFBY2IxcHVqeHc?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "es",
+"date": "2027-01-01T09:42:13+09:00",
+"found": "2027-01-02T01:53:32+09:00"
+},
+{
 "title": "Yeoncheon FC vs Seoul Nowon United FC live score, H2H and lineups",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3hJQVYxUFFrVEoyZzUtak5tUTRZdVpqWlBPdnoxZ3pmRUZIRXgtX05xci0wUk1Wb1MwWENnZEZnT1hCTzlwakE2QV9JRGJrZFpqYW5NOWMwbkY5a3RCYk9kcnU5a0xEY2xvWFViUDMwQmlYTjFhYXBEMHRHYnRFZlFTaWlrckhQX29Zdldn?oc=5",
 "source": "Sofascore",
@@ -1275,6 +1329,15 @@
 "lang": "it",
 "date": "2027-01-01T09:41:43+09:00",
 "found": "2027-01-01T13:00:24+09:00"
+},
+{
+"title": "Yeoncheon FC - Seoul Nowon United FC scores en direct, face-à-face et compositions",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ1BYb1JCQTFFOUxqei1aOXB3enB3MGVpTTFIb2pBNkdmN1E1YVEtR3BHT0VWZE1pMWd0QkMwREFkZmJWTEc0SUV0OEhWQmZ6eGkwVlMzVjNIZ194bHVnSHEyY3VHcTg4dFZRdTZNZThrQWNNaWU4OUIxOGhvZmo2bGpRazBtalptdWNDbEtYRTdlZw?oc=5",
+"source": "Sofascore",
+"type": "news",
+"lang": "fr",
+"date": "2027-01-01T09:36:37+09:00",
+"found": "2027-01-02T01:53:32+09:00"
 },
 {
 "title": "Yeoncheon FC contro Seoul Nowon United FC risultati in diretta, testa a testa e formazioni",
@@ -1590,6 +1653,15 @@
 "lang": "ja",
 "date": "2027-01-01T00:04:00+09:00",
 "found": "2027-01-01T00:55:47+09:00"
+},
+{
+"title": "Bucheon FC 1995 Umumkan Jae-joon An Kembali; FC Seoul Rekrut 'Si Raksasa Kecil' Hyeon-ug Kim",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkhjZnEtLW1mMEFXOEFnUHVZSzhoWnVEYl9wdEJmNTNmME5HR0tVcG5wNzUtRlp3THd5dkl3aHF3QW8ycWh1LWEzRmIxLXJaM2cwaGV6eTAtSTdmUHlRVXpGa1VfLTFKNTRfclBMZ2w1TzgwS3BlbWNxMUE1UlJ5MG9tRFRYUlhaWk5J?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2026-12-31T23:20:41+09:00",
+"found": "2027-01-02T01:53:32+09:00"
 },
 {
 "title": "تقييم Hakim Abdallah في FC 27: 68 – الإحصائيات وأساليب اللعب",
