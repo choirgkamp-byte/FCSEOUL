@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-01T22:00:19+09:00",
+"updated": "2027-01-01T23:01:24+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -4713,6 +4713,15 @@
 "lang": "vi",
 "date": "2026-12-29T16:58:18+09:00",
 "found": "2026-12-29T18:03:32+09:00"
+},
+{
+"title": "韓国メディア独占：イ・テソクが水原三星加入へ",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjbWpYVklwU0JHblQ0RE9IakwtRkM4MkNpeDBLLTZQU0Y1b2UxWDJjSE93LTVIajVzdlNrYXpxd0VvRHZsWTFIdjEtamFDNWZ1ajlIWEpiVkZHbmJ2bWU0?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-29T16:55:29+09:00",
+"found": "2027-01-01T23:01:24+09:00"
 },
 {
 "title": "2026시즌 K리그1·2 입장 수입 '446억원'…역대 두 번째",
