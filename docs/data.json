@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T18:47:07+09:00",
+"updated": "2027-01-02T19:43:36+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "Persib Disebut Ungguli Al Nassr dan Jadi Raja ASEAN, Apa Dasarnya?",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmZrYV9ISzJmNlpBcjg5RUtFMFktQ05YLUE5bVJVOVFYbldmVXplTEFyWVRONWIxd3BoamRITlVsX29YUXF2cmJ2bDJmVzg0M3pmUEFpdVRRU1FfZWJvUFJacko2dnNnTV9OZC14TVp6Qm55dkx3Y2xmdnFRbllLam1IZUJrbHB4WXZqMndRUlZ2cnpuRWNwVEJIcHhCWGtTSVHSAacBQVVfeXFMT1hNZE1OMkJzZ1huVHhJWUlRMkptQTVIOV9DeHQ2aUhwWTJNQlRNSUwtaDlsRzdXSDZoQXEzSUxGa2RxRnp0M3hkYy1GMkFqQVNiMEZGR3hVRDlMU3N5SFpVNzBmNEoxUEdBWjNvM0I2eE5pY0tsMzZDT2ZqcnhiQlB0NjRWbnNoZDdNUnJNbFRLbV9tek1rN1AwZ0ZEZnhxR19rTUMxbGM?oc=5",
+"source": "VIVA.co.id",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T19:28:00+09:00",
+"found": "2027-01-02T19:43:36+09:00"
+},
+{
+"title": "Sikut Klub Ronaldo dan JDT di Asia Tenggara, Persib Cetak Sejarah Masuk Top Level 7 Asia",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3N1MTJwZ3VQWXNYME13RzVzOVlrUjlhMmtXektHWDF2dnl3NFN1azZwdEpBakZVdWJWbnJ3bkJmVVVFdmdWc3VHTHBLcUlMdXRTQ2UtZTRETGJlQzdfdkZPV1U4aTRLN3pnWVphLUlJZ3duMGh3OE44cVZCeG5mZ3pqQ1pET2E1TDUyZzJsWkhYQ0hRTGJUX3VVM1cyelZSbkNKd3JaYVZsZjdUdWFKWEowd2xueEJ2ZHdqME82MDVzMzJNRTBFQlJhVzFpc00?oc=5",
+"source": "Tribunjabar.id",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T19:17:53+09:00",
+"found": "2027-01-02T19:43:36+09:00"
+},
+{
+"title": "Stampa coreana: dopo il rinnovo di Kim Gi-Dong, il Seoul può vincere il primo titolo consecutivo in K League Classic?",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UYVYxY042VjdxLUNrU2xZWk5WN09lM2pFWW1MNENRcE1RYUNOWVI2dXZsRnFyWTNGWW1LRnhlSFEtSjkwT2Rtd3QybFJSa0Fkcm43UmRSMA?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "it",
+"date": "2027-01-02T18:18:00+09:00",
+"found": "2027-01-02T19:43:36+09:00"
+},
 {
 "title": "韓国メディア：キム・ギドン監督と契約更新のFCソウル、Kリーグ1連覇の可能性は？",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lY01Jb3h1QXNxVjF2Q0dpWC15Q1VWYm9TTEJvMGsySjVoUE1mMjNHamF1ZDlOQ09Tdm51LURETFA5WGd3aW5CdExWb0xJZ3U5dTY1WUt0TQ?oc=5",
@@ -224,6 +251,15 @@
 "found": "2027-01-02T16:03:00+09:00"
 },
 {
+"title": "Jリーグ移籍交渉の裏で何が？清水MF元同僚の代理人が契約解除合意書をSNSで公開「悪意のあるデマが…」",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUXJtMVIybDhMRTJPUTR0QUlVSDV2eFpDcjZjMWdBMmw5MjRpTldfV3FKXzBkQnlueWRBRXdGNE5HVkpHLWdsTjNoUG5qOV9KVk1URE1QTDJrSXcxZGhMaG9reFlRdnZDeTduTFlR?oc=5",
+"source": "au Webポータル",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T11:54:01+09:00",
+"found": "2027-01-02T19:43:36+09:00"
+},
+{
 "title": "Ulsan HD FC (Virtual_12) vs FC Seoul (Virtual_15) on 02 Jan, 07:12 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Ghana Live Betting",
 "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOUZKb1ZQb0RoN0o2bFlVUTdycnFsUVFWcDBmWW5TOVpxclY4MUd5Z1hCZnJwYTF4T0h4dTZaYWNpTklIR29oSVhaX2h3N0lkQkZVdk5aSzhuYVg1N3BLbVc1UU9CbXVwLUtHYmxUOXlIRXppWUJWZVZZTGE4N0xOQmJCRFp0YWZONVNaYzFONS0xNWh1UkVfY0hCcEM5RkloQXRoVHlKSWNHbnRLc1J3QnNCRUJ5VklLR0M0RGRvd1MtSUtjVFpBMDhGZ1lEc2xPVFBUd3JqanRZbmFGYVdkRlJ1SmxRMzFwMHJ6Y2NQYmV1a0dIVTNNd2RDdzRIUWd4V3A1MmIxOWxHMTdUZFByMFF3?oc=5",
 "source": "Football.com",
@@ -321,6 +357,15 @@
 "lang": "en",
 "date": "2027-01-02T10:23:40+09:00",
 "found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "'상암벌 환상 바이시클킥'으로 서울 울렸던 이건희, 이제는 FC서울 유니폼",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03aHFCNWtaRWhJLTZVQXRPcU5Xamd6VUE0YjNqbHNlNzRmZ3dRMTJGMXhheG1lNFBlb0RfUlRibHM1bFVFTDRhZVZHNlBLN0hnS3N1UnlCQXN0c0RlaU13bjVxdmlYd2NEX2xJR1lENmZnS0RIS0p0dw?oc=5",
+"source": "네이트",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T10:22:00+09:00",
+"found": "2027-01-02T19:43:36+09:00"
 },
 {
 "title": "FC Seoul signs striker Lee Kun-hee to bolster attack for 2027 season",
@@ -510,6 +555,15 @@
 "lang": "ko",
 "date": "2027-01-02T09:08:28+09:00",
 "found": "2027-01-02T18:47:07+09:00"
+},
+{
+"title": "江原FC、イ・ギヒョク流出に備え6日間でCB3人補強",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zazVDNnVZb2JvU25VR0dqN1I2dVdDSHE0M2U3bjVyYktXR1RKcU9GOWVVRHVJQVIxQ0lnLUwtVG9iRUlMOFVLWURHbGFmTGVROHRHN0NidlZ2Z3BMck8xcUNWUVRZbmROUXZzVVBWU2hzcjJR?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T05:02:00+09:00",
+"found": "2027-01-02T19:43:36+09:00"
 },
 {
 "title": "'상암벌 환상 바이시클킥'으로 서울 울렸던 이건희, 이제는 FC서울 유니폼",
@@ -3840,6 +3894,15 @@
 "lang": "ko",
 "date": "2026-12-31T09:10:17+09:00",
 "found": "2026-12-31T11:58:24+09:00"
+},
+{
+"title": "イ・スンウ、17億6000万ウォンで韓国人最高年俸…Kリーグ2のセジーニャは20億超",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iWG9sSGNZc0kySVlKWFhrcy1ZdEVpODAzeVFlVEhfeXp1OXV2dXl5eFdFQVUxOVRIaDBqakx1MDB2Q0tTN0RwR1lfMUZ1QS13cWQ2enpZUy1CSnBUSXFjSFJSdVFjUlNCYkU2TV84ajRoemRlbkdVOVAzaHZ5cjQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T09:06:00+09:00",
+"found": "2027-01-02T19:43:36+09:00"
 },
 {
 "title": "Fiel elege volante revelado pelo Corinthians como pior contratação da temporada",
