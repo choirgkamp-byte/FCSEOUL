@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T20:40:48+09:00",
+"updated": "2027-01-02T21:55:51+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,15 @@
 }
 ],
 "items": [
+{
+"title": "韩媒：圣图尔登与布鲁日竞逐19岁韩国国脚孙正范",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuaUpKLWdrWHpFQ3N4NXJ5UEl6ZkpPOUJNTVVzWVhxYkZKeEdud19lQUV6LUd1dXpTa0F1M1RHZ0tvbjZNVzg2NHZFb2huX2hLVHplUFpmb2dOUkE?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-02T21:49:00+09:00",
+"found": "2027-01-02T21:55:51+09:00"
+},
 {
 "title": "Media coreani: Dopo il rinnovo di Kim Gi-Dong, il Seoul riuscirà a vincere due K League di fila per la prima volta nella storia del club?",
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFFhZWNadTdmYjh6OEVaX3hiOXBMRDdKWFptMXZVbTRlVmxVaHJ3UXpSMzNGQXhwdjEtYUdXY1lER3JuRFdVM2NqeU83anZ4Yl9sNUdtMXJuYU9wYzVwNjgtLWFEaWt5Tjl3MnQ4ZzFXTXd3eVhYNFQ2LVROdXYwMGRJTHRSbGJLNmQ0?oc=5",
@@ -1401,6 +1410,15 @@
 "lang": "vi",
 "date": "2027-01-01T13:28:00+09:00",
 "found": "2027-01-01T14:06:59+09:00"
+},
+{
+"title": "公开解约协议书！郑胜元回应与首尔分手争议",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Mam5MNEw2UWZ2RHdWNmNtQm5JT08wM18xa2hicTJ2SE5Tcl82cVFQaE5Qb3lxOTRrbW5JWHRHdS1uYU0xZm5aU3VPd1o?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-01T13:24:22+09:00",
+"found": "2027-01-02T21:55:51+09:00"
 },
 {
 "title": "FC Seoul's Jeong Seung-won Leaves by Mutual Consent, Vows Legal Action Against False Claims",
