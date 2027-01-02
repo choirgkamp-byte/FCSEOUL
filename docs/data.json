@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T14:49:47+09:00",
+"updated": "2027-01-02T16:03:00+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Persib Tempati Peringkat Ketujuh Klub Asia",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4c3dnc0pVRVhQQURQV2IwblpQNHk0N1RYLXFlWTBrSXJVVTlBM2lna3ZtTnQyaEUtTy1EY3dFZnlDbTNzRGdoRXZHQnltVnNFZHVDN1BTNzA2VU5YeTl0QXRkc20?oc=5",
+"source": "cwibc.co.id",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T15:49:07+09:00",
+"found": "2027-01-02T16:03:00+09:00"
+},
+{
+"title": "Persiapan Kepergian Lee Ki-hyuk ke Luar Negeri, Gangwon FC Rekrut Tiga Bek Tengah dalam Enam Hari",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXU2eEk2R0tuaXVSaC1kVWFRNU1qUXM0VmVUbTFJM3c2cUVXQ2ZBajkzSzRrMGNjSGN4VWdxcl9xV19CdlJTYmhRZE5zdU04RVpOQzU0TndNNkRTVnU2ZERVeGxjRWp1WXlqeDVhc054VE9aYU0tNEtuaDFUcVdXak01b3ZTRnlWLUpKVmFB?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T15:10:19+09:00",
+"found": "2027-01-02T16:03:00+09:00"
+},
 {
 "title": "Gangwon contrata três zagueiros em seis dias para se preparar para a saída de Gi-hyuk Lee",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0TzREcDNObnRVQU12NmhrdGRxWndJVUhsZUl3UFg4WklHd3Q3SC0yUVd6MEZOVGx2aGNXR3BTbzA4VVBiektaTEp0Z3hUWnk5U3pmSHRoYw?oc=5",
@@ -132,6 +150,15 @@
 "lang": "zh",
 "date": "2027-01-02T12:32:00+09:00",
 "found": "2027-01-02T12:54:32+09:00"
+},
+{
+"title": "FC서울 이건희 영입…서울전서 환상적인 바이시클킥 골 넣더니 이제 서울 유니폼",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TU2piMDBHUExrc2poLWFOcG9OcGh1OWlyZEJwNGJUWWVkN2hXWUtmWWZJZnpqTWNJNjJLQ0l6dWN2dGwyZzRBbnVNcVB3aFhsRUJiNtIBWEFVX3lxTFBBVVpKQ3FZbDR0Rm5jRXVFNl96S0txZHE3V0FWYV9nWThRaThMZEhDSG1fUlVicUpYWlIyWmszREFHQXBBeUpqSkFkc1ZqYzlTcGs4TWJVQ3M?oc=5",
+"source": "미디어펜",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T12:02:47+09:00",
+"found": "2027-01-02T16:03:00+09:00"
 },
 {
 "title": "Ulsan HD FC (Virtual_12) vs FC Seoul (Virtual_15) on 02 Jan, 07:12 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Ghana Live Betting",
@@ -843,6 +870,15 @@
 "lang": "en",
 "date": "2027-01-01T15:17:36+09:00",
 "found": "2027-01-01T17:57:30+09:00"
+},
+{
+"title": "Jeonnam Dragons chính thức: Chiêu mộ 3 ngoại binh Brazil bao gồm Denisson Silva, mượn cầu thủ trẻ từ FC Seoul",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHFFNm50WjZCUE9GdGNrUS1pV0ZDaFR2R04zakw5ZG9lV0dwSHV4WjFuT2NtYWQ2Y0dxUnVFeHZPOERhNHlxSkpYTU9xakRoS0gyeFlmS2xncGV6cjU1dlNLTWhwV3Y1UFBGRlFJakJRY2tJTDdURGlXZnRnY2VhNlFTR0Vwd2Q3emRKekdOaw?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "vi",
+"date": "2027-01-01T14:55:41+09:00",
+"found": "2027-01-02T16:03:00+09:00"
 },
 {
 "title": "Jeonnam Dragons Umumkan Perekrutan Tiga Pemain Asing Asal Brasil, Termasuk Denisson Silva, Pinjam Pemain Muda FC Seoul",
@@ -2256,6 +2292,15 @@
 "lang": "ko",
 "date": "2026-12-31T21:36:00+09:00",
 "found": "2027-01-01T05:48:31+09:00"
+},
+{
+"title": "富川FC、アン・ジェジュンが復帰。FCソウルが“小さな巨人”キム・ヒョヌクを獲得",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBST2k0c3hzbEsyRlhJTzcxNHlqYTJmcHY5ZkZuclFqR0M4cjdhLTRVdkdlcjgtWHFDVVpUMEhKNERwWTVRUjVHU3BoWDY1aGpvenFmeDhQTTFRaTFQZGU1enJlcmVTd0U?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "ja",
+"date": "2026-12-31T21:20:41+09:00",
+"found": "2027-01-02T16:03:00+09:00"
 },
 {
 "title": "Persib Jadi Klub Nomor 1 ASEAN Versi AFC, Lewati JDT dan Sejumlah Raksasa Asia",
