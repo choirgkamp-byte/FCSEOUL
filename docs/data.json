@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T17:51:54+09:00",
+"updated": "2027-01-02T18:47:07+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,33 @@
 }
 ],
 "items": [
+{
+"title": "韓国メディア：キム・ギドン監督と契約更新のFCソウル、Kリーグ1連覇の可能性は？",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lY01Jb3h1QXNxVjF2Q0dpWC15Q1VWYm9TTEJvMGsySjVoUE1mMjNHamF1ZDlOQ09Tdm51LURETFA5WGd3aW5CdExWb0xJZ3U5dTY1WUt0TQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T18:18:00+09:00",
+"found": "2027-01-02T18:47:07+09:00"
+},
+{
+"title": "韩媒：续约金基东后，首尔能否实现队史首次K联赛两连冠？",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Fb2FBLTNjVTIxM0Rvd0x4bTFqeVpjcWdKWFRLUXNJSGNBTkJxbXNzWFJZeE1uQWpzLV9wQ1ZxVUxlbzB0Ym54TmV0dGZ2SDNuRDItZXlTaw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-02T18:18:00+09:00",
+"found": "2027-01-02T18:47:07+09:00"
+},
+{
+"title": "FC Seoul (Edwardson) vs Al Hilal (Revange) on 02 Jan, 09:34 in ESportsBattle Champions League AFC | Football.com Nigeria Live Betting",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQenp1N0tHNjRBRVFLeEFhd1Z6NUJkRXA5S01RbllNN3NwMEtXSmVxMGpfVkRDV3FtS21lM1hQTTNRbzkxQWpiT0V0ckMyYU9jM2d5bEtDY1gtT2ltTWJJV01lQ3AydjFSY3E2cG9iMjZvalFjeVNmMDdrSVdBMHJSZVBzNEltOHRJb2dlVFQyZzJBeTVBc1pMVl9hLVFpRTZVNThoMnl1LVV3cmp2eTcxRWhrQ2V2SHBKZ2RPaGw2NHFvZ0ZLMEJOblF4TWV6U0lWRjdwV29DT2ZhdjFoN3RPdGphS3N0OFdlS0E?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2027-01-02T18:08:59+09:00",
+"found": "2027-01-02T18:47:07+09:00"
+},
 {
 "title": "Persib Tempati Peringkat Ketujuh Klub Asia",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4c3dnc0pVRVhQQURQV2IwblpQNHk0N1RYLXFlWTBrSXJVVTlBM2lna3ZtTnQyaEUtTy1EY3dFZnlDbTNzRGdoRXZHQnltVnNFZHVDN1BTNzA2VU5YeTl0QXRkc20?oc=5",
@@ -105,6 +132,15 @@
 "lang": "es",
 "date": "2027-01-02T13:53:47+09:00",
 "found": "2027-01-02T13:54:14+09:00"
+},
+{
+"title": "Go Ga-bin โกกาบิน เชียร์ลีดเดอร์สาวสวยแห่ง KIA Tigers",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkdmhudG9YVnZTTXVLRW50dEMyc0F2aDA5TjhiTHRLMUhKaVpsbXVmT1ZiNTFnT2VKYkJHSFNkekd4dXNrSDZndWZ1LWxIUHNYaG05UmI5djMzY2xYSDVuY2tn?oc=5",
+"source": "TrueID",
+"type": "news",
+"lang": "th",
+"date": "2027-01-02T13:52:00+09:00",
+"found": "2027-01-02T18:47:07+09:00"
 },
 {
 "title": "セレッソ大阪に横槍！広島移籍破談の元セルティックFWを「リストアップした」",
@@ -465,6 +501,15 @@
 "lang": "ja",
 "date": "2027-01-02T09:21:28+09:00",
 "found": "2027-01-02T10:06:13+09:00"
+},
+{
+"title": "[오피셜] \"FC서울의 일원이 됐다는 사실 무척 영광스러워\"...제주SK FC 떠나 새로운 도전 택한 이건희 \"하루빨리 팀 축구에 녹아들 것\"",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1VhajF6YzBUcjdYWTkxd1MzbXo1a0thN1ZiMVZ0Z0Y1al9tT0lncTZjYkJJTE1GMVcyWVZMdGFwTVNGU2tFYUdjclVienBhRV9KUGV5eURaUE9Db0hWNnRhZDNnaHBHaDAxOE5ZcHdRRUF2SXhzcmV6ajZQVWFocU93?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T09:08:28+09:00",
+"found": "2027-01-02T18:47:07+09:00"
 },
 {
 "title": "'상암벌 환상 바이시클킥'으로 서울 울렸던 이건희, 이제는 FC서울 유니폼",
@@ -2591,6 +2636,24 @@
 "found": "2026-12-31T17:57:07+09:00"
 },
 {
+"title": "FC Seoul (Virtual_15) vs Al Hilal (Virtual_11) on 31 Dec, 14:16 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Nigeria Live Betting",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcTVPRC01OUZfOWhFdU1pODYwZW5YLS1BaUJfOUd4ZzBuY3VER3A4ZERoNDd5WVE0QUxfaFhPNkQ2dmdnU1JRQjRNTFVWYl9OTnRXZzVYbjE4aE1vS2dvSmRRdWpKOHliTnM1VDlJdWxwTkdJaUp0TGJQZXFwdF9wclhOTS1LaFQ1cmQ4UGMyUzB4VXVrQ2xBaEU4am9BaWQyaGpFSGJjRnZoeWFXeHc1VGktTlpSQUI5RmlGUndSQWV1Q2o0bU9pa3FRN1ZrbGR1SlJMV0JSXzBRYkRKVERSM2Q1OE1mUmRoamY1S2J2S2tIR0FadV9wVjlKVll6MTFnaUFmbk9GaFVuM3RoNlE?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T17:00:00+09:00",
+"found": "2027-01-02T18:47:07+09:00"
+},
+{
+"title": "FC Seoul (Virtual_15) vs Al Hilal (Virtual_11) on 31 Dec, 06:36 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Nigeria Live Betting",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRl9iMV9JWk9oREdWbG5IcGJRMnRuQ0pHaTdfZzdVX014NEFjcFRzdXZFRFY0SnlrYTQwNi02RWtMa3Zrc0JMMGhfWXk2MXIzT0Q4Y2xWc2JqTnlQa2hpSkdkWFZ5d3h3LTQyTG5ZTlI5Q2tWTkZCbmE4M1dNZUxZLWd0cWUtR29md2NaUjZzLWpDU2lBSGtSSWV6Q0F6QTV1Sk9PaERlVjlnc3Bvc0NkYkV3ZkxXRldGUVMzWG1SblZHMEJWcS1jQWFvNFZOVGlkeDlNN3ZkOVZDZ3ZEWUQtR1NyUVZYQkhDUWZjTkVYd1dXQlJmWi05MVdUb0Q0bnlhZ3pTcjRHQlI0WVhQaXc?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-31T17:00:00+09:00",
+"found": "2027-01-02T18:47:07+09:00"
+},
+{
 "title": "Ki Sung-yueng Bids Farewell to Pohang Steelers",
 "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNW83R2dNc213X2hELUlQQkhLSEg2UzY2bmtVNkpMWmNrMUJpOXNuLS0zMHVhSjlwTUhxYllmY0VId2RGZ3FjZExHaDVUdnN5YmdkbW9teE5yV0hfZXp4WDFrcHRNZnBxV2praS1OajRmWW84MG9ESUU0S3lFREc4VkNQR3BmQQ?oc=5",
 "source": "조선일보",
@@ -4479,6 +4542,15 @@
 "lang": "ko",
 "date": "2026-12-30T14:54:25+09:00",
 "found": "2026-12-30T18:56:07+09:00"
+},
+{
+"title": "'Suwon Returns to K League 1, Signs Veteran Fullback Shim Sang-min, Disciple of Lee Jung-hyo'",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGUmhqb1ppNkhORXoxbDRKeThPWklxNU4wWTZsV2VaVnkwUmlPRk1YUFE1d1h4bVhNRy1yMTEzN0ZwakxqV3BhM19PSDFYSHhMUDh0bDZtemdyN01CeVZzaG42UlU4NkoxX1M2VXZn?oc=5",
+"source": "Sportal Korea",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T14:52:55+09:00",
+"found": "2027-01-02T18:47:07+09:00"
 },
 {
 "title": "“아픈 아이들 그냥 지나칠 수 없어”…FC서울 주장 김진수, 1억1000만원 기부로 ‘아너스클럽’ 위촉",
