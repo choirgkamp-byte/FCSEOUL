@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T21:55:51+09:00",
+"updated": "2027-01-02T22:51:39+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Mercato : Saint-Trond et le Club Bruges suivent le Sud-Coréen Jeong-beom Son",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvQzJtWTE1REJZdi00cEVVb1hxTFBYLVFnSFUwdWNSeFN4eFJjSUtRY3EwbXBfYURVVEQ0QmRubUYyazRxbmJMZUFsWm5qeFdPWUpWdnN0bw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "fr",
+"date": "2027-01-02T21:49:00+09:00",
+"found": "2027-01-02T22:51:39+09:00"
+},
+{
+"title": "Liga Belgia: Sint-Truiden dan Club Brugge Pantau Gelandang Korea Selatan Jeong-beom Son",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9saDVIMFlyYkRaeXNmS1lJZGt1a0RndlpoZV9PSHRuRXhkSnd6RW5TSUw2TVpPVTRKemlNUldpeFhSRFVnNVcyRVlBb1FSNEdiZUNZRTFPRQ?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T21:49:00+09:00",
+"found": "2027-01-02T22:51:39+09:00"
+},
 {
 "title": "韩媒：圣图尔登与布鲁日竞逐19岁韩国国脚孙正范",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuaUpKLWdrWHpFQ3N4NXJ5UEl6ZkpPOUJNTVVzWVhxYkZKeEdud19lQUV6LUd1dXpTa0F1M1RHZ0tvbjZNVzg2NHZFb2huX2hLVHplUFpmb2dOUkE?oc=5",
@@ -573,6 +591,15 @@
 "lang": "ja",
 "date": "2027-01-02T09:21:28+09:00",
 "found": "2027-01-02T10:06:13+09:00"
+},
+{
+"title": "[オフィシャル]「FCソウルの一員になれたことを大変誇りに思う」···済州SK FCを離れ新たな挑戦を選んだイ・ゴンヒ「一日も早くチームサッカーに溶け込むこと」",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nSGhXMk9NSW1aU2YxRVFCZWZvemItX2FadVZlaFhERWgya2xjQUdsOE5Fc1pEV3hTV095TURqMVByMmtVX3JuazJkZHZCSjczRWJ0c29nUUs2NHFPRTVKaVktaGdrWWZtaWFNZFFn?oc=5",
+"source": "스포탈코리아",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T09:08:28+09:00",
+"found": "2027-01-02T22:51:39+09:00"
 },
 {
 "title": "[오피셜] \"FC서울의 일원이 됐다는 사실 무척 영광스러워\"...제주SK FC 떠나 새로운 도전 택한 이건희 \"하루빨리 팀 축구에 녹아들 것\"",
