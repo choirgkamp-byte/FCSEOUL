@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T19:43:36+09:00",
+"updated": "2027-01-02T20:40:48+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,24 @@
 }
 ],
 "items": [
+{
+"title": "Media coreani: Dopo il rinnovo di Kim Gi-Dong, il Seoul riuscirà a vincere due K League di fila per la prima volta nella storia del club?",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFFhZWNadTdmYjh6OEVaX3hiOXBMRDdKWFptMXZVbTRlVmxVaHJ3UXpSMzNGQXhwdjEtYUdXY1lER3JuRFdVM2NqeU83anZ4Yl9sNUdtMXJuYU9wYzVwNjgtLWFEaWt5Tjl3MnQ4ZzFXTXd3eVhYNFQ2LVROdXYwMGRJTHRSbGJLNmQ0?oc=5",
+"source": "AllFootball",
+"type": "news",
+"lang": "it",
+"date": "2027-01-02T20:18:59+09:00",
+"found": "2027-01-02T20:40:48+09:00"
+},
+{
+"title": "Persib Bandung Pimpin Poin Klub AFC ASEAN dengan 16.000 Poin",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHYyWVR4STVVSVpPZFcxZDJaeWJrZGw1eFJ2VDdraVZEMXJHR01ZUnR2YTZtRWRKMTNveHBaam5JMGZCaUIzQk9CQ0p6c2FvM2UxMTJ5UlhqOGt6b1Z1SHJKdXVSV2tUVWMzT1pyWU1KUlU3UjREd1g5eHJxRTY2cVktOHNTbWR2MzFHeUJSMGt6b3JD?oc=5",
+"source": "gadget.qoo10.co.id",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T20:02:10+09:00",
+"found": "2027-01-02T20:40:48+09:00"
+},
 {
 "title": "Persib Disebut Ungguli Al Nassr dan Jadi Raja ASEAN, Apa Dasarnya?",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmZrYV9ISzJmNlpBcjg5RUtFMFktQ05YLUE5bVJVOVFYbldmVXplTEFyWVRONWIxd3BoamRITlVsX29YUXF2cmJ2bDJmVzg0M3pmUEFpdVRRU1FfZWJvUFJacko2dnNnTV9OZC14TVp6Qm55dkx3Y2xmdnFRbllLam1IZUJrbHB4WXZqMndRUlZ2cnpuRWNwVEJIcHhCWGtTSVHSAacBQVVfeXFMT1hNZE1OMkJzZ1huVHhJWUlRMkptQTVIOV9DeHQ2aUhwWTJNQlRNSUwtaDlsRzdXSDZoQXEzSUxGa2RxRnp0M3hkYy1GMkFqQVNiMEZGR3hVRDlMU3N5SFpVNzBmNEoxUEdBWjNvM0I2eE5pY0tsMzZDT2ZqcnhiQlB0NjRWbnNoZDdNUnJNbFRLbV9tek1rN1AwZ0ZEZnhxR19rTUMxbGM?oc=5",
@@ -1752,6 +1770,15 @@
 "lang": "ko",
 "date": "2027-01-01T11:51:48+09:00",
 "found": "2027-01-01T13:00:24+09:00"
+},
+{
+"title": "FC首尔官方：继金玄旭后签下28岁中卫朴浩英",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2OXBqSVNMSFVOV0pQMnhJY2tTb0xLX1NfVk0wTDZQSTFkUHBoUm03RU0xZ0pHeHpoek5EMUN4LUlSMDNuYnBJTUNUUy0?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-01T11:34:20+09:00",
+"found": "2027-01-02T20:40:48+09:00"
 },
 {
 "title": "19岁孙正范包揽两项新人王，下赛季目标10球5助攻",
@@ -3930,6 +3957,15 @@
 "lang": "ko",
 "date": "2026-12-31T08:35:33+09:00",
 "found": "2026-12-31T08:44:35+09:00"
+},
+{
+"title": "韩媒：离开FC首尔后不顺，林加德预计离开科林蒂安",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uQ202TUVKcUFTZC1LVzJyMHk5QlJ0eUhDQ0xjcW9kOXg1MUNMdVBEQ3N0eUR2UTVfN2pXYWZFSjE1YmlNX3RaNi1aQUM?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T07:46:09+09:00",
+"found": "2027-01-02T20:40:48+09:00"
 },
 {
 "title": "Truyền thông Hàn Quốc: Jesse Lingard dự kiến rời Corinthians sau giai đoạn khó khăn",
