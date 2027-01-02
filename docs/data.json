@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T10:06:13+09:00",
+"updated": "2027-01-02T11:00:40+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,60 @@
 }
 ],
 "items": [
+{
+"title": "FC Seoul Bolsters Attack With Striker Lee Geon-hee",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQakRuRDJEbk9NbmJndVhFQmNYbkQ0ZGdlWENiUDNCVjNPczg4aFVfVFZTZzdfZEJZbGxfZ1ZBcGFoVHpKMHBUZGZPaENjMGRDUzIyZE1HZ3RCRzdDTEVyU2dxdmgwdTBxMnVTS2VBdDNFRUJlZkI2Z2oxWmFCUTdCdVpIUVVGUQ?oc=5",
+"source": "조선일보",
+"type": "news",
+"lang": "en",
+"date": "2027-01-02T10:23:40+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "FC Seoul signs striker Lee Kun-hee to bolster attack for 2027 season",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaVDFhdXJSNVJXZmJENGlNeGhBQVRSNFNBSy1pWF9ESzFPaGJ5SE8wVzU3eTUwREczeGpLYkx0RnYzbEl2T2VmZUU3MER3OUVKNnNwTjh1MS0yN200R2dGTmRPSVlHX3VKbEdoc1V3TmhTWUs4cFZGOHBOLWJ3OTTSAZMBQVVfeXFMT1NwdmZ1a1dBN21vbGhwOWlKY2loaGVhMHFmMVpmTkU3M3JfWEhRbFF0QVhrckI4YmFQYk5MRWNnUFZsdl9ZMnZpNjBzNzJxLTJZSXJXMGI3X3Fpb1l3Qk0tdks2dUg2eVo3MEl4MUpicUU0cFd6Wk5TOG44am5FcWlzNEhQYlVSMEJwZzZFNmZvVktN?oc=5",
+"source": "Chosunbiz",
+"type": "news",
+"lang": "en",
+"date": "2027-01-02T10:21:00+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "'K리그1 챔피언' FC서울, '환상적인 바이시클 킥' 이건희 영입으로 공격력 더 강해졌다",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pdHV5YXhjY1VvMXJJYmo0MkNZU241aE5adEphZkdXN0xJdUtLdmozcENPVnUyR2dCRzNId1pCNU1sSEdkbkdMWnJneThBLWZVa19NQg?oc=5",
+"source": "OSEN",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T10:17:00+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "'K리그1 챔피언' FC서울, '환상적인 바이시클 킥' 이건희 영입으로 공격력 더 강해졌다",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWdDZHcWJKMDJqODNvT2dEcDRIUWZXbWNCRGhZYV9taXNPbk96R01YelNtb3BWZkRsMThNb0U2ZUNOTzNEVTFqX0NKa3VhcjcxZXlIYlhWLTZSLWFwZms0MGEwcTVFSndfeGfSAW9BVV95cUxOX3ZjVEZ1SFU4VmhsZHYtdFhkMWY1S2NSNGZzSGIybm84OHZRMER5REZodVJmSTVTdmRqdE1rSXNLQVIzMk5aWEk3ZkE4a0Q1N0lZQzNqLU5vUEZlMmU5OERFY0JLYVA5SmJnZDNoZkE?oc=5",
+"source": "머니투데이",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T10:17:00+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "[프로축구] '리그 2연패 도전' FC서울, 공격수 이건희 영입…최전방 화력 강화",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YLW5nTjVvSXY3TzlUUlN3Tl9NamxOUWRqM1hMTEc4bTdYQ2JIV25BSjlDUnZLVlZfVTA1X0Q2NUU4WjJoNzVhdFRFTzA0QnF0N3FsS1Jqb0JqZ0k2?oc=5",
+"source": "뉴스핌",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T10:09:00+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
+{
+"title": "서울 골망 흔들었던 환상적인 바이시클킥…FC서울, 공격수 이건희 영입",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zeUZpbnk5d1UyblY3WUF3MkVSb3RKZ2gzWHlITVIteUdFS0tFUE1yUTdldnFrR3JUcHl3VUhsQ2JVWm02UXNYWlB4dC13azZ3MjhaR0w5RHVZN3c?oc=5",
+"source": "일간스포츠",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T09:57:00+09:00",
+"found": "2027-01-02T11:00:40+09:00"
+},
 {
 "title": "FC서울, 제주 공격수 이건희 영입…챔피언 전력 보강",
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUE9VTmdGdVN1T1U0MkdrQlJ2LTEzS3VYRlNpZmdZbXhmRlBnQk9pUlNXZnRyMUVoLWNCaktHd3B4N09GR1VOdWNGQQ?oc=5",
@@ -4011,6 +4065,15 @@
 "lang": "ja",
 "date": "2026-12-30T13:06:00+09:00",
 "found": "2026-12-30T14:03:42+09:00"
+},
+{
+"title": "[Official] Seoul E-Land Hires Mitsuhiro Toda as K League's First Japanese Manager",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40UFR2RVpVSVhpWU1HVVYxWGRmdDlYcFlEZmVzZzVhTDQ3ajhwNXF4R25HM1JMRW1XTFZoRm9YN0E3OUlEQ0JqOEpEUjA3blZzTTVVOUoyWEVEMjRLTmRTa2RxQ0gwTUI3XzI2MERyQXc1VXJRb2x6LUdR?oc=5",
+"source": "스타뉴스",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T13:04:13+09:00",
+"found": "2027-01-02T11:00:40+09:00"
 },
 {
 "title": "Manchester United May Visit South Korea in 2027 Asia Tour",
