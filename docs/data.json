@@ -1,6 +1,6 @@
 {
 "mode": "auto",
-"updated": "2027-01-02T12:54:32+09:00",
+"updated": "2027-01-02T13:54:14+09:00",
 "status": [
 {
 "name": "Google 뉴스",
@@ -34,6 +34,51 @@
 }
 ],
 "items": [
+{
+"title": "FC Seúl ficha a Geon-hee Lee tras 7 goles y 3 asistencias en la K League 1",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwTmI1bld5d3ZyVVp2UTA4NjllaWFSYUpnZkVVUlMzYnB5Yzd0Um14dnU1b0lOV0pEdWRzZDZuZXdNTW9yV0Vlb21NOG9fbm8?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "es",
+"date": "2027-01-02T13:53:47+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
+{
+"title": "セレッソ大阪に横槍！広島移籍破談の元セルティックFWを「リストアップした」",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OVW5yT2JBVFdmSVAxNVBnMnFCZXV3aGxQcWluRnJHQU9DdE9ycXlVLTdKSmhPRUh2REhSaWFobHJpTDdRV252YnU1QUMtd2FNeU9vNVdDZ3BvT29hT2o1Vg?oc=5",
+"source": "Football Tribe",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T13:39:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
+{
+"title": "FC首尔再签前锋李建熙，上赛季34场7球3助攻",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nSV9VamhyWjlnc3JWZ0M0bkQ1UEc3UUQ0MDJWSkllVGtRS1hnVGpNenJLeDJGX3lEelM0ZS01aWp6SVlZWE5DeDlBaGdJdw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2027-01-02T13:33:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
+{
+"title": "강원FC, 서울 출신 23세 미드필더 박장한결 영입…정확한 킥으로 중원 폭 넓힌다",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRYnAxbndfcDAyU2FlamJPalZFMEZkUGlQRkpfbEhCSDZEOFpEMFdsdDBoNmRYQmpuZm5NUkRrOVA3UU9NY3dBcjZFTVV5M2pJWGducWxn?oc=5",
+"source": "위키트리",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T13:04:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
+{
+"title": "Gagah! Persib Masuk 7 Besar Ranking Klub Asia, Ungguli Al Nassr yang Diperkuat Cristiano Ronaldo",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2k3aDFueFp3VmI1bUcxUlZ6cW5XOWRTQVAzM29JWDdvZksyZmR5WkJMdUZabUg0ZUs1WVdYTHhnNjJzb18zYzFUTFFRTkY0RTZrUnp3S2dscnFDRElnYlprcms3ZmM4cEpmTmNhdlFyaTVsZEdWVGs0bWlXQl9sQk5iZWdIQXVURzdpUzhFdzlkalNUQ3ByRC1jSV80NDN5aUsxdS1vZTAxb0NwQjhLYkZwVjk2eGJzQlg0NVhUeGtPMkNvVUZ5R1EwYjZmd0YyM3JvcNIBxgFBVV95cUxQcFY3ZWd5MkQ3MWNUOFNjbXBseUtHSmxCWE1CU1BTVnFqSkx6aHBwdHM1U2NPT2swNmJ2YXJGYnZkSlp3YWUwMHJlckV2MEd5N3FJdklsOHV3d3VmeWxvbGpxUG5zOGZXTFh3YkZKT2xXd2s5cGhyRTVZbjBFaUk5UWI2NGlzNnNhV3UtWnBEeWI1b1NIWm9KOEt6a2Nic1lZVndkY0I5U0ZQTU9YQ3BWR1V5OTFrbmRILWd5LXpURXRPeGo4cmc?oc=5",
+"source": "Bola.com",
+"type": "news",
+"lang": "id",
+"date": "2027-01-02T13:00:37+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
 {
 "title": "曾零封大岩日本队的韩国门将白钟范，今治富山加入与仙台的争夺",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41Q2lJVmVhSlFTYjFrZHVDeWhoUTdUanJpVFdlQ1FQbUI5Q0Y0UV9ib1p3bnhvY2ljczNLZVpNdzZuSlB4N1ZyVWw1cU9MZw?oc=5",
@@ -105,6 +150,15 @@
 "lang": "ko",
 "date": "2027-01-02T11:00:00+09:00",
 "found": "2027-01-02T11:54:14+09:00"
+},
+{
+"title": "仙台の他に今治、富山も関心！外国人選手巡りJ2で争奪戦。元京都所属選手の控えに",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNEVGbVdocHlwbmM4OFEzRXJuSzZMMlFTZXN4ODNaaXZZVlNsY3ZuTndiXzlKOVNSRFFOTGowM2w0MkNFcEE1STB2OEs2ZlZTOXd6X2J1a0pnWFZOajhkQmlNYXcteS1ObkZyR213?oc=5",
+"source": "au Webポータル",
+"type": "news",
+"lang": "ja",
+"date": "2027-01-02T10:56:19+09:00",
+"found": "2027-01-02T13:54:14+09:00"
 },
 {
 "title": "Liga Champions Asia 2: Gangwon FC Resmi Rekrut Gelandang Kelahiran 2004 Hwi Son dari Busan IPark",
@@ -303,6 +357,15 @@
 "lang": "ja",
 "date": "2027-01-02T09:21:28+09:00",
 "found": "2027-01-02T10:06:13+09:00"
+},
+{
+"title": "'상암벌 환상 바이시클킥'으로 서울 울렸던 이건희, 이제는 FC서울 유니폼",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3882f694684521a221f809dc1b83bd&url=https%3a%2f%2fwww.msn.com%2fko-kr%2fsports%2fsoccer%2f%25EC%2583%2581%25EC%2595%2594%25EB%25B2%258C-%25ED%2599%2598%25EC%2583%2581-%25EB%25B0%2594%25EC%259D%25B4%25EC%258B%259C%25ED%2581%25B4%25ED%2582%25A5-%25EC%259C%25BC%25EB%25A1%259C-%25EC%2584%259C%25EC%259A%25B8-%25EC%259A%25B8%25EB%25A0%25B8%25EB%258D%2598-%25EC%259D%25B4%25EA%25B1%25B4%25ED%259D%25AC-%25EC%259D%25B4%25EC%25A0%259C%25EB%258A%2594-fc%25EC%2584%259C%25EC%259A%25B8-%25EC%259C%25A0%25EB%258B%2588%25ED%258F%25BC%2far-AA2kMqcZ&c=2356757821060496175&mkt=en-us",
+"source": "노컷뉴스 on MSN",
+"type": "news",
+"lang": "ko",
+"date": "2027-01-02T02:20:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
 },
 {
 "title": "K리그1 챔피언 FC서울, 공격수 이건희 영입... 팀 득점력 상승 기대",
@@ -2726,6 +2789,15 @@
 "found": "2026-12-31T17:57:07+09:00"
 },
 {
+"title": "时隔10年夺冠的首尔FC签下31岁金贤旭，K联赛232场23球17助",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmRzF1VmJwdy1CeEFQc0VlSTk2RFVOZ3VGZldZU2g1MTZ6SlU0eWRzZm1tU2dLZEpQbkN1OEFfQmVKUDI5UEhUV3BZN09HZw?oc=5",
+"source": "懂球帝",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T13:50:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
+},
+{
 "title": "김현욱, 10년 만의 서울 복귀…FC서울 공격 강화",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40X0JRLXcxd0RRN0pPU1FmdFFSSHNiSEpnVVU5RzBuYzlGd3dCem9oS3BzOXJwSFFtTXlxa0MycmVqRjJBVFV6UjBOWTltYVlSbEhUM3dzblVkYm5xMkNNb0ZvbnVaakFRdXVxT25FUzlHZw?oc=5",
 "source": "톱스타뉴스",
@@ -2877,6 +2949,15 @@
 "lang": "ko",
 "date": "2026-12-31T13:26:00+09:00",
 "found": "2026-12-31T14:03:09+09:00"
+},
+{
+"title": "官方：首尔签下31岁中场金贤旭，身高160cm左脚将加盟",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZMll1ZE5yY3VUQXVyOUdKSjB6WDA1RzNMSnMtaW96dEZnVUZKb21YUW5BQkh3WjZGZ1B4UXR1NXBMTldYQWt6eVBtU24?oc=5",
+"source": "凤凰网",
+"type": "news",
+"lang": "zh",
+"date": "2026-12-31T13:25:48+09:00",
+"found": "2027-01-02T13:54:14+09:00"
 },
 {
 "title": "Persib Bandung Tak Pernah Kalah 25 Laga di Kandang Sepanjang 2026! Pada Era Bojan Hodak dan Igor Tolic - karawangbekasi.disway.id",
@@ -4056,6 +4137,15 @@
 "lang": "ko",
 "date": "2026-12-30T17:00:45+09:00",
 "found": "2026-12-30T17:21:14+09:00"
+},
+{
+"title": "Ulsan HD FC (Virtual_12) vs FC Seoul (Virtual_15) on 30 Dec, 14:52 in Virtual EСomp Asian Champions League (Virtual eComp) | Football.com Nigeria Live Betting",
+"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVm85WlB3SjRLZDEzeUttejlrRVdGb1J5N2MyMUczVHFoMzNBVlM5X19aUFpPSnlOOGtFdzRMSVIwNk5fV2h0cHI5Mk1rdXludU44ckdRcUpMUkV6d1lZbGpuZGpOZ1VGR1V6OGdDS3ZITGNKSEFXczROSkZRd3RpeWFtU19IX3NNLXo3amhIb0lEeDBKbVQtM25sYS1tTVhiY3U0UTNpUmtXWXpyalFpVTdMUlVhUXZfV21WYlllOFY4ZHRQa2x1OGlVU1hRU2dqMGphUGRNUk5MandMTDRELVRzMFp5Z01zaDZZcGR2QkpyUEhGdkZmV0h4enFpeHpJYzRMUmNRbDZFZUxFQ0lKaGxn?oc=5",
+"source": "Football.com",
+"type": "news",
+"lang": "en",
+"date": "2026-12-30T17:00:00+09:00",
+"found": "2027-01-02T13:54:14+09:00"
 },
 {
 "title": "우승 캡틴 김진수의 특별한 하루, 두 자녀와 배운 심폐소생술과 나눔의 여정",
